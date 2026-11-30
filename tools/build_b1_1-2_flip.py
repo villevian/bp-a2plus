@@ -18,6 +18,13 @@ def BQ(full):
             '<div style="font-size:%s;font-weight:700;margin-top:4px">%s</div>%s</div>') % (
             "20px" if full else "16px", q,
             '<div class="hint" style="margin-top:6px">On 30.11 you <b>named</b> your skills and built their nouns. Next lesson (1.2 Careers advice) is about <b>showing</b> them with facts and giving career advice. This homework is the bridge. · 🇺🇦 Ти назвав свої навички, тепер вчишся їх доводити фактами.</div>' if full else "")
+def PLAN():
+    return ('<div class="card" style="background:#fbfbfd;margin:0 0 14px"><b>🗓 Do it in 3 short sessions, not all at once</b> (about 20 minutes each):'
+            '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:8px">'
+            '<div class="card" style="margin:0;padding:10px"><b>Tuesday</b><br>Steps 1–3<br><span class="hint">words, meaning, rules</span></div>'
+            '<div class="card" style="margin:0;padding:10px"><b>Wednesday</b><br>Steps 4–5<br><span class="hint">tell or show, advice</span></div>'
+            '<div class="card" style="margin:0;padding:10px"><b>Thursday morning</b><br>Step 6<br><span class="hint">quick recall + your skills + voice</span></div></div>'
+            '<div class="hint" style="margin-top:8px">Why: a break between sessions makes you forget a little, and remembering again is what makes words stay. · 🇺🇦 Перерви між сесіями — це не лінь, а частина методу: пригадування після паузи закріплює слова.</div></div>')
 def GUIDE(en, ua): return '<div class="card" style="background:#f4f6ff;border-left:4px solid #5b5fc7;margin:6px 0 14px">🧭 %s<br><span class="hint">🇺🇦 %s</span></div>' % (en, ua)
 def typed(prefix, items, w=190):
     h = ""
@@ -48,9 +55,9 @@ N2 = [("He never finishes tasks on time. He’s ___ (not reliable).", "unreliabl
       ("My desk and my calendar are a mess. I’m ___ (not organised).", ["disorganised", "disorganized"], "organised takes <b>dis-</b>."),
       ("This information isn’t connected to our topic. It’s ___ (not relevant).", "irrelevant", "before <b>r</b> → <b>ir-</b>."),
       ("I don’t want to wait. I’m ___ (not patient).", "impatient", "before <b>p / m</b> → <b>im-</b>.")]
-s1 = (BQ(True) + GUIDE("<b>From memory.</b> Don’t look at your notes first. Write the whole word. After Check you see the rule, not the answer.",
+s1 = (BQ(True) + PLAN() + GUIDE("<b>From memory.</b> Don’t look at your notes first. Write the whole word. After Check you see the rule, not the answer.",
                        "З пам’яті. Пиши слово повністю. Check покаже правило, а не відповідь.") +
-      '<p class="ins">' + X(1, "A") + 'Write the noun.</p>' + typed("w1", N1) +
+      '<p class="ins">' + X(1, "A") + 'Write the noun. <span class="hint">⏱ ~5 min</span></p>' + typed("w1", N1) +
       '<p class="ins" style="margin-top:22px">' + X(1, "B") + 'Write the opposite.</p>' + typed("w2", N2))
 
 # ---------- 2 Understand: meaning ----------
@@ -66,7 +73,7 @@ D2 = [("My salary ___ on the project.", "depends", ["depends", "is dependent", "
 A2 = [("You can read this font easily. It’s ___.", "readable", ["readable", "reliable", "reusable"], "verb + <b>-able</b> = can be done: read → ?"),
       ("You can use this bottle again. It’s ___.", "reusable", ["reusable", "usable", "useful"], "<b>re-</b> = again + <b>-able</b> = can be done."),
       ("Three small tasks a day is ___ for me.", "manageable", ["manageable", "managing", "management"], "manage + <b>-able</b> = you can manage it.")]
-s2 = (BQ(False) + '<p class="ins">' + X(2, "A") + '-ed or -ing?</p>' + choose("e2", E2, 140) +
+s2 = (BQ(False) + '<p class="ins">' + X(2, "A") + '-ed or -ing? <span class="hint">⏱ ~8 min for Step 2</span></p>' + choose("e2", E2, 140) +
       '<p class="ins" style="margin-top:22px">' + X(2, "B") + 'depend, dependent, dependable, addicted or overuse?</p>' + choose("d2", D2, 160) +
       '<p class="ins" style="margin-top:22px">' + X(2, "C") + '-able = “can be done”. Choose the word.</p>' + choose("a2", A2, 150))
 
@@ -81,7 +88,7 @@ G3 = [("I enjoy ___ new tools.", "trying", ["trying", "to try", "try"], "<b>enjo
       ("The meeting was ___ long. Two hours!", "too", ["too", "to"], "<b>too</b> = занадто (two o’s).")]
 s3 = (BQ(False) + GUIDE("These are the rules from our homework check. Open the <b>Rules card</b> in your feedback if you need it.",
                         "Правила з перевірки домашки. Картка правил — у твоєму фідбеку.") +
-      '<p class="ins">' + X(3, "A") + 'Choose the correct option.</p>' + choose("g3", G3, 170))
+      '<p class="ins">' + X(3, "A") + 'Choose the correct option. <span class="hint">⏱ ~5 min</span></p>' + choose("g3", G3, 170))
 
 # ---------- 4 Analyse: tell vs show ----------
 PA = "I’m a hard-working, flexible and creative developer. I’m a motivated team player with great communication skills and a passion for technology."
@@ -110,21 +117,27 @@ ART = ("<b>Three pieces of advice recruiters give junior developers</b><br><br>"
        "<b>3. Show your work.</b> A GitHub link, a demo video or a short blog post says more than a list of skills. Why not try writing one short post about a problem you solved last month?<br><br>"
        "<span class='hint'>Short text by your teacher, based on common recruiter advice.</span>")
 s5 = (BQ(False) + GUIDE("<b>Choose one:</b> the video <b>or</b> the text. Then answer the questions.", "Обери одне: відео або текст.") +
+      '<p class="ins">' + X(5, "A") + '<b>Before you watch or read:</b> guess. What 2–3 pieces of advice do recruiters give junior developers about their profile? <span class="hint">Wrong guesses are OK: guessing first helps you notice and remember the real advice. · 🇺🇦 Спершу вгадай: так краще запам’ятаєш.</span></p>' + ta("c5_guess", "I think they say … and …", 60) +
       '<details class="card" style="margin:8px 0"><summary style="cursor:pointer;font-weight:700">▶ Option 1 · Video: Jeff Su, 5 must-know LinkedIn profile tips</summary>'
       '<div style="width:100%;max-width:600px;aspect-ratio:16/9;margin:10px 0"><iframe src="https://www.youtube-nocookie.com/embed/B4OhuzwLc9o?rel=0&cc_load_policy=1" style="width:100%;height:100%;border:0;border-radius:12px" allowfullscreen loading="lazy"></iframe></div>'
       '<div class="hint">Turn on subtitles (CC). Speed: ⚙ → 0.75 if it’s fast.</div></details>'
       '<details class="card" style="margin:8px 0"><summary style="cursor:pointer;font-weight:700">📄 Option 2 · Text: Three pieces of advice recruiters give junior developers</summary><div style="margin-top:10px;line-height:1.65">' + ART + '</div></details>' +
-      '<p class="ins" style="margin-top:18px">' + X(5, "A") + 'Which did you choose? Write down 3 pieces of advice from it.</p>' + ta("c5_tips", "I chose the … 1) … 2) … 3) …", 90) +
-      '<p class="ins" style="margin-top:22px">' + X(5, "B") + 'Which piece of advice is the most useful for <b>you</b>? Which one do you disagree with? Why?</p>' + ta("c5_eval", "The most useful for me is … because … I don’t agree that …", 90) +
-      '<p class="ins" style="margin-top:22px">' + X(5, "C") + 'What is the best career advice you have ever got? Who gave it to you? Did it work?</p>' + ta("c5_best", "The best advice I got was … from … It worked / didn’t work because …", 80))
+      '<p class="ins" style="margin-top:18px">' + X(5, "B") + 'Which did you choose? Write down 3 pieces of advice from it. Was your guess right?</p>' + ta("c5_tips", "I chose the … 1) … 2) … 3) … My guess was …", 90) +
+      '<p class="ins" style="margin-top:22px">' + X(5, "C") + 'Which piece of advice is the most useful for <b>you</b>? Which one do you disagree with? Why?</p>' + ta("c5_eval", "The most useful for me is … because … I don’t agree that …", 90) +
+      '<p class="ins" style="margin-top:22px">' + X(5, "D") + 'What is the best career advice you have ever got? Who gave it to you? Did it work?</p>' + ta("c5_best", "The best advice I got was … from … It worked / didn’t work because …", 80))
 
 # ---------- 6 Create: my 3 skills, show don't tell ----------
-s6 = (BQ(True) + GUIDE("Now use everything: a skill noun + a real story in the <b>past</b>. Then say it aloud.", "Іменник-навичка + реальна історія в минулому часі. Потім вголос.") +
-      '<p class="ins">' + X(6, "A") + 'Write about 3 of your transferable skills. One real example for each, in the past.</p>' +
+R6 = [("Our CTO likes people who can change plans fast. ___ (гнучкість) is on every job description.", "flexibility", "Same pattern as on Tuesday: -ible → -ibility."),
+      ("I can’t give a talk to 100 people yet. I need more ___ (впевненість).", "confidence", "-ent → -ence."),
+      ("You can always count on him. He is very ___ (надійний, from “depend”).", "dependable", "depend + <b>-able</b> = you can depend on him."),
+      ("She never tells the truth about deadlines. She’s ___ (not honest).", "dishonest", "honest → <b>dis-</b>.")]
+s6 = (BQ(True) + '<p class="ins">' + X(6, "A") + '<b>Thursday morning: quick recall.</b> Words from Tuesday, in new sentences. No notes! <span class="hint">⏱ ~3 min</span></p>' + typed("r6", R6) +
+      GUIDE("Now use everything: a skill noun + a real story in the <b>past</b>. Then say it aloud.", "Іменник-навичка + реальна історія в минулому часі. Потім вголос.") +
+      '<p class="ins">' + X(6, "B") + 'Write about 3 of your transferable skills. One real example for each, in the past.</p>' +
       '<div class="card" style="background:#fbfbfd">Pattern: <b>I showed</b> <i>flexibility / adaptability / resourcefulness …</i> <b>when I</b> <i>moved / learned / fixed …</i> + what changed.</div>' +
       ta("c6_1", "Skill 1: I showed … when I … As a result …", 70) + ta("c6_2", "Skill 2: …", 70) + ta("c6_3", "Skill 3: …", 70) +
       '<div class="card" style="background:#fbfbfd;margin-top:10px">✅ <b>Check before you go on:</b> skill nouns, not adjectives? · every verb in the past (<i>-ed</i> or 2nd form)? · no <i>am</i> before a verb?</div>' +
-      '<p class="ins" style="margin-top:22px">' + X(6, "B") + 'Voice message in Telegram, about 1 minute: <b>“My 3 transferable skills.”</b></p>' +
+      '<p class="ins" style="margin-top:22px">' + X(6, "C") + 'Voice message in Telegram, about 1 minute: <b>“My 3 transferable skills.”</b></p>' +
       '<div class="card" style="background:#eef7ff;border-left:4px solid #2a9df4">📲 Record it. Listen and count your <b>uh / um</b>. Record it once more with fewer <i>uh</i> (pause silently or say <i>Let me think…</i>). <b>Send both recordings to your teacher.</b></div>' +
       inp("c6_uh1", 120, "uh in rec 1") + " " + inp("c6_uh2", 120, "uh in rec 2") +
       '<details class="card" style="margin-top:22px;border-style:dashed"><summary style="cursor:pointer;font-weight:700">★ Optional · Promises with I’ll</summary>'
@@ -136,7 +149,7 @@ VOC = [("Skills (adjectives from 1.1)", [("flexible", "гнучкий"), ("adapt
        ("Meaning", [("depend on", "залежати від"), ("dependent on", "залежний від"), ("dependable", "надійний"), ("addicted to", "залежний (психологічно)"), ("overuse", "зловживати, надто часто користуватися")]),
        ("Show, don’t tell", ["I showed … when I …", "As a result …", "a piece of advice", "Let me think…"])]
 XJS = "window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
-html = tagged({"w1": "vocabulary", "w2": "vocabulary", "e2": "vocabulary", "d2": "vocabulary", "a2": "vocabulary", "g3": "grammar:Review 1.1", "s4": "reading"})(
+html = tagged({"w1": "vocabulary", "r6": "vocabulary", "w2": "vocabulary", "e2": "vocabulary", "d2": "vocabulary", "a2": "vocabulary", "g3": "grammar:Review 1.1", "s4": "reading"})(
     "1.2", "Careers advice", "BEFORE CLASS",
     "Before the lesson: review the skill words from 30.11 and get ready to talk about career advice.",
     "BP B1 1.2 Careers advice · Before class", CODE,
