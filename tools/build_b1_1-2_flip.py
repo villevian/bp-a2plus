@@ -27,12 +27,14 @@ def PLAN():
             '<div class="hint" style="margin-top:8px">Why: a break between sessions makes you forget a little, and remembering again is what makes words stay. · 🇺🇦 Перерви між сесіями — це не лінь, а частина методу: пригадування після паузи закріплює слова.</div></div>')
 def GUIDE(en, ua): return '<div class="card" style="background:#f4f6ff;border-left:4px solid #5b5fc7;margin:6px 0 14px">🧭 %s<br><span class="hint">🇺🇦 %s</span></div>' % (en, ua)
 def typed(prefix, items, w=190):
+    items = list(items); R.shuffle(items)
     h = ""
     for i, (txt, ans, why) in enumerate(items):
         k = "%s_%d" % (prefix, i + 1); K[k] = ans if isinstance(ans, list) else [ans]; WHY[k] = why
         h += '<div class="row">%s) %s%s</div>' % (L[i], txt.replace("___", inp(k, w, "…")), fb(k))
     return h + ctl(prefix)
 def choose(prefix, items, w=150):
+    items = list(items); R.shuffle(items)
     h = ""
     for i, (txt, ans, opts, why) in enumerate(items):
         k = "%s_%d" % (prefix, i + 1); K[k] = [ans]; WHY[k] = why
@@ -41,20 +43,20 @@ def choose(prefix, items, w=150):
     return h + ctl(prefix)
 
 # ---------- 1 Remember: word families from memory ----------
-N1 = [("In our team, ___ (гнучкість) is more important than a perfect plan.", "flexibility", "-ible → <b>-ibility</b>. Look at the adjective: flex<b>ible</b>."),
-      ("Her ___ (впевненість) grew a lot after her first demo.", "confidence", "-ent → <b>-ence</b>, like independent → independence."),
-      ("The new job needs a lot of ___ (адаптивність, здатність пристосуватися).", "adaptability", "-able → <b>-ability</b>."),
-      ("I lost my ___ (мотивація) when the project was cancelled.", "motivation", "verb <i>motivate</i> + <b>-ion</b>; -ція = -tion."),
-      ("My ___ (амбіція) is to work for an American company.", "ambition", "-ious → <b>-ion</b>: ambit<b>ious</b> → ambit<b>ion</b>."),
-      ("He talks about AI with real ___ (ентузіазм).", "enthusiasm", "-iastic → <b>-iasm</b>, like in Ukrainian."),
-      ("___ (винахідливість) helps when you have little time and no budget.", "resourcefulness", "+ <b>-ness</b> at the end of the adjective."),
-      ("Recruiters value ___ (надійність): people they can count on.", ["dependability", "reliability"], "<i>dependable</i> → -able → <b>-ability</b>.")]
-N2 = [("He never finishes tasks on time. He’s ___ (not reliable).", "unreliable", "<b>un-</b> is the most common negative prefix."),
-      ("She doesn’t accept any change. She’s ___ (not flexible).", "inflexible", "flexible takes <b>in-</b>, not un-: learn it with its family."),
-      ("He hid the bug from the team. That was ___ (not honest).", "dishonest", "honest takes <b>dis-</b>, like disorganised."),
-      ("My desk and my calendar are a mess. I’m ___ (not organised).", ["disorganised", "disorganized"], "organised takes <b>dis-</b>."),
-      ("This information isn’t connected to our topic. It’s ___ (not relevant).", "irrelevant", "before <b>r</b> → <b>ir-</b>."),
-      ("I don’t want to wait. I’m ___ (not patient).", "impatient", "before <b>p / m</b> → <b>im-</b>.")]
+N1 = [("A can-do attitude often comes with ___ (гнучкість): you change the plan and still deliver.", "flexibility", "-ible → <b>-ibility</b>. Look at the adjective: flex<b>ible</b>."),
+      ("Her ___ (впевненість) grew a lot after she bridged the gap in her English.", "confidence", "-ent → <b>-ence</b>, like independent → independence."),
+      ("In a time of industry disruptions, ___ (здатність пристосуватися) is an AI-proof skill.", "adaptability", "-able → <b>-ability</b>."),
+      ("Setting clear goals keeps my ___ (мотивація) high.", "motivation", "verb <i>motivate</i> + <b>-ion</b>; -ція = -tion."),
+      ("My ___ (амбіція) is to work for an American company, so I’m closing my skill gap.", "ambition", "-ious → <b>-ion</b>: ambit<b>ious</b> → ambit<b>ion</b>."),
+      ("He talks about his side hustle with real ___ (ентузіазм).", "enthusiasm", "-iastic → <b>-iasm</b>, like in Ukrainian."),
+      ("Thinking outside the box when there is no time and no budget? That’s ___ (винахідливість).", "resourcefulness", "+ <b>-ness</b> at the end of the adjective."),
+      ("Recruiters value ___ (надійність): team players they can count on.", ["dependability", "reliability"], "<i>dependable</i> → -able → <b>-ability</b>.")]
+N2 = [("He never finishes tasks on time. He isn’t a team player, he’s ___ (not reliable).", "unreliable", "<b>un-</b> is the most common negative prefix."),
+      ("She rejects every new idea and never thinks outside the box. She’s ___ (not flexible).", "inflexible", "flexible takes <b>in-</b>, not un-: learn it with its family."),
+      ("He hid the bug from the team. That shows no integrity: it was ___ (not honest).", "dishonest", "honest takes <b>dis-</b>, like disorganised."),
+      ("My desk and my calendar are a mess. It’s hard to set goals when you’re ___ (not organised).", ["disorganised", "disorganized"], "organised takes <b>dis-</b>."),
+      ("Don’t say your side hustle is ___ (not relevant). Every experience counts!", "irrelevant", "before <b>r</b> → <b>ir-</b>."),
+      ("Determination is great, but don’t be ___ (not patient): big goals take time.", "impatient", "before <b>p / m</b> → <b>im-</b>.")]
 s1 = (BQ(True) + GUIDE("<b>From memory.</b> Don’t look at your notes first. Write the whole word. After Check you see the rule, not the answer.",
                        "З пам’яті. Пиши слово повністю. Check покаже правило, а не відповідь.") +
       '<p class="ins">' + X(1, "A") + 'Write the noun.</p>' + typed("w1", N1) +
@@ -67,15 +69,15 @@ s1 = (BQ(True) + GUIDE("<b>From memory.</b> Don’t look at your notes first. Wr
       '<div class="hint" style="margin-top:6px">🇺🇦 Обери свої слова (8–12), тренуй від картки до письма, а через день-два повтори тільки ті, що ще не знаєш.</div></div>')
 
 # ---------- 2 Understand: meaning ----------
-E2 = [("This meeting is so ___. Nothing happens.", "boring", ["boring", "bored"], "<b>-ing</b> = what the thing is like. <b>-ed</b> = how a person feels."),
-      ("I’m really ___ in AI testing.", "interested", ["interested", "interesting"], "About how <b>you</b> feel → <b>-ed</b>."),
-      ("After three releases in a week, the team was ___.", "exhausted", ["exhausted", "exhausting"], "The <b>people</b> feel it → <b>-ed</b>."),
-      ("Our team lead’s talk was really ___.", "motivating", ["motivating", "motivated"], "The <b>talk</b> is like this → <b>-ing</b>.")]
-D2 = [("My salary ___ on the project.", "depends", ["depends", "is dependent", "is addicted"], "<b>depend on</b> = залежати від (a verb, no <i>is</i>)."),
-      ("Our team is ___ on one senior developer. If he leaves, we’re in trouble.", "dependent", ["dependent", "dependable", "addicted"], "<b>dependent on</b> = needs it to work."),
-      ("Ask Olena. She’s very ___ and always finishes on time.", "dependable", ["dependable", "dependent", "addicted"], "<b>-able</b> = you can depend on her = надійна."),
+E2 = [("This meeting is so ___. Nobody uses any critical thinking here.", "boring", ["boring", "bored"], "<b>-ing</b> = what the thing is like. <b>-ed</b> = how a person feels."),
+      ("I’m really ___ in AI-proof skills.", "interested", ["interested", "interesting"], "About how <b>you</b> feel → <b>-ed</b>."),
+      ("After three releases in a week, the team was ___. Nobody could think outside the box.", "exhausted", ["exhausted", "exhausting"], "The <b>people</b> feel it → <b>-ed</b>."),
+      ("Our team lead’s talk about leading by example was really ___.", "motivating", ["motivating", "motivated"], "The <b>talk</b> is like this → <b>-ing</b>.")]
+D2 = [("Whether AI takes my job ___ on my transferable skills.", "depends", ["depends", "is dependent", "is addicted"], "<b>depend on</b> = залежати від (a verb, no <i>is</i>)."),
+      ("Our team is ___ on one senior developer. That’s a real skill gap.", "dependent", ["dependent", "dependable", "addicted"], "<b>dependent on</b> = needs it to work."),
+      ("Ask Olena. She’s a real team player: very ___, always on time.", "dependable", ["dependable", "dependent", "addicted"], "<b>-able</b> = you can depend on her = надійна."),
       ("My son is ___ to video games. He plays all night.", "addicted", ["addicted", "dependent", "dependable"], "Can’t stop, psychological → <b>addicted to</b>."),
-      ("I think I ___ AI. I ask it about everything.", "overuse", ["overuse", "abuse", "addict"], "<b>overuse</b> = use too much. <i>abuse</i> is much stronger (alcohol abuse).")]
+      ("I think I ___ AI. Critical thinking? I just ask it about everything.", "overuse", ["overuse", "abuse", "addict"], "<b>overuse</b> = use too much. <i>abuse</i> is much stronger (alcohol abuse).")]
 A2 = [("You can read this font easily. It’s ___.", "readable", ["readable", "reliable", "reusable"], "verb + <b>-able</b> = can be done: read → ?"),
       ("You can use this bottle again. It’s ___.", "reusable", ["reusable", "usable", "useful"], "<b>re-</b> = again + <b>-able</b> = can be done."),
       ("Three small tasks a day is ___ for me.", "manageable", ["manageable", "managing", "management"], "manage + <b>-able</b> = you can manage it.")]
@@ -84,13 +86,13 @@ s2 = (BQ(False) + '<p class="ins">' + X(2, "A") + '-ed or -ing?</p>' + choose("e
       '<p class="ins" style="margin-top:22px">' + X(2, "C") + '-able = “can be done”. Choose the word.</p>' + choose("a2", A2, 150))
 
 # ---------- 3 Apply: grammar from the homework check ----------
-G3 = [("I enjoy ___ new tools.", "trying", ["trying", "to try", "try"], "<b>enjoy + -ing</b>, like like / finish."),
+G3 = [("I enjoy ___ new tools. My side hustle is a good place for it.", "trying", ["trying", "to try", "try"], "<b>enjoy + -ing</b>, like like / finish."),
       ("I stopped ___ coffee. Now I drink only tea.", "drinking", ["drinking", "to drink", "drink"], "<b>stop + -ing</b> = quit. Can you say «щоб»? No → -ing."),
       ("On the way to the office I stopped ___ a coffee.", "to buy", ["to buy", "buying", "buy"], "<b>stop + to</b> = stop <i>in order to</i> (щоб)."),
-      ("Can I give you ___?", "a piece of advice", ["a piece of advice", "an advice", "advices"], "<b>advice</b> is uncountable: never <i>an advice</i>."),
-      ("Thanks for ___ on my code!", "the feedback", ["the feedback", "a feedback", "feedbacks"], "<b>feedback</b> is uncountable, and here it’s specific (your feedback) → <i>the</i>."),
+      ("Can I give you ___? Audit your experience with fresh eyes.", "a piece of advice", ["a piece of advice", "an advice", "advices"], "<b>advice</b> is uncountable: never <i>an advice</i>."),
+      ("Thanks for ___ on my code review!", "the feedback", ["the feedback", "a feedback", "feedbacks"], "<b>feedback</b> is uncountable, and here it’s specific (your feedback) → <i>the</i>."),
       ("The news about the release ___ great.", "is", ["is", "are"], "<b>news</b> is singular in English."),
-      ("Yesterday I ___ a long meeting with the client.", "had", ["had", "have", "am having"], "<b>yesterday</b> → past simple. have → ?"),
+      ("Yesterday I ___ a long meeting about our skill gaps.", "had", ["had", "have", "am having"], "<b>yesterday</b> → past simple. have → ?"),
       ("The meeting was ___ long. Two hours!", "too", ["too", "to"], "<b>too</b> = занадто (two o’s).")]
 s3 = (BQ(False) + GUIDE("These are the rules from our homework check. Open the <b>Rules card</b> in your feedback if you need it.",
                         "Правила з перевірки домашки. Картка правил — у твоєму фідбеку.") +
@@ -176,10 +178,10 @@ s5 = (BQ(False) +
       bank("c5_hard", "3 · A hard decision with no perfect answer", "At stake: … I decided to … because … As a result … I learned …"))
 
 # ---------- 6 Create: my 3 skills, show don't tell ----------
-R6 = [("Our CTO likes people who can change plans fast. ___ (гнучкість) is on every job description.", "flexibility", "Same pattern as in Step 1: -ible → -ibility."),
+R6 = [("Industry disruptions are everywhere. ___ (гнучкість) is on every job description now.", "flexibility", "Same pattern as in Step 1: -ible → -ibility."),
       ("I can’t give a talk to 100 people yet. I need more ___ (впевненість).", "confidence", "-ent → -ence."),
-      ("You can always count on him. He is very ___ (надійний, from “depend”).", "dependable", "depend + <b>-able</b> = you can depend on him."),
-      ("She never tells the truth about deadlines. She’s ___ (not honest).", "dishonest", "honest → <b>dis-</b>.")]
+      ("You can always count on him: a real team player, very ___ (надійний, from “depend”).", "dependable", "depend + <b>-able</b> = you can depend on him."),
+      ("She hid the deadline problem from the client. That was ___ (not honest).", "dishonest", "honest → <b>dis-</b>.")]
 s6 = (BQ(True) + '<p class="ins">' + X(6, "A") + '<b>Quick recall.</b> Words from Step 1, in new sentences. No notes!</p>' + typed("r6", R6) +
       GUIDE("Now connect your stories with your skills, and tell one story aloud.", "Поєднай історії з навичками й розкажи одну вголос.") +
       '<p class="ins">' + X(6, "B") + 'Which transferable skill does each of your three stories from 5D <b>show</b>? Use a noun from Step 1.</p>' +
@@ -197,6 +199,8 @@ s6 = (BQ(True) + '<p class="ins">' + X(6, "A") + '<b>Quick recall.</b> Words fro
 VOC = [("Skills (adjectives from 1.1)", [("flexible", "гнучкий"), ("adaptable", "здатний пристосовуватися"), ("confident", "впевнений"), ("motivated", "вмотивований"), ("ambitious", "амбітний"), ("enthusiastic", "захоплений"), ("resourceful", "винахідливий"), ("dependable", "надійний")]),
        ("Meaning", [("depend on", "залежати від"), ("dependent on", "залежний від"), ("dependable", "надійний"), ("addicted to", "залежний (психологічно)"), ("overuse", "зловживати, надто часто користуватися")]),
        ("Show, don’t tell", ["I showed … when I …", "As a result …", "a piece of advice", "Let me think…"])]
+VOC.insert(1, ("From 1.1 (you know these)", ["a can-do attitude", "critical thinking", "team player", "think outside the box", "set goals", "integrity", "determination", "every experience counts", "skill gap", "bridge the gap", "side hustle", "lead by example"]))
+for _g in VOC: R.shuffle(_g[1])
 XJS = "window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
 html = tagged({"w1": "vocabulary", "r6": "vocabulary", "w2": "vocabulary", "e2": "vocabulary", "d2": "vocabulary", "a2": "vocabulary", "g3": "grammar:Review 1.1", "s4": "reading", "l5": "listening", "s5": "listening"})(
     "1.2", "Careers advice", "BEFORE CLASS",
