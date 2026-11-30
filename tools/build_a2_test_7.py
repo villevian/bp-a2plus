@@ -13,16 +13,16 @@ def aud(src, label): return '<div class="aud" style="margin:10px 0"><b>🔊 %s</
 def gap(k, w=150): return inp(k, w)
 def tc(p): return ('<div class="tctl"><input type="hidden" class="g" data-k="lock_%s"><button class="btn" id="tb_%s" onclick="tChk(\'%s\')">Check</button>'
                    '<span class="res" id="r_%s"></span><span class="hint" id="tw_%s" style="margin-left:10px">One try only: after Check you can’t change your answers.</span></div>') % (p, p, p, p, p)
-# 1 — typed, first letter only
-I1 = [("The d", "esign", " of the new laptop is beautiful, but it gets very hot.", ["design"]),
-      ("I travel a lot, so w", "eight", " is the most important thing for me — I need a light laptop.", ["weight"]),
-      ("The app is cheap and has all the features we need. It’s real v", "alue for money", ".", ["value for money"]),
-      ("Users say the new menu is confusing. We need to improve the u", "ser experience", " of our app.", ["user experience"]),
-      ("Face ID and two-factor login are the main s", "ecurity features", " of this phone.", ["security features", "security feature"])]
+# 1 — typed, Ukrainian hint instead of the first letter
+I1 = [("The ", "(дизайн, зовнішній вигляд)", " of the new laptop is beautiful, but it gets very hot.", ["design"]),
+      ("I travel a lot, so ", "(вага — скільки важить ноутбук)", " is the most important thing for me — I need a light laptop.", ["weight"]),
+      ("The app is cheap and has all the features we need. It’s real ", "(вигідна покупка: гарна якість за свою ціну — 3 слова)", ".", ["value for money"]),
+      ("Users say the new menu is confusing. We need to improve the ", "(користувацький досвід: наскільки зручно людям користуватися застосунком — 2 слова)", " of our app.", ["user experience"]),
+      ("Face ID and two-factor login are the main ", "(функції безпеки — 2 слова)", " of this phone.", ["security features", "security feature"])]
 for i, (_, _, _, a) in enumerate(I1): K["t1_%d" % (i + 1)] = a
-s1 = (h("Language · 7.1 Vocabulary", "1", "Complete the sentences. The first letter is given. Write the <b>whole</b> word or phrase.") +
-      '<div class="row"><i>0 The <b>speed</b> of our office wi-fi is great — 500 megabits.</i></div>' +
-      "".join('<div class="row">%d %s<b>%s…</b> %s%s</div>' % (i + 1, a[:-1], a[-1], gap("t1_%d" % (i + 1), 200), c) for i, (a, _, c, _) in enumerate(I1)) + tc("t1") + pts(5))
+s1 = (h("Language · 7.1 Vocabulary", "1", "Complete the sentences. The Ukrainian hint tells you the meaning. Write the English word or phrase.") +
+      '<div class="row"><i>0 The <b>speed</b> <span class="hint">(швидкість)</span> of our office wi-fi is great — 500 megabits.</i></div>' +
+      "".join('<div class="row">%d %s%s <span class="hint">%s</span>%s</div>' % (i + 1, a, gap("t1_%d" % (i + 1), 190), u, c) for i, (a, u, c, _) in enumerate(I1)) + tc("t1") + pts(5))
 # 2 — what kind of fee? typed
 I2 = [("Netflix takes €15.99 from my card on the 1st of every month.", ["monthly fee", "monthly", "a monthly fee", "subscription fee"]),
       ("I stopped my gym contract after three months and had to pay €50.", ["cancellation fee", "cancellation", "a cancellation fee", "early termination fee", "termination fee"]),
