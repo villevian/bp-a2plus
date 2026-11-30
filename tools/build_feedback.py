@@ -1,0 +1,118 @@
+"""Lesson feedback pages for a student: python3 build_feedback.py <student> <outdir>
+Data lives in feedback_<student>.py: LESSONS = [ {date, title, level{...}, speed{...}, ...}, ... ] (oldest first).
+Each lesson gets <outdir>/<date>.html; meters show the history of all lessons up to that date."""
+import sys, json, importlib, os, html as H
+
+LV = ["A2", "A2+", "B1", "B1+", "B2", "B2+", "C1"]
+
+CSS = """
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#1d2433;font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+header{background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:1px solid #e3e8f4;border-radius:22px;padding:26px 24px}
+.kick{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#5b6b8c;font-weight:600}
+h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;margin:18px 0 6px}
+.lead{font-size:17px;color:#344055;margin:0}
+.card{background:#fff;border:1px solid #e6e9f1;border-radius:18px;padding:22px;margin-top:16px;box-shadow:0 1px 2px rgba(20,30,60,.04)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.grid{grid-template-columns:1fr}h1{font-size:24px}}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:#eef2fb;color:#3b4d78}
+.muted{color:#6a7590;font-size:14px}
+/* level scale */
+.scale{position:relative;margin:34px 6px 8px;height:14px;border-radius:99px;background:linear-gradient(90deg,#ffe3d6,#fff1c7 35%,#dff3e4 70%,#d9ecff)}
+.scale .fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#ff9a6b,#f5c04a,#4cbf7a);opacity:.9;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.ticks{display:flex;justify-content:space-between;margin:8px 0 0;font-size:12px;color:#6a7590;font-weight:600}
+.pin{position:absolute;top:-30px;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap;transition:left 1.2s cubic-bezier(.2,.8,.2,1)}
+.pin.now{color:#1d2433}.pin.now:after{content:"";display:block;width:3px;height:22px;background:#1d2433;margin:2px auto 0;border-radius:2px}
+.pin.goal{color:#7a3fd1}.pin.goal:after{content:"";display:block;width:0;height:22px;border-left:3px dashed #7a3fd1;margin:2px auto 0}
+.pin.old{color:#9aa4bb;font-weight:600}.pin.old:after{content:"";display:block;width:2px;height:22px;background:#c5cbe0;margin:2px auto 0}
+.sk{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:10px;margin:9px 0;font-size:14px}
+.bar{height:9px;border-radius:99px;background:#eef1f7;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;transition:width 1.2s}
+/* speed */
+.big{font-size:44px;font-weight:800;line-height:1}.big small{font-size:15px;font-weight:600;color:#6a7590;margin-left:4px}
+.zone{position:relative;height:12px;border-radius:99px;margin:16px 0 6px;background:linear-gradient(90deg,#ffe3d6 0 33.3%,#fff1c7 33.3% 55.5%,#dff3e4 55.5% 77.7%,#d9ecff 77.7%)}.zone b.raw{background:none;border-left:3px dashed #1d2433;width:0}
+.zone b{position:absolute;top:-6px;width:4px;height:24px;background:#1d2433;border-radius:2px;transform:translateX(-50%);transition:left 1.2s}
+.zl{position:relative;height:16px;font-size:11px;color:#6a7590}.zl span{position:absolute;transform:translateX(-50%);white-space:nowrap}.leg{font-size:12px;color:#6a7590;margin-top:6px}
+.hist{display:flex;align-items:flex-end;gap:8px;height:70px;margin-top:14px;border-bottom:1px solid #e6e9f1}
+.hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
+.hist div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
+.hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
+.stat{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.stat div{flex:1 1 140px;background:#f7f9fd;border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
+ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
+.ok li::marker{content:"✓  ";color:#2f9d5b;font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin-top:6px}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#6a7590;padding:8px 10px;border-bottom:1px solid #e6e9f1}
+td{padding:10px;border-bottom:1px solid #f0f2f7;vertical-align:top}
+td.bad{color:#b3261e;background:#fff5f4}td.good{color:#1e7a45;background:#f2fbf5}td.p{font-weight:600;width:24%}
+.tbl{overflow-x:auto}
+details{border:1px solid #e6e9f1;border-radius:14px;padding:4px 16px;margin:10px 0;background:#fff}
+summary{cursor:pointer;font-weight:700;padding:10px 0;list-style:none;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:#4a78e0;font-size:20px;line-height:1}details[open] summary:after{content:"–"}
+.ua{color:#6a7590;font-size:13px}
+.tip{background:#f4f0ff;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
+footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
+"""
+
+def lvpos(v):  # 0..6 -> %
+    return v / (len(LV) - 1) * 100
+
+def page(L, hist, goal):
+    cur = L["level"]
+    pins = "".join('<div class="pin old" style="left:%.1f%%">%s</div>' % (lvpos(h["level"]["overall"]), h["date"][8:10] + "." + h["date"][5:7]) for h in hist[:-1])
+    skills = ""
+    for name, v, lab in cur["skills"]:
+        col = "#4cbf7a" if v >= 3 else ("#f5c04a" if v >= 2 else "#ff9a6b")
+        skills += '<div class="sk"><span>%s</span><div class="bar"><i data-w="%.1f" style="width:0;background:%s"></i></div><b>%s</b></div>' % (name, lvpos(v), col, lab)
+    sp = L["speed"]; zmax = 180
+    bars = ""; mx = max(h["speed"]["wpm"] for h in hist)
+    for h in hist:
+        bars += '<div class="%s" style="height:%d%%"><em>%d</em><span>%s</span></div>' % ("cur" if h is L else "", h["speed"]["wpm"] / max(mx, 140) * 100, h["speed"]["wpm"], h["date"][8:10] + "." + h["date"][5:7])
+    rows = "".join('<tr><td class="p">%s</td><td class="bad">%s</td><td class="good">%s</td></tr>' % r for r in L["errors"])
+    rules = "".join('<details><summary>%s</summary>%s</details>' % r for r in L["rules"])
+    body = """
+<header><div class="kick">Lesson feedback · {datehuman}</div><h1>{title}</h1><p class="lead">{lead}</p></header>
+
+<div class="card"><h2>Where you are now</h2>
+<div class="scale"><div class="fill" data-w="{curpct:.1f}" style="width:0"></div>{pins}
+<div class="pin now" style="left:{curpct:.1f}%">You · {curlab}</div><div class="pin goal" style="left:{goalpct:.1f}%">Goal · {goallab}</div></div>
+<div class="ticks">{ticks}</div>
+<h3>By skill</h3>{skills}
+<p class="muted">{levnote}</p></div>
+
+<div class="card"><h2>Your speaking speed</h2>
+<div class="grid"><div><div class="big">{wpm}<small>words / min</small></div>
+<div class="zone"><b style="left:{realpct:.1f}%"></b><b class="raw" style="left:{wpmpct:.1f}%"></b></div><div class="zl"><span style="left:16%">&lt; 60 slow</span><span style="left:44%">60–100 B1</span><span style="left:67%">100–140 B2</span><span style="left:89%">140+ fluent</span></div><div class="leg">▌ your real pace without uh (≈{real}) · ┆ total with uh ({wpm})</div>
+<div class="stat"><div><b>{fill}</b><span>uh / um per 100 words · goal &lt; {fillgoal}</span></div><div><b>≈{real}</b><span>words / min without uh</span></div><div><b>{share}%</b><span>of the lesson you spoke · goal 60%</span></div></div></div>
+<div><div class="muted">Speed by lesson</div><div class="hist">{bars}</div><p class="muted" style="margin-top:26px">{speednote}</p></div></div>
+<div class="tip">{speedtip}</div></div>
+
+<div class="grid"><div class="card"><h2>Better since last time</h2><ul class="ok">{better}</ul></div>
+<div class="card"><h2>What you do well</h2><ul class="ok">{well}</ul></div></div>
+
+<div class="card"><h2>What we did</h2><ol>{did}</ol></div>
+
+<div class="card"><h2>What to work on</h2><p class="muted">Patterns that came up several times, not single slips.</p>
+<div class="tbl"><table><tr><th>Pattern</th><th>You said</th><th>Better</th></tr>{rows}</table></div>
+<div class="tip">{checktip}</div></div>
+
+<div class="card"><h2>Rules card</h2><p class="muted">Open a rule when you do homework.</p>{rules}</div>
+
+<div class="card"><h2>Next lesson</h2><p style="margin:0">{next}</p></div>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+""".format(datehuman=L["datehuman"], title=H.escape(L["title"]), lead=L["lead"], curpct=lvpos(cur["overall"]), curlab=cur["label"],
+           goalpct=lvpos(goal["level"]), goallab=goal["label"], pins=pins, ticks="".join("<span>%s</span>" % x for x in LV), skills=skills,
+           levnote=cur["note"], wpm=sp["wpm"], wpmpct=min(sp["wpm"], zmax) / zmax * 100, realpct=min(sp["real"], zmax) / zmax * 100, fill=sp["fillers"], fillgoal=sp["fillgoal"],
+           real=sp["real"], share=sp["share"], bars=bars, speednote=sp["note"], speedtip=sp["tip"],
+           better="".join("<li>%s</li>" % x for x in L["better"]), well="".join("<li>%s</li>" % x for x in L["well"]),
+           did="".join("<li>%s</li>" % x for x in L["did"]), rows=rows, checktip=L["checktip"], rules=rules, next=L["next"])
+    js = """<script>requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script>"""
+    return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<title>Lesson feedback · %s</title><style>%s</style></head><body><div class="wrap">%s</div>%s</body></html>') % (L["datehuman"], CSS, body, js)
+
+if __name__ == "__main__":
+    st, out = sys.argv[1], sys.argv[2]
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    D = importlib.import_module("feedback_" + st)
+    os.makedirs(out, exist_ok=True)
+    for i, L in enumerate(D.LESSONS):
+        open(os.path.join(out, L["date"] + ".html"), "w").write(page(L, D.LESSONS[:i + 1], D.GOAL))
+    print("feedback pages:", len(D.LESSONS))
