@@ -14,6 +14,7 @@ def pagef(num, title, url, overview, steps):
     nav = '<button data-s="s0" class="on">Огляд</button>' + "".join('<button data-s="%s">%s</button>' % (sid, lab) for sid, lab, _ in steps)
     body = '<section id="s0" class="sec on">%s</section>' % overview + "".join(h for _, _, h in steps)
     return TPL.replace("__NUM__", num).replace("__TITLE__", title).replace("__URL__", url).replace("__NAV__", nav).replace("__BODY__", body)
+def resc(rows): return "<p><b>🆘 Якщо він не знає, що сказати, або каже неправильно</b></p>" + tbl([["<b>Якщо він…</b>", "<b>…ви кажете / питаєте</b>"]] + rows)
 def tbl(rows): return '<table class="tt">' + "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % c for c in r) for r in rows) + "</table>"
 overview = (
  blk("big", "Сенс уроку", "<p>Це <b>повторення всього Unit 7</b> в одній реальній ситуації. Книжковий воркшоп 7.5 «The big contract» (виставка + презентація) ми робимо онлайн: "
@@ -22,37 +23,52 @@ overview = (
      "7.3 superlatives і критерії вибору провайдера (<i>the fastest, the best value for money, satisfied customers</i>) · 7.4 фрази презентації.</p>"
      "<p><b>Куди ведемо:</b> Павло не читає текст, а <b>сам будує мову</b>: під кожним слайдом є завдання і підказка «Compare: …». Сценарію немає, є кнопка 💡 Example, якщо він застряг. "
      "Ви відмічаєте в чек-листі під слайдами слова, які він вжив, а сірі слова він використовує на етапі запитань.</p>") +
+ blk("say", "🎬 Як почати урок: ваш скрипт (англійською)", "<p><i>Hi Pavlo! How are you? How was your weekend?</i></p>"
+     "<p><i>Last lesson you learnt how to give a presentation. Today you're going to use it in a real situation. It's the last lesson of Unit 7, so we'll also review all the words from the unit: fees, providers, comparing.</i></p>"
+     "<p><i>Here's the situation: you work for BrightCode, an IT studio. A big client, GreenBox, wants a new app. Three companies want this contract — you and two competitors. "
+     "At the end of the lesson you'll give a five-minute online presentation, and I'll be the client. Your goal is to win the contract!</i></p>"
+     "<p><i>Our plan for today: first, we'll remember the phrases for presentations. Then we'll review the words from Unit 7. After that, we'll look at the three offers and prepare. Finally — your presentation and my questions. Ready?</i></p>"
+     "<p>👉 Нехай Павло повторить план своїми словами: <i>So, what are we going to do today?</i> Це вже перша мініпрезентація.</p>") +
  blk("run", "Тайминг (60 хв)", tbl([["<b>Крок</b>", "<b>Що</b>", "<b>Час</b>"], ["1A–1B", "Фрази презентації (Speaking box книги) + мова порівняння; вправа «яку фразу сказати»", "10 хв"],
      ["2", "Слова Unit 7: лист від клієнтки, 12 пропусків + коротка розмова", "8 хв"], ["3A–3B", "Кейс і таблиця трьох пропозицій, підготовка: порівнюємо", "12 хв"],
      ["4", "Презентація онлайн (слайди із завданнями) — 5 хв + швидкий фідбек", "12 хв"], ["5", "Q&A: ви — клієнтка Olena, тиснете запитаннями", "10 хв"], ["—", "Підсумок, сірі слова, самооцінка, домашка", "8 хв"]])) +
  blk("tgt", "Матеріали", ul(["Урок: <a href='%slesson.html' target='_blank'>lesson.html</a> (7 екранів)" % BASE, "Слайди: <a href='%spresent.html' target='_blank'>present.html</a>. Павло шерить екран із цією сторінкою. Під слайдом: завдання, Compare, слова, 💡 Example. Нижче — ваш чек-лист слів Unit 7 і список запитань Q&A.",
-                         "Компанії вигадані: BrightCode (Павло), GreenBox (клієнт), AppNova (дешево на папері, приховані платежі), WebGiant (найбільший, найдорожчий, найповільніший)."])))
+                         "Компанії вигадані: BrightCode (Павло), GreenBox (клієнт), AppNova (дешево на папері, приховані платежі), WebGiant (найбільший, найдорожчий, найповільніший)."])) +
+ blk("tgt", "⏳ Якщо залишається час (щоб розтягнути на 60 хв)", ul([
+   "<b>Друга спроба (5–7 хв):</b> після фідбеку Павло ще раз презентує слайди 5–8, але вже без 💡 Example і обов’язково з 3 сірими словами з чек-листа.",
+   "<b>Конкурент (5–7 хв):</b> поміняйтесь ролями. Павло тепер AppNova і має переконати, що AppNova краща: <i>We are the cheapest… We are a young and flexible company…</i> Ви — Olena — питаєте про приховані платежі.",
+   "<b>Elevator pitch (3 хв):</b> <i>The client has only 30 seconds. Why BrightCode? Go!</i> — три superlatives за 30 секунд.",
+   "<b>Його реальна компанія (5–10 хв):</b> <i>Now tell me about your real company the same way: what do you provide, what is your best argument, what is your weak point?</i>",
+   "<b>Рішення клієнта (3 хв):</b> ви оголошуєте рішення: <i>We’ve decided to choose… because…</i> — хай Павло відповість: подякує або спитає, що покращити.",
+   "<b>Домашка-розминка (якщо зовсім рано):</b> разом почніть рекомендацію в Slack: <i>Hi team, I recommend … because …</i>"])) +
+ blk("big", "🏁 Що далі: закриваємо Unit 7", "<p>Після цього уроку юніт закривається тестом Unit 7 (fees · providers · comparatives/superlatives · фрази презентації). "
+     "Тест робимо інтерактивним на сайті Павла, з автоматичною перевіркою і балами в адмінці. Скажіть Павлу: <i>Next time you’ll do a short test on Unit 7 — review the words in the vocabulary trainer.</i></p>"))
 S = []
 S.append(("s1", "1A Фрази", step("s1", "1A · Phrases for presenting", "5 хв",
  "<p>Спершу знайомимося з фразами, які будуть потрібні: Speaking box книги <i>Presenting</i> (7.4) + мова порівняння з 7.1–7.3. Павло слухає 🔊 і повторює.</p>",
  ["Today you’re going to give a presentation to win a big contract.", "First, let’s look at the phrases. Listen and repeat.", "Which phrases do you remember from last lesson?"],
- ul(["Ідіть блоками: Starting → Aim and plan → Main part → Online → Ending.", "Після кожного блоку питайте: <i>When do you say this? At the start or at the end?</i>", "Блок Comparing: попросіть одразу скласти 1 речення про реальні компанії (Kyivstar vs lifecell, Zoom vs Meet)."]),
+ ul(["Ідіть блоками: Starting → Aim and plan → Main part → Online → Ending.", "Перевірка розуміння: <i>When do you say «Let’s move on to…»? What’s the Ukrainian for it?</i>", "Після кожного блоку питайте: <i>When do you say this? At the start or at the end?</i>", "Блок Comparing: попросіть одразу скласти 1 речення про реальні компанії (Kyivstar vs lifecell, Zoom vs Meet)."]) + resc([["каже <i>more cheaper</i>, <i>more fast</i>", "<i>Cheap — cheaper. Fast — …?</i> (чекайте <i>faster</i>). Короткий прикметник → -er, довге → more."], ["каже <i>the most fast</i>, <i>the most cheap</i>", "<i>Short words: the cheapest, the fastest. Long words: the most expensive, the most reliable.</i>"], ["не може придумати речення", "<i>Which is cheaper: Netflix or YouTube Premium? Which mobile operator is the best in Ukraine?</i>"], ["читає фрази без розуміння", "<i>Say it without looking. Now say it to me like I’m a client.</i>"]]),
  ["What’s the difference between <i>cheaper</i> and <i>the cheapest</i>?", "How do you start a presentation in Ukrainian? And in English?"], "<p>Ключа немає — це введення.</p>")))
 S.append(("s2", "1B", step("s2", "1B · Which phrase?", "5 хв",
  "<p>Перевіряємо, чи Павло знає функцію кожної фрази. Після вибору він каже фразу з кінцем про свою компанію.</p>",
  ["Which phrase do you use when you want to change the topic?", "Now finish the phrase about your company."],
- ul(["Студент обирає з випадного списку, натискає Check.", "Друге коло — усно: <i>We’re based in … We provide a range of …</i> про свою реальну роботу."]), [],
+ ul(["Студент обирає з випадного списку, натискає Check.", "Друге коло — усно: <i>We’re based in … We provide a range of …</i> про свою реальну роботу."]) + resc([["обрав не ту фразу", "<i>Imagine you are at the start / at the end. What do you say first?</i>"], ["<i>We based in …</i>", "<i>We ARE based in … — We’re based in Kyiv.</i>"], ["<i>We provide a range of service</i>", "<i>a range of serviceS — many things, so plural.</i>"], ["не знає, що сказати про свою компанію", "<i>Where is your company? What does it do? How many people work there?</i> — потім: <i>Now say it with the phrases.</i>"]]), [],
  "<p>1 Thank you for attending this presentation. · 2 The aim of today’s presentation is to … · 3 Let’s move on to … · 4 As you can see on this slide, … · 5 We’re based in … · 6 Does anyone have any questions? · 7 We provide a range of … · 8 We offer the best value for money. · 9 There’s an additional fee for … · 10 So, let’s start with …</p>")))
 S.append(("s3", "2 Слова", step("s3", "2 · Unit 7 words: the client’s email", "8 хв",
  "<p>Лист від клієнтки Olena — це і повторення слів 7.2–7.4, і вхід у кейс. Слова в рамці навмисно не в порядку словника.</p>",
  ["You got an email from the client. Read it and choose the missing words.", "Which words are from 7.2? Which are from 7.3?"],
- ul(["Після Check: <i>What is an early termination fee? What is the small print?</i> — нехай пояснить англійською простими словами.", "Розмова в кінці екрана: що важливо для його компанії при виборі провайдера."]),
+ ul(["Після Check: <i>What is an early termination fee? What is the small print?</i> — нехай пояснить англійською простими словами.", "Розмова в кінці екрана: що важливо для його компанії при виборі провайдера."]) + resc([["не пам’ятає <i>small print / termination fee</i>", "<i>What’s the small print? The text in very small letters at the end of a contract. Have you ever read it?</i>"], ["плутає <i>fee</i> і <i>price</i>", "<i>A fee is money you pay for a service: a monthly fee for Netflix, a booking fee for tickets.</i>"], ["відповідає одним словом", "<i>Full sentence, please: For us, … is the most important because …</i>"], ["немає ідей для розмови", "<i>What do you pay for every month? Do you know about any hidden fees in your subscriptions?</i>"]]),
  ["Have you ever paid a hidden fee?", "Do you read the small print?"],
  "<p>additional · small print · fee · monthly · termination · provider · value · coverage · payment · trial · aim · attending</p>")))
 S.append(("s4", "3A Кейс", step("s4", "3A · The case", "4 хв",
  "<p>Павло розуміє ситуацію і таблицю. Важливо, щоб він побачив пастку: AppNova дешева лише на папері.</p>",
  ["You are Pavlo from BrightCode. GreenBox wants an app, an online shop and a payment system.", "Look at the table. What do you notice?"],
- ul(["Читає вголос кейс, ви перепитуєте деталі: <i>What’s their budget? When do they need it?</i>", "Не підказуйте про приховані платежі — нехай знайде сам на 3B."]),
+ ul(["Читає вголос кейс, ви перепитуєте деталі: <i>What’s their budget? When do they need it?</i>", "Не підказуйте про приховані платежі — нехай знайде сам на 3B."]) + resc([["не розуміє таблицю", "<i>Let’s read one line together. BrightCode: €38,000. AppNova? WebGiant?</i>"], ["не розуміє, хто він", "<i>You are Pavlo from BrightCode. GreenBox is your client. AppNova and WebGiant are your competitors.</i>"]]),
  ["Which company would you choose if you were GreenBox?"], "<p>Бюджет ~€40,000 · перша версія за 10 тижнів (до весняного розпродажу).</p>")))
 S.append(("s5", "3B Порівняння", step("s5", "3B · Prepare: compare", "8 хв",
  "<p>Підготовка аргументів. Тут уся граматика юніту: comparatives + superlatives + fees.</p>",
  ["Let’s compare the offers. Which company looks the cheapest?", "Is it really the cheapest? Let’s count."],
- ul(["Порахуйте разом AppNova за рік: 29,000 + 6,000 + 900×12 = <b>€45,800</b>.", "Вимагайте повні речення: <i>AppNova is cheaper than BrightCode, but …</i>", "Пункт 5 (слабке місце) — найважливіший для Q&A: <i>We aren’t the biggest, but …</i>"]),
+ ul(["Порахуйте разом AppNova за рік: 29,000 + 6,000 + 900×12 = <b>€45,800</b>.", "Вимагайте повні речення: <i>AppNova is cheaper than BrightCode, but …</i>", "Пункт 5 (слабке місце) — найважливіший для Q&A: <i>We aren’t the biggest, but …</i>"]) + resc([["каже «AppNova is the cheapest» і все", "<i>Look at the payment system and support. How much does AppNova really cost in a year?</i> — рахуйте разом."], ["не бачить проблему WebGiant", "<i>When does GreenBox need the app? How many weeks does WebGiant need?</i>"], ["не може назвати аргументи", "<i>What is BrightCode the best at? Price? Speed? Customers?</i>"], ["пише фрагменти, без речень", "<i>Say it as a sentence: We are … than … / We are the … .</i>"]]),
  ["Is the biggest company always the best?", "What is more important for GreenBox: price or speed?"],
  "<p>Див. кнопку Show possible answers на екрані: AppNova €45,800 за перший рік; BrightCode найшвидша (8 тижнів); WebGiant не встигне (16 тижнів); аргументи — best value for money, the fastest, the most satisfied customers.</p>")))
 S.append(("s6", "4 Презентація", step("s6", "4 · The presentation (5 min)", "12 хв",
@@ -61,7 +77,7 @@ S.append(("s6", "4 Презентація", step("s6", "4 · The presentation (5
  ul(["<b>Ваша роль:</b> Olena Bondar, Head of Digital у GreenBox. Під час презентації <b>не перебивайте</b> — лише кивайте, нотуйте помилки.",
      "Клікайте слова в чек-листі під слайдами, коли Павло їх вживає. Лічильник покаже, скільки слів юніту прозвучало.",
      "Якщо Павло мовчить понад 10 секунд — скажіть: <i>Click 💡 Example, read it, then say it in your own words.</i>",
-     "Після презентації — 2 хв фідбеку: 2 речі добре, 1 виправити (найчастіше: <i>more cheaper</i>, <i>the most fast</i>, <i>include</i> без -s)."]),
+     "Після презентації — 2 хв фідбеку: 2 речі добре, 1 виправити (найчастіше: <i>more cheaper</i>, <i>the most fast</i>, <i>include</i> без -s)."]) + resc([["мовчить на слайді", "<i>Read the task under the slide. What does it ask you to do?</i> → потім <i>Click 💡 Example, read it, close it, say it your way.</i>"], ["читає Example дослівно", "Нехай після презентації повторить цей слайд <b>без</b> Example."], ["забуває переходи", "Покажіть жестом «далі» і скажіть одними губами: <i>Let’s move on…</i>"], ["закінчив за 2 хвилини", "<i>Great! Now go back to slide 6 and tell me more about the hidden fees.</i>"], ["говорить 10 хвилин", "<i>Sorry, Pavlo, we have one minute left.</i> — реальна ситуація, хай закругляється фразою <i>So, that’s the end…</i>"]]),
  ["Which slide was the easiest? Which was the most difficult?"],
  tbl([["<b>Слайд</b>", "<b>Що має прозвучати (орієнтир)</b>"], ["1 Title", "Good morning, everyone. My name is Pavlo, I’m a project manager at BrightCode. Thank you for attending."],
       ["2 Agenda", "The aim of today’s presentation is to … First … Then … Finally, a question and answer session."],
