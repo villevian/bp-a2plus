@@ -202,9 +202,9 @@ textarea.g{overflow:hidden;resize:vertical}
 // shuffle select options on every load (first "—" stays)
 document.querySelectorAll("main select.g").forEach(s=>{const o=[...s.options].slice(1);o.sort(()=>Math.random()-.5);o.forEach(x=>s.appendChild(x))});
 document.querySelectorAll("main .row,main .tf").forEach(r=>{const L=[...r.querySelectorAll(":scope>label.opt")];if(L.length>2){const f=r.querySelector(".fb");L.sort(()=>Math.random()-.5).forEach(l=>r.insertBefore(l,f))}});
-// answers: highlight first, show the right answer only on the 2nd try
+// answers: never show the right answer, only where to look
 const TRIES={};let REVEAL=false;
-function fbk(k,ok,txt){const f=$("fb_"+k);if(!f)return;f.className="fb show "+(ok?"ok":"no");f.querySelector(".h").innerHTML=ok?"✓":(REVEAL?txt:"✗ Try again")}
+function fbk(k,ok,txt){const f=$("fb_"+k);if(!f)return;f.className="fb show "+(ok?"ok":"no");f.querySelector(".h").innerHTML=ok?"✓":"✗ Try again: look at the time words and the rule box on step 1."}
 const _cs=chkSet,_cr=chkRad;
 window.chkSet=function(p){TRIES[p]=(TRIES[p]||0)+1;REVEAL=TRIES[p]>1;_cs(p);if(p==="t3"&&$("howb")){$("howb").disabled=false;$("howb").textContent="💡 See how it works"}};window.chkRad=function(p,w){TRIES[p]=(TRIES[p]||0)+1;REVEAL=TRIES[p]>1;_cr(p,w)};
 // auto-grow textareas + word counter + model unlock
