@@ -50,6 +50,7 @@ summary:after{content:"+";color:#4a78e0;font-size:20px;line-height:1}details[ope
 .ua{color:#6a7590;font-size:13px}
 .tip{background:#f4f0ff;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
 pre.pr{white-space:pre-wrap;background:#f7f9fd;border:1px solid #e6e9f1;border-radius:12px;padding:14px;font:14px/1.55 inherit;font-family:inherit;margin:10px 0}.cp{border:0;background:#4a78e0;color:#fff;font-weight:700;border-radius:10px;padding:11px 16px;min-height:44px;cursor:pointer}.cp+a{margin-left:12px;color:#4a78e0;font-weight:600}
+nav.top{display:flex;justify-content:space-between;margin:0 0 12px}nav.top a{color:#4a78e0;font-weight:700;text-decoration:none;padding:10px 4px;min-height:44px}
 footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 """
 
@@ -70,7 +71,7 @@ def page(L, hist, goal):
     rows = "".join('<tr><td class="p">%s</td><td class="bad">%s</td><td class="good">%s</td></tr>' % r for r in L["errors"])
     rules = "".join('<details><summary>%s</summary>%s</details>' % r for r in L["rules"])
     body = """
-<header><div class="kick">Lesson feedback · {datehuman}</div><h1>{title}</h1><p class="lead">{lead}</p></header>
+<nav class="top"><a href="../index.html">← My page</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · {datehuman}</div><h1>{title}</h1><p class="lead">{lead}</p></header>
 
 <div class="card"><h2>Where you are now</h2>
 <div class="scale"><div class="fill" data-w="{curpct:.1f}" style="width:0"></div>{pins}
@@ -109,11 +110,70 @@ def page(L, hist, goal):
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Lesson feedback · %s</title><style>%s</style></head><body><div class="wrap">%s</div>%s</body></html>') % (L["datehuman"], CSS, body, js)
 
+import re, calendar, datetime
+def strip(x): return re.sub(r"<[^>]+>", "", x)
+def points(L):
+    if L.get("points"): return L["points"]
+    out = []
+    for d in L.get("did", [])[:4]:
+        m = re.match(r"\s*<b>(.*?)</b>", d)
+        out.append(strip(m.group(1)).rstrip(":") if m else strip(d)[:60])
+    return out
+ICSS = """
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:16px}
+.mon{background:#fff;border:1px solid #e6e9f1;border-radius:18px;padding:16px}.mon h3{margin:0 0 10px;font-size:16px}
+.dg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:13px}
+.dg .wd{font-size:11px;color:#8a93a8;font-weight:700;padding-bottom:4px}
+.dg>span,.dg>a{display:flex;align-items:center;justify-content:center;aspect-ratio:1;border-radius:10px;color:#9aa4bb}
+.dg a{background:#4a78e0;color:#fff;font-weight:800;text-decoration:none;position:relative}.dg a:hover,.dg a:focus{background:#2f5ec4;outline:none}
+.dg>span.today{border:2px solid #c9d7f5;color:#1d2433;font-weight:700}
+.mon{position:relative}.dg a{position:static}
+.tipb{display:block;position:absolute;left:12px;right:12px;bottom:calc(100% - 6px);background:#fff;color:#1d2433;text-align:left;font-weight:500;font-size:13px;line-height:1.45;padding:12px 14px;border-radius:14px;border:1px solid #c9d7f5;opacity:0;pointer-events:none;transition:.15s;z-index:5;box-shadow:0 10px 28px rgba(40,70,140,.16)}
+.tipb b{display:block;font-size:14px;margin-bottom:4px;color:#2f5ec4}.tipb ul{margin:0;padding-left:18px}.tipb li{display:list-item}
+.dg a:hover .tipb,.dg a:focus .tipb{opacity:1}
+.list a{display:block;text-decoration:none;color:inherit}.list .card{transition:.15s}.list .card:hover{border-color:#4a78e0}
+.empty{text-align:center;color:#6a7590;padding:30px 10px}
+"""
+def index(lessons, name=""):
+    today = datetime.date.today()
+    byd = {L["date"]: L for L in lessons}
+    if lessons:
+        d0 = datetime.date.fromisoformat(lessons[0]["date"]).replace(day=1)
+    else:
+        d0 = today.replace(day=1)
+    months, d = [], d0
+    while d <= today.replace(day=1) or (lessons and d <= datetime.date.fromisoformat(lessons[-1]["date"]).replace(day=1)):
+        months.append(d); d = (d.replace(day=28) + datetime.timedelta(days=4)).replace(day=1)
+    cal = ""
+    for m in reversed(months):
+        g = "".join('<div class="wd">%s</div>' % w for w in "MTWTFSS")
+        for wk in calendar.Calendar(0).monthdatescalendar(m.year, m.month):
+            for day in wk:
+                if day.month != m.month: g += "<span></span>"; continue
+                iso = day.isoformat()
+                if iso in byd:
+                    L = byd[iso]
+                    tip = '<span class="tipb"><b>%s</b><ul>%s</ul></span>' % (H.escape(L["title"]), "".join("<li>%s</li>" % H.escape(p) for p in points(L)))
+                    g += '<a href="%s.html" aria-label="%s">%d%s</a>' % (iso, H.escape(L["title"]), day.day, tip)
+                else:
+                    g += '<span%s>%d</span>' % (' class="today"' if day == today else "", day.day)
+        cal += '<div class="mon"><h3>%s %d</h3><div class="dg">%s</div></div>' % (calendar.month_name[m.month], m.year, g)
+    lst = "".join('<a href="%s.html"><div class="card"><div class="kick">%s</div><h2 style="margin:4px 0 6px">%s</h2><div class="muted">%s</div></div></a>' % (
+        L["date"], L["datehuman"], H.escape(L["title"]), " · ".join(H.escape(p) for p in points(L))) for L in reversed(lessons))
+    if not lessons: lst = '<div class="card empty">Your first lesson feedback will appear here after our next lesson.</div>'
+    body = ('<nav class="top"><a href="../index.html">← My page</a></nav>'
+            '<header><div class="kick">Lesson feedback</div><h1>Your lessons</h1><p class="lead">Choose a day in the calendar. Hover over a blue day to see what we did.</p></header>'
+            '<div class="cal">%s</div><div class="list" style="margin-top:8px">%s</div><footer>Valentyna Hordiienko · Middle Learning Architect</footer>') % (cal, lst)
+    return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<title>Lesson feedback</title><style>%s%s</style></head><body><div class="wrap">%s</div></body></html>') % (CSS, ICSS, body)
+
 if __name__ == "__main__":
     st, out = sys.argv[1], sys.argv[2]
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    D = importlib.import_module("feedback_" + st)
+    try: D = importlib.import_module("feedback_" + st)
+    except ModuleNotFoundError: D = type("D", (), {"LESSONS": [], "GOAL": None})
     os.makedirs(out, exist_ok=True)
+    open(os.path.join(out, "index.html"), "w").write(index(D.LESSONS))
     for i, L in enumerate(D.LESSONS):
         open(os.path.join(out, L["date"] + ".html"), "w").write(page(L, D.LESSONS[:i + 1], D.GOAL))
     print("feedback pages:", len(D.LESSONS))

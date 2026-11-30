@@ -5,6 +5,7 @@ U = lambda t: '<span class="ua">%s</span>' % t
 LESSONS = [{
  "date": "2026-11-30", "datehuman": "30 November 2026",
  "title": "Transferable skills: building words",
+ "points": ["Word building: flexible → flexibility", "Negative prefixes: in- / un- / dis- / ir-", "depend vs dependable vs addicted", "Homework check: -ing / to, advice, past simple", "Speaking speed: 112 words/min"],
  "lead": "A strong lesson. You guessed most new words from patterns you already know and fixed your homework mistakes almost without help. Your main focus now: verbs (past tense, “I am + verb”, “I’ll”).",
  "level": {"overall": 2.2, "label": "B1",
    "skills": [("Speaking with people", 3, "B1+"), ("Vocabulary", 3, "B1+"), ("Grammar accuracy", 1.7, "B1−"), ("Fluency", 2, "B1"), ("Pronunciation", 2, "B1")],
