@@ -323,3 +323,37 @@ for (_n, _g), _ws in _ADD3.items():
     if _grp is None:
         _grp = (_g, []); _les[2].append(_grp)
     _grp[1].extend(_ws)
+
+_ADD4 = {("1.1", "Word building (30.11)"): [
+  ("flexibility", "гнучкість", "flexible → -ibility; stress: flexiBILity", "Flexibility matters more than a perfect plan."),
+  ("adaptability", "здатність пристосовуватися", "adaptable → -ability", "The new role needs a lot of adaptability."),
+  ("confidence", "впевненість", "confident → -ence", "My confidence grew after the first demo."),
+  ("motivation", "мотивація", "motivate + -ion; -ція = -tion", "I lost my motivation when the project stopped."),
+  ("ambition", "амбіція, прагнення", "ambitious → -ion; achieve an ambition", "My ambition is to work for an American company."),
+  ("enthusiasm", "ентузіазм", "enthusiastic → -iasm; show enthusiasm", "He talks about AI with real enthusiasm."),
+  ("resourceful", "винахідливий", "finds a way with little time, money or tools", "She’s a resourceful problem solver."),
+  ("resourcefulness", "винахідливість", "+ -ness; show resourcefulness", "Resourcefulness helps when there’s no budget."),
+  ("dependable", "надійний", "depend + -able = you can count on him", "Ask Olena, she’s very dependable."),
+  ("inflexible", "негнучкий", "in- (not un-)", "Our old process was too inflexible."),
+  ("unreliable", "ненадійний", "un- = the most common prefix", "The test server is unreliable."),
+  ("dishonest", "нечесний", "dis- with honest", "Hiding a bug is dishonest."),
+  ("disorganised", "неорганізований", "dis- with organised", "My calendar is a mess, I’m disorganised."),
+  ("irrelevant", "недоречний, не стосується справи", "ir- before r", "That detail is irrelevant to our task."),
+  ("depend on", "залежати від", "a verb: My job depends on…", "My salary depends on the project."),
+  ("dependent on", "залежний від (потребує для роботи)", "not psychological", "The team is dependent on one senior developer."),
+  ("addicted to", "залежний (психологічно)", "addiction = залежність", "He’s addicted to video games."),
+  ("overuse", "надто часто користуватися", "abuse is much stronger", "I overuse the Check button."),
+  ("interested / interesting", "зацікавлений / цікавий", "-ed = how I feel, -ing = what it is like", "I’m interested in AI. It’s an interesting topic."),
+  ("a piece of advice", "порада", "advice is uncountable: never an advice", "Can I give you a piece of advice?"),
+  ("job openings / vacancies", "вакансії", "vacation = відпустка!", "Our company has two QA openings."),
+  ("be laid off", "бути звільненим (скорочення)", "UK: be made redundant", "She was laid off last month."),
+  ("wildlife", "дика природа", "not “fauna world”", "A chameleon is a great example from wildlife."),
+  ("I showed … when I …", "я проявив … коли я …", "skill noun + a real past example", "I showed flexibility when our sprint changed overnight."),
+]}
+for (_n, _g), _ws in _ADD4.items():
+    _les = next(x for x in VOCAB if x[0] == _n)
+    _grp = next((x for x in _les[2] if x[0] == _g), None)
+    if _grp is None:
+        _grp = (_g, []); _les[2].append(_grp)
+    _grp[1].extend(_ws)
+
