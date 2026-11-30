@@ -85,6 +85,41 @@ for i, (_, a) in enumerate(T7): K["t7_%d" % (i + 1)] = [a]
 s7 = (h("Skills · Listening", "7", "Listen to a talk and decide if the sentences are true (T) or false (F). You can listen twice.") + aud("test7-02.mp3", "Track 7.02 — HireTech Recruitment (40 sec)") +
       '<div class="row"><i>0 HireTech has one speciality. → <b>T</b></i></div>' +
       "".join('<div class="row">%d %s %s</div>' % (i + 1, q, sel("t7_%d" % (i + 1), ["T", "F"], 70)) for i, (q, _) in enumerate(T7)) + tc("t7") + pts(5))
+
+# ===== Part 2: from our lesson (presentations) =====
+I9 = [("Thank you for ", ["attending", "visiting"], " this presentation.", "attending"),
+      ("I’ll explain ", ["shortly", "briefly"], " how the app works — in two minutes.", "briefly"),
+      ("Please wait, the meeting will start ", ["briefly", "shortly"], ".", "shortly"),
+      ("I work ", ["hard", "hardly"], " — every day until 8 p.m.", "hard"),
+      ("I ", ["hard", "hardly"], " work on Fridays — only one hour.", "hardly"),
+      ("You need to ", ["do", "finish", "complete"], " the registration to start using the app.", "complete"),
+      ("", ["Let me", "Let’s me", "Let’s"], " tell you about our new app.", "Let me"),
+      ("Users love the app thanks to ", ["it’s", "its"], " user-friendly interface.", "its")]
+for i, (_, _, _, a) in enumerate(I9): K["t9_%d" % (i + 1)] = [a]
+s9 = (h("From our lesson · Presenting", "9", "Choose the correct word.") +
+      "".join('<div class="row">%d %s%s%s</div>' % (i + 1, a, sel("t9_%d" % (i + 1), o, 120), b) for i, (a, o, b, _) in enumerate(I9)) + tc("t9") + pts(8))
+I10 = [("It allow users to keep track of their spending.", ["allows"]), ("The report include all expenses for the past month.", ["includes"]),
+       ("I tested the app before submit it.", ["submitting"]), ("I don’t ready for the presentation.", ["I’m not", "I am not", "am not", "'m not", "im not"]),
+       ("Tell me more about the project on the interview.", ["at", "during", "at the interview", "during the interview"]),
+       ("I created this app to get my .NET skills.", ["develop", "improve", "to develop"])]
+for i, (_, a) in enumerate(I10): K["t10_%d" % (i + 1)] = a
+s10 = (h("From our lesson · Correct the mistakes", "10", "Each sentence has <b>one</b> mistake. Write only the <b>correct word(s)</b>.") +
+       '<div class="row"><i>0 Let’s me tell you about it. → <b>Let me</b></i></div>' +
+       "".join('<div class="row">%d %s → %s</div>' % (i + 1, q, gap("t10_%d" % (i + 1), 170)) for i, (q, _) in enumerate(I10)) + tc("t10") + pts(6))
+I11 = [("designed / who / the app / is / for", ["Who is the app designed for?"]), ("about / what / your presentation / is", ["What is your presentation about?"]),
+       ("did / work / who / you / with", ["Who did you work with?"]), ("does / what / the report / include", ["What does the report include?"])]
+for i, (_, a) in enumerate(I11): K["t11_%d" % (i + 1)] = a
+s11 = (h("From our lesson · Questions", "11", "Put the words in order to make questions. Remember: the preposition goes to the <b>end</b>.") +
+       '<div class="row"><i>0 from / are / where / you → <b>Where are you from?</b></i></div>' +
+       "".join('<div class="row">%d <i>%s</i><br>%s</div>' % (i + 1, q, gap("t11_%d" % (i + 1), 380)) for i, (q, _) in enumerate(I11)) + tc("t11") + pts(4))
+CL12 = ["Good morning, everyone. My name is … and I’m a …", "The aim of today’s presentation is to …", "First, … Then, … Finally, …", "Let me tell you about …",
+        "It allows users to … / It helps users to …", "keep track of · generate reports · user-friendly", "So, that’s the end of my presentation. Thank you for listening.",
+        "Answer 2 questions: Who is it designed for? How did you test it?"]
+s12 = (h("Speaking · Your presentation", "12", "Record a <b>voice message (2–3 minutes)</b> and send it to your teacher in <b>Telegram</b>: present your app (or your company / a product you like). Don’t read every word — look at your notes only. Tick what you used.") +
+       '<p class="hint">Запишіть голосове повідомлення (2–3 хв) і надішліть викладачу в Telegram. Не читайте текст — дивіться лише на ключові слова.</p>' +
+       "".join('<label class="row" style="display:block;cursor:pointer"><input type="checkbox" class="c12" data-i="%d" onchange="c12()"> %s</label>' % (i + 1, c) for i, c in enumerate(CL12)) + '<input type="hidden" class="g" data-k="t12_used">' +
+       '<p class="hint">Your teacher marks the speaking task (10 points): structure, presenting phrases, Unit 7 words, it + -s, fluency.</p>' + pts(10))
+
 # 8
 TAB8 = ('<table class="tb" style="max-width:600px"><tr><th></th><th>BrightCode (us)</th><th>AppNova</th><th>WebGiant</th></tr>'
         '<tr><td>Service reliability</td><td>★★★★★</td><td>★★</td><td>★★★</td></tr><tr><td>Staff friendliness</td><td>★★</td><td>★★★★</td><td>★★★</td></tr>'
@@ -93,13 +128,16 @@ TAB8 = ('<table class="tb" style="max-width:600px"><tr><th></th><th>BrightCode (
 s8 = (h("Skills · Writing", "8", "The CEO of your IT company, <b>BrightCode</b>, wants to know how your customer service compares with two other companies. Look at the survey results and write a <b>Slack message</b> (or an email) to the CEO summarising them. Write <b>80–100 words</b>.") +
       TAB8 + '<p class="hint">Include: all five results · at least 3 comparatives and 3 superlatives · a recommendation at the end.</p>' +
       ta("t8_text", "Hi Olena, here are the results of our customer service survey. …", 180) + '<p class="hint" id="wc8">0 words</p>' +
-      '<p class="hint">Your teacher marks this task (10 points): task — content, comparatives & superlatives, vocabulary, organisation.</p>' + pts(10) +
-      '<div style="margin-top:20px">%s</div>' % (SELF % "How did the test go? How well do you know Unit 7 now?"))
+      '<p class="hint">Your teacher marks this task (10 points): task — content, comparatives & superlatives, vocabulary, organisation.</p>' + pts(10))
 XJS = '\nconst _hv=k=>{const e=document.querySelector(\'.g[data-k="\'+k+\'"]\');return e?e.value:""};\nfunction tShow(p){let n=0,t=0;for(const k in KEY){if(k.replace(/_[^_]+$/,"")!==p)continue;const el=document.querySelector(\'.g[data-k="\'+k+\'"]\');if(!el)continue;t++;const ok=okv(k,el.value);if(ok)n++;\n el.classList.remove("right","wrong");el.classList.add(ok?"right":"wrong");el.disabled=true;let m=el.nextElementSibling&&el.nextElementSibling.classList.contains("tans")?el.nextElementSibling:null;\n if(!ok&&!m){m=document.createElement("span");m.className="tans";m.style.cssText="color:#15803d;font-weight:600;margin:0 6px";m.textContent="✓ "+KEY[k][0];el.after(m)}}\n const r=document.getElementById("r_"+p);if(r)r.textContent=n+" / "+t;const b=document.getElementById("tb_"+p);if(b){b.disabled=true;b.textContent="Checked";b.style.opacity=".55"}\n const w=document.getElementById("tw_"+p);if(w)w.textContent="🔒 Done — answers are locked."}\nconst _arm={};function tChk(p){if(_hv("lock_"+p)==="1")return;const b=document.getElementById("tb_"+p);\n if(!_arm[p]){_arm[p]=1;b.textContent="Sure? Tap again";setTimeout(()=>{if(_hv("lock_"+p)!=="1"){_arm[p]=0;b.textContent="Check"}},4000);return}\n document.querySelector(\'.g[data-k="lock_\'+p+\'"]\').value="1";tShow(p);if(typeof later==="function")later();if(typeof save==="function")save()}\n(()=>{const _af=window.afterFill;window.afterFill=()=>{_af&&_af();document.querySelectorAll(\'.g[data-k^="lock_"]\').forEach(e=>{if(e.value==="1")tShow(e.dataset.k.slice(5))})}})();\n' + 'document.head.insertAdjacentHTML("beforeend","<style>table.tb{border-collapse:collapse;margin:10px 0;background:#fff}table.tb th,table.tb td{border:1px solid #d5d6d7;padding:7px 12px;text-align:left}table.tb th{background:#e3eefb}.aud audio{margin-top:6px}</style>");(()=>{const t=document.querySelector(\'.g[data-k="t8_text"]\'),o=document.getElementById("wc8");const f=()=>{const n=(t.value.match(/\\S+/g)||[]).length;o.textContent=n+" words"+(n>=80&&n<=100?" ✓":n>100?" — too long":"")};t.addEventListener("input",f);window.afterFill=f;f()})();'
-s8 = s8.replace(pts(10), pts(10) + '<p class="ins" style="margin-top:16px">✅ When you finish all 8 tasks, press <b>Send to my teacher</b>. Your teacher will mark the writing and write your final score.</p>')
-OUT = "Unit 7 test: fees, comparing products and providers, presentations. Check each task when you finish it — but you have only ONE try: after Check, you can’t change your answers. Language 30 · Listening 10 · Writing 10 (total 50)."
-SK = {"t1": "vocabulary", "t2": "vocabulary", "t3": "grammar:Comparatives", "t4": "grammar:Superlatives", "t5": "speaking", "t6": "listening", "t7": "listening"}
-secs = [("1", s1), ("2", s2), ("3", s3), ("4", s4), ("5", s5), ("6", s6), ("7", s7), ("8", s8)]
+XJS += """
+function c12(){const h=document.querySelector('.g[data-k="t12_used"]');h.value=[...document.querySelectorAll('.c12:checked')].map(x=>x.dataset.i).join(',');if(typeof later==='function')later()}
+(()=>{const _af=window.afterFill;window.afterFill=()=>{_af&&_af();const u=(_hv('t12_used')||'').split(',');document.querySelectorAll('.c12').forEach(x=>x.checked=u.includes(x.dataset.i))}})();
+"""
+s12 = s12 + '<p class="ins" style="margin-top:16px">✅ When you finish all 12 tasks and send your voice message, press <b>Send to my teacher</b>. Your teacher will mark the writing and the speaking and write your final score.</p>' + '<div style="margin-top:20px">%s</div>' % (SELF % "How did the test go? How well do you know Unit 7 now?")
+OUT = "Unit 7 test: fees, comparing products and providers, presentations. Check each task when you finish it — but you have only ONE try: after Check, you can’t change your answers. Book test: Language 30 · Listening 10 · Writing 10. From our lesson: 18 + speaking 10. Total 78."
+SK = {"t1": "vocabulary", "t2": "vocabulary", "t3": "grammar:Comparatives", "t4": "grammar:Superlatives", "t5": "speaking", "t6": "listening", "t7": "listening", "t9": "vocabulary", "t10": "grammar:Accuracy", "t11": "grammar:Questions"}
+secs = [("1", s1), ("2", s2), ("3", s3), ("4", s4), ("5", s5), ("6", s6), ("7", s7), ("8", s8), ("9", s9), ("10", s10), ("11", s11), ("12", s12)]
 h_ = page("7", "Unit 7 Test", "TEST · UNIT 7", OUT, "BP A2 Unit 7 · Test", CODE, secs, K, None, acc=ACC, acc2=ACC2, dark=DARK, grad2=GR2,
           footer="CloudSafe, HireTech, CloudDesk, BrightCode, AppNova and WebGiant are invented companies. ", extra_js=XJS, skills=SK)
 d = os.path.join(ROOT, "all"); os.makedirs(d, exist_ok=True); open(os.path.join(d, "test.html"), "w").write(h_); print("ok", d, len(h_))
