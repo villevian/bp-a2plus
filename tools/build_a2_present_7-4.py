@@ -109,7 +109,7 @@ footer{max-width:1100px;margin:0 auto;padding:0 20px 30px;font-size:12px;color:#
 @media(max-width:900px){.stage{grid-template-columns:1fr}.form{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="n">7.4</div><h1>Presentations: Presentation kit</h1><div class="tag">ONLINE PRESENTATION</div></header>
-<div class="wrap"><div class="top"><a href="../../../index.html">← Contents</a></div>
+<div class="wrap"><div class="top"><a href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a></div>
 <p class="ins"><b>Give a short presentation on a video call (3–4 minutes).</b> Choose a presentation, read the “Say:” notes and practise. In class: share your screen, click <b>⛶ Full screen</b> and present. Use the phrases from the coursebook (right).</p>
 <p class="hint">Keyboard: → / ← next and previous slide · F full screen. Option E: write about your own company — the slides are built for you.</p>
 <div class="tabs" id="tabs"></div><div class="who" id="who"></div>

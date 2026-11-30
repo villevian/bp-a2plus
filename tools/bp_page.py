@@ -63,10 +63,11 @@ details.ad{margin:8px 0}details.ad summary{cursor:pointer;color:DARK;font-weight
 .hint{font-size:14px;color:#6d6e70}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px 30px}
 footer{max-width:1000px;margin:0 auto;padding:0 20px 30px;font-size:12px;color:#77787b}
 @media(max-width:800px){.art{columns:1}.board,.two{grid-template-columns:1fr}}</style></head><body>
+<div class="dashbar" style="padding:10px 14px;background:#f6f7fb"><a href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;color:#1d2433;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a></div>
 <header><div class="n">__NUM__</div><h1>__TITLE__</h1><div class="tag">__TAG__</div></header>
 <div class="out1"><b>Lesson outcome</b><span>__OUT__</span></div>
 <div class="wrap">__VOC__
-<div class="top"><a href="../../../index.html">← Contents</a><div class="bar"><span class="st" id="st">Loading…</span></div></div>
+<div class="top"><a href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><div class="bar"><span class="st" id="st">Loading…</span></div></div>
 <div class="tcom" id="tcom"><b>💬 Teacher’s comment</b><div id="tcomt"></div></div>
 <nav>__NAV__</nav><main>__BODY__
 <div class="ctl" style="margin-top:26px"><button class="btn" id="submit">Send to my teacher</button><span class="st" id="st2"></span></div>

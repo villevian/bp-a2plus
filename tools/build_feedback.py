@@ -73,7 +73,7 @@ def _page(L, hist, goal, raw=False):
     rows = "".join('<tr><td class="p">%s</td><td class="bad">%s</td><td class="good">%s</td></tr>' % r for r in L["errors"])
     rules = "".join('<details><summary>%s</summary>%s</details>' % r for r in L["rules"])
     body = """
-<nav class="top"><a href="../index.html">← My page</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · {datehuman}</div><h1>{title}</h1><p class="lead">{lead}</p></header>
+<nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · {datehuman}</div><h1>{title}</h1><p class="lead">{lead}</p></header>
 
 <div class="card"><h2>Where you are now{hu_now}</h2>
 <div class="scale"><div class="fill" data-w="{curpct:.1f}" style="width:0"></div>{pins}
@@ -115,7 +115,7 @@ def _page(L, hist, goal, raw=False):
 
 
 UA_LABELS = [
- ("← My page", "← Моя сторінка"), ("📅 All feedback", "📅 Усі відгуки"), ("Lesson feedback · ", "Відгук про урок · "),
+ ("🏠 My dashboard", "🏠 Мій кабінет"), ("📅 All feedback", "📅 Усі відгуки"), ("Lesson feedback · ", "Відгук про урок · "),
  ("<h2>Where you are now</h2>", "<h2>Де ви зараз</h2>"), (">You · ", ">Ви · "), (">Goal · ", ">Мета · "), ("<h3>By skill</h3>", "<h3>За навичками</h3>"),
  ("<h2>Your speaking speed</h2>", "<h2>Темп вашого мовлення</h2>"), ("<small>words / min</small>", "<small>слів / хв</small>"),
  ("&lt; 60 slow", "&lt; 60 повільно"), ("140+ fluent", "140+ вільно"), ("your real pace without uh", "реальний темп без «е-е»"), ("total with uh", "загалом з «е-е»"),
@@ -197,7 +197,7 @@ def index(lessons, name=""):
     lst = "".join('<a href="%s.html"><div class="card"><div class="kick">%s</div><h2 style="margin:4px 0 6px">%s</h2><div class="muted">%s</div></div></a>' % (
         L["date"], L["datehuman"], H.escape(L["title"]), " · ".join(H.escape(p) for p in points(L))) for L in reversed(lessons))
     if not lessons: lst = '<div class="card empty">Your first lesson feedback will appear here after our next lesson.</div>'
-    body = ('<nav class="top"><a href="../index.html">← My page</a></nav>'
+    body = ('<nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a></nav>'
             '<header><div class="kick">Lesson feedback</div><h1>Your lessons</h1><p class="lead">Choose a day in the calendar. Hover over a blue day to see what we did.</p></header>'
             '<div class="cal">%s</div><div class="list" style="margin-top:8px">%s</div><footer>Valentyna Hordiienko · Middle Learning Architect</footer>') % (cal, lst)
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'

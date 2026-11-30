@@ -63,5 +63,5 @@ document.addEventListener("input",e=>{if(e.target.dataset&&e.target.dataset.k===
 h = page("😤", "Pet peeves · collocations", "EXTRA HOMEWORK", "Practise the collocations from the video ‘100 People Tell Us Their Pet Peeves’.",
          "GE B2+ Pet peeves: extra homework (collocations)", CODE, [("1", s1), ("2", s2), ("3", s3), ("4", s4), ("5", s5)], K, VOCAB,
          acc=ACC, acc2=ACC2, dark=DARK, grad2=GRAD2, footer="Video: Cut (YouTube). ", extra_js=XJS)
-h = h.replace('<a href="../../../index.html">← Contents</a>', '<a href="../index.html">← My lessons</a>')
+h = h.replace('<a href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a>', '<a href="../index.html">← My lessons</a>')
 os.makedirs(os.path.dirname(OUT), exist_ok=True); open(OUT, "w").write(h); print("ok extra", len(h))

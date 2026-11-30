@@ -137,9 +137,10 @@ P2 = [("Andriy", "OK. But how long should a story be? Mine usually take ten minu
   ("Jenny", "She's right. So, homework for you: start your story bank tonight. Three stories, two minutes each. Good luck, Andriy!")]
 SCRIPT = P1 + P2
 def player(n, src, lines, after):
+    when = "Listen from the start to <b>1:47</b> (Part 1)." if n == 1 else "Listen from <b>1:47</b> to the end (Part 2). The player starts at 1:47."
     return ('<div class="card" style="background:#fbfbfd"><b>🎧 Tech Careers Live · Part %d</b><br>'
-            '<audio controls preload="none" src="audio/%s" style="width:100%%;margin-top:8px"></audio>'
-            '<div class="hint">Listen first, without the script. Too fast? ⋮ → Playback speed → 0.75.</div>'
+            '<audio controls preload="metadata" src="audio/%s" style="width:100%%;margin-top:8px"></audio>'
+            '<div class="hint">' + when + ' Listen first, without the script. Too fast? ⋮ → Playback speed → 0.75.</div>'
             '<details style="margin-top:8px"><summary style="cursor:pointer;color:#2a5fb0;font-weight:600">📄 Show script (after you answer %s)</summary>%s</details></div>') % (
             n, src, after, "".join("<p style='margin:6px 0'><b>%s:</b> %s</p>" % x for x in lines))
 TF5 = [("Most candidates spend most of their prep time on technical tasks.", "True", "Listen to what the former Amazon interviewer says."),
@@ -166,8 +167,8 @@ def bank(k, kind, ph):
 s5 = (BQ(False) +
       '<p class="ins">' + X(5, "A") + '<b>Before you listen:</b> how do you usually prepare for an interview? What do you think a recruiter will advise a senior engineer? <span class="hint">Guessing first helps you notice and remember. · 🇺🇦 Спершу подумай і вгадай.</span></p>' +
       ta("c5_guess", "I usually … I think she will say …", 60) +
-      '<p class="ins" style="margin-top:22px">' + X(5, "B") + '<b>Part 1: how to prepare.</b> Listen. True or False?</p>' + player(1, "careers-1.mp3", P1, "5B") + tf + ctl("l5") +
-      '<p class="ins" style="margin-top:22px">' + X(5, "C") + '<b>Part 2: how to tell a story.</b> Listen. Jenny tells a story in four steps. Which step is each sentence?</p>' + player(2, "careers-2.mp3", P2, "5C") + bf + ctl("s5") +
+      '<p class="ins" style="margin-top:22px">' + X(5, "B") + '<b>Part 1: how to prepare.</b> Listen. True or False?</p>' + player(1, "careers.mp3#t=0,106.8", P1, "5B") + tf + ctl("l5") +
+      '<p class="ins" style="margin-top:22px">' + X(5, "C") + '<b>Part 2: how to tell a story.</b> Listen. Jenny tells a story in four steps. Which step is each sentence?</p>' + player(2, "careers.mp3#t=106.8", P2, "5C") + bf + ctl("s5") +
       '<p class="ins" style="margin-top:14px">Why does Jenny say “I decided”, not “we decided”? Do you agree? What about the companies you know?</p>' + ta("c5_iwe", "She says this because … In my experience …", 70) +
       '<p class="ins" style="margin-top:22px">' + X(5, "D") + '<b>Start your story bank.</b> Three real stories from your work, about 2 minutes each. Use Jenny’s four steps and the <b>past</b>. Say <b>I</b>, not <b>we</b>.</p>' +
       bank("c5_conf", "1 · A conflict with a colleague", "At stake: … I decided to … because … As a result … I learned …") +

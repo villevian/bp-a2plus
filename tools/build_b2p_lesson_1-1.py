@@ -361,7 +361,7 @@ body = '''
  </table>
  <h4>★ Level up: research words people use in tech</h4>__V3__
 </div></details></div>
-<a href="../../../index.html" style="display:inline-block;margin:12px 22px 0;color:var(--coral);font-weight:500;text-decoration:none;font-size:15px">← Contents</a>
+<a href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08);margin:12px 22px 0">🏠 My dashboard</a>
 <nav>__NAV__</nav>
 <main>
 

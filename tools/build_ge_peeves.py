@@ -215,7 +215,7 @@ const st=document.createElement("style");st.textContent=`.vbox{margin:10px 0 14p
 html = page("😤", "Pet peeves", "B2+ · GENERAL ENGLISH", "Learners can talk about things that annoy them using strong expressions and habit structures, and complain diplomatically.",
             "GE B2+ Pet peeves: things that drive us up the wall", CODE, [(str(i + 1), s) for i, s in enumerate([s1, s2, s3, s4, s5, s6, s7, s8])], K, VOC,
             acc=ACC, acc2=ACC2, dark=DARK, grad2=GRAD2, footer="Videos: VOA Learning English, Cut, Petty Misdemeanors, BBC Learning English, scribblejuice (YouTube). Data: YouGov, April 2025. ", extra_js=XJS)
-html = html.replace('<a href="../../../index.html">← Contents</a>', '<a href="../index.html">← My lessons</a>')
+html = html.replace('<a href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a>', '<a href="../index.html">← My lessons</a>')
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True)
 open(OUT, "w").write(html)
 print("ok")

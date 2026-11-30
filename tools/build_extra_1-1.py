@@ -117,7 +117,7 @@ html = f'''<!DOCTYPE html>
 <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>{css}</style></head><body>
 <header><div class="n">1.1</div><h1>Business travel</h1><div class="t">EXTRA</div></header>
-<a class="back" href="../../../index.html">← Contents</a>
+<a class="back" href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08);margin:12px 22px 0">🏠 My dashboard</a>
 <main>
 <p class="ins" style="margin-top:14px"><b>★</b>Extra practice for Lesson 1.1. Do as much as you want — check your answers yourself.</p>
 

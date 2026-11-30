@@ -112,7 +112,7 @@ textarea{width:100%;min-height:170px;font:inherit;font-size:16px;border:1.5px so
 .send{margin-top:18px}.done{display:none;margin-top:10px;background:#eaf7ee;color:#1e6b3d;padding:10px 14px;border-radius:6px}
 footer{max-width:960px;margin:0 auto;padding:0 20px 30px;font-size:12px;color:#77787b}body.tv nav,body.tv #submit,body.tv .ctl .btn,body.tv #vkFab{display:none!important}body.tv .sec{display:block!important;border-top:3px solid #999;margin-top:26px;padding-top:6px}body.tv .sec:before{content:attr(data-tv);display:block;font:600 19px "Fira Sans",sans-serif;color:#333;margin:6px 0 4px}body.tv .model{display:block!important}body.tv input.g,body.tv select.g,body.tv textarea.g{background:#fbfbfd;color:#111;opacity:1}#tvbar{display:none}body.tv #tvbar{display:block;position:sticky;top:0;z-index:50;background:#fff7ef;border-bottom:2px solid #e8894a;padding:8px 14px;font-size:15px}</style></head><body>
 <header><div class="n">6.1</div><h1>Ethical choices</h1><div class="tag">HOMEWORK</div></header>
-<main><div class="top"><a href="../../../index.html">← Contents</a></div>
+<main><div class="top"><a href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a></div>
 <div class="bar"><span class="st" id="st">Loading…</span></div><div class="tcom" id="tcom"><b>💬 Teacher’s comment</b><div id="tcomt"></div></div>
 __BODY__
 <div class="selfa"><div class="l">Self-assessment</div><div class="r">How well can you use language related to ethics in business? 0 = I need more practice, 5 = I know this well.
