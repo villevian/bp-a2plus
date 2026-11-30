@@ -42,9 +42,12 @@ overview = (
    "<b>Рішення клієнта (3 хв):</b> ви оголошуєте рішення: <i>We’ve decided to choose… because…</i> — хай Павло відповість: подякує або спитає, що покращити.",
    "<b>Домашка-розминка (якщо зовсім рано):</b> разом почніть рекомендацію в Slack: <i>Hi team, I recommend … because …</i>"])) +
  blk("aim", "📝 Тест Unit 7: ключі (сторінка test.html поруч з уроком 7.5)", "<p>Тест книги BP A2 Unit 7, адаптований під наш IT-контекст: та сама структура і бали (Language 30 · Listening 10 · Writing 10 = 50). Аудіо записане заново (Piper).</p>"
-     "<p><b>1</b> product · weight · value for money · user · features &nbsp; <b>2</b> 1F · 2E · 3B · 4A · 5C &nbsp; <b>3</b> 1 Nova Air, shorter · 2 ByteBook, more powerful · 3 ByteBook, heavier · 4 Nova Air, more secure · 5 ByteBook, more expensive "
-     "(в адмінці 3 = дві колонки по 5: модель і форма; рахуйте 1 бал за пару) &nbsp; <b>4</b> the most satisfied · the friendliest · the most knowledgeable · the highest · the best &nbsp; "
-     "<b>5</b> I’m · aim of · I’ll explain · First · Then · Finally · provider · based · range · offices &nbsp; <b>6</b> €1,200 · weekend work · month · €200 · remote support &nbsp; <b>7</b> T · T · F · F · F</p>"
+     "<p><b>Тест без перевірки під час проходження:</b> студент усе вписує сам (без варіантів, крім 5 і 7), кнопок Check немає, бали видно тільки в адмінці. Варіанти написання (з/без the, €/euros) приймаються.</p>"
+     "<p><b>1</b> design · weight · value for money · user experience · security features &nbsp; <b>2</b> monthly fee · cancellation fee · fixed fee · booking fee · hidden fee &nbsp; "
+     "<b>3</b> 1 ByteBook, bigger · 2 Nova Air, thinner · 3 worse · 4 Nova Air, lighter · 5 cheaper, more secure (в адмінці 9 полів; рахуйте 1 бал за речення = 5) &nbsp; "
+     "<b>4</b> the worst · the easiest · the most expensive · the biggest · the most reliable · the best (6 полів → на 5 балів) &nbsp; "
+     "<b>5</b> I’m · aim of · I’ll explain · First · Then · Finally · provider · based · range · offices (дистрактори: purpose, I explain, I, Last, provide, base) &nbsp; "
+     "<b>6</b> €1,200 (не 1,000) · weekend work (не evenings) · month (не three months) · €200 · remote support (не hardware) &nbsp; <b>7</b> F · T · F · T · F</p>"
      "<p><b>8 Writing (10):</b> зміст — порівняв усі 5 критеріїв (3) · comparatives/superlatives (3) · лексика Unit 7 (2) · структура: привітання → результати → висновок/рекомендація (2). Зразок: <i>Hi Olena, here are the results of our customer service survey. "
      "We are the most reliable company, and we answer messages faster than AppNova and WebGiant. We are also better at problem solving. However, our staff are less friendly than AppNova’s, "
      "and WebGiant offers the best prices and discounts. I recommend training our support team and thinking about discounts for regular clients. Best, Pavlo</i></p>") +
