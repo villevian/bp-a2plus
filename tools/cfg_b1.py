@@ -1,9 +1,9 @@
 LEVEL = "B1"
 ACC, ACC2 = "#e8894a", "#fbeadb"
 HOME_ACC = "#ff6b3d"   # student home page accent for B1 (brighter orange than the lesson pages)
-VARIANTS = {"1.1": ["all"], "4.2": ["all"], "4.3": ["all"], "4.4": ["all"], "4.5": ["all"]}
+VARIANTS = {"1.1": ["all"], "1.2": ["all"], "4.2": ["all"], "4.3": ["all"], "4.4": ["all"], "4.5": ["all"]}
 GRAD = ("#c4642a", "#f2a66e")
-PAGES = {"1.1": ["flip", "lesson", "speak", "hw", "words", "clean", "extra"], "4.2": ["lesson", "extra"], "4.3": ["lesson"], "4.4": ["lesson"], "4.5": ["lesson"]}
+PAGES = {"1.1": ["flip", "lesson", "speak", "hw", "words", "clean", "extra"], "1.2": ["lesson"], "4.2": ["lesson", "extra"], "4.3": ["lesson"], "4.4": ["lesson"], "4.5": ["lesson"]}
 TEACHER = True
 VOCAB = True
 GLOSSARY = True
@@ -11,7 +11,7 @@ GLOSSARY = True
 U = [
  ("1", "Career choices", [
   ("1.1", "Transferable skills", "Skills that survive AI · Vocabulary: transferable skills · Project: a job description for a remote tech role", "updated", "ready"),
-  ("1.2", "Career advice and career switching", "Advice and suggestions · Improving a LinkedIn profile · Switching to tech", "updated", "soon"),
+  ("1.2", "Careers advice", "Tech Careers Live: a recruiter’s advice · Advice and suggestions · Improving a LinkedIn profile · Two job offers", "updated", "ready"),
   ("1.3", "Building rapport", "Questions to build rapport on video calls and at events", "kept", "soon"),
   ("1.4", "Networking", "Networking at meetups, online events and on LinkedIn", "kept", "soon"),
   ("1.5", "Writing: Introducing yourself", "LinkedIn / Slack intro message · Adverbs of degree", "both", "soon", "Email introducing yourself · Formal and informal language · Adverbs of degree"),

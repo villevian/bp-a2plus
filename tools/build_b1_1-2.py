@@ -1,0 +1,178 @@
+"""B1 1.2 Careers advice · LESSON (IT adaptation: tech recruiter phone-in show). Usage: build_b1_1-2.py OUTDIR CODE
+Structure follows the coursebook page 1:1 (Ex. 1–13). Audio: audio/1-01.mp3, audio/1-02.mp3 (Kokoro, American voices)."""
+import sys, os, random
+from bp_page import tagged, fb, sel, inp, ta, ctl
+from b1_1_2_scripts import S101, S102
+
+OUTDIR = sys.argv[1]; CODE = sys.argv[2] if len(sys.argv) > 2 else ""
+os.makedirs(OUTDIR, exist_ok=True)
+K = {}; R = random.Random(12)
+def X(n, l=""): return '<b class="x">%s</b>%s ' % (n, "<b>%s</b>" % l if l else "")
+def card(h, bg="#fbfbfd", bd="#c9cbe8", mt=12): return '<div class="card" style="margin-top:%dpx;background:%s;border-left:4px solid %s">%s</div>' % (mt, bg, bd, h)
+def mbtn(i, txt, label="Show ideas"):
+    return '<button class="btn l" onclick="model(\'%s\')" style="margin-top:6px">%s</button><div class="model" id="%s">%s</div>' % (i, label, i, txt)
+def audio(f, label):
+    return ('<div class="card" style="background:#f4f6ff;border-left:4px solid #5b5fc7;margin:10px 0">🎧 <b>%s</b><br>'
+            '<audio controls preload="none" style="width:100%%;max-width:560px;margin-top:6px" src="audio/%s"></audio>'
+            '<div class="hint">Tip: you can change the speed in the player (⋮ → Playback speed).</div></div>') % (label, f)
+def script(sc, title):
+    who = {"J": "Jenny", "D": "Dan"}
+    return ('<details style="margin-top:14px"><summary style="cursor:pointer;color:#2a5fb0;font-weight:600">📄 %s – audio script (open after the tasks)</summary><div class="card" style="line-height:1.7">%s</div></details>'
+            % (title, "".join("<b>%s:</b> %s<br>" % (who[w], t) for w, t in sc)))
+def sels(prefix, items, opts, w=150, shuffle=False):
+    h = ""
+    for i, (txt, ans) in enumerate(items):
+        k = "%s_%d" % (prefix, i + 1); K[k] = ans if isinstance(ans, list) else [ans]
+        o = list(opts); R.shuffle(o) if shuffle else None
+        body = txt.replace("___", sel(k, o, w)) if "___" in txt else txt + " &nbsp;→ " + sel(k, o, w)
+        h += '<div class="row">%d %s%s</div>' % (i + 1, body, fb(k))
+    return h + ctl(prefix)
+def v(*a):
+    out = []
+    for s in a:
+        for x in (s, s.replace("’", "'"), s.replace("'", "’")):
+            if x not in out: out.append(x)
+    return out
+
+# ---------- 1–2 Lead-in ----------
+s1 = ('<div class="bsec">Lead-in</div>' +
+      '<p class="ins">' + X(1) + 'Work in pairs or small groups. Discuss the questions.</p>' +
+      "".join('<div class="row">%d %s</div>' % (i + 1, q) for i, q in enumerate([
+          "Can you name three or four different professional or social platforms that people in IT use?",
+          "What role does LinkedIn (or GitHub, Djinni, X…) play in finding a new job in tech?",
+          "What information does a profile on a professional networking site usually have?",
+          "Is there anything you should avoid putting in an online profile? What? Why?"])) +
+      ta("l1", "Notes: …", 60) +
+      '<p class="ins" style="margin-top:22px">' + X(2) + 'Have you ever received any advice about your career? Talk about:</p>' +
+      '<div class="row">• who gave it to you &nbsp; • what he/she said &nbsp; • if the advice was useful in any way</div>' + ta("l2", "A team lead once told me …", 60))
+
+# ---------- 3–6 Listening 1 ----------
+TF = [("Dan has recently had a job interview.", "False"), ("He doesn’t know how to make contacts in his industry.", "False"),
+      ("Jenny doesn’t recommend using professional networking sites.", "False"), ("Dan wants advice about how to improve his online profile.", "True"),
+      ("Jenny asks Dan for specific examples that show his qualities.", "True"), ("Dan has experience in web design.", "True"),
+      ("At weekends he teaches adults how to climb.", "False"), ("He liked Jenny’s advice.", "True")]
+s2 = ('<div class="bsec">Listening <span class="sub">Tech Careers Live · part 1</span></div>' +
+      '<p class="ins">' + X(3) + 'Work in pairs. Read the situation and answer the questions.</p>' +
+      card('📞 A junior developer has called <b>Tech Careers Live</b>, a phone-in show with a tech recruiter, to ask how he can make his LinkedIn profile more noticeable to employers.', "#fff7ef", "#e8894a") +
+      '<div class="row">1 What advice do you think he gets? &nbsp; 2 What advice would <b>you</b> give?</div>' + ta("l3", "I think she’ll tell him to …", 60) +
+      '<p class="ins" style="margin-top:22px">' + X(4) + 'Listen to the programme. Were any of your ideas from Exercise 3 mentioned? What advice did the host give?</p>' +
+      audio("1-01.mp3", "1.01 · Tech Careers Live: Dan’s first call") + ta("l4", "The host told him to …", 60) +
+      mbtn("m4", "Don’t describe yourself with over-used adjectives (hard-working, team player…). <b>Show, don’t tell</b>: give real examples and results from your experience.", "Check your answer") +
+      '<p class="ins" style="margin-top:22px">' + X(5) + 'Listen again. Are these sentences true or false?</p>' +
+      sels("t5", TF, ["True", "False"], 110) +
+      '<p class="ins" style="margin-top:22px">' + X(6) + 'How could you follow Jenny’s advice? What do you do that shows transferable skills?</p>' +
+      card('<i>I review my colleagues’ pull requests every day. That shows I’m good at critical thinking.</i>', "#fbfbfd", "#c9cbe8") +
+      ta("l6", "I … That shows I’m …\nI … That shows I’m …", 80) + script(S101, "1.01"))
+
+# ---------- 7 Grammar ----------
+G7 = [("___ deleting everything you’ve written about yourself?", "Why not try"),
+      ("___ take your description of yourself and for each word, think of an example from your own experience that shows who you are?", "Why don’t you"),
+      ("___ about telling me about something creative that you’ve done?", "How"),
+      ("You really ___ put that on your profile – you designed and built a website.", "should"),
+      ("You ___ consider putting something about that on your profile.", "could"),
+      ("You ___ to think outside the box.", "ought")]
+BOX = ["could", "How", "ought", "should", "Why don’t you", "Why not try"]
+G7B = [("How about … / What about …", "verb + -ing"), ("Why not try …", "verb + -ing"), ("Why don’t you … / Why not …", "verb (no to)"),
+       ("should …", "verb (no to)"), ("could …", "verb (no to)"), ("ought …", "to + verb")]
+C7 = [("Why don’t you ___ your CV to a few start-ups?", "send", ["send", "to send"]),
+      ("How about ___ a GitHub portfolio?", "setting up", ["to set up", "setting up"]),
+      ("You should ___ the companies you’re interested in.", "research", ["to research", "research"]),
+      ("Why not try ___ a short demo video of your project?", "making", ["make", "making"]),
+      ("You ought ___ some time improving your LinkedIn profile.", "to spend", ["to spend", "spending"]),
+      ("You could ___ about meeting some people who work in AI.", "think", ["think", "to think"]),
+      ("What about ___ your team lead for a recommendation?", "asking", ["asking", "to ask"])]
+c7 = ""
+for i, (t, a, o) in enumerate(C7):
+    k = "c7_%d" % (i + 1); K[k] = [a]
+    c7 += '<div class="row">%d %s%s</div>' % (i + 1, t.replace("___", sel(k, o, 130)), fb(k))
+s3 = ('<div class="bsec">Grammar <span class="sub">Advice and suggestions</span></div>' +
+      '<p class="ins">' + X(7, "A") + 'Complete the sentences from the programme using the words and phrases in the box.</p>' +
+      card(" · ".join("<b>%s</b>" % b for b in BOX), "#fff7ef", "#e8894a") +
+      sels("g7", G7, BOX, 160, shuffle=True) +
+      '<p class="ins" style="margin-top:22px">' + X(7, "B") + 'What three different verb forms are used after the expressions of advice or suggestion?</p>' +
+      sels("g7b", G7B, ["verb + -ing", "verb (no to)", "to + verb"], 150) +
+      '<p class="ins" style="margin-top:22px">' + X(7, "C") + 'Choose the correct option to complete the sentences.</p>' + c7 + ctl("c7") +
+      card('📘 <b>Advice and suggestions</b><br>• <b>How about / What about / Why not try</b> + <b>-ing</b>: <i>How about setting up a portfolio?</i><br>'
+           '• <b>Why don’t you / Why not / should / could</b> + <b>verb</b>: <i>Why don’t you send…? You could think…</i><br>• <b>ought</b> + <b>to</b> + verb: <i>You ought to spend…</i><br>'
+           '• <b>Let’s not</b> + verb (negative suggestion): <i>Let’s not apply today.</i>'
+           '<details style="margin-top:8px"><summary style="cursor:pointer;color:#2a5fb0;font-weight:600">🇺🇦 Пояснення українською</summary>'
+           'Поради й пропозиції: після <b>How about / What about / Why not try</b> – дієслово з <b>-ing</b>; після <b>Why don’t you / Why not / should / could</b> – просто дієслово; після <b>ought</b> – <b>to</b> + дієслово. <b>Let’s not</b> + дієслово – «давай не будемо».</details>', "#f7f8ff", "#5b5fc7", 22))
+
+# ---------- 8 Correct the errors ----------
+E8 = [("You shouldn’t to use words that explain the obvious – like hard-working.", v("You shouldn’t use words that explain the obvious – like hard-working.", "You shouldn't use words that explain the obvious - like hard-working.", "You shouldn’t use words that explain the obvious, like hard-working.")),
+      ("Why don’t you trying giving more details about your IT skills?", v("Why don’t you try giving more details about your IT skills?", "Why don’t you give more details about your IT skills?")),
+      ("Should you show your transferable skills rather than explaining them.", v("You should show your transferable skills rather than explaining them.", "You should show your transferable skills rather than explain them.")),
+      ("What about join some online communities to make more contacts?", v("What about joining some online communities to make more contacts?")),
+      ("Why not to try writing a blog about your experience?", v("Why not try writing a blog about your experience?")),
+      ("You could doing some open-source work, then add it to your profile.", v("You could do some open-source work, then add it to your profile.")),
+      ("How about to include more information about your side projects?", v("How about including more information about your side projects?")),
+      ("You ought give some information about the languages you speak.", v("You ought to give some information about the languages you speak."))]
+e8 = ""
+for i, (bad, good) in enumerate(E8):
+    k = "e8_%d" % (i + 1); K[k] = good
+    e8 += '<div class="row">%d <span style="color:#a33">“%s”</span><br>%s%s</div>' % (i + 1, bad, inp(k, 560, "Correct sentence"), fb(k))
+s4 = ('<div class="bsec">Grammar <span class="sub">Correct the errors</span></div>' +
+      '<p class="ins">' + X(8) + 'Correct the errors in these sentences.</p>' + e8 + ctl("e8"))
+
+# ---------- 9–11 Listening 2 ----------
+H1 = ["What can I", "Can you remind me –", "Why don’t you tell me", "You’re a recent graduate,", "And you’re single –", "Why not try asking yourself"]
+H2 = ["help you with today?", "what was your problem?", "about the two jobs?", "right?", "no kids?", "which is more important: money or excitement?"]
+ANS = ["We spoke a few weeks ago … and I still have a problem.", "My professional networking profile – it wasn’t working.",
+       "One looks very interesting, but not very well paid. The other is probably a bit boring, but the money is good.",
+       "Yep, that’s me.", "Yes, that’s right.", "That’s the problem, Jenny – I really can’t decide!"]
+m10 = ""; o2 = list(H2); R.shuffle(o2)
+for i, a in enumerate(H1):
+    k = "m10_%d" % (i + 1); K[k] = [H2[i]]
+    m10 += '<div class="row">%d %s %s%s</div>' % (i + 1, a, sel(k, o2, 330), fb(k))
+a10 = ""; o3 = list(ANS); R.shuffle(o3)
+for i in range(6):
+    k = "a10_%d" % (i + 1); K[k] = [ANS[i]]
+    a10 += '<div class="row">%d <i>%s %s</i><br>%s%s</div>' % (i + 1, H1[i], H2[i], sel(k, o3, 520), fb(k))
+s5 = ('<div class="bsec">Listening <span class="sub">Tech Careers Live · part 2</span></div>' +
+      '<p class="ins">' + X(9) + 'Listen to the second programme. Answer the questions.</p>' + audio("1-02.mp3", "1.02 · Dan calls again") +
+      '<div class="row">1 Was Jenny’s advice in the first programme useful or not? How do we know?</div>' + ta("q9_1", "", 50) +
+      '<div class="row">2 What problem does Dan have now?</div>' + ta("q9_2", "", 50) +
+      mbtn("m9", "1 Yes – he changed his profile, recruiters started writing to him, he had four interviews and got two job offers.<br>2 He can’t decide between two job offers: an exciting but badly paid AI start-up and a boring but well-paid bank.", "Check your answers") +
+      '<p class="ins" style="margin-top:22px">' + X(10, "A") + 'Match the halves of the host’s questions. Then listen again and check.</p>' + m10 + ctl("m10") +
+      '<p class="ins" style="margin-top:22px">' + X(10, "B") + 'Match Dan’s answers with questions 1–6 in Exercise 10A. Listen again and check.</p>' + a10 + ctl("a10") +
+      '<p class="ins" style="margin-top:22px">' + X(11, "A") + 'At the end, Jenny says <i>Let me ask you a few more questions.</i> Think of 3–5 more questions she might ask Dan.</p>' +
+      ta("q11", "1 What do you want to be doing in five years?\n2 …", 90) +
+      '<p class="ins" style="margin-top:22px">' + X(11, "B") + 'Act out a continuation of the dialogue with your teacher: you are Jenny, your teacher is Dan. Then swap. Use the phrases from Exercise 7.</p>' +
+      script(S102, "1.02"))
+
+# ---------- 12–13 Speaking ----------
+PROF = ('<b>Olena Koval · QA Engineer</b><br><i>“Hard-working and detail-oriented QA engineer with 3 years of experience. Team player with good communication skills. '
+        'Passionate about quality. Looking for new opportunities.”</i><br><b>Skills:</b> testing, Jira, SQL<br>'
+        '<span class="hint">What Olena didn’t write: she automated 300 regression tests and cut release testing from 2 days to 4 hours · she runs a monthly QA meetup in Lviv (40 people) · '
+        'at weekends she teaches teenagers the basics of coding.</span>')
+s6 = ('<div class="bsec">Speaking <span class="sub">Advising how to improve an online profile</span></div>' +
+      '<p class="ins">' + X(12) + 'Read the online profile and the other information. With your teacher, give advice to Olena so she can improve it.</p>' +
+      card(PROF, "#fffaf4", "#e8894a") + ta("sp12", "Why don’t you …\nHow about …\nYou ought to …\nYou could …", 100) +
+      '<p class="ins" style="margin-top:22px">' + X(13, "A") + 'Roleplay: help a friend set up a profile on a professional networking website.</p>' +
+      card('<b>Student A</b> – you are a backend developer with 6 years of experience. You want to work for an international company, but your LinkedIn has only job titles and a list of technologies. Ask your friend for advice and answer his/her questions with real examples.', "#f4f6ff", "#5b5fc7") +
+      card('<b>Student B</b> – you know a lot about tech recruiting. Ask your friend questions (<i>What projects…? What results…? What do you do outside work?</i>) and give advice: <i>Why don’t you…? How about…? You ought to…</i>', "#fff8d6", "#e0a100") +
+      '<p class="ins" style="margin-top:22px">' + X(13, "B") + 'When you have finished, change roles and do the roleplay one more time. This time Student A is <b>you</b> – with your real profile.</p>' +
+      ta("sp13", "Advice I got for my own profile: …", 70))
+
+# ---------- ★ Advanced ----------
+s7 = ('<div class="bsec">★ Advanced option <span class="sub">Softer advice</span></div>' +
+      card('Direct advice (<i>You should…</i>) can sound too strong, especially to a colleague or a manager. Softer phrases:<br>'
+           '<i>If I were you, I’d …</i> · <i>It might be worth + -ing …</i> · <i>Have you thought about + -ing …?</i> · <i>Maybe you could …</i> · <i>One option is to …</i>'
+           '<details style="margin-top:8px"><summary style="cursor:pointer;color:#2a5fb0;font-weight:600">🇺🇦 Пояснення українською</summary>Пряма порада (You should…) може звучати занадто різко – особливо колезі чи керівнику. М’якші варіанти: «На твоєму місці я б…», «Можливо, варто…», «Ти не думав про…?», «Може, ти міг би…».</details>', "#fffaf0", "#e0a100") +
+      '<p class="ins" style="margin-top:14px">' + X("★", "A") + 'Make this advice softer.</p>' +
+      "".join('<div class="row">%d <i>%s</i></div>%s' % (i + 1, s, ta("sx_%d" % (i + 1), "", 40)) for i, s in enumerate([
+          "You should delete your About section.", "Take the job at the start-up.", "You ought to ask for more money.", "Post a video about your project."])) +
+      '<p class="ins" style="margin-top:22px">' + X("★", "B") + 'You are Jenny. What would you advise Dan about the two job offers – and why? Write 4–6 sentences with soft advice.</p>' +
+      ta("sx_dan", "If I were you, I’d …, because …", 100))
+
+VOC = [("Careers advice", ["give advice", "make a suggestion", "follow someone’s advice", "career advice", "a recent graduate", "a job offer"]),
+       ("Online profile", ["an online profile", "a professional networking site", "make contacts", "stand out", "over-used adjectives", "show, don’t tell", "a side project"]),
+       ("Two offers", ["well paid", "stable", "a start-up", "excitement", "can’t decide"]),
+       ("Grammar", ["How about + -ing", "Why don’t you + verb", "Why not try + -ing", "should / could + verb", "ought to + verb", "Let’s not + verb"])]
+SK = {"t5": "listening", "m10": "listening", "a10": "listening", "g7": "grammar:Advice and suggestions", "g7b": "grammar:Advice and suggestions",
+      "c7": "grammar:Advice and suggestions", "e8": "grammar:Advice and suggestions"}
+html = tagged(SK)("1.2", "Careers advice", "LESSON", "Learners can use a range of phrases for giving advice and making suggestions.",
+                  "BP B1 1.2 Careers advice · Lesson", CODE,
+                  [("1–2", s1), ("3–6", s2), ("7", s3), ("8", s4), ("9–11", s5), ("12–13", s6), ("Advanced", s7)], K, VOC)
+open(os.path.join(OUTDIR, "lesson.html"), "w").write(html)
+print("ok", OUTDIR)
