@@ -1,4 +1,4 @@
-GOAL = {"level": 2, "label": "B1 (next level)"}
+GOAL = {"level": 2, "label": "B1 (next level)", "label_ua": "B1 (наступний рівень)"}
 
 U = lambda t: '<span class="ua">%s</span>' % t
 
@@ -61,4 +61,50 @@ LESSONS = [{
    ("Materials", "<ul><li>📄 <a href='../files/Larysa_Gerund-Infinitive_play-do-go.pdf'>PDF to print: to do or doing? + play / do / go</a></li><li>🔥 <a href='../lessons/gerund-infinitive.html'>Practice: Gerund vs Infinitive — Reddit Drama</a></li><li>📐 <a href='https://villevian.github.io/bp-a2plus/grammar/gerund-infinitive.html'>Grammar: to do or doing? (with search)</a></li><li>📄 <a href='../files/Larysa_1.3_Small_talk.pdf'>PDF: 1.3 Small talk — notes and homework</a></li></ul>"),
    ("Word card prompt for ChatGPT", "<p style='margin:0'>When you meet a new word, ask ChatGPT or Claude for a full word card. Copy the prompt and replace <b>[WORD]</b> with your word.</p><pre class='pr'>" + PROMPT.replace("'", "&#x27;") + "</pre><button class='cp' onclick='cpy(this)'>Copy prompt</button>")],
  "next": "<b>Thursday, 3 December.</b> Before the lesson: do the Reddit Drama practice and the 1.3 Small talk videos (Before class). In class we talk about your hobbies and plans with <i>play / do / go</i> and pink and blue verbs."
+,
+ "ua": {
+ "datehuman": "30 листопада 2026",
+ "lead": "Короткий, але дуже насичений урок. Ви поставили багато точних питань (<i>let's</i> чи <i>let me</i>, чому в <i>What happened?</i> немає <i>did</i>) і самі згадали Present Perfect для досвіду. Головне зараз: минулий час в історіях і правильна форма після першого дієслова.",
+ "level": {"overall": 1.1, "label": "A2+",
+   "skills": [("Розмова з людьми", 1, "A2+"), ("Словниковий запас", 2, "B1"), ("Граматика", 0.6, "A2"), ("Плавність", 1, "A2+"), ("Розуміння", 2, "B1")],
+   "note": "Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителем. Словник і розуміння у вас уже на рівні B1, граматика в мовленні наздоганяє. Сірі позначки покажуть попередні уроки, щоб було видно, як рухається лінія."},
+ "speed": {"wpm": 69, "fillers": "—", "fillgoal": 8, "real": 69, "share": 29,
+   "note": "Перший вимір, приблизно за 170 англійськими словами. Після кожного уроку з'являтиметься новий стовпчик.",
+   "tip": "<b>Ваш темп — A2+ → B1 (60–100 слів на хвилину).</b> Ви говорите більше, коли не боїтеся помилок. Договорюйте речення англійською, навіть із помилкою, а українською питайте лише слово, якого не знаєте: <i>How do you say…?</i>"},
+ "better": [
+   "Ви самі згадали: досвід = <b>have / has + 3-тя форма</b>.",
+   "Виправили <i>she have</i> → <i>she has</i> з однією підказкою.",
+   "Використали слова з минулого уроку: <i>my youngest daughter</i>, <i>together</i>.",
+   "Розповіли цілу історію про вихідні англійською: Кашкайш, ялинка, кафе, ковзанка."],
+ "well": [
+   "<b>Ставите точні питання:</b> <i>let's</i> чи <i>let me</i>, <i>suggestion</i> чи <i>offer</i>, чому в <i>What happened?</i> немає <i>did</i>.",
+   "<b>Перевіряєте правило самі:</b> <i>I'm going to go dancing</i> — так можна? Так, можна.",
+   "<b>Збираєте правила на папері:</b> роздрукована папка з граматикою — чудова звичка.",
+   "<b>Сильний пасивний словник:</b> <i>staff, report, confidential, intention</i>."],
+ "did": [
+   "<b>Small talk:</b> ваші вихідні в Кашкайші, напружений день на роботі, людей, яких скоротили.",
+   "<b>play / do / go:</b> як сказати «займаюся», «граю», «ходжу на…».",
+   "<b>Поради та ідеї:</b> <i>should, you'd better, why don't you…?, let's, let me</i>; <i>suggestion</i> чи <i>offer</i>.",
+   "<b>Герундій чи інфінітив:</b> рожеві дієслова + <i>-ing</i>, сині + <i>to</i>, модальні та <i>make / let / help</i> без <i>to</i>.",
+   "<b>Питання без <i>did</i>:</b> <i>Who called you?</i> чи <i>Who did you call?</i>"],
+ "errors": [
+   ("1. Минулий час в історіях <br>" + U("найважливіше"), "My spend, I went to Cascais. · We take a lot of photos.", "I <b>spent</b> the weekend in Cascais. · We <b>took</b> a lot of photos."),
+   ("2. Досвід: have / has + 3-тя форма", "She haven't any time go to ice skating.", "She <b>has never gone</b> ice skating."),
+   ("3. «Хотіла» в минулому", "My daughter would like to ski on the ice rink.", "My daughter <b>wanted to go ice skating</b>."),
+   ("4. Форма після першого дієслова", "I am able dance. · Let's you read this book.", "I'm able <b>to dance</b>. · <b>Why don't you</b> read this book?"),
+   ("5. Вибір слова", "very hardly · co-workers (компанії) · kept waiting a lot of time", "a very <b>hard</b> day · <b>staff / employees</b> · we <b>couldn't wait</b> so long"),
+   ("6. Артиклі", "I have suggestion to walk.", "I have <b>a</b> suggestion: let's <b>go for a walk</b>.")],
+ "checktip": "Коли розповідаєте про вчора чи вихідні, перевірте кожне дієслово: воно в минулому? <i>went, took, spent, wanted, couldn't</i>.",
+ "rules": [
+   ("1. to do чи doing?", "<ul><li><b style='color:#d63b7f'>Рожеві + -ing</b> (емоції, почати / закінчити): <i>like, love, enjoy, hate, can't stand, feel like, miss, imagine, start, finish, stop, avoid</i>.</li><li><b style='color:#2f63d6'>Сині + to</b> (плани, рішення): <i>want, would like, plan, decide, offer, agree, refuse, manage, be able, hope, pretend, intend</i>.</li><li><b>Без to:</b> <i>can, should, will, must</i> + <i>make / let / help</i>: <i>I made my son clean his room.</i></li><li><b>like + -ing</b>, але <b>would like + to</b>: <i>I like travelling. I'd like to travel to Japan.</i></li><li>Після прийменника завжди <b>-ing</b>: <i>good at dancing, interested in learning.</i></li></ul>"),
+   ("2. play / do / go", "<ul><li><b>play</b> + гра: <i>play tennis, play football, play chess</i>.</li><li><b>do</b> + заняття: <i>do yoga, do karate, do pilates, do boxing</i>.</li><li><b>go</b> + -ing: <i>go swimming, go cycling, go hiking, go ice skating, go dancing</i>.</li><li>Танці: <i>I dance. / I go dancing. / I take dance classes.</i></li></ul>"),
+   ("3. Поради та ідеї", "<ul><li><b>You should…</b> — варто, звичайна порада.</li><li><b>You'd better…</b> = you had better — порада з тиском: <i>You'd better brush your teeth!</i></li><li><b>Why don't you…?</b> — м'яка пропозиція: <i>Why don't you read this book?</i></li><li><b>Let's…</b> — давайте (ми разом): <i>Let's get started.</i></li><li><b>Let me…</b> — дозвольте мені: <i>Let me introduce myself.</i> (ніколи не <i>let's me</i>)</li><li><b>suggestion</b> — ідея, можна обговорити; <b>offer</b> — конкретна пропозиція: <i>a job offer, I offer my help</i>.</li></ul>"),
+   ("4. Досвід: Present Perfect", "<ul><li><b>have / has + 3-тя форма</b>: <i>She has never gone ice skating. I have been to Lisbon.</i></li><li>go – went – <b>gone</b>.</li></ul>"),
+   ("5. Питання без did", "<ul><li>Коли <b>who / what</b> — це той, хто робить дію, <i>did</i> не потрібне: <i>Who called you? What happened?</i></li><li>Коли дію робите <b>ви</b>, потрібне <i>did</i>: <i>Who did you call?</i></li></ul>"),
+   ("6. Корисні фрази", "<ul><li><b>get made redundant</b> — <i>скоротили</i>: <i>Three people I know got made redundant today.</i></li><li><b>get fired</b> — <i>звільнили (за щось погане)</i>: <i>He got fired for stealing a printer.</i></li><li><b>staff</b> — <i>персонал</i> (незлічуване): <i>all their staff</i></li><li><b>a very hard day</b> — <i>дуже важкий день</i> (не <i>hardly</i>)</li><li><b>ice rink</b> — <i>ковзанка</i></li><li><b>I can't help laughing</b> — <i>не можу не сміятися</i></li><li><b>I feel like eating ice cream</b> — <i>хочеться</i></li><li><b>Did you happen to see my phone?</b> — <i>ви випадково не бачили?</i></li><li><b>be able to</b> — <i>могти</i>: <i>I'm able to dance.</i></li></ul>")],
+ "extra": [
+   ("Матеріали", "<ul><li>📄 <a href='../files/Larysa_Gerund-Infinitive_play-do-go.pdf'>PDF для друку: to do or doing? + play / do / go</a></li><li>🔥 <a href='../lessons/gerund-infinitive.html'>Тренажер: Gerund vs Infinitive — Reddit Drama</a></li><li>📐 <a href='https://villevian.github.io/bp-a2plus/grammar/gerund-infinitive.html'>Граматика: to do or doing? (з пошуком)</a></li><li>📄 <a href='../files/Larysa_1.3_Small_talk.pdf'>PDF: 1.3 Small talk — нотатки і домашнє завдання</a></li></ul>"),
+   ("Промпт для картки слова", "<p style='margin:0'>Коли зустрічаєте нове слово, попросіть ChatGPT або Claude зробити повну картку слова. Скопіюйте промпт і замініть <b>[WORD]</b> на своє слово.</p><pre class='pr'>" + PROMPT.replace("'", "&#x27;") + "</pre><button class='cp' onclick='cpy(this)'>Copy prompt</button>")],
+ "next": "<b>Четвер, 3 грудня.</b> До уроку: пройдіть тренажер Reddit Drama і подивіться відео 1.3 Small talk (Before class). На уроці говоримо про ваші хобі та плани з <i>play / do / go</i> і рожевими та синіми дієсловами."
+ }
 }]

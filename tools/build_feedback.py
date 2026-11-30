@@ -57,7 +57,7 @@ footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 def lvpos(v):  # 0..6 -> %
     return v / (len(LV) - 1) * 100
 
-def page(L, hist, goal):
+def _page(L, hist, goal, raw=False):
     HUA = L.get("h_ua", {})
     hu = lambda k: (' <span class="ua" style="font-weight:500">· %s</span>' % HUA[k]) if k in HUA else ""
     cur = L["level"]
@@ -109,8 +109,42 @@ def page(L, hist, goal):
            better="".join("<li>%s</li>" % x for x in L["better"]), well="".join("<li>%s</li>" % x for x in L["well"]),
            did="".join("<li>%s</li>" % x for x in L["did"]), rows=rows, checktip=L["checktip"], rules=rules, next=L["next"], extra="".join('<div class="card"><h2>%s</h2>%s</div>' % c for c in L.get("extra", [])), worknote=HUA.get("worknote", "Patterns that came up several times, not single slips."), rulesnote=HUA.get("rulesnote", "Open a rule when you do homework."), th1=HUA.get("th1", "Pattern"), th2=HUA.get("th2", "You said"), th3=HUA.get("th3", "Better"), **{"hu_" + k: hu(k) for k in ["now", "skill", "speed", "better", "well", "did", "work", "rules", "next"]})
     js = """<script>function cpy(b){const t=b.parentElement.querySelector('pre').innerText;navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy prompt',1500)})}requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script>"""
+    if raw: return body, js
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Lesson feedback · %s</title><style>%s</style></head><body><div class="wrap">%s</div>%s</body></html>') % (L["datehuman"], CSS, body, js)
+
+
+UA_LABELS = [
+ ("← My page", "← Моя сторінка"), ("📅 All feedback", "📅 Усі відгуки"), ("Lesson feedback · ", "Відгук про урок · "),
+ ("<h2>Where you are now</h2>", "<h2>Де ви зараз</h2>"), (">You · ", ">Ви · "), (">Goal · ", ">Мета · "), ("<h3>By skill</h3>", "<h3>За навичками</h3>"),
+ ("<h2>Your speaking speed</h2>", "<h2>Темп вашого мовлення</h2>"), ("<small>words / min</small>", "<small>слів / хв</small>"),
+ ("&lt; 60 slow", "&lt; 60 повільно"), ("140+ fluent", "140+ вільно"), ("your real pace without uh", "реальний темп без «е-е»"), ("total with uh", "загалом з «е-е»"),
+ ("uh / um per 100 words · goal", "«е-е» на 100 слів · мета"), ("words / min without uh", "слів / хв без «е-е»"), ("of the lesson you spoke · goal 60%", "уроку говорили ви · мета 60%"),
+ ("Speed by lesson", "Темп по уроках"), ("<h2>Better since last time</h2>", "<h2>Краще, ніж минулого разу</h2>"), ("<h2>What you do well</h2>", "<h2>Що вам вдається</h2>"),
+ ("<h2>What we did</h2>", "<h2>Що ми робили</h2>"), ("<h2>What to work on</h2>", "<h2>Над чим попрацювати</h2>"),
+ ("Patterns that came up several times, not single slips.", "Помилки, які повторювалися кілька разів, а не випадкові."),
+ ("<th>Pattern</th><th>You said</th><th>Better</th>", "<th>Що</th><th>Ви сказали</th><th>Краще</th>"),
+ ("<h2>Rules card</h2>", "<h2>Картка правил</h2>"), ("Open a rule when you do homework.", "Відкривайте правило, коли робите домашнє завдання."),
+ ("<h2>Next lesson</h2>", "<h2>Наступний урок</h2>"), (">Copy prompt<", ">Скопіювати промпт<")]
+LCSS = """.lang{position:sticky;top:0;z-index:20;display:flex;justify-content:center;gap:8px;padding:10px 0;margin:-28px -18px 14px;background:rgba(246,247,251,.94);backdrop-filter:blur(6px);border-bottom:1px solid #e3e8f4}
+.lang button{display:flex;align-items:center;gap:8px;font:600 16px/1 inherit;font-family:inherit;padding:10px 18px;min-height:44px;border-radius:99px;border:2px solid #c9d7f5;background:#fff;color:#1d2433;cursor:pointer}
+.lang button .f{font-size:22px;line-height:1}.lang button.on{background:#4a78e0;border-color:#4a78e0;color:#fff;box-shadow:0 4px 14px rgba(74,120,224,.3)}
+[data-l]{display:none}[data-l].on{display:block}"""
+def page(L, hist, goal):
+    if not L.get("ua"):
+        return _page(L, hist, goal)
+    en_b, js = _page(L, hist, goal, raw=True)
+    U = dict(L); U.update(L["ua"])
+    ua_b, _ = _page(U, [dict(h, **h.get("ua", {})) if h is not L else U for h in hist], dict(goal, label=(goal.get("label_ua") or goal["label"])), raw=True)
+    for a, b in UA_LABELS: ua_b = ua_b.replace(a, b)
+    bar = ('<div class="lang" role="tablist" aria-label="Language"><button type="button" data-set="en" class="on" role="tab"><span class="f">🇬🇧</span>English</button>'
+           '<button type="button" data-set="ua" role="tab"><span class="f">🇺🇦</span>Українська</button></div>')
+    ljs = """<script>(function(){function set(l){document.querySelectorAll('[data-l]').forEach(e=>e.classList.toggle('on',e.dataset.l===l));document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.set===l));document.documentElement.lang=l==='ua'?'uk':'en';try{localStorage.setItem('fb_lang',l)}catch(e){}document.querySelectorAll('[data-l].on [data-w]').forEach(e=>{e.style.width='0';setTimeout(()=>e.style.width=e.dataset.w+'%',60)})}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>set(b.dataset.set));let l='en';try{l=localStorage.getItem('fb_lang')||'en'}catch(e){}set(l)})()</script>"""
+    body = bar + '<div data-l="en" class="on">%s</div><div data-l="ua">%s</div>' % (en_b, ua_b)
+    js = js.replace("b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy prompt',1500)", "const o=b.textContent;b.textContent='✓';setTimeout(()=>b.textContent=o,1500)")
+    return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<title>Lesson feedback · %s</title><style>%s%s</style></head><body><div class="wrap">%s</div>%s%s</body></html>') % (L["datehuman"], CSS, LCSS, body, js, ljs)
 
 import re, calendar, datetime
 def strip(x): return re.sub(r"<[^>]+>", "", x)
