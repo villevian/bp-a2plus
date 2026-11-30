@@ -58,6 +58,8 @@ def lvpos(v):  # 0..6 -> %
     return v / (len(LV) - 1) * 100
 
 def page(L, hist, goal):
+    HUA = L.get("h_ua", {})
+    hu = lambda k: (' <span class="ua" style="font-weight:500">· %s</span>' % HUA[k]) if k in HUA else ""
     cur = L["level"]
     pins = "".join('<div class="pin old" style="left:%.1f%%">%s</div>' % (lvpos(h["level"]["overall"]), h["date"][8:10] + "." + h["date"][5:7]) for h in hist[:-1])
     skills = ""
@@ -73,39 +75,39 @@ def page(L, hist, goal):
     body = """
 <nav class="top"><a href="../index.html">← My page</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · {datehuman}</div><h1>{title}</h1><p class="lead">{lead}</p></header>
 
-<div class="card"><h2>Where you are now</h2>
+<div class="card"><h2>Where you are now{hu_now}</h2>
 <div class="scale"><div class="fill" data-w="{curpct:.1f}" style="width:0"></div>{pins}
 <div class="pin now" style="left:{curpct:.1f}%">You · {curlab}</div><div class="pin goal" style="left:{goalpct:.1f}%">Goal · {goallab}</div></div>
 <div class="ticks">{ticks}</div>
-<h3>By skill</h3>{skills}
+<h3>By skill{hu_skill}</h3>{skills}
 <p class="muted">{levnote}</p></div>
 
-<div class="card"><h2>Your speaking speed</h2>
+<div class="card"><h2>Your speaking speed{hu_speed}</h2>
 <div class="grid"><div><div class="big">{wpm}<small>words / min</small></div>
 <div class="zone"><b style="left:{realpct:.1f}%"></b><b class="raw" style="left:{wpmpct:.1f}%"></b></div><div class="zl"><span style="left:16%">&lt; 60 slow</span><span style="left:44%">60–100 B1</span><span style="left:67%">100–140 B2</span><span style="left:89%">140+ fluent</span></div><div class="leg">▌ your real pace without uh (≈{real}) · ┆ total with uh ({wpm})</div>
 <div class="stat"><div><b>{fill}</b><span>uh / um per 100 words · goal &lt; {fillgoal}</span></div><div><b>≈{real}</b><span>words / min without uh</span></div><div><b>{share}%</b><span>of the lesson you spoke · goal 60%</span></div></div></div>
 <div><div class="muted">Speed by lesson</div><div class="hist">{bars}</div><p class="muted" style="margin-top:26px">{speednote}</p></div></div>
 <div class="tip">{speedtip}</div></div>
 
-<div class="grid"><div class="card"><h2>Better since last time</h2><ul class="ok">{better}</ul></div>
-<div class="card"><h2>What you do well</h2><ul class="ok">{well}</ul></div></div>
+<div class="grid"><div class="card"><h2>Better since last time{hu_better}</h2><ul class="ok">{better}</ul></div>
+<div class="card"><h2>What you do well{hu_well}</h2><ul class="ok">{well}</ul></div></div>
 
-<div class="card"><h2>What we did</h2><ol>{did}</ol></div>
+<div class="card"><h2>What we did{hu_did}</h2><ol>{did}</ol></div>
 
-<div class="card"><h2>What to work on</h2><p class="muted">Patterns that came up several times, not single slips.</p>
-<div class="tbl"><table><tr><th>Pattern</th><th>You said</th><th>Better</th></tr>{rows}</table></div>
+<div class="card"><h2>What to work on{hu_work}</h2><p class="muted">{worknote}</p>
+<div class="tbl"><table><tr><th>{th1}</th><th>{th2}</th><th>{th3}</th></tr>{rows}</table></div>
 <div class="tip">{checktip}</div></div>
 
-<div class="card"><h2>Rules card</h2><p class="muted">Open a rule when you do homework.</p>{rules}</div>
+<div class="card"><h2>Rules card{hu_rules}</h2><p class="muted">{rulesnote}</p>{rules}</div>
 
-{extra}<div class="card"><h2>Next lesson</h2><p style="margin:0">{next}</p></div>
+{extra}<div class="card"><h2>Next lesson{hu_next}</h2><p style="margin:0">{next}</p></div>
 <footer>Valentyna Hordiienko · Middle Learning Architect</footer>
 """.format(datehuman=L["datehuman"], title=H.escape(L["title"]), lead=L["lead"], curpct=lvpos(cur["overall"]), curlab=cur["label"],
            goalpct=lvpos(goal["level"]), goallab=goal["label"], pins=pins, ticks="".join("<span>%s</span>" % x for x in LV), skills=skills,
            levnote=cur["note"], wpm=sp["wpm"], wpmpct=min(sp["wpm"], zmax) / zmax * 100, realpct=min(sp["real"], zmax) / zmax * 100, fill=sp["fillers"], fillgoal=sp["fillgoal"],
            real=sp["real"], share=sp["share"], bars=bars, speednote=sp["note"], speedtip=sp["tip"],
            better="".join("<li>%s</li>" % x for x in L["better"]), well="".join("<li>%s</li>" % x for x in L["well"]),
-           did="".join("<li>%s</li>" % x for x in L["did"]), rows=rows, checktip=L["checktip"], rules=rules, next=L["next"], extra="".join('<div class="card"><h2>%s</h2>%s</div>' % c for c in L.get("extra", [])))
+           did="".join("<li>%s</li>" % x for x in L["did"]), rows=rows, checktip=L["checktip"], rules=rules, next=L["next"], extra="".join('<div class="card"><h2>%s</h2>%s</div>' % c for c in L.get("extra", [])), worknote=HUA.get("worknote", "Patterns that came up several times, not single slips."), rulesnote=HUA.get("rulesnote", "Open a rule when you do homework."), th1=HUA.get("th1", "Pattern"), th2=HUA.get("th2", "You said"), th3=HUA.get("th3", "Better"), **{"hu_" + k: hu(k) for k in ["now", "skill", "speed", "better", "well", "did", "work", "rules", "next"]})
     js = """<script>function cpy(b){const t=b.parentElement.querySelector('pre').innerText;navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy prompt',1500)})}requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script>"""
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Lesson feedback · %s</title><style>%s</style></head><body><div class="wrap">%s</div>%s</body></html>') % (L["datehuman"], CSS, body, js)
