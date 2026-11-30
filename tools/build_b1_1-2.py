@@ -34,6 +34,63 @@ def v(*a):
             if x not in out: out.append(x)
     return out
 
+
+# ---------- 0 Recap 1.1 + word formation (added 2026-11-30) ----------
+def yt(i):
+    return ('<div style="width:100%%;max-width:600px;aspect-ratio:16/9;margin:8px 0"><iframe src="https://www.youtube-nocookie.com/embed/%s?rel=0&cc_load_policy=1" '
+            'style="width:100%%;height:100%%;border:0;border-radius:12px" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>'
+            '<div class="hint"><a href="https://www.youtube.com/watch?v=%s" target="_blank">Open on YouTube</a> · subtitles: CC · speed: ⚙ → 0.75</div>') % (i, i)
+WF_UA = ('<b>🇺🇦 Словотворення: прикметник → іменник</b><br>'
+  'В англійській з прикметника (який?) легко зробити іменник (що?) за допомогою <b>суфікса</b>. Іменник потрібен, коли ти говориш про навичку як про «річ»: '
+  '<i>I’m flexible</i> (я гнучкий) → <i>I showed <b>flexibility</b> when…</i> (я показав гнучкість, коли…).<br><br>'
+  '<b>Основні моделі:</b><br>'
+  '• <b>-able → -ability</b>: adaptable → adapt<b>ability</b>, dependable → depend<b>ability</b><br>'
+  '• <b>-ible → -ibility</b>: flexible → flex<b>ibility</b><br>'
+  '• <b>-ent / -ant → -ence / -ance</b>: confident → confid<b>ence</b>, independent → independ<b>ence</b><br>'
+  '• <b>-ful → -fulness</b>, просто <b>+ness</b>: resourceful → resourceful<b>ness</b><br>'
+  '• <b>-ed / дієслово → -ion</b>: motivated → motivat<b>ion</b><br>'
+  '• <b>-ic → -ism</b>: enthusiastic → enthusi<b>asm</b> · <b>-ious → -ion</b>: ambitious → ambit<b>ion</b><br>'
+  '• без суфікса-правила, треба запам’ятати: honest → honest<b>y</b>, authentic → authentic<b>ity</b><br><br>'
+  '<b>🔊 Наголос «стрибає»:</b> перед <b>-ity</b> і <b>-ion</b> наголос завжди падає на склад <u>прямо перед суфіксом</u>: '
+  'FLEXible → flexiBILity · ADaptable → adaptaBILity · CREative → creaTIVity · MOtivate → motiVAtion · AUthentic → authenTICity.<br><br>'
+  '<b>➖ Протилежне значення — префікси:</b> <b>in-</b> (inflexible, independent), <b>un-</b> (unmotivated, unreliable), <b>dis-</b> (dishonest, disorganised), '
+  '<b>ir-</b> перед r (irresponsible), <b>im-</b> перед p/m (impatient).<br><br>'
+  '<b>👨‍👩‍👦 Сім’я слова</b> (дієслово → іменник → прикметник → іменник-якість): adapt → adaptation → adaptable → adaptability · create → creation → creative → creativity.')
+NOUN = [("flexible", "flexibility"), ("adaptable", "adaptability"), ("confident", "confidence"), ("motivated", "motivation"),
+        ("resourceful", "resourcefulness"), ("ambitious", "ambition"), ("enthusiastic", "enthusiasm"), ("honest", "honesty")]
+NO = ["flexibility", "adaptability", "confidence", "motivation", "resourcefulness", "ambition", "enthusiasm", "honesty", "flexibleness", "confidency", "motivatedness", "honestness"]
+w1 = sels("wf1", [("%s → ___" % a, n) for a, n in NOUN], NO, 170, shuffle=True)
+NEG = [("___ (not flexible)", "inflexible"), ("___ (not reliable)", "unreliable"), ("___ (not honest)", "dishonest"),
+       ("___ (not responsible)", "irresponsible"), ("___ (not organised)", "disorganised"), ("___ (not patient)", "impatient")]
+w2 = sels("wf2", NEG, ["inflexible", "unreliable", "dishonest", "irresponsible", "disorganised", "impatient", "unflexible", "inhonest", "unresponsible"], 160, shuffle=True)
+STR = [("flexibility", "flexiBILity"), ("creativity", "creaTIVity"), ("motivation", "motiVAtion"), ("adaptability", "adaptaBILity")]
+w3 = ""
+for i, (wd, ok) in enumerate(STR):
+    k = "wf3_%d" % (i + 1); K[k] = [ok]
+    up = {"flexibility": ["FLEXibility", "flexiBILity", "flexibiLIty"], "creativity": ["CREativity", "creaTIVity", "creatiVIty"],
+          "motivation": ["MOtivation", "motiVAtion", "motivaTION"], "adaptability": ["ADaptability", "adaptaBILity", "aDAPtability"]}[wd]
+    w3 += '<div class="row">%d %s %s%s</div>' % (i + 1, wd, sel(k, up, 150), fb(k))
+w3 += ctl("wf3")
+REC = [("I’m interested ___ AI tools.", "in"), ("I enjoy ___ new things.", "learning"), ("I decided ___ my profile.", "to update"),
+       ("I work in ___ distributed team.", "a"), ("Right now I ___ on a new feature.", "’m working"), ("I usually ___ code in the morning.", "review")]
+r1 = sels("rc", REC, ["in", "learning", "to learn", "to update", "updating", "a", "the", "’m working", "work", "review", "am reviewing"], 140, shuffle=True)
+s0 = ('<div class="bsec">Warm-up <span class="sub">From 1.1 Transferable skills to 1.2 Careers advice</span></div>' +
+      card('🔗 <b>Why this lesson?</b> In 1.1 you <b>named</b> your skills. Today you learn to <b>show</b> them with facts – and to give advice to other people about their careers.', "#f4fbf6", "#3a9a5b", 0) +
+      '<p class="ins" style="margin-top:18px">' + X("R", "A") + 'Quick recap of last lesson. Choose the correct option.</p>' + r1 +
+      '<p class="ins" style="margin-top:22px">' + X("R", "B") + 'Name 5 transferable skills from 1.1 you have. Give one fact for each.</p>' +
+      ta("rc_open", "critical thinking – I always double-check AI output before I…", 90) +
+      card(WF_UA, "#fffdf2", "#d9b84a", 22) +
+      '<p class="ins" style="margin-top:18px">' + X("W", "A") + 'Adjective → noun. Choose the correct noun.</p>' + w1 +
+      '<p class="ins" style="margin-top:22px">' + X("W", "B") + 'Make the opposite.</p>' + w2 +
+      '<p class="ins" style="margin-top:22px">' + X("W", "C") + 'Where is the stress?</p>' + w3 +
+      '<p class="ins" style="margin-top:22px">' + X("W", "D") + 'Show, don’t tell. Write 2–3 sentences about you with nouns: <i>I showed … when …</i></p>' +
+      ta("wf4", "I showed flexibility when our sprint plan changed on Friday and I …", 80))
+sv = ('<div class="bsec">Video <span class="sub">5 must-know LinkedIn profile tips</span></div>' +
+      '<p class="ins">' + X("V", "A") + 'Watch the video. Write down the tips. Which tip surprised you?</p>' + yt("B4OhuzwLc9o") +
+      ta("vid1", "Tip 1: …\nTip 2: …", 90) +
+      '<p class="ins" style="margin-top:22px">' + X("V", "B") + 'Look at your own LinkedIn. Which tip will you follow first? Why?</p>' +
+      ta("vid2", "I think I should … because …", 60))
+
 # ---------- 1–2 Lead-in ----------
 s1 = ('<div class="bsec">Lead-in</div>' +
       '<p class="ins">' + X(1) + 'Work in pairs or small groups. Discuss the questions.</p>' +
@@ -173,6 +230,6 @@ SK = {"t5": "listening", "m10": "listening", "a10": "listening", "g7": "grammar:
       "c7": "grammar:Advice and suggestions", "e8": "grammar:Advice and suggestions"}
 html = tagged(SK)("1.2", "Careers advice", "LESSON", "Learners can use a range of phrases for giving advice and making suggestions.",
                   "BP B1 1.2 Careers advice · Lesson", CODE,
-                  [("1–2", s1), ("3–6", s2), ("7", s3), ("8", s4), ("9–11", s5), ("12–13", s6), ("Advanced", s7)], K, VOC)
+                  [("Warm-up", s0), ("1–2", s1), ("Video", sv), ("3–6", s2), ("7", s3), ("8", s4), ("9–11", s5), ("12–13", s6), ("Advanced", s7)], K, VOC)
 open(os.path.join(OUTDIR, "lesson.html"), "w").write(html)
 print("ok", OUTDIR)
