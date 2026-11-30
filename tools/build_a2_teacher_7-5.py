@@ -41,6 +41,13 @@ overview = (
    "<b>Його реальна компанія (5–10 хв):</b> <i>Now tell me about your real company the same way: what do you provide, what is your best argument, what is your weak point?</i>",
    "<b>Рішення клієнта (3 хв):</b> ви оголошуєте рішення: <i>We’ve decided to choose… because…</i> — хай Павло відповість: подякує або спитає, що покращити.",
    "<b>Домашка-розминка (якщо зовсім рано):</b> разом почніть рекомендацію в Slack: <i>Hi team, I recommend … because …</i>"])) +
+ blk("aim", "📝 Тест Unit 7: ключі (сторінка test.html поруч з уроком 7.5)", "<p>Тест книги BP A2 Unit 7, адаптований під наш IT-контекст: та сама структура і бали (Language 30 · Listening 10 · Writing 10 = 50). Аудіо записане заново (Piper).</p>"
+     "<p><b>1</b> product · weight · value for money · user · features &nbsp; <b>2</b> 1F · 2E · 3B · 4A · 5C &nbsp; <b>3</b> 1 Nova Air, shorter · 2 ByteBook, more powerful · 3 ByteBook, heavier · 4 Nova Air, more secure · 5 ByteBook, more expensive "
+     "(в адмінці 3 = дві колонки по 5: модель і форма; рахуйте 1 бал за пару) &nbsp; <b>4</b> the most satisfied · the friendliest · the most knowledgeable · the highest · the best &nbsp; "
+     "<b>5</b> I’m · aim of · I’ll explain · First · Then · Finally · provider · based · range · offices &nbsp; <b>6</b> €1,200 · weekend work · month · €200 · remote support &nbsp; <b>7</b> T · T · F · F · F</p>"
+     "<p><b>8 Writing (10):</b> зміст — порівняв усі 5 критеріїв (3) · comparatives/superlatives (3) · лексика Unit 7 (2) · структура: привітання → результати → висновок/рекомендація (2). Зразок: <i>Hi Olena, here are the results of our customer service survey. "
+     "We are the most reliable company, and we answer messages faster than AppNova and WebGiant. We are also better at problem solving. However, our staff are less friendly than AppNova’s, "
+     "and WebGiant offers the best prices and discounts. I recommend training our support team and thinking about discounts for regular clients. Best, Pavlo</i></p>") +
  blk("big", "🏁 Що далі: закриваємо Unit 7", "<p>Після цього уроку юніт закривається тестом Unit 7 (fees · providers · comparatives/superlatives · фрази презентації). "
      "Тест робимо інтерактивним на сайті Павла, з автоматичною перевіркою і балами в адмінці. Скажіть Павлу: <i>Next time you’ll do a short test on Unit 7 — review the words in the vocabulary trainer.</i></p>"))
 S = []

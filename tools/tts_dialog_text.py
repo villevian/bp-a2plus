@@ -91,3 +91,25 @@ OA_8B2 = [("R", "Hello and welcome to Good Idea, Bad Idea? — the show where yo
  ("R", "And is that a good use of money?"),
  ("G", "I think so. Our electricity bills are very high. And a local company is going to do the work. They employ ten people from our town, so it’s good for the local economy too."),
  ("R", "Brilliant! Thanks, everyone. Call us again next week!")]
+
+
+# BP A2 Unit 7 test (adapted). T7_01: IT support fees (C caller, M Mark). T7_02: HireTech monologue (D Daria)
+T7_01 = [("M", "Hello, CloudSafe IT Support, this is Mark speaking. How can I help?"),
+ ("C", "Hi, Mark. I'm calling about IT support for our office. How much is it?"),
+ ("M", "For one visit, the support fee is forty euros per hour."),
+ ("C", "OK. And do you have a contract?"),
+ ("M", "Yes. A fixed annual contract is one thousand two hundred euros. It includes all visits."),
+ ("C", "Is there any extra cost?"),
+ ("M", "There's an additional fee for weekend work. It's fifty percent more."),
+ ("C", "I see. And how do we pay? Once a year?"),
+ ("M", "No, you pay the fee every month — one hundred euros."),
+ ("C", "And if we want to stop the contract?"),
+ ("M", "Then there's a cancellation fee of two hundred euros."),
+ ("C", "OK. Is remote support included?"),
+ ("M", "Yes, all our fees include remote support by chat and phone."),
+ ("C", "Great, thank you!")]
+T7_02 = [("D", "Hi everyone, I'm Daria from HireTech Recruitment. We have one speciality: IT jobs — developers, designers and project managers. "
+ "We have offices in three cities: Kyiv, Lviv and Warsaw. We advertise all our jobs online, on our website and on LinkedIn. "
+ "We don't only recruit people for permanent jobs — we also find people for short projects of two or three months. "
+ "Our fee depends on the job. For junior roles, it's ten percent of the annual salary, and for senior roles it's fifteen percent. "
+ "And one more thing: background checks are included in our fee. There's no additional fee for them.")]
