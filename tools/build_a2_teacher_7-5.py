@@ -42,7 +42,7 @@ overview = (
    "<b>Рішення клієнта (3 хв):</b> ви оголошуєте рішення: <i>We’ve decided to choose… because…</i> — хай Павло відповість: подякує або спитає, що покращити.",
    "<b>Домашка-розминка (якщо зовсім рано):</b> разом почніть рекомендацію в Slack: <i>Hi team, I recommend … because …</i>"])) +
  blk("aim", "📝 Тест Unit 7: ключі (сторінка test.html поруч з уроком 7.5)", "<p>Тест книги BP A2 Unit 7, адаптований під наш IT-контекст: та сама структура і бали (Language 30 · Listening 10 · Writing 10 = 50). Аудіо записане заново (Piper).</p>"
-     "<p><b>Тест без перевірки під час проходження:</b> студент усе вписує сам (без варіантів, крім 5 і 7), кнопок Check немає, бали видно тільки в адмінці. Варіанти написання (з/без the, €/euros) приймаються.</p>"
+     "<p><b>Тест:</b> студент усе вписує сам (без варіантів, крім 5 і 7), Check є, але одна спроба: після перевірки відповіді блокуються (Try again немає, блок зберігається і після перезавантаження). Варіанти написання (з/без the, €/euros) приймаються.</p>"
      "<p><b>1</b> design · weight · value for money · user experience · security features &nbsp; <b>2</b> monthly fee · cancellation fee · fixed fee · booking fee · hidden fee &nbsp; "
      "<b>3</b> 1 ByteBook, bigger · 2 Nova Air, thinner · 3 worse · 4 Nova Air, lighter · 5 cheaper, more secure (в адмінці 9 полів; рахуйте 1 бал за речення = 5) &nbsp; "
      "<b>4</b> the worst · the easiest · the most expensive · the biggest · the most reliable · the best (6 полів → на 5 балів) &nbsp; "
