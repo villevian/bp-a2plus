@@ -118,39 +118,61 @@ s4 = (BQ(False) + GUIDE("Two versions of the <b>About</b> part of the same senio
       ta("s4_mean", "It means that …", 60))
 
 # ---------- 5 Evaluate: career advice (video or text) ----------
-SCRIPT = [("Jenny", "Welcome back to Tech Careers Live. Today's caller is Andriy, a senior backend engineer from Lviv. Hi, Andriy!"),
-  ("Andriy", "Hi, Jenny. I have eight years of experience, and I want to work for an American company. I've sent fifty applications on LinkedIn. Two answers. What am I doing wrong?"),
-  ("Jenny", "Honestly? Probably nothing. For one senior role, a company can get hundreds of applications. So my first piece of advice: stop applying cold. Why don't you ask for referrals? Find two or three engineers at the company and send them a short, specific message."),
-  ("Andriy", "OK. But recruiters still need to find me."),
-  ("Jenny", "True. And today they often search with AI tools. So your profile should use the exact words from the job ads. Don't write “great developer”. Write “.NET, Azure, distributed systems”, and add one result with a number."),
-  ("Andriy", "What about interviews? I hear that some companies now let you use AI in the coding round."),
-  ("Jenny", "Some do, some don't. You ought to ask the recruiter in writing: “Can I use AI in the coding round?” And if the answer is yes, remember: they don't want to see that AI can write code. They want to see that you can catch its mistakes."),
-  ("Andriy", "Ha! That's what I do every day."),
-  ("Jenny", "Then tell that story. How about preparing one real example? A bug the AI made, how you found it, and what you changed."),
-  ("Andriy", "Good idea. I've got a few of those. Thanks, Jenny!"),
-  ("Jenny", "Good luck, Andriy. See you next week on Tech Careers Live.")]
-PLAYER = ('<div class="card" style="background:#fbfbfd"><b>🎧 Tech Careers Live</b> · Jenny, a tech recruiter, talks to Andriy, a senior backend engineer.<br>'
-          '<audio controls preload="none" src="audio/careers.mp3" style="width:100%%;margin-top:8px"></audio>'
-          '<div class="hint">Listen first, without the script. Too fast? Listen again, part by part.</div>'
-          '<details style="margin-top:8px"><summary style="cursor:pointer;color:#2a5fb0;font-weight:600">📄 Show script (after you answer 5B)</summary>%s</details></div>') % "".join(
-          "<p style='margin:6px 0'><b>%s:</b> %s</p>" % x for x in SCRIPT)
-TF5 = [("Andriy got answers to most of his applications.", "False", "Listen to Andriy’s first question: how many answers?"),
-       ("Jenny thinks Andriy is doing something very wrong.", "False", "Listen to how Jenny starts her answer: “Honestly? …”"),
-       ("Jenny’s first advice: ask engineers at the company for a referral.", "True", "Listen to Jenny’s first piece of advice."),
-       ("Recruiters often look for candidates with AI tools.", "True", "Listen to Jenny’s answer after “recruiters still need to find me”."),
-       ("In an AI coding round, companies want to see how fast AI can write code.", "False", "Listen to the end of Jenny’s answer about interviews.")]
+P1 = [("Jenny", "Welcome to Tech Careers Live. Today: how strong engineers prepare for interviews at American companies. My guest is Andriy, a senior backend engineer from Lviv. He has three interviews next month. Andriy, how do you usually prepare?"),
+  ("Andriy", "Honestly? Coding problems and system design. Two weeks of LeetCode, maybe."),
+  ("Jenny", "That's what almost everyone does. One former Amazon interviewer did about a thousand interviews. He says most candidates spend ninety-five percent of their time on technical prep. But strong engineers rarely fail because of code. They fail when they have to talk about their decisions."),
+  ("Andriy", "Really? Why?"),
+  ("Jenny", "Because they make up their stories during the interview. They're nervous, they forget the details, and the story comes out long and messy. So, tip number one: ask the recruiter how the interview works. Which rounds will you have? Who is in each round: an engineer, a manager, a product person? What exactly do they evaluate? Recruiters want you to pass. If you ask directly, they usually tell you."),
+  ("Andriy", "OK. And then?"),
+  ("Jenny", "Tip number two: build a story bank. It's a document, not a list in your head. Write eight to ten real stories from your work. You need different types: a conflict with a colleague, a project that failed, a hard decision with no perfect answer, a time you led people without being their boss, and a time you worked with non-technical people."),
+  ("Andriy", "Eight stories sounds like a lot."),
+  ("Jenny", "You've got eight years of them! And here's the trick: one good story can answer several questions. “Tell me about a mistake.” “Tell me about a hard decision.” “Tell me about working under pressure.” The same story about a production bug can answer all three.")]
+P2 = [("Andriy", "OK. But how long should a story be? Mine usually take ten minutes."),
+  ("Jenny", "Two minutes. That's enough, and it makes you keep only the important parts. Use four steps. One: what was at stake. Two: what you decided, and why. Three: what happened, with a number if you can. Four: what you learned, or what you would do differently. For example: “Our payment service went down on Black Friday. Thousands of orders were at risk. I decided to roll back instead of hot-fixing, because the fix wasn't tested. We were back online in twelve minutes. After that, I added an automatic rollback, so now it takes two.”"),
+  ("Andriy", "That's short. And it shows a lot."),
+  ("Jenny", "Exactly. And notice: “I decided”, not “we decided”. The interviewer is hiring you, not your team."),
+  ("Andriy", "Got it. And what about the company? I usually say “I love your culture”."),
+  ("Jenny", "Everybody says that, so it means nothing. Read their values and their engineering blog before the interview. Then choose a story that shows one of their values. If a value is “move fast”, tell your Black Friday story. Don't name the value. Show it."),
+  ("Andriy", "Show, don't tell. My English teacher says that too!"),
+  ("Jenny", "She's right. So, homework for you: start your story bank tonight. Three stories, two minutes each. Good luck, Andriy!")]
+SCRIPT = P1 + P2
+def player(n, src, lines, after):
+    return ('<div class="card" style="background:#fbfbfd"><b>🎧 Tech Careers Live · Part %d</b><br>'
+            '<audio controls preload="none" src="audio/%s" style="width:100%%;margin-top:8px"></audio>'
+            '<div class="hint">Listen first, without the script. Too fast? ⋮ → Playback speed → 0.75.</div>'
+            '<details style="margin-top:8px"><summary style="cursor:pointer;color:#2a5fb0;font-weight:600">📄 Show script (after you answer %s)</summary>%s</details></div>') % (
+            n, src, after, "".join("<p style='margin:6px 0'><b>%s:</b> %s</p>" % x for x in lines))
+TF5 = [("Most candidates spend most of their prep time on technical tasks.", "True", "Listen to what the former Amazon interviewer says."),
+       ("Strong engineers usually fail interviews because of their code.", "False", "Listen to the end of Jenny’s first answer: when do they fail?"),
+       ("Recruiters usually don’t answer questions about the interview format.", "False", "Listen to tip number one: what do recruiters want?"),
+       ("A story bank is a list you keep in your head.", "False", "Listen to how Jenny describes a story bank."),
+       ("One good story can answer several different interview questions.", "True", "Listen to Jenny’s “trick”.")]
 tf = ""
 for i, (q, a_, why) in enumerate(TF5):
     k = "l5_%d" % (i + 1); K[k] = [a_]; WHY[k] = why
     tf += '<div class="row">%s) %s %s%s</div>' % (L[i], q, sel(k, ["True", "False"], 100), fb(k))
+STEPS = ["1 What was at stake", "2 What I decided and why", "3 What happened (+ a number)", "4 What I learned / changed"]
+BF = [("“Our payment service went down on Black Friday. Thousands of orders were at risk.”", STEPS[0]),
+      ("“I decided to roll back instead of hot-fixing, because the fix wasn’t tested.”", STEPS[1]),
+      ("“We were back online in twelve minutes.”", STEPS[2]),
+      ("“After that, I added an automatic rollback, so now it takes two.”", STEPS[3])]
+bf = ""
+for i, (q, a_) in enumerate(BF):
+    k = "s5_%d" % (i + 1); K[k] = [a_]; WHY[k] = "Jenny’s four steps: stakes → decision + why → result with a number → lesson / what changed."
+    o = list(STEPS); R.shuffle(o)
+    bf += '<div class="row">%s) %s<br>%s%s</div>' % (L[i], q, sel(k, o, 260), fb(k))
+def bank(k, kind, ph):
+    return ('<div class="card" style="margin:10px 0;background:#fbfbfd"><b>%s</b>' % kind) + ta(k, ph, 110) + '</div>'
 s5 = (BQ(False) +
-      '<p class="ins">' + X(5, "A") + '<b>Before you listen:</b> guess. A senior engineer from Ukraine wants a job at an American company. What 2–3 pieces of advice will a recruiter give him? <span class="hint">Wrong guesses are OK: guessing first helps you notice and remember. · 🇺🇦 Спершу вгадай: так краще запам’ятаєш.</span></p>' +
-      ta("c5_guess", "I think she will say …", 60) +
-      '<p class="ins" style="margin-top:22px">' + X(5, "B") + 'Listen. True or False?</p>' + PLAYER + tf + ctl("l5") +
-      '<p class="ins" style="margin-top:22px">' + X(5, "C") + 'Was your guess right? Which advice do you agree with? Which one would <b>not</b> work for you? Why?</p>' +
-      ta("c5_eval", "I agree that … I don’t think … would work for me, because …", 90) +
-      '<p class="ins" style="margin-top:22px">' + X(5, "D") + 'Jenny says: prepare one real story. Write yours: a bug the AI made, how you found it, and what you changed. Use the <b>past</b>.</p>' +
-      ta("c5_story", "Last month an AI tool wrote … I noticed that … so I …", 100))
+      '<p class="ins">' + X(5, "A") + '<b>Before you listen:</b> how do you usually prepare for an interview? What do you think a recruiter will advise a senior engineer? <span class="hint">Guessing first helps you notice and remember. · 🇺🇦 Спершу подумай і вгадай.</span></p>' +
+      ta("c5_guess", "I usually … I think she will say …", 60) +
+      '<p class="ins" style="margin-top:22px">' + X(5, "B") + '<b>Part 1: how to prepare.</b> Listen. True or False?</p>' + player(1, "careers-1.mp3", P1, "5B") + tf + ctl("l5") +
+      '<p class="ins" style="margin-top:22px">' + X(5, "C") + '<b>Part 2: how to tell a story.</b> Listen. Jenny tells a story in four steps. Which step is each sentence?</p>' + player(2, "careers-2.mp3", P2, "5C") + bf + ctl("s5") +
+      '<p class="ins" style="margin-top:14px">Why does Jenny say “I decided”, not “we decided”? Do you agree? What about the companies you know?</p>' + ta("c5_iwe", "She says this because … In my experience …", 70) +
+      '<p class="ins" style="margin-top:22px">' + X(5, "D") + '<b>Start your story bank.</b> Three real stories from your work, about 2 minutes each. Use Jenny’s four steps and the <b>past</b>. Say <b>I</b>, not <b>we</b>.</p>' +
+      bank("c5_conf", "1 · A conflict with a colleague", "At stake: … I decided to … because … As a result … I learned …") +
+      bank("c5_fail", "2 · A project or decision that failed", "At stake: … I decided to … because … As a result … Now I …") +
+      bank("c5_hard", "3 · A hard decision with no perfect answer", "At stake: … I decided to … because … As a result … I learned …"))
 
 # ---------- 6 Create: my 3 skills, show don't tell ----------
 R6 = [("Our CTO likes people who can change plans fast. ___ (гнучкість) is on every job description.", "flexibility", "Same pattern as in Step 1: -ible → -ibility."),
@@ -158,24 +180,24 @@ R6 = [("Our CTO likes people who can change plans fast. ___ (гнучкість)
       ("You can always count on him. He is very ___ (надійний, from “depend”).", "dependable", "depend + <b>-able</b> = you can depend on him."),
       ("She never tells the truth about deadlines. She’s ___ (not honest).", "dishonest", "honest → <b>dis-</b>.")]
 s6 = (BQ(True) + '<p class="ins">' + X(6, "A") + '<b>Quick recall.</b> Words from Step 1, in new sentences. No notes!</p>' + typed("r6", R6) +
-      GUIDE("Now use everything: a skill noun + a real story in the <b>past</b>. Then say it aloud.", "Іменник-навичка + реальна історія в минулому часі. Потім вголос.") +
-      '<p class="ins">' + X(6, "B") + 'Write about 3 of your transferable skills. One real example for each, in the past.</p>' +
-      '<div class="card" style="background:#fbfbfd">Pattern: <b>I showed</b> <i>flexibility / adaptability / resourcefulness …</i> <b>when I</b> <i>moved / learned / fixed …</i> + what changed.</div>' +
-      ta("c6_1", "Skill 1: I showed … when I … As a result …", 70) + ta("c6_2", "Skill 2: …", 70) + ta("c6_3", "Skill 3: …", 70) +
-      '<div class="card" style="background:#fbfbfd;margin-top:10px">✅ <b>Check before you go on:</b> skill nouns, not adjectives? · every verb in the past (<i>-ed</i> or 2nd form)? · no <i>am</i> before a verb?</div>' +
-      '<p class="ins" style="margin-top:22px">' + X(6, "C") + 'Voice message in Telegram, about 1 minute: <b>“My 3 transferable skills.”</b></p>' +
-      '<div class="card" style="background:#eef7ff;border-left:4px solid #2a9df4">📲 Record it. Listen and count your <b>uh / um</b>. Record it once more with fewer <i>uh</i> (pause silently or say <i>Let me think…</i>). <b>Send both recordings to your teacher.</b></div>' +
-      inp("c6_uh1", 120, "uh in rec 1") + " " + inp("c6_uh2", 120, "uh in rec 2") +
+      GUIDE("Now connect your stories with your skills, and tell one story aloud.", "Поєднай історії з навичками й розкажи одну вголос.") +
+      '<p class="ins">' + X(6, "B") + 'Which transferable skill does each of your three stories from 5D <b>show</b>? Use a noun from Step 1.</p>' +
+      '<div class="card" style="background:#fbfbfd">Pattern: <b>My conflict story shows</b> <i>flexibility / resourcefulness / confidence …</i>, <b>because I</b> <i>listened / suggested / fixed …</i></div>' +
+      ta("c6_1", "My conflict story shows … because I …", 60) + ta("c6_2", "My failure story shows … because I …", 60) + ta("c6_3", "My hard-decision story shows … because I …", 60) +
+      '<div class="card" style="background:#fbfbfd;margin-top:10px">✅ <b>Check before you go on:</b> skill nouns, not adjectives? · every verb in the past (<i>-ed</i> or 2nd form)? · <i>I</i>, not <i>we</i>? · no <i>am</i> before a verb?</div>' +
+      '<p class="ins" style="margin-top:22px">' + X(6, "C") + 'Voice message in Telegram, about <b>2 minutes</b>: tell <b>one</b> story from your story bank, as in an interview.</p>' +
+      '<div class="card" style="background:#eef7ff;border-left:4px solid #2a9df4">📲 Record it. Listen and count your <b>uh / um</b> and your <b>we</b>. Record it once more: fewer <i>uh</i>, more <i>I</i>. <b>Send both recordings to your teacher.</b></div>' +
+      inp("c6_uh1", 130, "uh / we in rec 1") + " " + inp("c6_uh2", 130, "uh / we in rec 2") +
       '<details class="card" style="margin-top:22px;border-style:dashed"><summary style="cursor:pointer;font-weight:700">★ Optional · Promises with I’ll</summary>'
       '<p class="hint" style="margin:8px 0">A colleague is looking for a new job and asks you for help. Write 3 promises: <i>I’ll check… / I’ll send… / I’ll recommend…</i> · 🇺🇦 Обіцянки = I’ll + дієслово (не <i>I am send</i>).</p>' +
       ta("c6_will", "I’ll check our openings and …", 70) + '</details>' +
-      '<div style="margin-top:20px">%s</div>' % (SELF % "How ready are you to talk about your skills with facts?"))
+      '<div style="margin-top:20px">%s</div>' % (SELF % "How ready are you to tell your work stories in an interview?"))
 
 VOC = [("Skills (adjectives from 1.1)", [("flexible", "гнучкий"), ("adaptable", "здатний пристосовуватися"), ("confident", "впевнений"), ("motivated", "вмотивований"), ("ambitious", "амбітний"), ("enthusiastic", "захоплений"), ("resourceful", "винахідливий"), ("dependable", "надійний")]),
        ("Meaning", [("depend on", "залежати від"), ("dependent on", "залежний від"), ("dependable", "надійний"), ("addicted to", "залежний (психологічно)"), ("overuse", "зловживати, надто часто користуватися")]),
        ("Show, don’t tell", ["I showed … when I …", "As a result …", "a piece of advice", "Let me think…"])]
 XJS = "window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
-html = tagged({"w1": "vocabulary", "r6": "vocabulary", "w2": "vocabulary", "e2": "vocabulary", "d2": "vocabulary", "a2": "vocabulary", "g3": "grammar:Review 1.1", "s4": "reading", "l5": "listening"})(
+html = tagged({"w1": "vocabulary", "r6": "vocabulary", "w2": "vocabulary", "e2": "vocabulary", "d2": "vocabulary", "a2": "vocabulary", "g3": "grammar:Review 1.1", "s4": "reading", "l5": "listening", "s5": "listening"})(
     "1.2", "Careers advice", "BEFORE CLASS",
     "Before the lesson: review the skill words from 30.11 and get ready to talk about career advice.",
     "BP B1 1.2 Careers advice · Before class", CODE,
