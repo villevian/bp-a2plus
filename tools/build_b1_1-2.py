@@ -222,6 +222,42 @@ s7 = ('<div class="bsec">★ Advanced option <span class="sub">Softer advice</sp
       '<p class="ins" style="margin-top:22px">' + X("★", "B") + 'You are Jenny. What would you advise Dan about the two job offers – and why? Write 4–6 sentences with soft advice.</p>' +
       ta("sx_dan", "If I were you, I’d …, because …", 100))
 
+
+# ---------- WHY: rule explanations shown after Check (never the answer itself) ----------
+_ING = "After <b>How about / What about / Why not try</b> we always use <b>verb + -ing</b>. · Після How about / What about / Why not try завжди дієслово з <b>-ing</b>."
+_BARE = "After <b>Why don’t you / Why not / should / could</b> we use the <b>verb without to</b>. · Після цих слів дієслово <b>без to</b>."
+_OUGHT = "<b>ought</b> is the only one that needs <b>to</b>: ought + to + verb. · Тільки ought вимагає <b>to</b>."
+WHY = {
+ "rc_1": "<b>interested</b> always goes with the same preposition – like ‘зацікавлений <i>чимось</i>’. Which one?",
+ "rc_2": "<b>enjoy</b> is a verb from the -ing group (like like, love, finish). · Після enjoy – дієслово з -ing.",
+ "rc_3": "<b>decide</b> is a ‘future plan’ verb – it takes <b>to + verb</b> (like want, plan, hope).",
+ "rc_4": "<b>team</b> is countable and we say it for the first time, ‘one of many’ → a/an. · Злічуване, вперше згадуємо.",
+ "rc_5": "<b>Right now</b> = it is happening at this moment → Present Continuous (am/is/are + -ing).",
+ "rc_6": "<b>usually</b> = a habit, a routine → Present Simple. · Звичка, регулярна дія.",
+ "wf3_1": "Before <b>-ity</b> the stress jumps to the syllable <u>just before</u> the suffix. · Наголос на склад перед -ity.",
+ "wf3_2": "Before <b>-ity</b> the stress jumps to the syllable <u>just before</u> the suffix.",
+ "wf3_3": "Before <b>-tion</b> the stress is on the syllable <u>just before</u> it. · Наголос на склад перед -tion.",
+ "wf3_4": "Before <b>-ity</b> the stress jumps to the syllable <u>just before</u> the suffix.",
+ "g7_1": "The verb after the gap ends in <b>-ing</b>, and you need a question with ‘try’. · Після пропуску дієслово з -ing.",
+ "g7_2": "The verb after the gap is in the base form (take) and it’s a question starting with ‘Why…’. · Питання, далі дієслово без to.",
+ "g7_3": "Look at the word right after the gap: <b>about</b> + -ing. Which question word makes a suggestion with ‘about’?",
+ "g7_4": "Strong, direct advice: ‘you really must, it’s a good idea’. · Сильна порада.",
+ "g7_5": "Softer advice: ‘one possible option’. · М’якша порада, один із варіантів.",
+ "g7_6": "Look at the word after the gap: <b>to</b>. Only one modal needs to. · Після пропуску стоїть to.",
+}
+for i in range(len(G7B)): WHY["g7b_%d" % (i + 1)] = _ING + "<br>" + _BARE + "<br>" + _OUGHT
+for i, (t, a, o) in enumerate(C7):
+    WHY["c7_%d" % (i + 1)] = _ING if t.startswith(("How about", "What about", "Why not try")) else (_OUGHT if t.startswith("You ought") else _BARE)
+E8W = [_BARE + " Negative: shouldn’t + verb.", "<b>Why don’t you</b> + verb without -ing (try). · Після Why don’t you – дієслово без -ing.",
+       "This is advice, not a question → word order: <b>subject + should + verb</b>. · Це не питання: спочатку ‘You’.", _ING, "<b>Why not</b> + verb without to. · Після Why not – без to.",
+       "<b>could</b> + verb without -ing and without to.", _ING, _OUGHT]
+for i, w in enumerate(E8W): WHY["e8_%d" % (i + 1)] = w
+WFN = {"flexibility": "-ible → -ibility", "adaptability": "-able → -ability", "confidence": "-ent → -ence", "motivation": "-ated → -ation",
+       "resourcefulness": "-ful → + -ness", "ambition": "-ious → -ion", "enthusiasm": "-iastic → -iasm", "honesty": "honest + -y (just learn it)"}
+for i, (a, n) in enumerate(NOUN): WHY["wf1_%d" % (i + 1)] = "Pattern: <b>%s</b>. Look at the ending of the adjective. · Подивись на закінчення прикметника." % WFN[n]
+WFP = ["in- (like independent → not dependent)", "un- (the most common one, like unmotivated)", "dis- (like disagree, dislike)", "ir- before r (like irregular)", "dis- (like disagree, dislike)", "im- before p / m (like impossible)"]
+for i, x in enumerate(WFP): WHY["wf2_%d" % (i + 1)] = "Prefix rule: <b>%s</b>. · Правило префікса." % x
+
 VOC = [("Careers advice", ["give advice", "make a suggestion", "follow someone’s advice", "career advice", "a recent graduate", "a job offer"]),
        ("Online profile", ["an online profile", "a professional networking site", "make contacts", "stand out", "over-used adjectives", "show, don’t tell", "a side project"]),
        ("Two offers", ["well paid", "stable", "a start-up", "excitement", "can’t decide"]),
@@ -231,5 +267,7 @@ SK = {"t5": "listening", "m10": "listening", "a10": "listening", "g7": "grammar:
 html = tagged(SK)("1.2", "Careers advice", "LESSON", "Learners can use a range of phrases for giving advice and making suggestions.",
                   "BP B1 1.2 Careers advice · Lesson", CODE,
                   [("Warm-up", s0), ("1–2", s1), ("Video", sv), ("3–6", s2), ("7", s3), ("8", s4), ("9–11", s5), ("12–13", s6), ("Advanced", s7)], K, VOC)
+import json
+html = html.replace("</body>", "<script>window.WHY=%s</script></body>" % json.dumps(WHY, ensure_ascii=False), 1)
 open(os.path.join(OUTDIR, "lesson.html"), "w").write(html)
 print("ok", OUTDIR)
