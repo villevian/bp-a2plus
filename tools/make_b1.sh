@@ -12,6 +12,7 @@ build() { D=$1; C=$2
   python3 build_b1_1-1_clean.py $D/lessons/1-1/all $C >/dev/null
   mkdir -p $D/lessons/1-1/all/audio && cp audio/b1_1-1_clean/*.mp3 $D/lessons/1-1/all/audio/
   python3 build_b1_1-2.py $D/lessons/1-2/all $C >/dev/null && mkdir -p $D/lessons/1-2/all/audio && cp audio/b1_1-2/*.mp3 $D/lessons/1-2/all/audio/
+  [ -z "$C" ] && python3 build_b1_1-2_flip.py $D/lessons/1-2/all >/dev/null  # DRAFT: template only until Vale approves
   python3 build_b1_4-2.py $D/lessons/4-2/all $C >/dev/null
   python3 build_b1_4-3.py $D/lessons/4-3/all $C >/dev/null
   python3 build_b1_4-4.py $D/lessons/4-4/all $C >/dev/null

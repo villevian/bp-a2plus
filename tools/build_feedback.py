@@ -49,6 +49,7 @@ summary{cursor:pointer;font-weight:700;padding:10px 0;list-style:none;display:fl
 summary:after{content:"+";color:#4a78e0;font-size:20px;line-height:1}details[open] summary:after{content:"–"}
 .ua{color:#6a7590;font-size:13px}
 .tip{background:#f4f0ff;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
+pre.pr{white-space:pre-wrap;background:#f7f9fd;border:1px solid #e6e9f1;border-radius:12px;padding:14px;font:14px/1.55 inherit;font-family:inherit;margin:10px 0}.cp{border:0;background:#4a78e0;color:#fff;font-weight:700;border-radius:10px;padding:11px 16px;min-height:44px;cursor:pointer}.cp+a{margin-left:12px;color:#4a78e0;font-weight:600}
 footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 """
 
@@ -96,15 +97,15 @@ def page(L, hist, goal):
 
 <div class="card"><h2>Rules card</h2><p class="muted">Open a rule when you do homework.</p>{rules}</div>
 
-<div class="card"><h2>Next lesson</h2><p style="margin:0">{next}</p></div>
+{extra}<div class="card"><h2>Next lesson</h2><p style="margin:0">{next}</p></div>
 <footer>Valentyna Hordiienko · Middle Learning Architect</footer>
 """.format(datehuman=L["datehuman"], title=H.escape(L["title"]), lead=L["lead"], curpct=lvpos(cur["overall"]), curlab=cur["label"],
            goalpct=lvpos(goal["level"]), goallab=goal["label"], pins=pins, ticks="".join("<span>%s</span>" % x for x in LV), skills=skills,
            levnote=cur["note"], wpm=sp["wpm"], wpmpct=min(sp["wpm"], zmax) / zmax * 100, realpct=min(sp["real"], zmax) / zmax * 100, fill=sp["fillers"], fillgoal=sp["fillgoal"],
            real=sp["real"], share=sp["share"], bars=bars, speednote=sp["note"], speedtip=sp["tip"],
            better="".join("<li>%s</li>" % x for x in L["better"]), well="".join("<li>%s</li>" % x for x in L["well"]),
-           did="".join("<li>%s</li>" % x for x in L["did"]), rows=rows, checktip=L["checktip"], rules=rules, next=L["next"])
-    js = """<script>requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script>"""
+           did="".join("<li>%s</li>" % x for x in L["did"]), rows=rows, checktip=L["checktip"], rules=rules, next=L["next"], extra="".join('<div class="card"><h2>%s</h2>%s</div>' % c for c in L.get("extra", [])))
+    js = """<script>function cpy(b){const t=b.parentElement.querySelector('pre').innerText;navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy prompt',1500)})}requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script>"""
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Lesson feedback · %s</title><style>%s</style></head><body><div class="wrap">%s</div>%s</body></html>') % (L["datehuman"], CSS, body, js)
 
