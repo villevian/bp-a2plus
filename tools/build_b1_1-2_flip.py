@@ -97,18 +97,19 @@ s3 = (BQ(False) + GUIDE("These are the rules from our homework check. Open the <
       '<p class="ins">' + X(3, "A") + 'Choose the correct option.</p>' + choose("g3", G3, 170))
 
 # ---------- 4 Analyse: tell vs show ----------
-PA = "I’m a hard-working, flexible and creative developer. I’m a motivated team player with great communication skills and a passion for technology."
-PB = ("Last year I moved our team from manual testing to automated tests in two weeks, and our release time went down by 40%. "
-      "When our designer left, I learned Figma basics and finished the prototype myself. I also run a monthly English meetup for 15 developers.")
+PA = "Senior .NET developer with 8 years of experience. Hard-working, passionate about clean code, a great team player with strong communication skills. Always ready for new challenges."
+PB = ("Senior .NET engineer, 8 years. Led a team of 8 engineers that built a B2B marketplace. Cut API response time from 900 ms to 200 ms. "
+      "I use AI coding tools every day and review every line they produce: last quarter I caught a data-loss bug in AI-generated migration code before it reached production.")
 def prof(n, t, c): return '<div class="card" style="border-left:4px solid %s;margin:8px 0"><b>Profile %s · About</b><div style="margin-top:6px;line-height:1.6">%s</div></div>' % (c, n, t)
-S4 = [("hard-working", "tells"), ("flexible and creative", "tells"), ("release time went down by 40%", "shows"), ("I learned Figma basics and finished the prototype", "shows"),
-      ("great communication skills", "tells"), ("I run a monthly English meetup for 15 developers", "shows")]
+S4 = [("Hard-working", "tells"), ("passionate about clean code", "tells"), ("Cut API response time from 900 ms to 200 ms", "shows"),
+      ("Led a team of 8 engineers that built a B2B marketplace", "shows"), ("a great team player with strong communication skills", "tells"),
+      ("caught a data-loss bug in AI-generated migration code", "shows")]
 s4b = ""
 for i, (ph, a) in enumerate(S4):
     k = "s4_%d" % (i + 1); K[k] = [a]
     WHY[k] = "<b>Tells</b> = a label anyone can write. <b>Shows</b> = a fact, a number, an action: the reader sees the skill."
     s4b += '<div class="row">%s) “%s” %s%s</div>' % (L[i], ph, sel(k, ["tells", "shows"], 110), fb(k))
-s4 = (BQ(False) + GUIDE("Two developers wrote the <b>About</b> part of their LinkedIn. Same person, two versions.", "Два варіанти профілю LinkedIn однієї людини.") +
+s4 = (BQ(False) + GUIDE("Two versions of the <b>About</b> part of the same senior engineer’s LinkedIn.", "Два варіанти профілю LinkedIn одного й того ж сеньйора.") +
       prof("A", PA, "#e8894a") + prof("B", PB, "#4cbf7a") +
       '<p class="ins">' + X(4, "A") + 'Does each phrase <b>tell</b> about a skill or <b>show</b> it?</p>' + s4b + ctl("s4") +
       '<p class="ins" style="margin-top:22px">' + X(4, "B") + 'Which profile will a recruiter remember? Why? Which <b>skills</b> from 1.1 does Profile B show, without naming them?</p>' +
@@ -117,21 +118,39 @@ s4 = (BQ(False) + GUIDE("Two developers wrote the <b>About</b> part of their Lin
       ta("s4_mean", "It means that …", 60))
 
 # ---------- 5 Evaluate: career advice (video or text) ----------
-ART = ("<b>Three pieces of advice recruiters give junior developers</b><br><br>"
-       "<b>1. Cut the empty adjectives.</b> Every second profile says “hard-working” and “team player”. Recruiters skip these words. Instead, describe one real result: what you did, and what changed.<br><br>"
-       "<b>2. Use numbers.</b> “Improved performance” is weak. “Made the page load 2 seconds faster” is strong. Numbers are easy to remember and hard to fake.<br><br>"
-       "<b>3. Show your work.</b> A GitHub link, a demo video or a short blog post says more than a list of skills. Why not try writing one short post about a problem you solved last month?<br><br>"
-       "<span class='hint'>Short text by your teacher, based on common recruiter advice.</span>")
-s5 = (BQ(False) + GUIDE("<b>Choose one:</b> the video <b>or</b> the text. Then answer the questions.", "Обери одне: відео або текст.") +
-      '<p class="ins">' + X(5, "A") + '<b>Before you watch or read:</b> guess. What advice do recruiters give juniors about how to talk or write about their skills? Write 2–3 guesses. <span class="hint">Wrong guesses are OK: guessing first helps you notice and remember the real advice. · 🇺🇦 Спершу вгадай: так краще запам’ятаєш.</span></p>' + ta("c5_guess", "I think they say … and …", 60) +
-      '<details class="card" style="margin:8px 0"><summary style="cursor:pointer;font-weight:700">▶ Option 1 · Video: “What are your biggest strengths?” (1.5 min)</summary>'
-      '<div class="hint" style="margin:8px 0">Speak English With Vanessa (American English teacher). The video starts at <b>4:02</b> and stops at <b>5:20</b>. Subtitles are on. Too fast? ⚙ → Playback speed → 0.75.</div>'
-      '<div style="width:100%;max-width:600px;aspect-ratio:16/9;margin:10px 0"><iframe src="https://www.youtube-nocookie.com/embed/03lUEpWg8OM?start=242&end=322&rel=0&cc_load_policy=1&cc_lang_pref=en" style="width:100%;height:100%;border:0;border-radius:12px" allowfullscreen loading="lazy"></iframe></div>'
-      '<div class="hint">Listen for: what does she say <b>after</b> the adjectives? Which phrase does she recommend?</div></details>' +
-      '<details class="card" style="margin:8px 0"><summary style="cursor:pointer;font-weight:700">📄 Option 2 · Text: Three pieces of advice recruiters give junior developers</summary><div style="margin-top:10px"><audio controls preload="none" src="audio/advice.mp3" style="width:100%"></audio><div class="hint">🎧 Listen first (slow American voice), then read.</div></div><div style="margin-top:10px;line-height:1.65">' + ART + '</div></details>' +
-      '<p class="ins" style="margin-top:18px">' + X(5, "B") + 'Which did you choose? Write down 2–3 pieces of advice from it. Was your guess right?</p>' + ta("c5_tips", "I chose the … 1) … 2) … 3) … My guess was …", 90) +
-      '<p class="ins" style="margin-top:22px">' + X(5, "C") + 'Which piece of advice is the most useful for <b>you</b>? Which one do you disagree with? Why?</p>' + ta("c5_eval", "The most useful for me is … because … I don’t agree that …", 90) +
-      '<p class="ins" style="margin-top:22px">' + X(5, "D") + 'What is the best career advice you have ever got? Who gave it to you? Did it work?</p>' + ta("c5_best", "The best advice I got was … from … It worked / didn’t work because …", 80))
+SCRIPT = [("Jenny", "Welcome back to Tech Careers Live. Today's caller is Andriy, a senior backend engineer from Lviv. Hi, Andriy!"),
+  ("Andriy", "Hi, Jenny. I have eight years of experience, and I want to work for an American company. I've sent fifty applications on LinkedIn. Two answers. What am I doing wrong?"),
+  ("Jenny", "Honestly? Probably nothing. For one senior role, a company can get hundreds of applications. So my first piece of advice: stop applying cold. Why don't you ask for referrals? Find two or three engineers at the company and send them a short, specific message."),
+  ("Andriy", "OK. But recruiters still need to find me."),
+  ("Jenny", "True. And today they often search with AI tools. So your profile should use the exact words from the job ads. Don't write “great developer”. Write “.NET, Azure, distributed systems”, and add one result with a number."),
+  ("Andriy", "What about interviews? I hear that some companies now let you use AI in the coding round."),
+  ("Jenny", "Some do, some don't. You ought to ask the recruiter in writing: “Can I use AI in the coding round?” And if the answer is yes, remember: they don't want to see that AI can write code. They want to see that you can catch its mistakes."),
+  ("Andriy", "Ha! That's what I do every day."),
+  ("Jenny", "Then tell that story. How about preparing one real example? A bug the AI made, how you found it, and what you changed."),
+  ("Andriy", "Good idea. I've got a few of those. Thanks, Jenny!"),
+  ("Jenny", "Good luck, Andriy. See you next week on Tech Careers Live.")]
+PLAYER = ('<div class="card" style="background:#fbfbfd"><b>🎧 Tech Careers Live</b> · Jenny, a tech recruiter, talks to Andriy, a senior backend engineer.<br>'
+          '<audio controls preload="none" src="audio/careers.mp3" style="width:100%%;margin-top:8px"></audio>'
+          '<div class="hint">Listen first, without the script. Too fast? Listen again, part by part.</div>'
+          '<details style="margin-top:8px"><summary style="cursor:pointer;color:#2a5fb0;font-weight:600">📄 Show script (after you answer 5B)</summary>%s</details></div>') % "".join(
+          "<p style='margin:6px 0'><b>%s:</b> %s</p>" % x for x in SCRIPT)
+TF5 = [("Andriy got answers to most of his applications.", "False", "Listen to Andriy’s first question: how many answers?"),
+       ("Jenny thinks Andriy is doing something very wrong.", "False", "Listen to how Jenny starts her answer: “Honestly? …”"),
+       ("Jenny’s first advice: ask engineers at the company for a referral.", "True", "Listen to Jenny’s first piece of advice."),
+       ("Recruiters often look for candidates with AI tools.", "True", "Listen to Jenny’s answer after “recruiters still need to find me”."),
+       ("In an AI coding round, companies want to see how fast AI can write code.", "False", "Listen to the end of Jenny’s answer about interviews.")]
+tf = ""
+for i, (q, a_, why) in enumerate(TF5):
+    k = "l5_%d" % (i + 1); K[k] = [a_]; WHY[k] = why
+    tf += '<div class="row">%s) %s %s%s</div>' % (L[i], q, sel(k, ["True", "False"], 100), fb(k))
+s5 = (BQ(False) +
+      '<p class="ins">' + X(5, "A") + '<b>Before you listen:</b> guess. A senior engineer from Ukraine wants a job at an American company. What 2–3 pieces of advice will a recruiter give him? <span class="hint">Wrong guesses are OK: guessing first helps you notice and remember. · 🇺🇦 Спершу вгадай: так краще запам’ятаєш.</span></p>' +
+      ta("c5_guess", "I think she will say …", 60) +
+      '<p class="ins" style="margin-top:22px">' + X(5, "B") + 'Listen. True or False?</p>' + PLAYER + tf + ctl("l5") +
+      '<p class="ins" style="margin-top:22px">' + X(5, "C") + 'Was your guess right? Which advice do you agree with? Which one would <b>not</b> work for you? Why?</p>' +
+      ta("c5_eval", "I agree that … I don’t think … would work for me, because …", 90) +
+      '<p class="ins" style="margin-top:22px">' + X(5, "D") + 'Jenny says: prepare one real story. Write yours: a bug the AI made, how you found it, and what you changed. Use the <b>past</b>.</p>' +
+      ta("c5_story", "Last month an AI tool wrote … I noticed that … so I …", 100))
 
 # ---------- 6 Create: my 3 skills, show don't tell ----------
 R6 = [("Our CTO likes people who can change plans fast. ___ (гнучкість) is on every job description.", "flexibility", "Same pattern as in Step 1: -ible → -ibility."),
@@ -156,10 +175,10 @@ VOC = [("Skills (adjectives from 1.1)", [("flexible", "гнучкий"), ("adapt
        ("Meaning", [("depend on", "залежати від"), ("dependent on", "залежний від"), ("dependable", "надійний"), ("addicted to", "залежний (психологічно)"), ("overuse", "зловживати, надто часто користуватися")]),
        ("Show, don’t tell", ["I showed … when I …", "As a result …", "a piece of advice", "Let me think…"])]
 XJS = "window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
-html = tagged({"w1": "vocabulary", "r6": "vocabulary", "w2": "vocabulary", "e2": "vocabulary", "d2": "vocabulary", "a2": "vocabulary", "g3": "grammar:Review 1.1", "s4": "reading"})(
+html = tagged({"w1": "vocabulary", "r6": "vocabulary", "w2": "vocabulary", "e2": "vocabulary", "d2": "vocabulary", "a2": "vocabulary", "g3": "grammar:Review 1.1", "s4": "reading", "l5": "listening"})(
     "1.2", "Careers advice", "BEFORE CLASS",
     "Before the lesson: review the skill words from 30.11 and get ready to talk about career advice.",
     "BP B1 1.2 Careers advice · Before class", CODE,
-    [("1 Words", s1), ("2 Meaning", s2), ("3 Rules", s3), ("4 Tell or show", s4), ("5 Advice", s5), ("6 My skills", s6)], K, VOC, extra_js=XJS)
+    [("1 Words", s1), ("2 Meaning", s2), ("3 Rules", s3), ("4 Tell or show", s4), ("5 Listening", s5), ("6 My skills", s6)], K, VOC, extra_js=XJS)
 open(os.path.join(OUTDIR, "flip.html"), "w").write(html)
 print("ok", OUTDIR)
