@@ -5,7 +5,7 @@ Lexical approach: chunks are noticed in the text, then remembered, understood, u
 Checks never show the right answer — only where to look / why.
 Usage: python3 build_a2_1-3_hw_reading.py OUT_FILE [STUDENT_CODE]
 """
-import sys, json, random
+import sys, json, random, re
 from bp_page import page, fb, sel, inp, ta, ctl, SELF
 OUT = sys.argv[1]; CODE = sys.argv[2] if len(sys.argv) > 2 else ""
 random.seed(31)
@@ -23,10 +23,11 @@ P = [("Hi team! 👋 Every three months we <c ua='розсилати корот�
      ("<b>Tip 4: Say thank you, too.</b> Tell us <c ua='що працює добре'>what works well</c>. Maybe you love <c ua='кухня в офісі'>the kitchen area</c> or the free coffee — we want to know!"),
      ("Please fill in the survey <c ua='до п’ятниці (не пізніше)'>by Friday</c>. <c ua='Дякуємо за ваш відгук!'>Thank you for your feedback!</c><br>— <i>Kate, Team Lead</i>")]
 
-def text_html(numbered=True):
+def text_html(numbered=True, tips=False):
     out = ""
     for i, p in enumerate(P, 1):
-        out += '<p class="tp">%s%s</p>' % ('<span class="pn">%d</span>' % i if numbered else "", p.replace("<c ua=", '<span class="ch" tabindex="0" data-ua=').replace("</c>", "</span>"))
+        body = p.replace("<c ua=", '<span class="ch" tabindex="0" data-ua=').replace("</c>", "</span>") if tips else re.sub(r"<c ua='[^']*'>(.*?)</c>", r"\\1", p)
+        out += '<p class="tp">%s%s</p>' % ('<span class="pn">%d</span>' % i if numbered else "", body)
     return '<div class="post"><div class="ph">📋 Kate · Team news · <span style="font-weight:400">“Your opinion matters: 4 tips for our team survey”</span></div>%s</div>' % out
 
 S = []
@@ -37,7 +38,7 @@ S.append(("1", '<div class="bsec">Перед читанням</div><p class="ins
 # 2A gist
 GIST = [("how to answer the team survey and give useful feedback", True), ("new rules for meetings in the office", False), ("how to book a meeting room", False)]
 K["g2_1"] = [GIST[0][0]]; HINT["g2_1"] = "Переглянь ще раз заголовок і 4 поради."
-S.append(("2A", '<div class="bsec">Читаємо</div><p class="ins"><b class="x">2</b><b>A</b> Прочитай пост Kate один раз, не зупиняйся на кожному слові. Про що він? <span class="ua">Наведи або натисни на підкреслену фразу — побачиш переклад.</span></p>' + text_html() +
+S.append(("2A", '<div class="bsec">Читаємо</div><p class="ins"><b class="x">2</b><b>A</b> Прочитай пост Kate один раз, не зупиняйся на кожному слові. Про що він? <span class="ua">Наведи або натисни на підкреслену фразу — побачиш переклад.</span></p>' + text_html(tips=True) +
           '<div class="tf">%s%s</div>' % ("".join('<label class="opt"><input type="radio" name="g2_1" data-k="g2_1" value="%s"> %s</label>' % (o, o) for o, _ in GIST), fb("g2_1")) + ctl("g2", "chkRad")))
 # 2B T/F
 TF = [("The survey is very long.", "F", 1), ("12 people filled in the survey last time.", "T", 1), ("Kate can see your name in the survey.", "F", 2),
@@ -107,11 +108,13 @@ S.append(("★8", '<div class="bsec">★ Якщо хочеш більше</div><
 JS = r"""document.head.insertAdjacentHTML("beforeend",`<style>
 .post{background:#fff;border:1px solid #e1e3e8;border-radius:12px;padding:12px 18px;margin:10px 0;font-size:17px;line-height:1.65}.post .ph{font-weight:600;color:#4d4d4f;margin-bottom:6px}
 .tp{margin:8px 0}.pn{display:inline-block;width:22px;height:22px;border-radius:50%;background:#f3f4f6;color:#8a8b8d;font-size:12.5px;text-align:center;line-height:22px;margin-right:8px}
-.ch{border-bottom:2px solid #f2a66e;cursor:help;position:relative}.ch:hover::after,.ch:focus::after,.ch.on::after{content:attr(data-ua);position:absolute;left:0;bottom:calc(100% + 6px);background:#fff8e6;color:#231f20;border:1px solid #f2b631;border-radius:8px;padding:4px 10px;font-size:14.5px;line-height:1.35;white-space:nowrap;z-index:20;box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.ch{border-bottom:2px solid #f2a66e;cursor:pointer;position:relative}.ch:hover::after,.ch:focus::after,.ch.on::after{content:attr(data-ua);position:absolute;left:0;bottom:calc(100% + 6px);background:#fff8e6;color:#231f20;border:1px solid #f2b631;border-radius:8px;padding:4px 10px;font-size:14.5px;line-height:1.35;white-space:nowrap;z-index:20;box-shadow:0 4px 12px rgba(0,0,0,.1)}
 .card{background:#fff7e0;border:1.5px dashed #f2b631;border-radius:8px;padding:10px 14px;margin:12px 0}.mutq{color:#8a8b8d;font-size:14.5px}
 textarea.g{overflow:hidden;resize:vertical}
 </style>`);
 const HINT=__HINT__;
+new MutationObserver(()=>{const h=document.querySelector(".vk-hint");if(h&&!h.dataset.ua){h.dataset.ua=1;h.innerHTML="👆 Натисни на слово — побачиш переклад, приклад і почуєш вимову. Виділи будь-який текст і натисни <b>＋</b>, щоб зберегти."}
+ document.querySelectorAll(".vk-plus,.vk-fab").forEach(b=>{if(b.textContent.includes("My vocabulary"))b.textContent=b.textContent.replace("My vocabulary","Мої слова")})}).observe(document.body,{childList:true,subtree:true});
 document.addEventListener("click",e=>{const c=e.target.closest(".ch");document.querySelectorAll(".ch.on").forEach(x=>{if(x!==c)x.classList.remove("on")});if(c)c.classList.toggle("on")});
 // never show the right answer: only where to look
 function fbk(k,ok,txt){const f=$("fb_"+k);if(!f)return;f.className="fb show "+(ok?"ok":"no");f.querySelector(".h").innerHTML=ok?"✓":"✗ "+(HINT[k]||"Спробуй ще раз.")}
@@ -134,6 +137,9 @@ UA = [(">Check<", ">Перевірити<"), ("Next step", "Наступний �
       ("Vocabulary of this lesson", "Слова цього уроку"), ("click to hide / show", "натисни, щоб сховати / показати"), ("Try again", "Спробуй ще раз"),
       ("Lesson outcome", "Мета"), ("← Contents", "← Мій курс"), ("Self-assessment", "Самооцінка"),
       ("0 = I need more practice, 5 = I know this well.", "0 = треба ще потренуватися, 5 = знаю це добре."), ("Questions for your teacher (optional)", "Питання до вчительки (якщо є)"),
-      ("✓ Sent to your teacher. You can still change your answers — they save automatically.", "✓ Надіслано вчительці. Відповіді можна змінювати — вони зберігаються автоматично.")]
+      ("✓ Sent to your teacher. You can still change your answers — they save automatically.", "✓ Надіслано вчительці. Відповіді можна змінювати — вони зберігаються автоматично."),
+      ("Teacher’s comment", "Коментар вчительки"), (">HOMEWORK<", ">ДОМАШКА<"), ("Template preview — answers are not sent anywhere.", "Попередній перегляд — відповіді нікуди не надсилаються."),
+      ("Saving…", "Зберігаю…"), ('"Saved ✓ "', '"Збережено ✓ "'), ("Not saved online — check your internet. Your answers are kept on this device.", "Не збережено онлайн — перевір інтернет. Відповіді збережені на цьому пристрої."),
+      ('"Hi, "+student+"! Your answers save automatically."', '"Привіт, "+student+"! Відповіді зберігаються автоматично."'), ('"Your answers save automatically."', '"Відповіді зберігаються автоматично."'), ("Loading…", "Завантаження…")]
 for a, b in UA: html = html.replace(a, b)
 open(OUT, "w").write(html); print("ok", OUT, len(html))
