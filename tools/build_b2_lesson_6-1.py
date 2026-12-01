@@ -196,4 +196,4 @@ html = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name=
 <div class="top"><a href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a></div>
 <nav>%s</nav><main>%s</main><footer>Video: FRANCE 24 English, “Inside the Chinese factories of fast-fashion giant Shein” (YouTube, 03.02.2026). Case file sources: European Commission / CPC Network (05.2025), BEUC (06.2025), DGCCRF France (07.2025), European Commission DSA decision on Temu (2026), Public Eye (2024). Valentyna Hordiienko · Middle Learning Architect</footer>
 <script>%s</script></body></html>""" % (CSS, vocab, "".join('<button data-s="%s"%s>%s</button>' % (s, ' class="on"' if s == "s1" else "", l) for s, l in nav), body, JS)
-open(OUT, "w").write(html); print("ok", len(html))
+open(OUT, "w").write(__import__("ak_inject").ak(html)); print("ok", len(html))

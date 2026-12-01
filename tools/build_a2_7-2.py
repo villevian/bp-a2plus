@@ -236,7 +236,7 @@ def build(sub, s_last, tag, key_suffix):
     h = page("7.2", "Services and subscriptions", tag, OUT, "BP A2 7.2 Services · " + key_suffix, CODE, secs, K, VOC,
              acc=ACC, acc2=ACC2, dark=DARK, grad2=GR2, footer=FOOT, extra_js=XJS)
     d = os.path.join(ROOT, sub); os.makedirs(d, exist_ok=True)
-    open(os.path.join(d, "lesson.html"), "w").write(h); print("ok", sub, len(h))
+    open(os.path.join(d, "lesson.html"), "w").write(__import__("ak_inject").ak(h)); print("ok", sub, len(h))
 
 build("all", s10, "LESSON · UPDATED", "Lesson")
 build("all-classic", s10c, "LESSON · CLASSIC", "Classic")

@@ -297,5 +297,5 @@ XJS = XJS.replace("__ECW__", _j.dumps(ECW, ensure_ascii=False))
 html = tagged({'ar': 'grammar:Articles', 'sc': 'grammar:Present Simple vs Present Continuous', 'ti': 'grammar:Verb + to or -ing', 'st': 'grammar:Uncountable nouns', 'ec': 'grammar:Fixing my mistakes', 'sn': 'pronunciation', 'so': 'pronunciation'})("1.1", "Transferable skills", "HOMEWORK · CLEAN YOUR ENGLISH", "Notice and fix your own mistakes; use articles, to/-ing and Simple vs Continuous correctly.",
             "BP B1 1.1 Transferable skills · Clean English", CODE,
             [("1", s2), ("2", s3), ("3", s4), ("4", s1), ("5", s5), ("6", s6), ("7", s7)], K, VOC, extra_js=XJS)
-open(os.path.join(OUTDIR, "clean.html"), "w").write(html)
+open(os.path.join(OUTDIR, "clean.html"), "w").write(__import__("ak_inject").ak(html))
 print("ok", OUTDIR)

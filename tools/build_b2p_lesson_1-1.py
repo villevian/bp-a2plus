@@ -586,5 +586,5 @@ html = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name
         '<title>1.1 Research in tech — Lesson</title>\n'
         '<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">\n'
         '<style>' + css + '</style></head><body>' + body + '<script>' + js + '</script></body></html>')
-open(OUT, "w").write(html)
+open(OUT, "w").write(__import__("ak_inject").ak(html))
 print("ok", len(html))

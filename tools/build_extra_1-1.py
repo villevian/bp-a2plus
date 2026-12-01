@@ -148,4 +148,4 @@ function show(k,ok,ans){{const f=document.getElementById("fb_"+k);f.className="f
 function chkSel(p){{let n=0,t=0;document.querySelectorAll(`select[data-k^="${{p}}"]`).forEach(s=>{{t++;const ok=s.value===s.dataset.a;if(ok)n++;s.classList.remove("right","wrong");s.classList.add(ok?"right":"wrong");show(s.dataset.k,ok,s.dataset.a)}});document.getElementById("r_"+p).textContent=n+" / "+t+" correct"}}
 function chkErr(){{let n=0,t=0;document.querySelectorAll('input[data-k^="er"]').forEach(i=>{{t++;const acc=JSON.parse(i.dataset.a);const v=norm(i.value);const ok=v&&acc.some(a=>v.includes(norm(a)));if(ok)n++;i.classList.remove("right","wrong");i.classList.add(ok?"right":"wrong");show(i.dataset.k,ok,i.dataset.show)}});document.getElementById("r_er").textContent=n+" / "+t+" correct"}}
 </script></body></html>'''
-open('/home/claude/extra11/extra.html', 'w').write(html)
+open('/home/claude/extra11/extra.html', 'w').write(__import__("ak_inject").ak(html))

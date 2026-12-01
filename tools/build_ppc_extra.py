@@ -248,5 +248,5 @@ assert 'Grammar: Present Perfect Continuous' not in s
 s = s.replace('</style>', CSS + '</style>', 1)
 s = s.replace('</main>', "\n".join(blk) + '\n</main>', 1)
 s = s.replace('</body>', JS + '\n</body>', 1)
-open(path, 'w').write(s)
+open(path, 'w').write(__import__("ak_inject").ak(s))
 print("ok")
