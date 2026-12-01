@@ -32,6 +32,7 @@ h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 
 .zone{position:relative;height:12px;border-radius:99px;margin:16px 0 6px;background:linear-gradient(90deg,#ffe3d6 0 33.3%,#fff1c7 33.3% 55.5%,#dff3e4 55.5% 77.7%,#d9ecff 77.7%)}.zone b.raw{background:none;border-left:3px dashed #1d2433;width:0}
 .zone b{position:absolute;top:-6px;width:4px;height:24px;background:#1d2433;border-radius:2px;transform:translateX(-50%);transition:left 1.2s}
 .zl{position:relative;height:16px;font-size:11px;color:#6a7590}.zl span{position:absolute;transform:translateX(-50%);white-space:nowrap}.leg{font-size:12px;color:#6a7590;margin-top:6px}
+.focus{border:2px solid #ffd7a8;background:#fffaf3}.focus .fi{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-top:1px solid #f6e6d0}.focus .fi:first-of-type{border-top:0}.focus .fi span{font-size:14px;color:#4a5570}
 .hist{display:flex;align-items:flex-end;gap:8px;height:70px;margin-top:14px;border-bottom:1px solid #e6e9f1}
 .hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
 .hist div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
@@ -76,7 +77,7 @@ def _page(L, hist, goal, raw=False):
     rows = "".join('<tr><td class="p">%s</td><td class="bad">%s</td><td class="good">%s</td></tr>' % r for r in L["errors"])
     rules = "".join('<details><summary>%s</summary>%s</details>' % r for r in L["rules"])
     body = """
-<nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · {datehuman}</div><h1>{title}</h1><p class="lead">{lead}</p></header>
+<nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · {datehuman}</div><h1>{title}</h1><p class="lead">{lead}</p></header>{focus}
 
 <div class="card"><h2>Where you are now{hu_now}</h2>
 <div class="scale"><div class="fill" data-w="{curpct:.1f}" style="width:0"></div>{pins}
@@ -105,7 +106,7 @@ def _page(L, hist, goal, raw=False):
 
 {extra}<div class="card"><h2>Next lesson{hu_next}</h2><p style="margin:0">{next}</p></div>
 <footer>Valentyna Hordiienko · Middle Learning Architect</footer>
-""".format(datehuman=L["datehuman"], title=H.escape(L["title"]), lead=L["lead"], curpct=lvpos(cur["overall"]), curlab=cur["label"],
+""".format(focus=focus_html(L.get("focus")), datehuman=L["datehuman"], title=H.escape(L["title"]), lead=L["lead"], curpct=lvpos(cur["overall"]), curlab=cur["label"],
            goalpct=lvpos(goal["level"]), goallab=goal["label"], pins=pins, path=path, ticks="".join("<span>%s</span>" % x for x in LV), skills=skills,
            levnote=cur["note"], wpm=sp["wpm"], wpmpct=min(sp["wpm"], zmax) / zmax * 100, realpct=min(sp["real"], zmax) / zmax * 100, fill=sp["fillers"], fillgoal=sp["fillgoal"],
            real=sp["real"], share=sp["share"], bars=bars, speednote=sp["note"], speedtip=sp["tip"],
@@ -173,6 +174,11 @@ ICSS = """
 .list a{display:block;text-decoration:none;color:inherit}.list .card{transition:.15s}.list .card:hover{border-color:#4a78e0}
 .empty{text-align:center;color:#6a7590;padding:30px 10px}
 """
+def focus_html(F):
+    if not F: return ""
+    items = "".join('<div class="fi"><b>%s</b><span>%s</span></div>' % f for f in F)
+    return '<div class="card focus"><h2>🎯 Our focus now</h2><p class="muted" style="margin:-4px 0 10px">What we practise in every lesson and every homework until it becomes automatic.</p>%s</div>' % items
+
 def index(lessons, name=""):
     today = datetime.date.today()
     byd = {L["date"]: L for L in lessons}
@@ -201,8 +207,8 @@ def index(lessons, name=""):
         L["date"], L["datehuman"], H.escape(L["title"]), " · ".join(H.escape(p) for p in points(L))) for L in reversed(lessons))
     if not lessons: lst = '<div class="card empty">Your first lesson feedback will appear here after our next lesson.</div>'
     body = ('<nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a></nav>'
-            '<header><div class="kick">Lesson feedback</div><h1>Your lessons</h1><p class="lead">Choose a day in the calendar. Hover over a blue day to see what we did.</p></header>'
-            '<div class="cal">%s</div><div class="list" style="margin-top:8px">%s</div><footer>Valentyna Hordiienko · Middle Learning Architect</footer>') % (cal, lst)
+            '<header><div class="kick">Lesson feedback</div><h1>Your lessons</h1><p class="lead">Choose a day in the calendar. Hover over a blue day to see what we did.</p></header>%s'
+            '<div class="cal">%s</div><div class="list" style="margin-top:8px">%s</div><footer>Valentyna Hordiienko · Middle Learning Architect</footer>') % (focus_html(lessons[-1].get("focus")) if lessons else "", cal, lst)
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Lesson feedback</title><style>%s%s</style></head><body><div class="wrap">%s</div></body></html>') % (CSS, ICSS, body)
 
@@ -212,7 +218,9 @@ if __name__ == "__main__":
     try: D = importlib.import_module("feedback_" + st)
     except ModuleNotFoundError: D = type("D", (), {"LESSONS": [], "GOAL": None})
     os.makedirs(out, exist_ok=True)
+    for L in D.LESSONS: L.setdefault("focus", getattr(D, "FOCUS", None))
     open(os.path.join(out, "index.html"), "w").write(index(D.LESSONS))
+    for L in D.LESSONS: L.setdefault("focus", getattr(D, "FOCUS", None))
     for i, L in enumerate(D.LESSONS):
         open(os.path.join(out, L["date"] + ".html"), "w").write(page(L, D.LESSONS[:i + 1], D.GOAL))
     print("feedback pages:", len(D.LESSONS))

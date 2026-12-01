@@ -1,5 +1,11 @@
 GOAL = {"level": 5, "label": "B2+ by Dec 2027"}
 
+# What we work on until it becomes automatic (shown on every feedback page; a lesson can override with "focus")
+FOCUS = [
+ ("1. The right time for the verb", "Past for finished things: <i>I watched, I tried, I didn’t understand</i>. Not <i>I am + verb</i>. Promises with <i>I’ll</i>."),
+ ("2. -ing or to after a verb", "<i>enjoy / finish + -ing</i>, <i>try to</i> = effort, <i>can / should + verb</i> without <i>to</i>."),
+ ("3. a / an / the", "<i>a team, an IT specialist, the video you sent</i>, and no article with plurals: <i>Skills are important</i>.")]
+
 U = lambda t: '<span class="ua">%s</span>' % t
 
 LESSONS = [{
