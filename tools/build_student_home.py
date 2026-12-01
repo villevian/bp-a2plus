@@ -135,6 +135,8 @@ a.card{text-decoration:none;display:block}a.card:hover{border-color:var(--acc3)}
 .msg{margin-top:14px;background:#fffaf0;border:1px solid #f6dfb5;border-radius:var(--r);padding:13px 16px;color:#5b4a2a}
 .warn{margin-bottom:16px;background:var(--wa2);border:1px solid #f0d9a8;border-radius:var(--r2);padding:11px 15px;color:#6b531d;font-size:13.5px;display:none}
 .warn.on{display:block}
+.hwr{display:flex;align-items:center;gap:12px;padding:12px 14px;margin-top:8px;border:1.5px solid #e6e9f1;border-radius:12px;text-decoration:none;color:inherit;background:#fff;transition:border-color .15s}.hwr:hover{border-color:var(--acc,#4a78e0)}.hwr .hwt{display:flex;flex-direction:column;gap:2px}.hwr small{color:#6a7590}.hwr .go{flex:none;margin-left:auto;font-weight:700;color:var(--acc,#4a78e0);white-space:nowrap}.hwr.dn{opacity:.7}.hwr.dn .go{color:#9aa4bb}
+.hwall{margin-top:10px}.hwall summary{font-size:13px;color:#6a7590;cursor:pointer;width:max-content}.hwx{border:0;background:none;color:#b04a4a;font-size:12px;cursor:pointer;padding:2px 4px}
 .hw{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;padding:12px 0;border-top:1px solid #f1f3f7}.hwt{flex:1 1 200px;min-width:0}.hwa{display:flex;align-items:center;gap:8px;flex:none;margin-left:auto}.hwa .pill{white-space:nowrap}.hwa .btn{padding:8px 16px}
 .hw:first-of-type{border-top:0}.hw a{text-decoration:none;font-weight:600}.hw small{display:block;color:var(--mut);font-weight:400}
 h2.sec{font-size:20px;margin:0 0 12px;letter-spacing:-.3px;scroll-margin-top:12px}
@@ -224,7 +226,6 @@ footer{color:var(--mut);font-size:12.5px;margin-top:30px}
   <a class="nv" href="#myplan"><i aria-hidden="true">📆</i>My plan</a>
   <a class="nv" href="#progress"><i aria-hidden="true">📊</i>My progress</a>
   <a class="nv" href="#course"><i aria-hidden="true">📘</i>My course</a>
-  <a class="nv" href="#assignments"><i aria-hidden="true">📝</i>Assignments</a>
   <span id="xl" style="display:contents"></span>
  </nav>
  <div class="sp"></div>
@@ -243,7 +244,7 @@ footer{color:var(--mut);font-size:12.5px;margin-top:30px}
 
  <div class="mid">
   <div><div class="card hero" id="hero"></div><div id="msg"></div></div>
-  <div class="card" id="assignments"><h3>📝 Assignments</h3><div id="hwl"><p class="empty">Loading…</p></div></div>
+  <div class="card" id="assignments"><h3 style="display:flex;align-items:center;gap:8px">📝 Assignments<span id="hwn" style="margin-left:auto"></span></h3><div id="hwl"><p class="empty">Loading…</p></div></div>
  </div>
 
  <div id="plan"></div>
@@ -418,21 +419,23 @@ function render(){
  else S.push(`<div class="card"><h3>📅 Lessons</h3><div class="big">${esc(CAB.schedule||"—")}</div><div class="sub">${CAB.schedule?"your usual time":"Your teacher will set the next date"}</div>${CAB.meet_url?`<div style="margin-top:10px"><a class="btn" href="${esc(CAB.meet_url)}" target="_blank" rel="noopener">Join the call</a></div>`:""}</div>`);
 
  const AL=assignList(), aLeft=AL.filter(a=>!a.sent).length, nxDue=AL.filter(a=>!a.sent&&a.due).map(a=>a.due).sort()[0];
- S.push(`<a class="card" href="#assignments"><h3>📝 Assignments</h3><div class="num" style="color:${aLeft?"var(--wa)":"var(--ok)"}">${aLeft}</div><div class="sub">${AL.length?(aLeft?"to do":"all done — great!"):"nothing assigned yet"}${nxDue?" · due "+fdate(nxDue):""}</div></a>`);
+ 
 
  if((CAB.payment||"private")==="private"&&CAB.lessons_left!=null){ const n=CAB.lessons_left,c=n<=0?"var(--bad)":n<=2?"var(--wa)":"var(--ok)";
   S.push(`<div class="card"><h3>🎟 Lessons left</h3><div class="num" style="color:${c}">${n}</div><div class="bar"><i style="width:${Math.max(4,Math.min(100,n*10))}%;background:${c}"></i></div><div class="sub" style="margin-top:6px">${n<=0?"Time to top up your package":n<=2?"Only a few lessons left":"in your package"}</div>${histHtml()}</div>`); }
 
  S.push(`<div class="card"><h3>📈 Lessons done</h3><div class="num">${done}<span style="font-size:18px;color:var(--mut)"> / ${OPEN.length}</span></div><div class="bar"><i style="width:${pct}%"></i></div><div class="sub" style="margin-top:6px">of your open lessons</div></div>`);
- $("stats").innerHTML=S.join(""); $("stats").style.setProperty("--n",S.length);
+ { const asg=$("assignments"); $("stats").innerHTML=S.join(""); $("stats").style.setProperty("--n",S.length+2); if(asg){ asg.style.gridColumn="span 2"; asg.style.margin="0"; $("stats").appendChild(asg); } }
 
  $("hero").innerHTML=cur?`<h3>▶ Continue learning</h3><span class="no">${cur.n.startsWith("W")?"Workshop":"Lesson "+esc(cur.n)}</span> ${pill(status(cur.n))}<h2>${esc(cur.t)}</h2><p>${esc(cur.d)}</p><div class="bs">${cur.pages.map((p,j)=>`<a class="btn ${j===0?"":"l"}" href="${path(cur.n,cur.tr,p)}">${NM[p]||p}</a>`).join("")}${cur.classic?`<a class="btn l" href="${path(cur.n,cur.tr+"-classic","lesson")}">Lesson · email version</a>`:""}</div>`:'<p class="empty">Your first lesson will appear here.</p>';
  $("msg").innerHTML=CAB.note?`<div class="msg">💬 <b>From your teacher:</b> ${esc(CAB.note)}</div>`:"";
 
- $("hwl").innerHTML=AL.length?AL.map(a=>{ const od=!a.sent&&a.due&&daysAgo(a.due)>0;
-   return `<div class="hw"><div class="hwt"><a href="${esc(a.url)}">${esc(a.title)}</a><small>${a.due?(od?'<b style="color:var(--bad)">Was due ':'Due ')+fdate(a.due,{weekday:"short",day:"numeric",month:"short"})+(od?"</b>":""):a.assigned?"Given "+fdate(a.assigned):"from your teacher"}</small></div>
-    <div class="hwa">${a.sent?'<span class="pill p-ok">✓ Sent</span>':'<span class="pill p-wa">To do</span>'}<a class="btn${a.sent?" l":""}" href="${esc(a.url)}">${a.sent?"Review":"Open"}</a>${teacher&&a.id?`<button class="btn l" title="Remove" onclick="asgDel('${esc(a.id)}')">✕</button>`:""}</div></div>`; }).join("")
-  :'<p class="empty">No assignments yet. Your teacher adds them after the lesson.</p>';
+ { const row=a=>{ const od=!a.sent&&a.due&&daysAgo(a.due)>0;
+   return `<a class="hwr${a.sent?" dn":""}" href="${esc(a.url)}"><span class="hwt"><b>${esc(a.title)}</b><small>${a.sent?"✓ Sent · review":a.due?(od?'<b style="color:var(--bad)">Was due ':'Due ')+fdate(a.due,{weekday:"short",day:"numeric",month:"short"})+(od?"</b>":""):a.assigned?"Given "+fdate(a.assigned):"from your teacher"}</small></span><span class="go">${a.sent?"↗":"Open →"}</span></a>${teacher&&a.id?`<button class="hwx" title="Remove" onclick="asgDel('${esc(a.id)}')">✕ remove</button>`:""}`; };
+  const todo=AL.filter(a=>!a.sent), done=AL.filter(a=>a.sent);
+  $("hwn").innerHTML=AL.length?`<span class="pill ${todo.length?"p-wa":"p-ok"}">${todo.length?todo.length+" to do":"all done ✓"}</span>`:"";
+  $("hwl").innerHTML=(todo.length?todo.map(row).join(""):`<p class="empty">${AL.length?"Nothing to do now. Great job!":"No assignments yet. Your teacher adds them after the lesson."}</p>`)
+   +(done.length?`<details class="hwall"><summary>all (${AL.length})</summary>${done.map(row).join("")}</details>`:""); }
  $("hwl").insertAdjacentHTML("beforeend",asgForm());
 
  const wasOpen=new Set([...document.querySelectorAll(".unit.open")].map(u=>u.dataset.u));
