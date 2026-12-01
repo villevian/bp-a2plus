@@ -219,4 +219,4 @@ start();
 html = (html.replace("__BODY__", body).replace("__SCORE__", "".join('<button data-v="%d">%d</button>' % (i, i) for i in range(6)))
         .replace("__KEY__", json.dumps(KEY, ensure_ascii=False)).replace("__WORDS__", json.dumps(WORDS)).replace("__CODE__", CODE)
         .replace("ACC2", ACC2).replace("ACC", ACC).replace("DARK", DARK))
-open(OUT, "w").write(html); print("ok", len(html))
+from ak_inject import ak; open(OUT, "w").write(ak(html)); print("ok", len(html))

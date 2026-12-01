@@ -19,7 +19,8 @@ def page(num, title, tag, outcome, lesson_key, code, sections, key, vocab=None, 
     for a, b in (("__NUM__", num), ("__TITLE__", title), ("__TAG__", tag), ("__OUT__", outcome), ("__VOC__", voc), ("__NAV__", nav), ("__BODY__", body),
                  ("__FOOT__", footer), ("__SKILLS__", json.dumps(skills or {}, ensure_ascii=False)), ("__STAGE__", stage), ("__LESSON__", lesson_key), ("__CODE__", code), ("__KEY__", json.dumps(key, ensure_ascii=False)), ("__XJS__", extra_js)):
         h = h.replace(a, b)
-    return h.replace("ACC2", acc2).replace("GRAD2", grad2).replace("ACC", acc).replace("DARK", dark)
+    from ak_inject import ak
+    return ak(h).replace("ACC2", acc2).replace("GRAD2", grad2).replace("ACC", acc).replace("DARK", dark)
 
 def tagged(skills, stage=None):
     """page() with skill tags for "My progress": html = tagged({"v6": "vocabulary", "ar": "grammar:Articles"})(num, title, ...)"""
