@@ -337,10 +337,20 @@ const pageOf=name=>{const x=String(name).toLowerCase();return /before class|flip
 // Assignments = homework the teacher approved and gave (table student_assignments); the cabinet's one homework is the fallback
 function assignList(){ const lk=n=>String(n).toUpperCase();
  const trOf=n=>{const l=OPEN.find(x=>x.n===n)||D.units.flatMap(u=>u.ls).find(x=>x.n===n);return (l&&l.tr)||"all"};
- let rows=(ASG||[]).map(a=>({title:a.title,lesson:lk(a.lesson),page:a.page,due:a.due,assigned:a.assigned,url:a.url||path(a.lesson,trOf(lk(a.lesson)),a.page)}));
+ let rows=(ASG||[]).map(a=>({id:a.id,title:a.title,lesson:lk(a.lesson),page:a.page,due:a.due,assigned:a.assigned,url:a.url||path(a.lesson,trOf(lk(a.lesson)),a.page)}));
  if(!rows.length&&CAB.homework){ const m=String(CAB.homework_url||"").match(/lessons\/([^/]+)\/[^/]+\/([a-z]+)\.html/i);
   rows=[{title:CAB.homework,lesson:m?lk(m[1].replace(/-/g,".")):"",page:m?m[2]:"",due:CAB.homework_due,url:CAB.homework_url||"#"}]; }
  return rows.map(a=>Object.assign(a,{sent:!!SENT[a.lesson+"/"+a.page]})); }
+// teacher: give / remove homework (admin_set_assignment / admin_remove_assignment)
+function asgForm(){ if(!teacher)return ""; const NMx=typeof NM!=="undefined"?NM:{};
+ const opts=OPEN.slice().reverse().flatMap(l=>(l.pages||[]).map(p=>`<option value="${l.n}|${p}">${esc(l.n)} · ${esc(NMx[p]||p)} · ${esc(l.t||"")}</option>`)).join("");
+ return `<div style="margin-top:14px;padding:14px;border:1.5px dashed #c9cfdd;border-radius:12px;display:grid;gap:8px;background:#fafbfe"><b>➕ Give homework</b><select id="aPg" style="padding:8px;border-radius:8px;border:1px solid #d0d5e2">${opts}</select><input id="aTt" placeholder="Title the student sees (optional)" style="padding:8px;border-radius:8px;border:1px solid #d0d5e2"><label style="font-size:14px">Due <input id="aDu" type="date" style="padding:6px;border-radius:8px;border:1px solid #d0d5e2"></label><div><button class="btn" onclick="asgAdd()">Assign</button> <span id="aMsg" class="sub"></span></div></div>`; }
+async function asgReload(){ ASG=await rpc("get_my_assignments",{p_code:D.student.code}); if(!Array.isArray(ASG))ASG=[]; saveCache(); render(); }
+async function asgAdd(){ const [n,p]=$("aPg").value.split("|"); const o=$("aPg").selectedOptions[0].textContent.split(" · ");
+ const t=$("aTt").value.trim()||(o[1]+" "+n+(o[2]?": "+o[2]:"")); $("aMsg").textContent="Saving…";
+ try{ await rpc("admin_set_assignment",{p_key:TKEY,p_code:D.student.code,p_id:n+"-"+p,p_lesson:n,p_page:p,p_title:t,p_url:"",p_due:$("aDu").value||null}); await asgReload(); }
+ catch(e){ $("aMsg").textContent="Not saved: "+e.message; } }
+async function asgDel(id){ if(!teacher)return; try{ await rpc("admin_remove_assignment",{p_key:TKEY,p_code:D.student.code,p_id:id}); await asgReload(); }catch(e){} }
 // lesson journal (lesson_log): done −1, bonus 0, paid +N, fix ±N
 function histHtml(){ if(!LOG.length)return ""; const nb=LOG.filter(x=>x.kind==="bonus").length;
  const row=x=>{const d=fdate(String(x.at).slice(0,10)),t=x.kind==="done"?"✓ Lesson":x.kind==="bonus"?"🎁 Bonus lesson":x.kind==="paid"?"💳 Payment · +"+x.delta+" lessons":(x.delta>0?"+":"")+x.delta+" "+(x.note||"correction");
@@ -421,8 +431,9 @@ function render(){
 
  $("hwl").innerHTML=AL.length?AL.map(a=>{ const od=!a.sent&&a.due&&daysAgo(a.due)>0;
    return `<div class="hw"><div class="hwt"><a href="${esc(a.url)}">${esc(a.title)}</a><small>${a.due?(od?'<b style="color:var(--bad)">Was due ':'Due ')+fdate(a.due,{weekday:"short",day:"numeric",month:"short"})+(od?"</b>":""):a.assigned?"Given "+fdate(a.assigned):"from your teacher"}</small></div>
-    <div class="hwa">${a.sent?'<span class="pill p-ok">✓ Sent</span>':'<span class="pill p-wa">To do</span>'}<a class="btn${a.sent?" l":""}" href="${esc(a.url)}">${a.sent?"Review":"Open"}</a></div></div>`; }).join("")
+    <div class="hwa">${a.sent?'<span class="pill p-ok">✓ Sent</span>':'<span class="pill p-wa">To do</span>'}<a class="btn${a.sent?" l":""}" href="${esc(a.url)}">${a.sent?"Review":"Open"}</a>${teacher&&a.id?`<button class="btn l" title="Remove" onclick="asgDel('${esc(a.id)}')">✕</button>`:""}</div></div>`; }).join("")
   :'<p class="empty">No assignments yet. Your teacher adds them after the lesson.</p>';
+ $("hwl").insertAdjacentHTML("beforeend",asgForm());
 
  const wasOpen=new Set([...document.querySelectorAll(".unit.open")].map(u=>u.dataset.u));
  $("units").innerHTML=D.units.map((u,ui)=>{ const op=u.ls.filter(l=>l.open), dn=op.filter(l=>status(l.n)==="done").length, isOpen=wasOpen.size?wasOpen.has(String(ui)):(cur&&u.ls.includes(cur));
@@ -587,7 +598,7 @@ function renderSpeechEdit(){
 function setTeacher(on){ teacher=on; if(!on){ TKEY=""; dirty=false; } $("tb").classList.toggle("on",on);
  $("bTeacher").style.display=on?"none":"block"; $("bSave").disabled=!dirty;
  $("tinfo").textContent="· grading "+D.student.name;
- renderProgress(); renderEditors(); if(on) $("progress").scrollIntoView(); }
+ renderProgress(); renderEditors(); render(); if(on) $("progress").scrollIntoView(); }
 function openKey(){ if(!D.student.code)return; $("ov").classList.add("on"); $("pwErr").classList.remove("on");
  let k=""; try{k=localStorage.getItem("bp_admin_key")||""}catch(e){}   // same site as bp-admin: reuse the key if you are logged in there
  $("pw").value=k; $("pw").focus(); }
