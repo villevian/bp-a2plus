@@ -37,7 +37,7 @@ h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 
 .hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
 .hist div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
 .hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
-.stat{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.stat div{flex:1 1 140px;background:#f7f9fd;border-radius:12px;padding:10px 12px}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}.stat div{min-width:0;background:#f7f9fd;border-radius:12px;padding:10px 12px}
 .stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
 ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
 .ok li::marker{content:"✓  ";color:#2f9d5b;font-weight:700}
@@ -82,7 +82,7 @@ def _page(L, hist, goal, raw=False):
 <div class="card"><h2>Where you are now{hu_now}</h2>
 <div class="scale"><div class="fill" data-w="{curpct:.1f}" style="width:0"></div>{pins}
 <div class="pin now" style="left:{curpct:.1f}%">You · {curlab}</div><div class="pin goal" style="left:{goalpct:.1f}%">Goal · {goallab}</div></div>
-<div class="ticks">{ticks}</div>{path}
+<div class="ticks">{ticks}</div>
 <h3>By skill{hu_skill}</h3>{skills}
 <p class="muted">{levnote}</p></div>
 
@@ -90,7 +90,7 @@ def _page(L, hist, goal, raw=False):
 <div class="grid"><div><div class="big">{wpm}<small>words / min</small></div>
 <div class="zone"><b style="left:{realpct:.1f}%"></b><b class="raw" style="left:{wpmpct:.1f}%"></b></div><div class="zl"><span style="left:16%">&lt; 60 slow</span><span style="left:44%">60–100 B1</span><span style="left:67%">100–140 B2</span><span style="left:89%">140+ fluent</span></div><div class="leg">▌ your real pace without uh (≈{real}) · ┆ total with uh ({wpm})</div>
 <div class="stat"><div><b>{fill}</b><span>uh / um per 100 words · goal &lt; {fillgoal}</span></div><div><b>≈{real}</b><span>words / min without uh</span></div><div><b>{share}%</b><span>of the lesson you spoke · goal 60%</span></div></div></div>
-<div><div class="muted">Speed by lesson</div><div class="hist">{bars}</div><p class="muted" style="margin-top:26px">{speednote}</p></div></div>
+<div><div class="muted">Your speaking speed progress</div><div class="hist">{bars}</div><div style="height:22px"></div></div></div>
 <div class="tip">{speedtip}</div></div>
 
 <div class="grid"><div class="card"><h2>Better since last time{hu_better}</h2><ul class="ok">{better}</ul></div>
@@ -124,7 +124,7 @@ UA_LABELS = [
  ("<h2>Your speaking speed</h2>", "<h2>Темп вашого мовлення</h2>"), ("<small>words / min</small>", "<small>слів / хв</small>"),
  ("&lt; 60 slow", "&lt; 60 повільно"), ("140+ fluent", "140+ вільно"), ("your real pace without uh", "реальний темп без «е-е»"), ("total with uh", "загалом з «е-е»"),
  ("uh / um per 100 words · goal", "«е-е» на 100 слів · мета"), ("words / min without uh", "слів / хв без «е-е»"), ("of the lesson you spoke · goal 60%", "уроку говорили ви · мета 60%"),
- ("Speed by lesson", "Темп по уроках"), ("<h2>Better since last time</h2>", "<h2>Краще, ніж минулого разу</h2>"), ("<h2>What you do well</h2>", "<h2>Що вам вдається</h2>"),
+ ("Your speaking speed progress", "Ваш прогрес у темпі мовлення"), ("<h2>Better since last time</h2>", "<h2>Краще, ніж минулого разу</h2>"), ("<h2>What you do well</h2>", "<h2>Що вам вдається</h2>"),
  ("<h2>What we did</h2>", "<h2>Що ми робили</h2>"), ("<h2>What to work on</h2>", "<h2>Над чим попрацювати</h2>"),
  ("Patterns that came up several times, not single slips.", "Помилки, які повторювалися кілька разів, а не випадкові."),
  ("<th>Pattern</th><th>You said</th><th>Better</th>", "<th>Що</th><th>Ви сказали</th><th>Краще</th>"),
