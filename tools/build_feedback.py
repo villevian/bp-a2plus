@@ -23,7 +23,8 @@ h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 
 .pin{position:absolute;top:-30px;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap;transition:left 1.2s cubic-bezier(.2,.8,.2,1)}
 .pin.now{color:#1d2433}.pin.now:after{content:"";display:block;width:3px;height:22px;background:#1d2433;margin:2px auto 0;border-radius:2px}
 .pin.goal{color:#7a3fd1}.pin.goal:after{content:"";display:block;width:0;height:22px;border-left:3px dashed #7a3fd1;margin:2px auto 0}
-.pin.old{color:#9aa4bb;font-weight:600}.pin.old:after{content:"";display:block;width:2px;height:22px;background:#c5cbe0;margin:2px auto 0}
+.dot{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#fff;border:2px solid #9aa4bb}
+.path{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:#4a5570;margin:4px 0 14px}.path b{color:#1d2433}.path i{font-style:normal;color:#9aa4bb}
 .sk{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:10px;margin:9px 0;font-size:14px}
 .bar{height:9px;border-radius:99px;background:#eef1f7;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;transition:width 1.2s}
 /* speed */
@@ -61,7 +62,9 @@ def _page(L, hist, goal, raw=False):
     HUA = L.get("h_ua", {})
     hu = lambda k: (' <span class="ua" style="font-weight:500">· %s</span>' % HUA[k]) if k in HUA else ""
     cur = L["level"]
-    pins = "".join('<div class="pin old" style="left:%.1f%%">%s</div>' % (lvpos(h["level"]["overall"]), h["date"][8:10] + "." + h["date"][5:7]) for h in hist[:-1])
+    dd = lambda h: h["date"][8:10] + "." + h["date"][5:7]
+    pins = "".join('<span class="dot" style="left:%.1f%%" title="%s · %s"></span>' % (lvpos(h["level"]["overall"]), dd(h), h["level"]["label"]) for h in hist[:-1])
+    path = '<div class="path">' + ' <i>→</i> '.join(('%s <b>%s</b>' % (("📍 Start " if i == 0 else "") + dd(h) if h is not L else "Now " + dd(h), h["level"]["label"])) for i, h in enumerate(hist)) + '</div>' 
     skills = ""
     for name, v, lab in cur["skills"]:
         col = "#4cbf7a" if v >= 3 else ("#f5c04a" if v >= 2 else "#ff9a6b")
@@ -78,7 +81,7 @@ def _page(L, hist, goal, raw=False):
 <div class="card"><h2>Where you are now{hu_now}</h2>
 <div class="scale"><div class="fill" data-w="{curpct:.1f}" style="width:0"></div>{pins}
 <div class="pin now" style="left:{curpct:.1f}%">You · {curlab}</div><div class="pin goal" style="left:{goalpct:.1f}%">Goal · {goallab}</div></div>
-<div class="ticks">{ticks}</div>
+<div class="ticks">{ticks}</div>{path}
 <h3>By skill{hu_skill}</h3>{skills}
 <p class="muted">{levnote}</p></div>
 
@@ -103,7 +106,7 @@ def _page(L, hist, goal, raw=False):
 {extra}<div class="card"><h2>Next lesson{hu_next}</h2><p style="margin:0">{next}</p></div>
 <footer>Valentyna Hordiienko · Middle Learning Architect</footer>
 """.format(datehuman=L["datehuman"], title=H.escape(L["title"]), lead=L["lead"], curpct=lvpos(cur["overall"]), curlab=cur["label"],
-           goalpct=lvpos(goal["level"]), goallab=goal["label"], pins=pins, ticks="".join("<span>%s</span>" % x for x in LV), skills=skills,
+           goalpct=lvpos(goal["level"]), goallab=goal["label"], pins=pins, path=path, ticks="".join("<span>%s</span>" % x for x in LV), skills=skills,
            levnote=cur["note"], wpm=sp["wpm"], wpmpct=min(sp["wpm"], zmax) / zmax * 100, realpct=min(sp["real"], zmax) / zmax * 100, fill=sp["fillers"], fillgoal=sp["fillgoal"],
            real=sp["real"], share=sp["share"], bars=bars, speednote=sp["note"], speedtip=sp["tip"],
            better="".join("<li>%s</li>" % x for x in L["better"]), well="".join("<li>%s</li>" % x for x in L["well"]),
