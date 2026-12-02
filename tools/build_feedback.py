@@ -119,7 +119,7 @@ def _page(L, hist, goal, raw=False):
 
 
 UA_LABELS = [
- ("🏠 My dashboard", "🏠 Мій кабінет"), ("📅 All feedback", "📅 Усі відгуки"), ("Lesson feedback · ", "Відгук про урок · "),
+ ("🏠 My dashboard", "🏠 Мій кабінет"), ("🎯 Our focus now", "🎯 Наш фокус зараз"), ("What we practise in every lesson and every homework until it becomes automatic.", "Те, що ми тренуємо на кожному уроці й у кожній домашці, поки це не стане автоматичним."), ("📅 All feedback", "📅 Усі відгуки"), ("Lesson feedback · ", "Відгук про урок · "),
  ("<h2>Where you are now</h2>", "<h2>Де ви зараз</h2>"), (">You · ", ">Ви · "), (">Goal · ", ">Мета · "), ("<h3>By skill</h3>", "<h3>За навичками</h3>"),
  ("<h2>Your speaking speed</h2>", "<h2>Темп вашого мовлення</h2>"), ("<small>words / min</small>", "<small>слів / хв</small>"),
  ("&lt; 60 slow", "&lt; 60 повільно"), ("140+ fluent", "140+ вільно"), ("your real pace without uh", "реальний темп без «е-е»"), ("total with uh", "загалом з «е-е»"),
