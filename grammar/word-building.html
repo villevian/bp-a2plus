@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grammar: prefixes & suffixes</title>
+<style>
+:root{--bg:#f6f7f8;--card:#fff;--ink:#1a1a1b;--muted:#6b6f73;--line:#e3e5e8;--neg:#c2410c;--neg-soft:#fff1e8;--ed:#2563eb;--ed-soft:#eaf1ff;--ing:#db2777;--ing-soft:#fdecf4;--ok:#0f8a5f;--ok-soft:#e8f7f0;--or:#ff4500;--ex:#2f6fb3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.top{max-width:1000px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top a{color:var(--or);text-decoration:none;font-weight:700;font-size:14px}h1{font-size:19px;margin:0}
+.top input{margin-left:auto;font:inherit;font-size:15px;border:2px solid var(--line);border-radius:999px;padding:7px 14px;width:240px}
+nav{max-width:1000px;margin:0 auto;padding:0 16px 10px;display:flex;gap:6px;flex-wrap:wrap}
+nav a{font-size:14px;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+main{max-width:1000px;margin:0 auto;padding:18px 16px 60px}
+h2{font-size:18px;margin:26px 0 10px;scroll-margin-top:120px}
+.lead{margin:0 0 12px;color:#333}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card.neg{border-top:4px solid var(--neg)}.card.ed{border-top:4px solid var(--ed)}.card.ing{border-top:4px solid var(--ing)}.card.ok{border-top:4px solid var(--ok)}
+.card h3{margin:0 0 4px;font-size:16px}.neg h3{color:var(--neg)}.ed h3{color:var(--ed)}.ing h3{color:var(--ing)}.ok h3{color:var(--ok)}
+.rule{font-size:14px;color:var(--muted);margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}
+.chip{border-radius:999px;padding:3px 11px;font-size:14.5px;background:#f1f2f4}.neg .chip{background:var(--neg-soft);color:#9a3412}.ok .chip{background:var(--ok-soft);color:#0b6b4a}
+.chip.hit{outline:3px solid #fbbf24}
+.ex{color:var(--ex);font-style:italic;margin:4px 0}.ex b{font-style:normal;color:var(--ink);background:#fff7d6;padding:0 3px;border-radius:4px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left;font-size:15px}
+th{background:#fafafa}th.e{color:var(--ed)}th.i{color:var(--ing)}
+td.v{font-weight:800;white-space:nowrap}td .ua{color:var(--muted);font-size:13.5px;display:block}
+td.e b{color:var(--ed)}td.i b{color:var(--ing)}
+.tip{background:#fff6e0;border:1px solid #f5d79e;border-radius:10px;padding:12px 14px;font-size:15px;margin-top:14px}
+.fam{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0}.fam span{background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-weight:600}.fam i{color:var(--muted);font-style:normal}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:0 0 30px}
+@media print{header{position:static}.top input,nav{display:none}}
+</style></head><body>
+<header><div class="top"><a href="index.html">← Grammar</a><h1>🧩 Prefixes &amp; suffixes</h1><input id="q" placeholder="🔍 Знайти слово: tired, unexpected…"></div>
+<nav><a href="#neg">Не-: un / in / ir / dis</a><a href="#ful">-ful / -less</a><a href="#able">-able</a><a href="#eding">-ed чи -ing</a><a href="#ly">-ly</a><a href="#fam">Сім'я слова</a></nav></header>
+<main>
+<p class="lead">Префікс стоїть <b>на початку</b> слова й змінює сенс (<i>happy → <b>un</b>happy</i>). Суфікс стоїть <b>у кінці</b> й змінює частину мови (<i>expect → expect<b>ed</b> → unexpected<b>ly</b></i>). Знаючи кілька префіксів і суфіксів, ви розумієте десятки нових слів без словника.</p>
+
+<h2 id="neg">1. Протилежне значення: «не-»</h2>
+<div class="grid">
+ <div class="card neg"><h3>un- = «не-» (найчастіший)</h3><p class="rule">Якщо не знаєте, який префікс, найчастіше це <b>un-</b>.</p>
+  <div class="chips">unhappy unimportant uncomfortable unexpected unfriendly unfair unusual unclear unsuccessful unreliable unavailable unbelievable unknown</div>
+  <p class="ex">It was a very <b>unexpected</b> visit.</p><p class="ex">This information is <b>unimportant</b>.</p></div>
+ <div class="card neg"><h3>in- / im- / il- / ir-</h3><p class="rule">Той самий «не-», але форма залежить від першої літери слова.</p>
+  <div class="chips">incorrect incomplete independent inflexible impossible impolite impatient illegal irresponsible irregular irrelevant</div>
+  <p class="ex"><b>im-</b> перед m / p: <b>impossible</b>, <b>impatient</b> · <b>il-</b> перед l: <b>illegal</b> · <b>ir-</b> перед r: <b>irresponsible</b></p></div>
+ <div class="card neg"><h3>dis- = «не-» або «навпаки»</h3>
+  <div class="chips">dishonest disagree dislike disappear disorganised disconnect</div>
+  <p class="ex">I <b>disagree</b> with you. · He's <b>dishonest</b>.</p></div>
+ <div class="card ok"><h3>Як вчити</h3><p class="rule">Логіки тут мало (<i>unreliable</i>, але <i>irresponsible</i>), тому вчимо <b>парами</b>.</p>
+  <p class="ex">correct – <b>in</b>correct · reliable – <b>un</b>reliable · responsible – <b>ir</b>responsible</p>
+  <p class="ex">Не знаєте точно? Скажіть з <b>un-</b> — вас зрозуміють, а виправлять, якщо що.</p></div>
+</div>
+
+<h2 id="ful">2. -ful / -less: «повний» і «без»</h2>
+<table><thead><tr><th>Слово</th><th>-ful = сповнений</th><th>-less = без</th></tr></thead><tbody>
+<tr><td class="v">care</td><td><b>careful</b><span class="ua">обережний, уважний</span></td><td><b>careless</b><span class="ua">недбалий</span></td></tr>
+<tr><td class="v">hope</td><td><b>hopeful</b><span class="ua">сповнений надії</span></td><td><b>hopeless</b><span class="ua">безнадійний</span></td></tr>
+<tr><td class="v">use</td><td><b>useful</b><span class="ua">корисний</span></td><td><b>useless</b><span class="ua">марний</span></td></tr>
+<tr><td class="v">power</td><td><b>powerful</b><span class="ua">потужний</span></td><td><b>powerless</b><span class="ua">безсилий</span></td></tr>
+<tr><td class="v">colour</td><td><b>colourful</b><span class="ua">кольоровий</span></td><td><b>colourless</b><span class="ua">безбарвний</span></td></tr>
+</tbody></table>
+<div class="tip">⚠️ Не до кожного слова: <b>healthy</b> (здоровий), а не <i>healthful</i>. · Жартома можна: <i>I'm phoneless today</i> — вас зрозуміють.</div>
+
+<h2 id="able">3. -able / -ible: «можна зробити»</h2>
+<div class="grid">
+ <div class="card ok"><h3>дієслово + -able = те, що можна…</h3>
+  <div class="chips">readable washable reusable manageable comfortable reliable available affordable flexible</div>
+  <p class="ex">This text is <b>readable</b> — його можна прочитати.</p><p class="ex">The price is <b>affordable</b> — ціну можна собі дозволити.</p></div>
+ <div class="card neg"><h3>un- + -able = не можна</h3>
+  <div class="chips">unbelievable unavailable unreliable uncomfortable unforgettable</div>
+  <p class="ex">The manager is <b>unavailable</b> today.</p><p class="ex">It was an <b>unforgettable</b> trip.</p></div>
+</div>
+
+<h2 id="eding">4. -ed чи -ing: я відчуваю чи воно таке</h2>
+<p class="lead">Беремо дієслово (<i>to tire</i> — втомлювати) і робимо з нього два прикметники. <b style="color:var(--ed)">-ed</b> — <b>як я почуваюся</b> (на мене вплинуло). <b style="color:var(--ing)">-ing</b> — <b>яка річ чи людина</b> (вона викликає це відчуття).</p>
+<table><thead><tr><th>Дієслово</th><th class="e">-ed · я відчуваю</th><th class="i">-ing · воно таке</th></tr></thead><tbody>
+<tr><td class="v">tire<span class="ua">втомлювати</span></td><td class="e">I'm <b>tired</b> after three hours of meetings.</td><td class="i">It was a <b>tiring</b> hike.</td></tr>
+<tr><td class="v">interest<span class="ua">цікавити</span></td><td class="e">I'm <b>interested</b> in AI.</td><td class="i">She is an <b>interesting</b> person to talk to.</td></tr>
+<tr><td class="v">bore<span class="ua">навіювати нудьгу</span></td><td class="e">The kids got <b>bored</b> at the bus stop.</td><td class="i">The presentation was <b>boring</b>.</td></tr>
+<tr><td class="v">motivate<span class="ua">мотивувати</span></td><td class="e">I felt <b>motivated</b> after the talk.</td><td class="i">My manager's feedback was <b>motivating</b>.</td></tr>
+<tr><td class="v">confuse<span class="ua">заплутувати</span></td><td class="e">I'm <b>confused</b> — two different answers!</td><td class="i">The instructions were <b>confusing</b>.</td></tr>
+<tr><td class="v">surprise<span class="ua">дивувати</span></td><td class="e">We were <b>surprised</b> to see our old teacher.</td><td class="i">The amount of food was <b>surprising</b>.</td></tr>
+<tr><td class="v">excite<span class="ua">захоплювати</span></td><td class="e">I'm <b>excited</b> about the trip.</td><td class="i">It's an <b>exciting</b> project.</td></tr>
+<tr><td class="v">annoy<span class="ua">дратувати</span></td><td class="e">I'm <b>annoyed</b> with the traffic.</td><td class="i">The noise is <b>annoying</b>.</td></tr>
+<tr><td class="v">relax<span class="ua">розслабляти</span></td><td class="e">I feel <b>relaxed</b> at the beach.</td><td class="i">A walk is <b>relaxing</b>.</td></tr>
+<tr><td class="v">disappoint<span class="ua">розчаровувати</span></td><td class="e">She was <b>disappointed</b> — the line was too long.</td><td class="i">The result was <b>disappointing</b>.</td></tr>
+</tbody></table>
+<div class="tip">⚠️ <b>I'm boring</b> = я нудна людина 😅 · <b>I'm bored</b> = мені нудно. Про свої відчуття — завжди <b>-ed</b>.</div>
+
+<h2 id="ly">5. -ly: прикметник → прислівник (як?)</h2>
+<div class="grid">
+ <div class="card ok"><h3>прикметник + -ly</h3>
+  <div class="chips">quickly carefully usually unexpectedly responsibly irresponsibly comfortably</div>
+  <p class="ex">She came <b>unexpectedly</b>. · She acts <b>responsibly</b>.</p></div>
+ <div class="card ok"><h3>Особливі</h3>
+  <p class="ex">-ble → <b>-bly</b>: responsible → <b>responsibly</b>, comfortable → <b>comfortably</b></p>
+  <p class="ex">good → <b>well</b> · hard → <b>hard</b> (не <i>hardly</i>: <i>hardly</i> = ледве)</p>
+  <p class="ex">It was a very <b>hard</b> day. I worked <b>hard</b>.</p></div>
+</div>
+
+<h2 id="fam">6. Сім'я слова: збираємо все разом</h2>
+<div class="card"><div class="fam"><span>expect</span><i>→</i><span>expected</span><i>→</i><span>unexpected</span><i>→</i><span>unexpectedly</span><i>·</i><span>expectation</span></div>
+<p class="ex">My friend came to Lisbon <b>unexpectedly</b>. It was an <b>unexpected</b> visit.</p>
+<div class="fam"><span>response</span><i>→</i><span>responsible</span><i>→</i><span>irresponsible</span><i>→</i><span>responsibly</span><i>·</i><span>responsibility</span></div>
+<p class="ex">He took <b>responsibility</b> for the project.</p>
+<div class="fam"><span>interest</span><i>→</i><span>interested</span><i>/</i><span>interesting</span><i>→</i><span>uninteresting</span></div></div>
+<div class="tip">💡 Нове слово? Розберіть його на шматочки: <b>un</b> + <b>expect</b> + <b>ed</b> + <b>ly</b> = «не» + «очікувати» + прикметник + «як?» → <i>неочікувано</i>.</div>
+</main>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+<script>
+document.querySelectorAll('.chips').forEach(c=>{c.innerHTML=c.textContent.trim().split(/[ \n\t]+/).map(w=>`<span class="chip">${w}</span>`).join('')});
+document.getElementById('q').oninput=e=>{const q=e.target.value.trim().toLowerCase();let first=null;
+ document.querySelectorAll('.chip,td,.fam span').forEach(c=>{const hit=q.length>1&&c.textContent.toLowerCase().includes(q);c.classList.toggle('hit',hit);c.style.outline=hit&&!c.classList.contains('chip')?'3px solid #fbbf24':'';if(hit&&!first)first=c});
+ if(first)first.scrollIntoView({behavior:'smooth',block:'center'})};
+</script></body></html>
