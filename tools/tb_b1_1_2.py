@@ -30,9 +30,10 @@ def build(blk, ul, say, step):
       "<b>5–10</b> Warm-up: повторення 1.1",
       "<b>10–25</b> Його історії вголос (співбесіда)",
       "<b>25–28</b> Lead-in: LinkedIn",
-      "<b>28–38</b> Listening: радіо-шоу з рекрутеркою",
-      "<b>38–45</b> Граматика порад",
-      "<b>45–55</b> Speaking: профіль Олени і його LinkedIn",
+      "<b>28–35</b> Video: 5 порад для LinkedIn (Jeff Su)",
+      "<b>35–42</b> Listening: радіо-шоу з рекрутеркою (тільки 4 і 5)",
+      "<b>42–48</b> Граматика порад (7A і 8)",
+      "<b>48–55</b> Speaking: профіль Олени і його LinkedIn",
       "<b>55–60</b> Помилки, домашка, до побачення",
       "Listening 2 (упр. 9–11) і ★ Advanced → домашка."])) +
      blk("watch", "Правило виправлень на весь урок", ul([
@@ -127,7 +128,28 @@ def build(blk, ul, say, step):
       A("<p><i>LinkedIn, GitHub, Djinni, DOU. / You shouldn’t put your salary or personal problems. Old photos. / Yes, my team lead told me to learn English – it was useful.</i></p>"),
       F(["<i>advices</i> → <b>advice</b> (без -s) / <b>a piece of advice</b>",
          "<i>He told me learn</i> → <b>He told me to learn</b>"]))))
-    S.append(("a6", "28–38 Listening", sec("a6", "Listening · Tech Careers Live, упр. 3–6 (екран Listening)", "10 хв",
+    S.append(("av", "28–35 Video", sec("av", "Video · 5 must-know LinkedIn profile tips (екран Video)", "7 хв",
+      G("Він бачить конкретні, перевірені даними поради для LinkedIn і вирішує, що змінить у своєму профілі. Це готує ґрунт для Speaking у кінці уроку."),
+      Q("<p><b>V A</b> Watch the video. Write down the tips. Which tip surprised you?</p>"
+        "<p><b>V B</b> Look at your own LinkedIn. Which tip will you follow first? Why?</p>"
+        "<p>Відео: Jeff Su, <a href='https://www.youtube.com/watch?v=B4OhuzwLc9o' target='_blank'>5 MUST-KNOW LinkedIn Profile Tips for Job Seekers</a> (~8 хв, можна 0.9 швидкості, субтитри CC). "
+        "Якщо часу мало — дивіться до 4-ї поради.</p>"),
+      T("Recruiters find you on LinkedIn first. Let’s watch a short video with five tips. Write down the tips while you watch.",
+        "OK, what are the five tips?",
+        "Which tip surprised you?",
+        "Look at your own LinkedIn. Which tip will you follow first? Why?"),
+      A("<p><b>5 порад з відео:</b></p><ol>"
+        "<li><b>Photo and banner</b> — професійне фото (усмішка, голова і плечі) і фон-банер.</li>"
+        "<li><b>Headline</b> — не тільки посада, а посада + одне речення про те, яку цінність ти даєш.</li>"
+        "<li><b>About section keywords</b> — взяти ключові слова з 10+ вакансій: LinkedIn шукає як Google.</li>"
+        "<li><b>Skills</b> — додати 5 навичок і отримати хоча б одне endorsement на кожну.</li>"
+        "<li><b>Custom URL</b> — короткий власний лінк; CV з лінком на LinkedIn отримують відповідь на 71% частіше.</li></ol>"
+        "<p>Цифра з відео: All-Star профілі в <b>40 разів</b> частіше отримують повідомлення від рекрутерів.</p>"
+        "<p>Очікувано від нього: <i>The headline tip surprised me – my headline is just “.NET Developer”. I’ll add one sentence about what I do. / I should add keywords from job descriptions to my About section.</i></p>"),
+      F(["<i>It surprised me that…</i> ✓, але <i>I was surprising</i> → <b>I was surprised</b>",
+         "<i>I will follow the tip about headline</i> → <b>the tip about the headline</b>",
+         "<i>I should to add</i> → <b>I should add</b>"]))))
+    S.append(("a6", "35–42 Listening", sec("a6", "Listening · Tech Careers Live, упр. 3–6 (екран Listening)", "7 хв (якщо мало часу — тільки 4 і 5)",
       G("Він чує від справжньої рекрутерки ту саму ідею — show, don’t tell — і тренує розуміння на слух."),
       Q("<p><b>3</b> A junior developer has called <i>Tech Careers Live</i>, a phone-in show with a tech recruiter, to ask how he can make his LinkedIn profile more noticeable. 1 What advice do you think he gets? 2 What advice would you give?</p>"
         "<p><b>4</b> Listen (🎧 1.01). Were any of your ideas mentioned? What advice did the host give?</p>"
@@ -152,7 +174,7 @@ def build(blk, ul, say, step):
       A("<p><i>I review my colleagues’ pull requests every day – that shows critical thinking. / I explain tasks to junior developers – that shows communication.</i></p>"),
       F(["<i>She said him</i> → <b>She told him</b> / <b>She said that…</b>",
          "<i>that shows I’m good in</i> → <b>good at</b>"]))))
-    S.append(("a7", "38–45 Граматика", sec("a7", "Граматика порад · упр. 7–8 (екрани Grammar)", "7 хв",
+    S.append(("a7", "42–48 Граматика", sec("a7", "Граматика порад · упр. 7–8 (екрани Grammar)", "6 хв (7A і 8; 7C — якщо є час)",
       G("Він дає поради правильними фразами і не плутає форму дієслова після них (його фокус: -ing чи to)."),
       Q("<p><b>7A</b> Complete with: <i>could · How · ought · should · Why don’t you · Why not try</i></p>" + ol([
         "___ deleting everything you’ve written about yourself?",
@@ -187,7 +209,7 @@ def build(blk, ul, say, step):
       F(["<i>How about add</i> → <b>How about adding</b>",
          "<i>You should to</i> → <b>You should</b>",
          "<i>Why don’t you adding</i> → <b>Why don’t you add</b>"]))))
-    S.append(("a8", "45–55 Speaking", sec("a8", "Speaking · профіль Олени і його LinkedIn, упр. 12–13", "10 хв",
+    S.append(("a8", "48–55 Speaking", sec("a8", "Speaking · профіль Олени і його LinkedIn, упр. 12–13", "7 хв",
       G("Він використовує поради в живій розмові: спершу для чужого профілю, потім — для свого LinkedIn."),
       Q("<p><b>12</b> Read the profile and give advice to Olena.</p>"
         "<p><b>Olena Koval · QA Engineer</b><br><i>“Hard-working and detail-oriented QA engineer with 3 years of experience. Team player with good communication skills. Passionate about quality. Looking for new opportunities.”</i><br>Skills: testing, Jira, SQL</p>"
