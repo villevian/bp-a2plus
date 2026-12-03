@@ -2,6 +2,7 @@ LEVEL = "B2+"
 ACC, ACC2 = "#2f9a74", "#dcf0e6"          # mint, same as B2+
 GRAD = ("#1f7d5c", "#4fb58c")
 TEACHER = True
+FEEDBACK = True                            # "📝 Lesson feedback" link on the home page → feedback/index.html
 CLIENT = "Zvenyhora"
 LEGEND = ("adapted to the cheese business: shoppers, retail chains, production", "new topic for the dairy industry")
 VARIANTS = {"1.1": ["all"]}

@@ -187,7 +187,7 @@ import time
 BUILD=time.strftime("%Y%m%d%H%M")
 TLINK='<div style="text-align:right;padding:8px 22px 0"><a href="teacher/index.html" style="font-size:14px;color:#9a6b00;font-weight:600;text-decoration:none;border:1.5px solid #f2b631;border-radius:14px;padding:3px 12px">📘 Teacher’s Book</a></div>' if (CFG and getattr(CFG,"TEACHER",False)) else ""
 _btn='<a href="%s" style="font-size:15px;color:__ACC__;font-weight:600;text-decoration:none;border:1.5px solid __ACC__;border-radius:14px;padding:4px 14px;margin-left:8px">%s</a>'
-_links=([ _btn % ("glossary.html","📖 Glossary") ] if (getattr(CFG,"GLOSSARY",False) if CFG else LVL=="A2+") else [])+([ _btn % ("vocab.html","📚 My vocabulary · train words") ] if (CFG and getattr(CFG,"VOCAB",False)) else [])
+_links=([ _btn % ("glossary.html","📖 Glossary") ] if (getattr(CFG,"GLOSSARY",False) if CFG else LVL=="A2+") else [])+([ _btn % ("vocab.html","📚 My vocabulary · train words") ] if (CFG and getattr(CFG,"VOCAB",False)) else [])+([ _btn % ("feedback/index.html","📝 Lesson feedback") ] if (CFG and getattr(CFG,"FEEDBACK",False)) else [])  # cfg FEEDBACK=True: link to the lesson-feedback calendar (build_feedback.py)
 VLINK=('<div style="text-align:right;padding:8px 22px 0">'+"".join(_links)+"</div>") if _links else ""
 LEG=getattr(CFG,"LEGEND",("modern context: video calls, Slack, Jira","new topic: AI, current problems")) if CFG else ("modern context: video calls, Slack, Jira","new topic: AI, current problems")
 _stu = getattr(CFG, "STUDENT", None) if CFG else None
