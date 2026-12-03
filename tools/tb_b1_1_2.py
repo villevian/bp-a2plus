@@ -11,6 +11,11 @@ def build(blk, ul, say, step):
         return blk("watch", "✏️ Якщо каже так — виправ", ul(xs))
     def D(html):  # what he does
         return blk("run", "👉 Що він робить", html)
+    def G(t):    # outcome
+        return blk("aim", "🎯 Outcome — навіщо цей крок", "<p>%s</p>" % t)
+    def Q(h):    # task as the student sees it
+        return blk("tgt", "📄 Завдання (як у студента на екрані)", h)
+    def ol(xs): return "<ol>" + "".join("<li>%s</li>" % x for x in xs) + "</ol>"
     def sec(sid, title, time, *parts):
         return '<section id="%s" class="sec"><div class="bsec">%s <span class="time">⏱ %s</span></div>%s</section>' % (sid, title, time, "".join(parts))
 
@@ -37,12 +42,14 @@ def build(blk, ul, say, step):
 
     S = []
     S.append(("a1", "0–3 Привіт", sec("a1", "Привітання", "3 хв",
+      G("Розігрів: він говорить англійською з першої хвилини, ти чуєш, з якими помилками він сьогодні прийшов."),
       T("Hi Taras! How are you?", "How’s your day going?", "Did you do anything interesting since Monday?"),
       A("<p>Вільна відповідь, 2–4 речення. Наприклад: <i>I’m fine, thanks. Today I’m working from home. On Tuesday I had a long meeting…</i></p>"),
       F(["<i>Yesterday I am work</i> → <b>Yesterday I worked</b>",
          "<i>I not have time</i> → <b>I didn’t have time</b>",
          "<i>in this week</i> → <b>this week</b>"]))))
     S.append(("a2", "3–5 Мета", sec("a2", "Що сьогодні робимо і навіщо", "2 хв",
+      G("Він розуміє, до чого ми йдемо: від «я маю навички» до «я доводжу навички фактами, як на співбесіді»."),
       T("Last time you named your skills: flexible, team player, can-do attitude.",
         "But at an interview everybody says “I’m a team player”. Recruiters don’t remember it.",
         "So today you’ll learn to <b>prove</b> your skills – with real stories, with facts. Like at an interview in an American company.",
@@ -52,6 +59,12 @@ def build(blk, ul, say, step):
       blk("run", "🇺🇦 Якщо не зрозумів — коротко українською",
         "<p>«Минулого разу ти назвав свої навички. Але на співбесіді всі кажуть ‘я командний гравець’, і рекрутер це не запам’ятовує. Сьогодні вчимося доводити навички фактами — короткими історіями. Це те, що в тебе спитають на співбесіді.»</p>"))))
     S.append(("a3", "5–10 Warm-up", sec("a3", "Warm-up · повторення 1.1 (екран Warm-up)", "5 хв",
+      G("Повторюємо граматику й навички з 1.1, щоб використати їх сьогодні в історіях."),
+      Q("<p><b>R A</b> Quick recap of last lesson. Choose the correct option.</p>" + ol([
+        "I’m interested ___ AI tools. <i>(in / to)</i>", "I enjoy ___ new things. <i>(to learn / learning)</i>",
+        "I decided ___ my profile. <i>(to update / updating)</i>", "I work in ___ distributed team. <i>(a / the)</i>",
+        "Right now I ___ on a new feature. <i>(work / ’m working)</i>", "I usually ___ code in the morning. <i>(review / am reviewing)</i>"]) +
+        "<p><b>R B</b> Name 5 transferable skills from 1.1 you have. Give one fact for each.</p>"),
       T("Let’s start with a quick recap. Open the lesson, Warm-up, exercise R A.",
         "Read each sentence aloud and choose the answer."),
       D("<p>Читає 6 речень, вибирає варіант, натискає Check. Якщо помиляється — питаєш «Why?», правило каже він.</p>"),
@@ -65,6 +78,9 @@ def build(blk, ul, say, step):
       F(["<i>I am flexibility</i> → <b>I’m flexible</b> / <b>I showed flexibility</b>",
          "<i>last month I change</i> → <b>last month I changed</b>"]))))
     S.append(("a4", "10–25 Історії", sec("a4", "Його історії вголос — співбесіда", "15 хв",
+      G("Він розповідає 2 історії зі свого досвіду за 2 хвилини, без тексту, за схемою: на кону → рішення → результат з числом → висновок. Це головна навичка для співбесіди."),
+      Q("<p>Його домашка, крок <b>5D Story bank</b>: <i>Write 3 short stories from your work (4–5 sentences each): a conflict, a failure, a hard decision. Use the 4 steps: what was at stake · what I decided and why · what happened (+ a number) · what I learned.</i></p>"
+        "<p>На уроці він їх <b>не читає</b> — розповідає з пам’яті.</p>"),
       blk("big", "Що це таке",
         "<p>У домашці (крок 5D) він <b>написав</b> 3 короткі історії зі своєї роботи. Зараз ти — інтерв’юер, а він розповідає їх <b>усно, без тексту</b>, по 2 хвилини. "
         "Схема кожної історії: <b>що було на кону → що я вирішив → що сталося (число) → чого навчився</b>.</p>"),
@@ -97,6 +113,13 @@ def build(blk, ul, say, step):
          "<i>I learn that</i> → <b>I learned that</b>",
          "Немає числа в результаті → питай «Give me a number.»"]))))
     S.append(("a5", "25–28 Lead-in", sec("a5", "Lead-in · упр. 1–2 (екран Lead-in)", "3 хв",
+      G("Переходимо до теми книги: онлайн-профіль — перше, що бачить рекрутер."),
+      Q("<p><b>1</b> Discuss the questions.</p>" + ol([
+        "Can you name three or four different professional or social platforms that people in IT use?",
+        "What role does LinkedIn (or GitHub, Djinni, X…) play in finding a new job in tech?",
+        "What information does a profile on a professional networking site usually have?",
+        "Is there anything you should avoid putting in an online profile? What? Why?"]) +
+        "<p><b>2</b> Have you ever received any advice about your career? Talk about: who gave it to you · what he/she said · if the advice was useful.</p>"),
       T("Great. Now let’s move to the book. You told me stories – but recruiters often see you first on LinkedIn.",
         "What platforms do people in IT use to find a job?",
         "What should you never put in your LinkedIn profile?",
@@ -105,6 +128,16 @@ def build(blk, ul, say, step):
       F(["<i>advices</i> → <b>advice</b> (без -s) / <b>a piece of advice</b>",
          "<i>He told me learn</i> → <b>He told me to learn</b>"]))))
     S.append(("a6", "28–38 Listening", sec("a6", "Listening · Tech Careers Live, упр. 3–6 (екран Listening)", "10 хв",
+      G("Він чує від справжньої рекрутерки ту саму ідею — show, don’t tell — і тренує розуміння на слух."),
+      Q("<p><b>3</b> A junior developer has called <i>Tech Careers Live</i>, a phone-in show with a tech recruiter, to ask how he can make his LinkedIn profile more noticeable. 1 What advice do you think he gets? 2 What advice would you give?</p>"
+        "<p><b>4</b> Listen (🎧 1.01). Were any of your ideas mentioned? What advice did the host give?</p>"
+        "<p><b>5</b> Listen again. True or false?</p>" + ol([
+        "Dan has recently had a job interview.", "He doesn’t know how to make contacts in his industry.",
+        "Jenny doesn’t recommend using professional networking sites.", "Dan wants advice about how to improve his online profile.",
+        "Jenny asks Dan for specific examples that show his qualities.", "Dan has experience in web design.",
+        "At weekends he teaches adults how to climb.", "He liked Jenny’s advice."]) +
+        "<p><b>6</b> How could you follow Jenny’s advice? What do you do that shows transferable skills?</p>"
+        "<p><b>Про що аудіо:</b> Dan — junior-розробник, розсилає CV, ніхто не відповідає. Jenny: прибери «hard-working, team player», дай приклади. Виявляється, він зробив сайт (web design) і по вихідних вчить <b>дітей</b> лазити по скелях (не дорослих). Порада йому подобається.</p>"),
       T("Now we’ll listen to a radio show. A junior developer, Dan, calls a tech recruiter, Jenny. Nobody notices his LinkedIn profile.",
         "Before we listen: what advice do you think she gives him? What would you say to him?"),
       A("<p><i>She probably says he should add projects. / I would tell him to add numbers and results.</i></p>"),
@@ -120,6 +153,25 @@ def build(blk, ul, say, step):
       F(["<i>She said him</i> → <b>She told him</b> / <b>She said that…</b>",
          "<i>that shows I’m good in</i> → <b>good at</b>"]))))
     S.append(("a7", "38–45 Граматика", sec("a7", "Граматика порад · упр. 7–8 (екрани Grammar)", "7 хв",
+      G("Він дає поради правильними фразами і не плутає форму дієслова після них (його фокус: -ing чи to)."),
+      Q("<p><b>7A</b> Complete with: <i>could · How · ought · should · Why don’t you · Why not try</i></p>" + ol([
+        "___ deleting everything you’ve written about yourself?",
+        "___ take your description of yourself and for each word, think of an example from your own experience?",
+        "___ about telling me about something creative that you’ve done?",
+        "You really ___ put that on your profile – you designed and built a website.",
+        "You ___ consider putting something about that on your profile.",
+        "You ___ to think outside the box."]) +
+        "<p><b>7B</b> What verb form follows: How about · Why not try · Why don’t you · should · could · ought? (-ing / verb / to + verb)</p>"
+        "<p><b>7C</b> Choose the correct option.</p>" + ol([
+        "Why don’t you (send / to send) your CV to a few start-ups?", "How about (to set up / setting up) a GitHub portfolio?",
+        "You should (to research / research) the companies you’re interested in.", "Why not try (make / making) a short demo video of your project?",
+        "You ought (to spend / spending) some time improving your LinkedIn profile.", "You could (think / to think) about meeting some people who work in AI.",
+        "What about (asking / to ask) your team lead for a recommendation?"]) +
+        "<p><b>8</b> Correct the errors.</p>" + ol([
+        "You shouldn’t to use words that explain the obvious – like hard-working.", "Why don’t you trying giving more details about your IT skills?",
+        "Should you show your transferable skills rather than explaining them.", "What about join some online communities to make more contacts?",
+        "Why not to try writing a blog about your experience?", "You could doing some open-source work, then add it to your profile.",
+        "How about to include more information about your side projects?", "You ought give some information about the languages you speak."])),
       T("Jenny gives advice in different ways. Let’s look at how.",
         "Do exercise 7 A, B and C on your own and press Check."),
       A("<p><b>7A:</b> 1 Why not try · 2 Why don’t you · 3 How · 4 should · 5 could · 6 ought</p>"
@@ -136,6 +188,11 @@ def build(blk, ul, say, step):
          "<i>You should to</i> → <b>You should</b>",
          "<i>Why don’t you adding</i> → <b>Why don’t you add</b>"]))))
     S.append(("a8", "45–55 Speaking", sec("a8", "Speaking · профіль Олени і його LinkedIn, упр. 12–13", "10 хв",
+      G("Він використовує поради в живій розмові: спершу для чужого профілю, потім — для свого LinkedIn."),
+      Q("<p><b>12</b> Read the profile and give advice to Olena.</p>"
+        "<p><b>Olena Koval · QA Engineer</b><br><i>“Hard-working and detail-oriented QA engineer with 3 years of experience. Team player with good communication skills. Passionate about quality. Looking for new opportunities.”</i><br>Skills: testing, Jira, SQL</p>"
+        "<p><b>What Olena didn’t write:</b> she automated 300 regression tests and cut release testing from 2 days to 4 hours · she runs a monthly QA meetup in Lviv (40 people) · at weekends she teaches teenagers the basics of coding.</p>"
+        "<p><b>13</b> Roleplay: A — backend developer, 6 years, LinkedIn has only job titles and technologies; B — knows tech recruiting, asks <i>What projects…? What results…? What do you do outside work?</i> and gives advice. Then change roles — A is you, with your real profile.</p>"),
       T("Now you are the recruiter. Look at Olena’s profile, exercise 12. I’m Olena.",
         "Hi! My profile isn’t working. Nobody writes to me. What should I change?"),
       D("<p>Він дає поради Олені. <b>Ти граєш Олену і сперечаєшся</b>, щоб він пояснював:</p>"
@@ -154,6 +211,7 @@ def build(blk, ul, say, step):
       F(["<i>I will to add</i> → <b>I’ll add</b>",
          "<i>in my LinkedIn</i> → <b>on my LinkedIn</b> / <b>in my LinkedIn profile</b>"]))))
     S.append(("a9", "55–60 Кінець", sec("a9", "Помилки, домашка, до побачення", "5 хв",
+      G("Він сам виправляє свої помилки з уроку, оцінює, що було легко/важко, і знає домашку."),
       T("Let’s look at some sentences from today. Can you find the mistake?"),
       D("<p>Покажи на екрані 3–4 його речення з уроку з помилками (з твоїх записів). Він виправляє сам.</p>"),
       T("What was easy today? What was hard?"),
