@@ -289,12 +289,16 @@ S45.append(("s3", "3", step("s3", "3 · TASK", "20 хв / вдома",
 import tb_b1_1_1
 O11, S11 = tb_b1_1_1.build(blk, ul, say, step)
 open(os.path.join(OUT, "1-1.html"), "w").write(pagef("1.1", "Transferable skills", "../lessons/1-1/all/lesson.html", O11, S11))
+import tb_b1_1_2
+O12, S12 = tb_b1_1_2.build(blk, ul, say, step)
+open(os.path.join(OUT, "1-2.html"), "w").write(pagef("1.2", "Careers advice", "../lessons/1-2/all/lesson.html", O12, S12))
 open(os.path.join(OUT, "4-2.html"), "w").write(pagef("4.2", "Back to the office?", "../lessons/4-2/all/lesson.html", O42, S42))
 open(os.path.join(OUT, "4-3.html"), "w").write(pagef("4.3", "Managing conversations", "../lessons/4-3/all/lesson.html", O43, S43))
 open(os.path.join(OUT, "4-4.html"), "w").write(pagef("4.4", "Building consensus", "../lessons/4-4/all/lesson.html", O44, S44))
 open(os.path.join(OUT, "4-5.html"), "w").write(pagef("4.5", "Confirming an order", "../lessons/4-5/all/lesson.html", O45, S45))
 IDX = ('<div class="bsec">Business Partner B1 · Teacher’s Book</div>' + blk("aim", "Готові уроки", ul([
   '<a href="1-1.html"><b>1.1 Transferable skills</b></a> — Skills that survive AI · лексика навичок · job description для remote-вакансії',
+  '<a href="1-2.html"><b>1.2 Careers advice</b></a> — сценарій уроку 1:1 на 60 хв · історії для співбесіди · поради (How about + -ing…) · LinkedIn',
   '<a href="4-2.html"><b>4.2 Back to the office?</b></a> — віддалена робота vs офіс · Present & Past Simple passive · Extra: have something done',
   '<a href="4-3.html"><b>4.3 Managing conversations</b></a> — змінити тему і тримати фокус · відео Beata & Mateo (YouTube)',
   '<a href="4-3-speak.html"><b>4.3 Speaking practice</b></a> — твої перебивання, секретні картки ситуацій, «якщо вона каже X → ти Y»',
