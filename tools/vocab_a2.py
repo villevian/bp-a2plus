@@ -27,6 +27,30 @@ VOCAB = [
    ("See you then.", "Тоді до зустрічі.", "a way to finish when you agree a time", "OK, Friday at one. See you then.", ["See you on Friday."]),
   ]),
  ]),
+ ("1.4", "Talking about people and roles", [
+  ("Introductions", [
+   ("Do you know …?", "Ти знаєш …? / Ви знайомі?", "a question: have you met this person?", "Maria, do you know Josie?", ["No, I don’t.", "Yes, I do."]),
+   ("…, this is …", "…, знайомся, це …", "words to introduce one person to another", "Josie, this is Maria from the Madrid office.", ["Let me introduce …"]),
+   ("Nice to meet you.", "Приємно познайомитися.", "what you say when you meet someone for the first time", "Hi, I’m Maria. — Nice to meet you.", ["Nice to meet you, too."]),
+   ("Nice to meet you, too.", "Мені теж приємно.", "the answer to ‘Nice to meet you’", "Nice to meet you, Josie. — Nice to meet you, too.", ["Good to meet you, too."]),
+  ]),
+  ("Asking about roles", [
+   ("What do you do?", "Ким ти працюєш?", "a question about somebody’s job", "What do you do, Josie? — I’m an Admin Assistant.", ["What’s your job?"]),
+   ("Which department do you work in?", "У якому відділі ти працюєш?", "a question about the part of the company", "Which department do you work in? — I work in Sales.", ["Which team are you in?"]),
+   ("Who’s your manager?", "Хто твій керівник?", "a question about your boss", "Who’s your manager? — Oleh. He manages the mobile team.", ["Who do you report to?"]),
+   ("Who manages …?", "Хто керує …?", "a subject question: we ask about the person", "Who manages the design team?", ["Oleh manages the design team."]),
+   ("Which team does … manage?", "Якою командою керує …?", "an object question: we ask about the team", "Which team does Oleh manage? — He manages the mobile team.", ["What does … do?"]),
+  ]),
+  ("People and teams", [
+   ("manage a team", "керувати командою", "be the boss of a group of people", "Oleh manages a team of eight people.", ["a team lead", "the manager"]),
+   ("work with", "працювати з", "do your job together with other people", "I work with the designers and the QA team.", ["work closely with"]),
+   ("work in (Sales / IT)", "працювати у (відділі)", "be part of a department", "Iryna works in the design team.", ["work for a company"]),
+   ("visit clients", "відвідувати клієнтів", "go to see customers", "I visit clients and work with the local sales teams.", ["meet clients"]),
+   ("office facilities", "господарська служба офісу", "the team that looks after the office: rooms, desks, kitchen", "Josie works in office facilities.", ["Office Manager"]),
+   ("product manager", "продакт-менеджер", "a person who decides what the product does", "Our product manager plans new features.", ["project manager"]),
+   ("QA engineer", "тестувальник / QA-інженер", "a person who tests the product and finds bugs", "Sofiia is a QA engineer. She tests new features.", ["test new features", "find bugs"]),
+  ]),
+ ]),
  ("7.2", "Services and subscriptions", [
   ("Fees", [
    ("fee", "плата, збір", "money you pay for a service", "What is the fee for this course?", ["pay a fee", "charge a fee", "a small / high fee", "the fee includes …"]),
