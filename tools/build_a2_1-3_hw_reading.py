@@ -26,7 +26,7 @@ P = [("Hi team! 👋 Every three months we <c ua='розсилати корот�
 def text_html(numbered=True, tips=False):
     out = ""
     for i, p in enumerate(P, 1):
-        body = p.replace("<c ua=", '<span class="ch" tabindex="0" data-ua=').replace("</c>", "</span>") if tips else re.sub(r"<c ua='[^']*'>(.*?)</c>", r"\\1", p)
+        body = p.replace("<c ua=", '<span class="ch" tabindex="0" data-ua=').replace("</c>", "</span>") if tips else re.sub(r"<c ua='[^']*'>(.*?)</c>", lambda m: m.group(1), p)
         out += '<p class="tp">%s%s</p>' % ('<span class="pn">%d</span>' % i if numbered else "", body)
     return '<div class="post"><div class="ph">📋 Kate · Team news · <span style="font-weight:400">“Your opinion matters: 4 tips for our team survey”</span></div>%s</div>' % out
 
