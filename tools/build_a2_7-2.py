@@ -208,7 +208,7 @@ table.tb{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}table.
 JS = r"""
 const VI=__VI__;let vcur=0;
 document.body.insertAdjacentHTML("beforeend",'<div class="vcard" id="vcard" onclick="if(event.target===this)vclose()"><div class="vbox" id="vbox"></div></div>');
-function vshow(i){vcur=(i+VI.length)%VI.length;const v=VI[vcur];$("vbox").innerHTML=`<button class="x" onclick="vclose()">×</button><div class="en">${v.en} <button class="btn l" style="padding:2px 10px" onclick="say1(VI[${vcur}].en)">🔊</button></div><div class="uk">${v.uk}</div>`+
+function vshow(i){vcur=(i+VI.length)%VI.length;const v=VI[vcur];$("vbox").innerHTML=`<button class="x" onclick="vclose()">×</button><div class="en">${v.en} <button class="btn l" style="padding:2px 10px" onclick="say1(VI[${vcur}].en)">🔊</button></div>${v.ip?`<div class="ipa" style="color:#6d6e70;font-size:15px;margin:-2px 0 4px">${v.ip}</div>`:""}<div class="uk">${v.uk}</div>`+
  `<div class="lb">Meaning</div><div>${v.df}</div><div class="lb">Collocations</div><ul>${v.co.map(c=>"<li>"+c+"</li>").join("")}</ul><div class="lb">Example</div><div class="ex">${v.ex} <button class="btn l" style="padding:1px 8px" onclick="say1(VI[${vcur}].ex)">🔊</button></div>`+
  `<div class="vnav"><button class="btn l" onclick="vshow(${vcur-1})">← prev</button><button class="btn l" onclick="vshow(${vcur+1})">next →</button></div>`;$("vcard").classList.add("on")}
 function vclose(){$("vcard").classList.remove("on")}

@@ -6,6 +6,7 @@ Usage: python3 build_a2_8-1.py ROOT_LESSON_DIR [STUDENT_CODE]
 import sys, os, json, random
 from bp_page import page, fb, sel, inp, ta, ctl, SELF
 from vocab_a2 import lesson
+from ipa import ipa
 ROOT = sys.argv[1]; CODE = sys.argv[2] if len(sys.argv) > 2 else ""
 ACC, ACC2, DARK, GR2 = "#3b7dd8", "#e3eefb", "#2a5fb0", "#4f9be8"
 K = {}
@@ -16,7 +17,7 @@ VITEMS, VOC = [], []
 for g, ws in lesson("8.1")[1]:
     chips = []
     for en, uk, df, ex, co in ws:
-        VITEMS.append({"en": en, "uk": uk, "df": df, "ex": ex, "co": co}); chips.append('<a class="vw" data-i="%d">%s</a>' % (len(VITEMS) - 1, en))
+        VITEMS.append({"en": en, "ip": ipa(en), "uk": uk, "df": df, "ex": ex, "co": co}); chips.append('<a class="vw" data-i="%d">%s</a>' % (len(VITEMS) - 1, en))
     VOC.append((g, chips))
 def H(sec, n, t): return '<div class="bsec">%s</div><p class="ins"><b class="x">%s</b>%s</p>' % (sec, n, t)
 def tbl(rows, w=720): return '<table class="tb" style="max-width:%dpx">' % w + "".join("<tr>%s</tr>" % "".join(c for c in r) for r in rows) + "</table>"

@@ -2,6 +2,7 @@
 Selection + progress sync to Supabase via save_hw (lesson key "BP <LEVEL> Vocabulary").
 Usage: python3 build_vocab.py OUT.html vocab_b2 B2 [STUDENT_CODE] [ACC ACC2 DARK]
 """
+from ipa import ipa
 import sys, json, importlib
 OUT, MOD, LEVEL = sys.argv[1], sys.argv[2], sys.argv[3]
 CODE = sys.argv[4] if len(sys.argv) > 4 else ""
@@ -13,7 +14,7 @@ for num, title, groups in V:
     for g, ws in groups:
         for i, w in enumerate(ws):
             en, uk, df, ex = w[:4]
-            items.append({"id": "%s|%s" % (num, en), "l": num, "g": g, "en": en, "uk": uk, "df": df, "ex": ex})
+            items.append({"id": "%s|%s" % (num, en), "l": num, "g": g, "en": en, "ip": ipa(en), "uk": uk, "df": df, "ex": ex})
 
 html = r"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>__TITLE__</title><link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
@@ -81,7 +82,7 @@ document.addEventListener("visibilitychange",()=>{if(document.visibilityState===
 function renderList(){const L=$("fl").value,onlyNew=$("fn").checked,q=norm($("fs").value);let h="";
  LESSONS.forEach(les=>{if(L&&les.n!==L)return;let lh="";if(les.n==="★"&&!onlyNew&&!q)lh+=ownForm();les.g.forEach(g=>{const ws=ITEMS.filter(x=>x.l===les.n&&x.g===g&&(!onlyNew||lv(x.id)<3)&&(!q||norm(x.en+" "+x.uk).includes(q)));if(!ws.length)return;
   lh+=`<div class="grp"><h3>${g}</h3><button class="btn l" onclick="selGrp('${les.n}','${g.replace(/'/g,"\\'")}')">select group</button></div>`;
-  ws.forEach(x=>{lh+=`<div class="w" data-id="${x.id}"><input type="checkbox" ${S.sel.includes(x.id)?"checked":""}><span class="en">${x.en}</span><span class="uk">${x.uk}</span>${dots(x.id)}<button class="spk" title="listen">🔊</button><div class="more">${x.df}${x.l==="★"?' <button class="btn l dl" style="font-size:12px;padding:2px 8px;margin-left:8px">delete</button>':""}<br><i>${x.ex}</i></div></div>`})});
+  ws.forEach(x=>{lh+=`<div class="w" data-id="${x.id}"><input type="checkbox" ${S.sel.includes(x.id)?"checked":""}><span class="en">${x.en}${x.ip?` <small style="color:#8a8b8d;font-weight:400">${x.ip}</small>`:""}</span><span class="uk">${x.uk}</span>${dots(x.id)}<button class="spk" title="listen">🔊</button><div class="more">${x.df}${x.l==="★"?' <button class="btn l dl" style="font-size:12px;padding:2px 8px;margin-left:8px">delete</button>':""}<br><i>${x.ex}</i></div></div>`})});
   if(lh)h+=`<div class="lh">${les.n==="★"?"⭐":les.n} ${les.t}</div>`+lh});
  $("words").innerHTML=h||'<div class="empty">No words here.</div>';
  document.querySelectorAll(".w").forEach(r=>{const id=r.dataset.id;r.querySelector("input").onclick=e=>{e.stopPropagation();tog(id,e.target.checked)};r.querySelector(".spk").onclick=e=>{e.stopPropagation();speak(byId[id].en)};r.onclick=()=>r.classList.toggle("open");const d=r.querySelector(".dl");if(d)d.onclick=e=>{e.stopPropagation();delOwn(id)}});const ob=$("ownAdd");if(ob)ob.onclick=addOwn;cnt()}
