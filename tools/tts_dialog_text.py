@@ -113,3 +113,20 @@ T7_02 = [("D", "Hi everyone, I'm Daria from HireTech Recruitment. We have one sp
  "People often think we only find full-time staff, but about a third of our work is short projects of two or three months. "
  "Our fee isn't the same for every job: it's ten percent of the annual salary for junior roles and fifteen percent for senior roles. "
  "And background checks? Some agencies charge extra for them. We don't — they're included in our fee.")]
+
+
+# BP A2 8.1.1 video script (coursebook), voiced as audio. N narrator, J James, P Polly, D Dan
+A2_811 = [("N", "People need different skills and experience in their jobs."),
+ ("J", "My name is James Warwick. I'm a Senior Content Developer for an education company."),
+ ("P", "My name is Polly Barnes and I am the Client Services Director at Creature, which is an advertising agency. I manage a team of people who speak to our clients every day."),
+ ("N", "What skills and personal qualities are important in your job?"),
+ ("J", "For my job I need communication skills to talk to customers. I also need analytical skills to assess information, analyse data and solve problems."),
+ ("P", "You need to be able to understand people and communicate very well, and you have to be able to express ideas very clearly. When you're working with an international team, you need to be good at communicating, reliable, but also have a positive attitude and to be funny and friendly."),
+ ("N", "How many companies have you worked for?"),
+ ("J", "I've worked for five different companies in the past, as a teacher and an editor, and I've also managed my own company."),
+ ("P", "I've worked for three different advertising agencies."),
+ ("N", "Have you ever lived and worked abroad?"),
+ ("J", "I've lived and worked in three different countries. I was an English teacher in Malta from 2012 to 2014. I ran my own business in Valencia in Spain for two years, from 2014 to 2016. And then I moved to Singapore. I worked as an editor for nine months in 2017. I've never worked in the USA or in South America, but I'd really like to."),
+ ("P", "I've worked in Amsterdam and Eindhoven and Germany, and in Paris. In Paris I spent three months working on a television project, where we made television and radio ads in French."),
+ ("N", "To own or run a business also requires particular skills. Dan Cullen-Shute is Chief Executive Officer at Creature."),
+ ("D", "My name's Dan Cullen-Shute and I'm the Chief Executive Officer here at Creature. We're an advertising agency that I set up eight years ago with some friends. I've worked for three large businesses before I started Creature, so Creature is my fourth job. I manage the business. I have to be organised and decisive, because I have to make the final decision on what we do and what we don't do. To talk fluently or write well about ideas, and understand those ideas, is important. The team at Creature are a group of very hard-working people. We all work very closely together, and I think that ability to work well with people as part of a team is hugely important.")]

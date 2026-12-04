@@ -148,6 +148,31 @@ VOCAB = [
    ("Does anyone have any questions?", "Чи є запитання?", "invite questions", "Does anyone have any questions?", ["Are there any questions?"]),
   ]),
  ]),
+ ("8.1", "Work experience", [
+  ("Skills", [
+   ("good communication skills", "гарні комунікативні навички", "you express ideas well when you speak and write, and you listen to others", "Good communication skills are important in a remote team.", ["have good communication skills", "people skills"]),
+   ("IT skills", "навички роботи з комп’ютером / IT", "you can use software and technology well", "I use Jira, Figma and Excel every day, so I have good IT skills.", ["basic / advanced IT skills"]),
+   ("language skills", "знання мов", "you can speak other languages", "My language skills: Ukrainian, English and a little Polish.", ["improve my language skills"]),
+   ("analytical", "аналітичний", "you can assess information, analyse data and solve problems", "I’m analytical — I like finding the reason for a bug.", ["analytical skills", "analyse data"]),
+   ("solve problems", "розв’язувати проблеми", "find an answer to a difficult situation", "I solve problems with the client’s website every week.", ["problem-solving skills"]),
+   ("meet deadlines", "дотримуватися дедлайнів", "finish your work on time", "I always meet deadlines.", ["miss a deadline", "a tight deadline"]),
+  ]),
+  ("Personal qualities", [
+   ("organised", "організований", "you plan things well and complete tasks on time", "She’s very organised — her Jira board is always up to date.", ["very / well organised"]),
+   ("team worker", "командний гравець", "you work well with other people on projects", "I’m a good team worker: I help my colleagues in code reviews.", ["work in a team", "a team player"]),
+   ("motivated", "вмотивований", "you really want to do a good job and achieve success", "I’m motivated to learn new technologies.", ["highly motivated", "stay motivated"]),
+   ("hard-working", "працьовитий", "you make a lot of effort to do a good job", "Our developers are very hard-working.", ["work hard"]),
+   ("reliable", "надійний", "people can trust you to do what you say", "He’s reliable — he never misses a deadline.", ["a reliable colleague"]),
+   ("a positive attitude", "позитивне ставлення", "you think ‘I can do it’", "She has a positive ‘can-do’ attitude to work.", ["a can-do attitude"]),
+   ("decisive", "рішучий", "you can make decisions quickly", "A good team lead is decisive.", ["make a decision"]),
+  ]),
+  ("Present Perfect: experience", [
+   ("Have you ever …?", "Ви колись …?", "ask about experience in your life (no exact time)", "Have you ever managed a team?", ["Yes, I have. / No, I haven’t."]),
+   ("I’ve worked …", "Я працював …", "have / has + past participle", "I’ve worked in international teams.", ["I’ve written · I’ve given · I’ve had"]),
+   ("I’ve never …", "Я ніколи не …", "no experience", "I’ve never lived in another country.", ["She’s never …"]),
+   ("How many … have you …?", "Скільки … ви …?", "ask about number of experiences", "How many companies have you worked for?", ["How many projects have you completed?"]),
+  ]),
+ ]),
 ]
 
 def lesson(num):
