@@ -19,5 +19,10 @@ IPA = {
  "I’ve worked …": "/aɪv ˈwɜːkt/",
  "I’ve never …": "/aɪv ˈnevə/",
  "How many … have you …?": "/haʊ ˈmeni … həv juː/",
+ "hard skills": "/ˈhɑːd skɪlz/", "soft skills": "/ˈsɒft skɪlz/", "transferable skills": "/trænsˈfɜːrəbl skɪlz/",
+ "critical thinking": "/ˌkrɪtɪkl ˈθɪŋkɪŋ/", "creativity": "/ˌkriːeɪˈtɪvəti/", "collaboration": "/kəˌlæbəˈreɪʃn/",
+ "self-management": "/ˌself ˈmænɪdʒmənt/", "leadership": "/ˈliːdəʃɪp/", "digital skills": "/ˌdɪdʒɪtl ˈskɪlz/",
+ "upskill": "/ˈʌpskɪl/", "lifelong learning": "/ˌlaɪflɒŋ ˈlɜːnɪŋ/", "a certificate": "/ə səˈtɪfɪkət/",
+ "a bootcamp": "/ə ˈbuːtkæmp/", "employable": "/ɪmˈplɔɪəbl/",
 }
 def ipa(word): return IPA.get(word, "")

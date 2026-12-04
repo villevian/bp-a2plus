@@ -172,6 +172,22 @@ VOCAB = [
    ("I’ve never …", "Я ніколи не …", "no experience", "I’ve never lived in another country.", ["She’s never …"]),
    ("How many … have you …?", "Скільки … ви …?", "ask about number of experiences", "How many companies have you worked for?", ["How many projects have you completed?"]),
   ]),
+  ("★ Beyond the book: employability", [
+   ("hard skills", "професійні (технічні) навички", "skills for a specific job that you can learn and test, e.g. coding, SQL", "My hard skills are C#, .NET and SQL.", ["technical skills", "learn new hard skills"]),
+   ("soft skills", "гнучкі навички, soft skills", "skills for working with people: communication, teamwork, time management", "Employers want hard skills and soft skills.", ["people skills", "develop soft skills"]),
+   ("transferable skills", "універсальні (переносні) навички", "skills you can use in many different jobs", "Problem-solving is a transferable skill — you can use it in any job.", ["transferable to a new job"]),
+   ("critical thinking", "критичне мислення", "thinking carefully about information before you decide", "AI tools are useful, but you need critical thinking.", ["use critical thinking"]),
+   ("creativity", "креативність", "the ability to have new and original ideas", "Designers need a lot of creativity.", ["show creativity", "creative ideas"]),
+   ("collaboration", "співпраця", "working together with other people", "Good collaboration with QA saves time.", ["collaborate with", "close collaboration"]),
+   ("self-management", "самоорганізація", "you plan your time and work without a boss checking you", "Remote work needs good self-management.", ["manage your time"]),
+   ("leadership", "лідерство", "the ability to lead and motivate a team", "She showed leadership on the project.", ["leadership skills", "show leadership"]),
+   ("digital skills", "цифрові навички", "you can use technology, software and the internet well", "Most jobs need digital skills today.", ["basic / advanced digital skills"]),
+   ("upskill", "підвищувати кваліфікацію", "learn new skills for your job", "I upskill every year with online courses.", ["upskilling", "reskill = learn a new job"]),
+   ("lifelong learning", "навчання протягом життя", "learning new things all your life", "In IT, lifelong learning is a must.", ["a lifelong learner"]),
+   ("a certificate", "сертифікат", "a document that shows you finished a course", "I’ve got a Microsoft certificate in Azure.", ["get / earn a certificate"]),
+   ("a bootcamp", "інтенсивний курс, буткемп", "a short, intensive course to learn a job skill", "I did a three-month coding bootcamp.", ["a coding bootcamp"]),
+   ("employable", "затребуваний на ринку праці", "having the skills that employers want", "English makes you more employable.", ["employability"]),
+  ]),
  ]),
 ]
 
