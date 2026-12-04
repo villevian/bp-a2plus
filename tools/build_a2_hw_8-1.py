@@ -49,12 +49,19 @@ D = [("you / ever / work / in an international team", ["Have you ever worked in 
 for i, (_, a) in enumerate(D): K["d_%d" % (i + 1)] = a
 sD = (H("Grammar", "D", "Write sentences and questions in the Present Perfect.") + '<div class="row"><i>0 I / work / with .NET / for five years → <b>I’ve worked with .NET for five years.</b></i></div>' +
       "".join('<div class="row">%d <i>%s</i><br>%s%s</div>' % (i + 1, q, inp("d_%d" % (i + 1), 420), fb("d_%d" % (i + 1))) for i, (q, _) in enumerate(D)) + ctl("d"))
+F = [("I’m sorry, I’ve ___ the deadline — the report will be ready tomorrow.", ["missed", "met", "submitted"], "missed"), ("We worked all weekend, but we ___ the deadline!", ["met", "missed", "decided"], "met"),
+     ("Please ___ your code review by the deadline on Friday.", ["submit", "miss", "meet"], "submit"), ("A team lead must make decisions quickly. He must be ___.", ["decisive", "decision", "decide"], "decisive"),
+     ("It’s a difficult ___ for the team.", ["decision", "decisive", "decide"], "decision"), ("She can never choose — she’s very ___.", ["indecisive", "decisive", "undecided"], "indecisive"),
+     ("Designers need new ideas. They must be ___.", ["creative", "create", "creation"], "creative"), ("He talks to clients a lot and he’s very ___.", ["communicative", "communicate", "communication"], "communicative")]
+for i, (_, _, a) in enumerate(F): K["f_%d" % (i + 1)] = [a]
+sF = (H("Vocabulary", "F", "Deadlines and word formation (-ive). Choose the correct word.") +
+      "".join('<div class="row">%d %s %s%s</div>' % (i + 1, q.replace("___", "<b>___</b>"), sel("f_%d" % (i + 1), o, 150), fb("f_%d" % (i + 1))) for i, (q, o, _) in enumerate(F)) + ctl("f"))
 sE = (H("Writing", "E", "A job interview question: <b>Tell me about your work experience. What are your strengths?</b> Write <b>60–80 words</b>. Use at least <b>3 skills/qualities</b> and the <b>Present Perfect</b>.") +
       '<p class="hint"><i>I’m a .NET developer. I’ve worked on … I’ve built … I’m analytical: I’ve … I’m also a good team worker — I’ve …</i></p>' + ta("e", "", 150) +
       '<p class="hint">Your teacher will check this task.</p><div style="margin-top:20px">%s</div>' % (SELF % "I can talk about my skills and my work experience."))
 XJS = (CSS + JS.replace("__VI__", json.dumps(VITEMS, ensure_ascii=False))).replace("ACC2", ACC2).replace("ACC", ACC).replace("DARK", DARK)
-secs = [("A", sA), ("B", sB), ("C", sC), ("D", sD), ("E", sE)]
+secs = [("A", sA), ("B", sB), ("C", sC), ("D", sD), ("F", sF), ("E", sE)]
 h = page("8.1", "Homework: Work experience", "HOMEWORK", "Practise the words for skills and qualities and the Present Perfect for experience.", "BP A2 8.1 Work experience · Homework",
          CODE, secs, K, VOC, acc=ACC, acc2=ACC2, dark=DARK, grad2=GR2, footer="", extra_js=XJS,
-         skills={"a": "vocabulary", "b": "grammar:Present Perfect", "c": "vocabulary", "d": "grammar:Present Perfect"})
+         skills={"a": "vocabulary", "b": "grammar:Present Perfect", "c": "vocabulary", "d": "grammar:Present Perfect", "f": "vocabulary"})
 d = os.path.join(ROOT, "all"); os.makedirs(d, exist_ok=True); open(os.path.join(d, "hw.html"), "w").write(h); print("ok hw", len(h))
