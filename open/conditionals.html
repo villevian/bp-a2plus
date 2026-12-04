@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>if… Conditionals: умовні речення 0–3 — шпаргалка і вправи</title>
+<meta name="description" content="Умовні речення в англійській: zero, first, second, third і mixed conditionals. Формули, якорі, типові помилки українців і вправи з перевіркою.">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2433;--mut:#5d6880;--bd:#e4e7ef;--bg:#f7f8fc;--to:#2f6fe0;--tobg:#eaf1ff;--ing:#d9466f;--ingbg:#ffeef3;--both:#7b4fd6;--bothbg:#f2ecff;--ok:#1f9d63;--okbg:#e8f7ef;--bad:#d64545;--badbg:#fdeeee;--y:#fff6dd;--ybd:#f0c94a}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Fira Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px 60px}
+header{background:linear-gradient(135deg,#eef3ff 0%,#fff0f5 100%);border-bottom:1px solid var(--bd)}
+header .wrap{padding:44px 18px 34px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.1;margin:0 0 10px;font-weight:700;letter-spacing:-.5px}
+h1 .t{color:var(--to)} h1 .i{color:var(--ing)}
+.lead{font-size:19px;color:#36405a;max-width:640px;margin:0}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav.toc a{font-size:14px;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--bd);border-radius:20px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--to)}
+section{margin-top:34px}
+h2{font-size:26px;margin:0 0 6px}
+h2 small{font-size:15px;font-weight:400;color:var(--mut);display:block;margin-top:2px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:20px 22px;margin-top:14px}
+.big{font-size:20px}
+.pill{display:inline-block;font-weight:600;border-radius:8px;padding:1px 8px}
+.p-to{background:var(--tobg);color:var(--to)} .p-ing{background:var(--ingbg);color:var(--ing)} .p-both{background:var(--bothbg);color:var(--both)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.g{border-radius:16px;padding:18px 20px;border:1.5px solid}
+.g h3{margin:0 0 8px;font-size:19px}
+.g.to{background:var(--tobg);border-color:#c9d9fb} .g.to h3{color:var(--to)}
+.g.ing{background:var(--ingbg);border-color:#f6c9d6} .g.ing h3{color:var(--ing)}
+.g.both{background:var(--bothbg);border-color:#ddd0f7} .g.both h3{color:var(--both)}
+.verbs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}
+.verbs span{background:#fff;border-radius:8px;padding:3px 9px;font-size:15px;font-weight:500}
+.ex{font-style:italic;color:#36405a;margin:4px 0}
+.anchor{background:var(--y);border:1.5px solid var(--ybd);border-radius:12px;padding:10px 14px;margin-top:10px;font-size:15.5px}
+.anchor b:first-child{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:#8a6a00;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--bd);vertical-align:top}
+th{font-size:14px;color:var(--mut);font-weight:600;background:#fafbfe}
+td i{color:#36405a}
+.tbl{overflow-x:auto}
+.ua{color:var(--mut);font-size:15px}
+.rule{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--bd)}
+.rule:first-child{border-top:0}
+.rule .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px}
+/* exercises */
+.q{padding:12px 0;border-top:1px solid var(--bd)}
+.q:first-of-type{border-top:0}
+.q .s{margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{font:inherit;font-size:15.5px;background:#fff;border:1.5px solid var(--bd);border-radius:10px;padding:6px 14px;cursor:pointer}
+.opts button:hover{border-color:#a9b3cc}
+.opts button.sel{border-color:var(--ink);background:#f1f3f9}
+.opts button.right{border-color:var(--ok);background:var(--okbg);color:#0f6b41}
+.opts button.wrong{border-color:var(--bad);background:var(--badbg);color:#9a2a2a}
+input.fix{font:inherit;font-size:16px;width:100%;padding:9px 12px;border:1.5px solid var(--bd);border-radius:10px}
+input.fix.right{border-color:var(--ok);background:var(--okbg)} input.fix.wrong{border-color:var(--bad);background:var(--badbg)}
+.why{display:none;margin-top:8px;font-size:15px;border-radius:10px;padding:8px 12px}
+.why.show{display:block}
+.why.ok{background:var(--okbg);color:#0f6b41} .why.no{background:var(--badbg);color:#8a2626}
+.ctl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.btn{font:inherit;font-weight:600;font-size:16px;border:0;border-radius:12px;padding:10px 20px;background:var(--ink);color:#fff;cursor:pointer}
+.btn.l{background:#fff;color:var(--ink);border:1.5px solid var(--bd)}
+.score{font-weight:600}
+footer{margin-top:50px;text-align:center;color:var(--mut);font-size:14px}
+@media(max-width:520px){body{font-size:16px}.card{padding:16px}}
+.f{font-family:ui-monospace,Menlo,monospace;font-size:15px;background:#fff;border-radius:8px;padding:6px 10px;display:inline-block;margin:4px 0}
+.g.z{background:#eef7f2;border-color:#cfe9db}.g.z h3{color:#1f8a57}
+.g.t{background:#fff4e8;border-color:#f6dcbc}.g.t h3{color:#c26a12}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1><span class="t">if</span>… <span class="i">then</span>?</h1>
+<p class="lead">Умовні речення: <b>якщо</b> (реально) і <b>якби</b> (нереально). Чотири формули, якорі для запам’ятовування, типові помилки і вправи з перевіркою.</p>
+<nav class="toc"><a href="#idea">Головна ідея</a><a href="#types">4 типи</a><a href="#table">Шпаргалка</a><a href="#mistakes">Типові помилки</a><a href="#more">Ще корисне</a><a href="#ex">Вправи</a></nav>
+</div></header>
+<div class="wrap">
+
+<section id="idea">
+<h2>Головна ідея <small>два питання, які вирішують усе</small></h2>
+<div class="card">
+<p class="big" style="margin-top:0">1. Це <b>реально</b> (може статися) чи <b>нереально</b> (уява, мрія, жаль)?</p>
+<p class="big">2. Про <b>зараз / майбутнє</b> чи про <b>минуле</b>?</p>
+<div class="anchor"><b>Якір</b><b>якщо</b> → реальні типи (0 і 1). &nbsp;<b>якби</b> → нереальні типи (2 і 3). Якщо українською проситься «би» — шукай <i>would</i>.</div>
+<p style="margin-bottom:0">І головне правило для всіх типів: <b>після if не ставимо will і would</b>. <i>Will / would</i> живуть у другій половині речення.</p>
+</div>
+</section>
+
+<section id="types">
+<h2>4 типи <small>від найреальнішого до найнереальнішого</small></h2>
+<div class="grid">
+<div class="g z"><h3>0 · Факти</h3>
+<div class="f">If + present, present</div>
+<p class="ex">If you push to main, the pipeline starts.</p>
+<p class="ex">If water reaches 100°C, it boils.</p>
+<div class="anchor"><b>Коли</b>Завжди так буває: закони, правила, інструкції. <i>If</i> тут = <i>when</i>.</div></div>
+<div class="g to"><h3>1 · Реальне майбутнє</h3>
+<div class="f">If + present, will + verb</div>
+<p class="ex">If the tests pass, we’ll release on Friday.</p>
+<p class="ex">If I get the offer, I’ll tell you.</p>
+<div class="anchor"><b>Коли</b><b>Якщо</b> станеться — тоді буде. Реальний план. Після <i>if</i> — <b>present</b>, хоч і про майбутнє.</div></div>
+<div class="g ing"><h3>2 · Нереальне зараз</h3>
+<div class="f">If + past, would + verb</div>
+<p class="ex">If I had more time, I’d learn Rust.</p>
+<p class="ex">If I were you, I’d update my CV.</p>
+<div class="anchor"><b>Коли</b><b>Якби</b> зараз було інакше. Мрія або порада. Past тут — не минуле, а «уявне».</div></div>
+<div class="g t"><h3>3 · Нереальне минуле</h3>
+<div class="f">If + had done, would have done</div>
+<p class="ex">If we had tested it, we wouldn’t have lost the data.</p>
+<p class="ex">If I had known, I would have called you.</p>
+<div class="anchor"><b>Коли</b><b>Якби</b> тоді… Минуле вже не змінити: жаль, критика, «розбір польотів».</div></div>
+</div>
+</section>
+
+<section id="table">
+<h2>Шпаргалка <small>усе на одному екрані</small></h2>
+<div class="card tbl"><table>
+<tr><th>Тип</th><th>if-частина</th><th>результат</th><th>Українською</th></tr>
+<tr><td><b>0</b></td><td>present</td><td>present</td><td><span class="ua">якщо… то (завжди)</span></td></tr>
+<tr><td><b>1</b></td><td>present</td><td>will + verb</td><td><span class="ua">якщо… то буде</span></td></tr>
+<tr><td><b>2</b></td><td>past (were)</td><td>would + verb</td><td><span class="ua">якби… то б (зараз)</span></td></tr>
+<tr><td><b>3</b></td><td>had + V3</td><td>would have + V3</td><td><span class="ua">якби… то б (тоді)</span></td></tr>
+<tr><td><b>mixed</b></td><td>had + V3</td><td>would + verb</td><td><span class="ua">якби тоді… то зараз</span></td></tr>
+</table>
+<p class="ex" style="margin-top:12px">Mixed: <i>If I had learned English at school, I would work for a US company now.</i> <span class="ua">— якби тоді вчив, зараз би працював.</span></p>
+<div class="anchor"><b>Порядок частин</b>Можна міняти місцями: <i>We’ll release on Friday if the tests pass.</i> Кома — тільки коли <b>if</b> на початку.</div>
+</div>
+</section>
+
+<section id="mistakes">
+<h2>Типові помилки українців</h2>
+<div class="card">
+<div class="rule"><div class="n">1</div><div><b>will після if</b><p class="ex"><s>If I will have time, I will call you.</s> → If I <b>have</b> time, I’ll call you.</p></div></div>
+<div class="rule"><div class="n">2</div><div><b>would після if</b><p class="ex"><s>If I would know, I would tell you.</s> → If I <b>knew</b>, I’d tell you.</p></div></div>
+<div class="rule"><div class="n">3</div><div><b>was замість were у порадах</b><p class="ex">If I <b>were</b> you, I’d ask for more money.</p><span class="ua">У розмові <i>If I was</i> теж почуєш, але <i>If I were you</i> — стала фраза, вчи її цілою.</span></div></div>
+<div class="rule"><div class="n">4</div><div><b>Тип 3 без have</b><p class="ex"><s>I would told him.</s> → I <b>would have told</b> him. &nbsp;<span class="ua">(вимова: <i>would’ve</i> /ˈwʊdəv/)</span></p></div></div>
+<div class="rule"><div class="n">5</div><div><b>when ≠ if</b><p class="ex"><b>When</b> I finish = точно закінчу. <b>If</b> I finish = може, закінчу.</p></div></div>
+</div>
+</section>
+
+<section id="more">
+<h2>Ще корисне</h2>
+<div class="card">
+<div class="rule"><div class="n">1</div><div><b>unless = if not</b><p class="ex">We won’t release unless the tests pass. = …if the tests don’t pass.</p></div></div>
+<div class="rule"><div class="n">2</div><div><b>Замість will — інші модальні</b><p class="ex">If you need help, you <b>can</b> ask me. · If it fails, you <b>should</b> roll back. · If you have a minute, <b>call</b> me.</p></div></div>
+<div class="rule"><div class="n">3</div><div><b>Ввічливі прохання</b><p class="ex">I’d be grateful if you could review it. · It would be great if we could meet on Monday.</p></div></div>
+<div class="rule"><div class="n">4</div><div><b>as long as / provided that</b> = за умови, що<p class="ex">You can work remotely as long as you join the daily stand-up.</p></div></div>
+</div>
+</section>
+
+<section id="ex">
+<h2>Вправи <small>натисни варіант, потім «Перевірити»</small></h2>
+<div class="card" id="exA"><h3 style="margin-top:0">A. Обери правильну форму</h3><div id="qa"></div>
+<div class="ctl"><button class="btn" onclick="checkA()">Перевірити</button><span class="score" id="sa"></span></div></div>
+<div class="card" id="exB"><h3 style="margin-top:0">B. Який це тип? Реально чи ні, зараз чи тоді?</h3><div id="qb"></div>
+<div class="ctl"><button class="btn" onclick="checkB()">Перевірити</button><span class="score" id="sb"></span></div></div>
+<div class="card" id="exC"><h3 style="margin-top:0">C. Знайди і виправ помилку</h3><p class="ua" style="margin-top:0">Перепиши речення правильно.</p><div id="qc"></div>
+<div class="ctl"><button class="btn" onclick="checkC()">Перевірити</button><button class="btn l" onclick="showC()">Показати відповіді</button><span class="score" id="sc"></span></div></div>
+</section>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+</div>
+<script>
+const A=[
+ ["If you ___ to main, the pipeline starts automatically.",["push","will push"],0,"Тип 0, факт: if + present, present."],
+ ["If the tests pass, we ___ on Friday.",["release","’ll release"],1,"Тип 1, реальний план: will у другій половині."],
+ ["If I ___ time tomorrow, I’ll review your PR.",["have","will have"],0,"Після if — без will, навіть про майбутнє."],
+ ["If I ___ you, I’d ask for a raise.",["was","were"],1,"Стала фраза порадити: If I were you."],
+ ["If I had more money, I ___ a house by the sea.",["will buy","would buy"],1,"Тип 2, мрія зараз: if + past, would."],
+ ["If we ___ the backup, we wouldn’t have lost the data.",["had made","made"],0,"Тип 3, минуле: if + had + V3."],
+ ["If I had known about the meeting, I ___.",["would come","would have come"],1,"Тип 3: would have + V3."],
+ ["We won’t start ___ the client signs the contract.",["unless","if"],0,"unless = if not: поки не підпише."],
+ ["If she ___ English better, she would apply to Google.",["spoke","speaks"],0,"Тип 2: нереально зараз — past."],
+ ["I’d be grateful if you ___ send me the file.",["could","will"],0,"Ввічливе прохання: if you could."],
+ ["If you need help, you ___ ask me anytime.",["can","would"],0,"Тип 1 з модальним: can замість will."],
+ ["If I had learned English at school, I ___ for a US company now.",["would have worked","would work"],1,"Mixed: тоді (had + V3) → зараз (would + verb)."]];
+const B=[
+ ["If you heat ice, it melts.",["0 · факт","1 · реальне майбутнє"],0,"Завжди так: present + present."],
+ ["If the client agrees, we’ll start next week.",["1 · реальне майбутнє","2 · нереальне зараз"],0,"Реальний план: present + will."],
+ ["If I lived in Spain, I’d work on the beach.",["1 · реальне майбутнє","2 · нереальне зараз"],1,"Уява про зараз: past + would."],
+ ["If he had checked the logs, he would have found the bug.",["2 · нереальне зараз","3 · нереальне минуле"],1,"Минуле, вже не змінити: had + V3, would have + V3."],
+ ["If I were you, I’d delete “hard-working” from your profile.",["1 · реальне майбутнє","2 · порада"],1,"If I were you = порада, тип 2."],
+ ["If I hadn’t moved to IT, I would be a teacher now.",["3 · минуле","mixed · тоді → зараз"],1,"Тоді (hadn’t moved) → зараз (would be)."]];
+const C=[
+ ["If I will have time, I will call you.",["If I have time, I will call you.","If I have time, I’ll call you."],"Після if — без will."],
+ ["If I would know the answer, I would tell you.",["If I knew the answer, I would tell you.","If I knew the answer, I’d tell you."],"Після if — без would. Тип 2: if + past."],
+ ["If we had tested it, we would found the bug.",["If we had tested it, we would have found the bug."],"Тип 3: would have + V3."],
+ ["If you will need help, ask me.",["If you need help, ask me."],"Після if — без will."],
+ ["I would told him if I had seen him.",["I would have told him if I had seen him."],"Тип 3: would have + V3."],
+ ["If it rain, we stay at home.",["If it rains, we stay at home."],"Тип 0: present, he/she/it + -s."]];
+const $=id=>document.getElementById(id);
+const nz=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/\bi'll\b/g,"i will").replace(/\bi'd\b/g,"i would").replace(/\s+/g," ").replace(/[.!?]+$/,"").trim();
+function opts(prefix,list){return list.map((q,i)=>`<div class="q"><div class="s">${i+1}. ${q[0].replace("___","<b>___</b>")}</div><div class="opts" data-q="${prefix}${i}">${q[1].map((o,j)=>`<button type="button" data-j="${j}" onclick="pick(this)">${o}</button>`).join("")}</div><div class="why" id="w${prefix}${i}"></div></div>`).join("")}
+$("qa").innerHTML=opts("a",A);$("qb").innerHTML=opts("b",B);
+$("qc").innerHTML=C.map((q,i)=>`<div class="q"><div class="s">${i+1}. <s style="color:#9aa4bb">${q[0]}</s></div><input class="fix" id="c${i}" placeholder="Correct sentence…" autocomplete="off"><div class="why" id="wc${i}"></div></div>`).join("");
+function pick(b){b.parentElement.querySelectorAll("button").forEach(x=>x.classList.remove("sel","right","wrong"));b.classList.add("sel")}
+function check(prefix,list,out){let ok=0;list.forEach((q,i)=>{const box=document.querySelector(`[data-q="${prefix}${i}"]`),s=box.querySelector(".sel"),w=$("w"+prefix+i);
+ box.querySelectorAll("button").forEach(x=>x.classList.remove("right","wrong"));if(!s){w.className="why";return}
+ const good=+s.dataset.j===q[2];s.classList.add(good?"right":"wrong");if(good)ok++;w.className="why show "+(good?"ok":"no");w.innerHTML=(good?"✓ ":"✗ Подумай ще: ")+q[3]});
+ $(out).textContent=ok+" / "+list.length+(ok===list.length?" — чудово!":"")}
+function checkA(){check("a",A,"sa")} function checkB(){check("b",B,"sb")}
+function checkC(){let ok=0;C.forEach((q,i)=>{const e=$("c"+i),w=$("wc"+i),v=e.value.trim();e.classList.remove("right","wrong");if(!v){w.className="why";return}
+ const good=q[1].some(a=>nz(a)===nz(v));e.classList.add(good?"right":"wrong");if(good)ok++;w.className="why show "+(good?"ok":"no");w.innerHTML=(good?"✓ ":"✗ Підказка: ")+q[2]});$("sc").textContent=ok+" / "+C.length}
+function showC(){C.forEach((q,i)=>{const w=$("wc"+i);w.className="why show ok";w.innerHTML="✓ "+q[1][0]+" <span style='opacity:.8'>— "+q[2]+"</span>"})}
+</script>
+</body>
+</html>
