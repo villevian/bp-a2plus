@@ -5,8 +5,9 @@ Voices: GitHub release rhasspy/piper v0.0.2 (voice-*.tar.gz) extracted to /tmp/v
 import sys, wave, os, subprocess, tempfile, io
 from piper import PiperVoice
 VD = "/tmp/voices/"
-from tts_dialog_text import A702, A2P_101, A2_101, OA_8B, OA_8B2, T7_01, T7_02, A2_811
-DIALOGS = {"8-1-1": (A2_811, {"N": "en-us-lessac-medium", "J": "en-gb-alan-low", "P": "en-gb-southern_english_female-low", "D": "en-us-ryan-medium"}),
+from tts_dialog_text import A702, A2P_101, A2_101, OA_8B, OA_8B2, T7_01, T7_02, A2_811, A2_81HW
+DIALOGS = {"8-1-hw": (A2_81HW, {"E": "en-gb-southern_english_female-low", "O": "en-us-ryan-medium"}),
+           "8-1-1": (A2_811, {"N": "en-us-lessac-medium", "J": "en-gb-alan-low", "P": "en-gb-southern_english_female-low", "D": "en-us-ryan-medium"}),
            "test7-01": (T7_01, {"M": "en-gb-alan-low", "C": "en-us-lessac-medium"}),
            "test7-02": (T7_02, {"D": "en-gb-southern_english_female-low"}),
            "7-02": (A702, {"E": "en-us-lessac-medium", "T": "en-us-ryan-medium"}),

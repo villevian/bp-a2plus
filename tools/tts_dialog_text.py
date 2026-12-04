@@ -130,3 +130,19 @@ A2_811 = [("N", "People need different skills and experience in their jobs."),
  ("P", "I've worked in Amsterdam and Eindhoven and Germany, and in Paris. In Paris I spent three months working on a television project, where we made television and radio ads in French."),
  ("N", "To own or run a business also requires particular skills. Dan Cullen-Shute is Chief Executive Officer at Creature."),
  ("D", "My name's Dan Cullen-Shute and I'm the Chief Executive Officer here at Creature. We're an advertising agency that I set up eight years ago with some friends. I've worked for three large businesses before I started Creature, so Creature is my fourth job. I manage the business. I have to be organised and decisive, because I have to make the final decision on what we do and what we don't do. To talk fluently or write well about ideas, and understand those ideas, is important. The team at Creature are a group of very hard-working people. We all work very closely together, and I think that ability to work well with people as part of a team is hugely important.")]
+
+
+# BP A2 8.1 HOMEWORK listening: a job interview on Zoom (E Emma, HR; O Oleh, junior .NET developer)
+A2_81HW = [("E", "Hi Oleh, thanks for joining the call. Can you tell me about your work experience?"),
+ ("O", "Sure. I've worked as a dot NET developer for two years. First I worked at a small start-up in Lviv, and now I work for an e-commerce company. I've built three web applications, and I've written a lot of unit tests."),
+ ("E", "Have you ever worked in an international team?"),
+ ("O", "Yes, I have. In my current job I work with developers from Poland and Germany. We have our daily stand-ups in English."),
+ ("E", "Great. What are your main strengths?"),
+ ("O", "I'm analytical — I really like finding the reason for a bug. And I'm reliable. I've never missed a deadline. Well… only once, when our server crashed!"),
+ ("E", "That happens! And what do you need to improve?"),
+ ("O", "My communication skills. In meetings I'm not very decisive — sometimes I wait too long before I say something. So I've started a course on public speaking."),
+ ("E", "Good idea. Have you ever managed a team?"),
+ ("O", "No, I haven't. But this year I've been a mentor for two junior developers."),
+ ("E", "Nice. Do you have any questions for me?"),
+ ("O", "Yes. What training opportunities are there in your company?"),
+ ("E", "Every developer gets a budget for courses and certificates. OK, thank you, Oleh. We'll call you on Friday.")]
