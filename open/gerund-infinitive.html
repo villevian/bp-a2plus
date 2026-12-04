@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>to do чи doing? Герундій та інфінітив — шпаргалка і вправи</title>
+<meta name="description" content="Коли після дієслова to do, а коли doing: правила, якорі для запам’ятовування, дієслова, що змінюють значення, і вправи з перевіркою.">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2433;--mut:#5d6880;--bd:#e4e7ef;--bg:#f7f8fc;--to:#2f6fe0;--tobg:#eaf1ff;--ing:#d9466f;--ingbg:#ffeef3;--both:#7b4fd6;--bothbg:#f2ecff;--ok:#1f9d63;--okbg:#e8f7ef;--bad:#d64545;--badbg:#fdeeee;--y:#fff6dd;--ybd:#f0c94a}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Fira Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px 60px}
+header{background:linear-gradient(135deg,#eef3ff 0%,#fff0f5 100%);border-bottom:1px solid var(--bd)}
+header .wrap{padding:44px 18px 34px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.1;margin:0 0 10px;font-weight:700;letter-spacing:-.5px}
+h1 .t{color:var(--to)} h1 .i{color:var(--ing)}
+.lead{font-size:19px;color:#36405a;max-width:640px;margin:0}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav.toc a{font-size:14px;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--bd);border-radius:20px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--to)}
+section{margin-top:34px}
+h2{font-size:26px;margin:0 0 6px}
+h2 small{font-size:15px;font-weight:400;color:var(--mut);display:block;margin-top:2px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:20px 22px;margin-top:14px}
+.big{font-size:20px}
+.pill{display:inline-block;font-weight:600;border-radius:8px;padding:1px 8px}
+.p-to{background:var(--tobg);color:var(--to)} .p-ing{background:var(--ingbg);color:var(--ing)} .p-both{background:var(--bothbg);color:var(--both)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.g{border-radius:16px;padding:18px 20px;border:1.5px solid}
+.g h3{margin:0 0 8px;font-size:19px}
+.g.to{background:var(--tobg);border-color:#c9d9fb} .g.to h3{color:var(--to)}
+.g.ing{background:var(--ingbg);border-color:#f6c9d6} .g.ing h3{color:var(--ing)}
+.g.both{background:var(--bothbg);border-color:#ddd0f7} .g.both h3{color:var(--both)}
+.verbs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}
+.verbs span{background:#fff;border-radius:8px;padding:3px 9px;font-size:15px;font-weight:500}
+.ex{font-style:italic;color:#36405a;margin:4px 0}
+.anchor{background:var(--y);border:1.5px solid var(--ybd);border-radius:12px;padding:10px 14px;margin-top:10px;font-size:15.5px}
+.anchor b:first-child{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:#8a6a00;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--bd);vertical-align:top}
+th{font-size:14px;color:var(--mut);font-weight:600;background:#fafbfe}
+td i{color:#36405a}
+.tbl{overflow-x:auto}
+.ua{color:var(--mut);font-size:15px}
+.rule{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--bd)}
+.rule:first-child{border-top:0}
+.rule .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px}
+/* exercises */
+.q{padding:12px 0;border-top:1px solid var(--bd)}
+.q:first-of-type{border-top:0}
+.q .s{margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{font:inherit;font-size:15.5px;background:#fff;border:1.5px solid var(--bd);border-radius:10px;padding:6px 14px;cursor:pointer}
+.opts button:hover{border-color:#a9b3cc}
+.opts button.sel{border-color:var(--ink);background:#f1f3f9}
+.opts button.right{border-color:var(--ok);background:var(--okbg);color:#0f6b41}
+.opts button.wrong{border-color:var(--bad);background:var(--badbg);color:#9a2a2a}
+input.fix{font:inherit;font-size:16px;width:100%;padding:9px 12px;border:1.5px solid var(--bd);border-radius:10px}
+input.fix.right{border-color:var(--ok);background:var(--okbg)} input.fix.wrong{border-color:var(--bad);background:var(--badbg)}
+.why{display:none;margin-top:8px;font-size:15px;border-radius:10px;padding:8px 12px}
+.why.show{display:block}
+.why.ok{background:var(--okbg);color:#0f6b41} .why.no{background:var(--badbg);color:#8a2626}
+.ctl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.btn{font:inherit;font-weight:600;font-size:16px;border:0;border-radius:12px;padding:10px 20px;background:var(--ink);color:#fff;cursor:pointer}
+.btn.l{background:#fff;color:var(--ink);border:1.5px solid var(--bd)}
+.score{font-weight:600}
+footer{margin-top:50px;text-align:center;color:var(--mut);font-size:14px}
+@media(max-width:520px){body{font-size:16px}.card{padding:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1><span class="t">to do</span> чи <span class="i">doing</span>?</h1>
+<p class="lead">Коли в реченні два дієслова поспіль, друге буває у формі <b>to do</b> (інфінітив) або <b>doing</b> (герундій). Тут усе, що треба знати, якорі для запам’ятовування і вправи з перевіркою.</p>
+<nav class="toc">
+<a href="#idea">Головна ідея</a><a href="#groups">Які дієслова</a><a href="#change">Змінюється сенс</a><a href="#more">Ще 5 правил</a><a href="#ex">Вправи</a>
+</nav>
+</div></header>
+
+<div class="wrap">
+
+<section id="idea">
+<h2>Головна ідея <small>чому українцям тут важко</small></h2>
+<div class="card">
+<p class="big" style="margin-top:0">В українській друге дієслово <b>завжди</b> в інфінітиві: <i>люблю читати, вирішив поїхати, закінчив писати</i>.</p>
+<p>В англійській — <b>залежить від першого дієслова</b>:</p>
+<p class="ex">I decided <span class="pill p-to">to go</span>. &nbsp;·&nbsp; I finished <span class="pill p-ing">writing</span>. &nbsp;·&nbsp; I like <span class="pill p-both">reading / to read</span>.</p>
+<p style="margin-bottom:0">Системи тут майже немає, як у часах. Тому <b>вчимо дієслово разом з формою</b>: не просто <i>enjoy</i>, а <i>enjoy doing</i>. Коли виписуєш нове дієслово, одразу записуй, що йде після нього.</p>
+</div>
+</section>
+
+<section id="groups">
+<h2>Які дієслова <small>три групи, які варто знати напам’ять</small></h2>
+<div class="grid">
+<div class="g to">
+<h3>+ to do</h3>
+<div class="verbs"><span>want</span><span>decide</span><span>plan</span><span>promise</span><span>offer</span><span>agree</span><span>refuse</span><span>hope</span><span>manage</span><span>learn</span><span>afford</span><span>expect</span><span>need</span><span>would like</span><span>seem</span><span>pretend</span></div>
+<p class="ex">We decided to move the release.</p>
+<p class="ex">She offered to help with the review.</p>
+<div class="anchor"><b>Якір</b>Рішення і намір, погляд у майбутнє: <i>хочу → планую → вирішив → пообіцяв → зміг</i>. Дія ще попереду, тому <b>to</b> — як стрілка «туди».</div>
+</div>
+<div class="g ing">
+<h3>+ doing</h3>
+<div class="verbs"><span>enjoy</span><span>finish</span><span>mind</span><span>avoid</span><span>suggest</span><span>consider</span><span>keep</span><span>miss</span><span>imagine</span><span>practise</span><span>deny</span><span>admit</span><span>risk</span><span>give up</span><span>can’t stand</span><span>feel like</span></div>
+<p class="ex">I enjoy working remotely.</p>
+<p class="ex">Would you mind sharing your screen?</p>
+<div class="anchor"><b>Якір</b>Почуття і процес: <i>подобається, не терплю, уникаю, продовжую, закінчив</i>. Ти вже всередині дії — тому <b>-ing</b>, як «процес триває».</div>
+</div>
+<div class="g both">
+<h3>+ обидва, сенс той самий</h3>
+<div class="verbs"><span>like</span><span>love</span><span>hate</span><span>prefer</span><span>start</span><span>begin</span><span>continue</span></div>
+<p class="ex">I started learning / to learn English.</p>
+<div class="anchor"><b>Увага</b><i>like / love / prefer</i> + <b>doing</b> = загалом. Але <b>would</b> like / love / prefer + <b>to do</b> = зараз хочу: <i>I like travelling. → I’d like to travel to Japan.</i></div>
+</div>
+</div>
+</section>
+
+<section id="change">
+<h2>Змінюється сенс <small>одне дієслово — два різні значення</small></h2>
+<div class="card tbl">
+<table>
+<tr><th style="width:18%">Дієслово</th><th>+ to do</th><th>+ doing</th></tr>
+<tr><td><b>try</b></td><td><i>I tried to fix the bug.</i><br><span class="ua">намагався, доклав зусиль</span></td><td><i>Try restarting the server.</i><br><span class="ua">спробуй як експеримент</span></td></tr>
+<tr><td><b>stop</b></td><td><i>He stopped to answer the call.</i><br><span class="ua">зупинився, щоб зробити щось інше</span></td><td><i>He stopped answering emails.</i><br><span class="ua">припинив це робити</span></td></tr>
+<tr><td><b>remember</b></td><td><i>Remember to send the report.</i><br><span class="ua">не забудь зробити (дія попереду)</span></td><td><i>I remember sending it.</i><br><span class="ua">пам’ятаю, що зробив (дія позаду)</span></td></tr>
+<tr><td><b>forget</b></td><td><i>I forgot to lock the door.</i><br><span class="ua">забув зробити</span></td><td><i>I’ll never forget meeting her.</i><br><span class="ua">не забуду, як це було</span></td></tr>
+<tr><td><b>regret</b></td><td><i>We regret to inform you…</i><br><span class="ua">з жалем повідомляємо (офіційно)</span></td><td><i>I regret leaving that job.</i><br><span class="ua">шкодую, що зробив</span></td></tr>
+</table>
+<div class="anchor"><b>Якір для try</b>effor<b>t</b> → <b>t</b>o. Якщо це зусилля — <i>try to</i>. Якщо експеримент «а давай спробуємо» — <i>try doing</i>.</div>
+<div class="anchor"><b>Якір для remember / forget</b><b>to</b> = дія ще попереду (не забудь зробити). <b>-ing</b> = дія вже була (пам’ятаю, як робив).</div>
+</div>
+</section>
+
+<section id="more">
+<h2>Ще 5 правил <small>які закривають більшість помилок</small></h2>
+<div class="card">
+<div class="rule"><div class="n">1</div><div><b>Після прийменника — завжди doing.</b><p class="ex">I’m interested in learning AI. · She’s good at explaining things. · Thanks for helping. · I’m looking forward to seeing you.</p><span class="ua">У <i>look forward to</i> слово <b>to</b> — прийменник, тому <b>-ing</b>.</span></div></div>
+<div class="rule"><div class="n">2</div><div><b>Дієслово на початку речення як підмет — doing.</b><p class="ex">Smoking is bad for you. · Thinking outside the box is my main skill.</p><span class="ua">Українською «Курити шкідливо», англійською — <i>Smoking</i>.</span></div></div>
+<div class="rule"><div class="n">3</div><div><b>Мета «навіщо?» — to do.</b><p class="ex">I came here to learn English. · We use Jira to track tasks.</p></div></div>
+<div class="rule"><div class="n">4</div><div><b>Після can, could, should, must, will, might — просто дієслово, без to.</b><p class="ex">You should <s>to</s> try it. · I can use it.</p><span class="ua">Але: <i>have to, need to, ought to</i> — з to.</span></div></div>
+<div class="rule"><div class="n">5</div><div><b>Поради: How about / What about / Why not try — doing; Why don’t you — просто дієслово.</b><p class="ex">How about updating your CV? · Why don’t you ask your team lead?</p></div></div>
+</div>
+</section>
+
+<section id="ex">
+<h2>Вправи <small>натисни варіант, потім «Перевірити»</small></h2>
+
+<div class="card" id="exA">
+<h3 style="margin-top:0">A. Обери правильну форму</h3>
+<div id="qa"></div>
+<div class="ctl"><button class="btn" onclick="checkA()">Перевірити</button><span class="score" id="sa"></span></div>
+</div>
+
+<div class="card" id="exB">
+<h3 style="margin-top:0">B. Змінюється сенс: що підходить за змістом?</h3>
+<div id="qb"></div>
+<div class="ctl"><button class="btn" onclick="checkB()">Перевірити</button><span class="score" id="sb"></span></div>
+</div>
+
+<div class="card" id="exC">
+<h3 style="margin-top:0">C. Знайди і виправ помилку</h3>
+<p class="ua" style="margin-top:0">Перепиши речення правильно.</p>
+<div id="qc"></div>
+<div class="ctl"><button class="btn" onclick="checkC()">Перевірити</button><button class="btn l" onclick="showC()">Показати відповіді</button><span class="score" id="sc"></span></div>
+</div>
+</section>
+
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+</div>
+
+<script>
+const A=[
+ ["I enjoy ___ new things.",["to learn","learning"],1,"enjoy + -ing: почуття, процес."],
+ ["We decided ___ the release to Monday.",["to move","moving"],0,"decide + to: рішення, дія попереду."],
+ ["Would you mind ___ your screen?",["to share","sharing"],1,"mind + -ing."],
+ ["She promised ___ the report by Friday.",["to send","sending"],0,"promise + to."],
+ ["I’m interested in ___ for an international company.",["to work","working"],1,"Після прийменника (in) — завжди -ing."],
+ ["He finished ___ the code review.",["to write","writing"],1,"finish + -ing."],
+ ["You should ___ your LinkedIn profile.",["update","to update"],0,"should + дієслово без to."],
+ ["They offered ___ me a higher salary.",["to pay","paying"],0,"offer + to."],
+ ["___ outside the box is my strongest skill.",["To think","Thinking"],1,"Дієслово як підмет на початку речення — -ing."],
+ ["I can’t afford ___ another month without a job.",["to spend","spending"],0,"afford + to."],
+ ["How about ___ a short demo video?",["to make","making"],1,"How about + -ing."],
+ ["I use ChatGPT ___ new words.",["to check","checking"],0,"Мета (навіщо?) — to."]];
+const B=[
+ ["The server is down. ___ it — maybe that helps.",["Try to restart","Try restarting"],1,"Пропонуємо експеримент «а спробуй» — try + -ing."],
+ ["I ___ the bug for two hours, but I couldn’t.",["tried to fix","tried fixing"],0,"Зусилля, яке не вдалось — try to."],
+ ["Please ___ the door when you leave.",["remember to lock","remember locking"],0,"Дія попереду (не забудь) — remember to."],
+ ["I’m sure I sent it. I ___ it yesterday.",["remember to send","remember sending"],1,"Дія вже була — remember + -ing."],
+ ["He ___ coffee after 4 pm — now he sleeps better.",["stopped to drink","stopped drinking"],1,"Припинив це робити — stop + -ing."],
+ ["On the way home she ___ some milk.",["stopped to buy","stopped buying"],0,"Зупинилась, щоб купити — stop + to (мета)."]];
+const C=[
+ ["You shouldn’t to use words like hard-working.",["You shouldn’t use words like hard-working."],"should + дієслово без to."],
+ ["I’m looking forward to see you.",["I’m looking forward to seeing you."],"look forward to — to тут прийменник, тому -ing."],
+ ["Why don’t you trying a new approach?",["Why don’t you try a new approach?"],"Why don’t you + дієслово без -ing."],
+ ["I enjoy to work in a small team.",["I enjoy working in a small team."],"enjoy + -ing."],
+ ["She decided changing her job.",["She decided to change her job."],"decide + to."],
+ ["How about to include your side projects?",["How about including your side projects?"],"How about + -ing."]];
+const $=id=>document.getElementById(id);
+const nz=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/\s+/g," ").replace(/[.!?]+$/,"").trim();
+function opts(prefix,list){return list.map((q,i)=>`<div class="q"><div class="s">${i+1}. ${q[0].replace("___","<b>___</b>")}</div><div class="opts" data-q="${prefix}${i}">${q[1].map((o,j)=>`<button type="button" data-j="${j}" onclick="pick(this)">${o}</button>`).join("")}</div><div class="why" id="w${prefix}${i}"></div></div>`).join("")}
+$("qa").innerHTML=opts("a",A);$("qb").innerHTML=opts("b",B);
+$("qc").innerHTML=C.map((q,i)=>`<div class="q"><div class="s">${i+1}. <s style="color:#9aa4bb">${q[0]}</s></div><input class="fix" id="c${i}" placeholder="Correct sentence…" autocomplete="off"><div class="why" id="wc${i}"></div></div>`).join("");
+function pick(b){b.parentElement.querySelectorAll("button").forEach(x=>x.classList.remove("sel","right","wrong"));b.classList.add("sel")}
+function check(prefix,list,out){let ok=0;list.forEach((q,i)=>{const box=document.querySelector(`[data-q="${prefix}${i}"]`),s=box.querySelector(".sel"),w=$("w"+prefix+i);
+ box.querySelectorAll("button").forEach(x=>x.classList.remove("right","wrong"));
+ if(!s){w.className="why";return}
+ const good=+s.dataset.j===q[2];s.classList.add(good?"right":"wrong");if(good)ok++;
+ w.className="why show "+(good?"ok":"no");w.innerHTML=(good?"✓ ":"✗ Подумай ще: ")+q[3]});
+ $(out).textContent=ok+" / "+list.length+(ok===list.length?" — чудово!":"")}
+function checkA(){check("a",A,"sa")} function checkB(){check("b",B,"sb")}
+function checkC(){let ok=0;C.forEach((q,i)=>{const e=$("c"+i),w=$("wc"+i),v=e.value.trim();e.classList.remove("right","wrong");if(!v){w.className="why";return}
+ const good=q[1].some(a=>nz(a)===nz(v));e.classList.add(good?"right":"wrong");if(good)ok++;w.className="why show "+(good?"ok":"no");w.innerHTML=(good?"✓ ":"✗ Підказка: ")+q[2]});
+ $("sc").textContent=ok+" / "+C.length}
+function showC(){C.forEach((q,i)=>{const w=$("wc"+i);w.className="why show ok";w.innerHTML="✓ "+q[1][0]+" <span style='opacity:.8'>— "+q[2]+"</span>"})}
+</script>
+</body>
+</html>
