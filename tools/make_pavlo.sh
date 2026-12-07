@@ -27,7 +27,7 @@ python3 $T/build_a2_test_7.py $D/lessons/7-5 $C
 mkdir -p $D/lessons/7-5/audio && cp $T/../lessons/7-5/audio/test7-0*.mp3 $D/lessons/7-5/audio/
 python3 $T/build_a2_8-1.py $D/lessons/8-1 $C
 python3 $T/build_a2_extra_8-1.py $D/lessons/8-1 $C
-python3 $T/build_a2_games_8-1.py $D/lessons/8-1/all/games.html
+python3 $T/build_a2_games_8-1.py $D/lessons/8-1 $C
 python3 $T/build_vocab.py $D/vocab.html vocab_a2 A2 "$C" "#3b7dd8" "#e3eefb" "#2a5fb0"
 printf "# Business Partner A2 — Pavlo\n\nStudent site (GitHub Pages). Built by bp-a2plus/tools/make_pavlo.sh\n" > $D/README.md
 echo built $D
