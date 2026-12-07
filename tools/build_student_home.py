@@ -32,7 +32,7 @@ LINKS.append(("https://villevian.github.io/bp-a2plus/grammar/", "📐", "Grammar
 
 # ---- My progress: what is shown and how speaking is assessed (grades themselves come from Supabase) ----
 PROGRESS = {
-    "skillsShown": [["listening", "Listening"], ["speaking", "Speaking"], ["vocabulary", "Vocabulary"], ["grammar", "Grammar"]],
+    "skillsShown": [["accuracy", "Speaking · accuracy"], ["fluency", "Speaking · fluency"], ["listening", "Listening"], ["vocabulary", "Vocabulary"], ["grammar", "Grammar"]],
     "rubric": [
         ["fluency", "Fluency", ["Very hesitant", "Frequent long pauses", "Keeps going with effort", "Mostly smooth", "Natural flow"]],
         ["accuracy", "Accuracy", ["Errors block meaning", "Frequent basic errors", "Controls simple forms", "Good control, some slips", "Consistently accurate"]],
@@ -142,7 +142,7 @@ a.card{text-decoration:none;display:block}a.card:hover{border-color:var(--acc3)}
 .matc a i{font-style:normal;font-size:12px;font-weight:600}.matc a.ok i{color:#1f8a57}.matc a.todo i{color:#b86b00}.matc a.late i{color:#c03a3a}
 #mat .matr{display:grid!important;grid-template-columns:200px minmax(0,1fr)!important;justify-content:start!important}#mat .matc{justify-content:flex-start!important}
 @media(max-width:640px){#mat .matr{grid-template-columns:1fr!important}}
-#stats>.card:not(#assignments){display:none}#stats{grid-template-columns:1fr!important}
+#stats>.card:not(#assignments){display:none}#skills{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))!important}#stats{grid-template-columns:1fr!important}
 .hwr{display:flex;align-items:center;gap:12px;padding:12px 14px;margin-top:8px;border:1.5px solid #e6e9f1;border-radius:12px;text-decoration:none;color:inherit;background:#fff;transition:border-color .15s}.hwr:hover{border-color:var(--acc,#4a78e0)}.hwr .hwt{display:flex;flex-direction:column;gap:2px}.hwr small{color:#6a7590}.hwr .go{flex:none;margin-left:auto;font-weight:700;color:var(--acc,#4a78e0);white-space:nowrap}.hwr.dn{opacity:.7}.hwr.dn .go{color:#9aa4bb}
 .hwall{margin-top:10px}.hwall summary{font-size:13px;color:#6a7590;cursor:pointer;width:max-content}.hwx{border:0;background:none;color:#b04a4a;font-size:12px;cursor:pointer;padding:2px 4px}
 .hw{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;padding:12px 0;border-top:1px solid #f1f3f7}.hwt{flex:1 1 200px;min-width:0}.hwa{display:flex;align-items:center;gap:8px;flex:none;margin-left:auto}.hwa .pill{white-space:nowrap}.hwa .btn{padding:8px 16px}
@@ -232,6 +232,7 @@ footer{color:var(--mut);font-size:12.5px;margin-top:30px}
  <nav aria-label="Sections" style="display:contents">
   <a class="nv" aria-current="true" href="#top"><i aria-hidden="true">🏠</i>Dashboard</a>
   <a class="nv" href="#materials"><i aria-hidden="true">📂</i>My materials</a>
+  <a class="nv" href="#progress"><i aria-hidden="true">📊</i>My progress</a>
   <span id="xl" style="display:contents"></span>
  </nav>
  <div class="sp"></div>
@@ -258,7 +259,6 @@ footer{color:var(--mut);font-size:12.5px;margin-top:30px}
 
  <div id="plan" hidden></div>
 
- <div id="oldsec" hidden>
  <h2 class="sec" id="progress">📊 My progress</h2>
  <div class="card" id="gradeCard" style="display:none;margin-bottom:14px"></div>
  <div class="card" id="speechEdit" style="display:none;margin-bottom:14px"></div>
@@ -266,6 +266,7 @@ footer{color:var(--mut);font-size:12.5px;margin-top:30px}
  <div class="pg2"><div class="card" id="speakCard"></div><div class="card" id="vocabCard"></div></div>
  <div class="card" id="gramCard" style="margin-bottom:26px"></div>
 
+ <div id="oldsec" hidden>
  <h2 class="sec" id="course">📘 My course</h2>
  <div id="units"></div>
  </div>
@@ -399,9 +400,15 @@ function speakState(){
 function vocabState(){ const v=D.progress.vocabStats;
   if(!v||!v.total) return {status:"none"};
   return {status:daysAgo(v.lastSeen)>STALE?"stale":"ok",value:Math.round(v.known/v.total*100),n:v.known,last:v.lastSeen}; }
+function partState(r){ // one rubric line of the speaking assessment (1–5) → %
+  const h=D.progress.speech.slice().sort(byDate).filter(s=>s[r]!=null&&s[r]!=="");
+  if(!h.length) return {status:"none"};
+  const sc=h.map(s=>Math.round(Number(s[r])/5*100)), v=ewma(sc), p=h.length>1?ewma(sc.slice(0,-1)):null, last=h[h.length-1].date;
+  return {status:daysAgo(last)>STALE?"stale":"ok",value:v,n:h.length,delta:p==null?null:v-p,last,part:true}; }
 function skillState(k){
+  if(k==="accuracy"||k==="fluency") return partState(k);
   if(k==="speaking") return speakState();
-  if(k==="vocabulary") return vocabState();
+  if(k==="vocabulary"){ const vs=vocabState(); if(vs.status!=="none") return vs; }
   if(k==="grammar"){ const tp=gramTopics(), sc=tp.filter(t=>t.value!=null);
     if(!sc.length) return {status:tp.length?"learning":"none"};
     const last=sc.map(t=>t.last).sort()[sc.length-1];
@@ -503,7 +510,7 @@ function renderProgress(){
    note='<div class="src">scored after you revisit it</div>'; w=0; src="new material — not scored yet"; }
   else{ big=st.value+"<small>%</small>"; w=st.value;
    note=st.delta==null?(k==="vocabulary"||st.topics?'':'<div class="src">first result</div>'):`<div style="font-size:12px;font-weight:600;color:${st.delta>=0?"var(--ok)":"var(--bad)"}">${st.delta>=0?"▲":"▼"} ${Math.abs(st.delta)} points</div>`;
-   src=st.status==="stale"?"not practised for "+daysAgo(st.last)+" days":(k==="vocabulary"?st.n+" words you know well":k==="speaking"?"from "+st.n+" assessment"+(st.n===1?"":"s"):st.topics?"average of "+st.n+" topic"+(st.n===1?"":"s"):"from "+st.n+" review task"+(st.n===1?"":"s")); }
+   src=st.status==="stale"?"not practised for "+daysAgo(st.last)+" days":(k==="vocabulary"?st.n+" words you know well":(k==="speaking"||st.part)?"from "+st.n+" lesson"+(st.n===1?"":"s"):st.topics?"average of "+st.n+" topic"+(st.n===1?"":"s"):"from "+st.n+" review task"+(st.n===1?"":"s")); }
   return `<div class="card sk"><div class="lab">${esc(nm)}${st.status==="stale"?' <span class="pill p-no">needs review</span>':""}</div><div class="v">${big}</div>${note}<div class="bar"><i style="width:${w}%${st.status==="stale"?";background:var(--mut)":""}"></i></div><div class="src">● ${src}</div></div>`;
  }).join("");
 
