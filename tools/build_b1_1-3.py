@@ -70,12 +70,31 @@ s5 = ('<p class="ins">' + X(5, "A") + '<b>Task: build rapport in a short convers
       '<details class="card" style="margin-top:20px;border-style:dashed"><summary style="cursor:pointer;font-weight:700">★ Extra · “Tell us a bit about yourself”</summary>'
       '<p class="hint">First day. The CTO says: <i>“Welcome! Tell us a bit about yourself.”</i> 30 seconds: confident, not arrogant, finish with a question.</p>' + ta("l5x", "Thanks, it’s great to be here. I’m …", 70) + '</details>')
 
+VP = [("Alex: “I ___ you lived in Tokyo.”", ["hear", "heard"], "<b>I hear / I heard (that)…</b> = мені казали — м’який початок розмови."),
+      ("Alex: “Oh, really? ___ in Tokyo?”", ["whereabouts", "where"], "<b>Whereabouts?</b> = А де саме? — уточнююче питання."),
+      ("Alex: “How long ___ you in Japan?”", ["were"], "Finished past → <b>How long were you…?</b>"),
+      ("Jessica: “Please, ___ me Jessica.”", ["call"], "<b>Call me…</b> = перехід на ім’я. Після цього — тільки ім’я!"),
+      ("Jessica: “You must have ___ a lot at MediLink.”", ["learned", "learnt"], "<b>must have + V3</b> = напевно (про минуле)."),
+      ("Beata: “I’m ___ to learn even more here.”", ["eager"], "<b>eager to learn</b> = дуже хочу вчитися — впевнено, але не зарозуміло."),
+      ("Jessica: “Let’s meet in a couple of weeks to catch ___.”", ["up"], "<b>catch up</b> = поговорити, як справи."),
+      ("Daniel: “Don’t worry, he’s just a bit of a ___.”", ["joker"], "<b>a bit of a joker</b> = жартівник.")]
+R.shuffle(VP)
+vp = ""
+for i, (t, a, w) in enumerate(VP):
+    k = "vp_%d" % (i + 1); K[k] = a; WHY[k] = w
+    vp += '<div class="row">%s) %s%s</div>' % (L[i], t.replace("___", inp(k, 120, "…")), fb(k))
+s4b = ('<p class="ins">' + X(4, "D") + '<b>Phrases from the video.</b> Complete what the people say in Option A. Then say each phrase aloud.</p>' + vp + ctl("vp") +
+       '<p class="ins" style="margin-top:20px">' + X(4, "E") + '<b>Use them.</b> Act out Option A with your teacher: you are Beata, your teacher is Alex, then Jessica. Use at least 5 phrases from 4D. Then change: you are Alex and ask about your teacher’s life.</p>'
+       '<div class="card" style="background:#fbfbfd">Your phrases: <i>I hear you… · Whereabouts? · How long were you…? · What was it like? · Please call me… · I’m eager to learn… · Let’s catch up…</i></div>' +
+       '<p class="ins" style="margin-top:20px">' + X(4, "F") + 'Now with <b>your</b> real life. Your teacher says one fact about herself. Answer with a phrase from 4D + a follow-up question.</p>'
+       '<div class="card" style="background:#fbfbfd">e.g. Teacher: “I lived in Italy for 4 years.” → You: “Oh, really? Whereabouts? … What was it like?”</div>' + ta("vp_own", "Oh, really? Whereabouts? …", 50))
+
 VOC = [("Building rapport", ["build rapport", "a first impression", "common ground", "a follow-up question", "an open question", "get along with", "catch up", "get into something", "come across as", "eager to learn"]),
        ("Confident or arrogant", [("confident", "впевнений"), ("arrogant", "зарозумілий"), ("overconfident", "надто самовпевнений"), ("a bit of a joker", "жартівник")])]
-SK = {"g4": "grammar:Questions"}
+SK = {"g4": "grammar:Questions", "vp": "vocabulary"}
 html = tagged(SK)("1.3", "Building rapport", "LESSON", "Learners can ask questions to build rapport with new colleagues and make a good first impression.",
                   "BP B1 1.3 Building rapport · Lesson", CODE,
-                  [("Warm-up", s0), ("1", s1), ("2", s2), ("3", s3), ("4", s4), ("5", s5)], K, VOC)
+                  [("Warm-up", s0), ("1", s1), ("2", s2), ("3", s3), ("4", s4), ("4 Video phrases", s4b), ("5", s5)], K, VOC)
 html = html.replace("</body>", "<script>window.WHY=%s</script></body>" % json.dumps(WHY, ensure_ascii=False), 1)
 open(os.path.join(OUTDIR, "lesson.html"), "w").write(html)
 print("ok", OUTDIR)

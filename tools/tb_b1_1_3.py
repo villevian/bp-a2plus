@@ -84,6 +84,18 @@ def build(blk, ul, say, step):
         "<p><b>4C:</b> What do you like about your job? · How did you find the move to Kyiv? / What was the move to Kyiv like? · What’s the most interesting part of the project?</p>"),
       T("Quick check: ask me three questions about my job. Go!"),
       F(["<i>How long you work here?</i> → <b>How long have you worked / been working here?</b>", "<i>Where you lived?</i> → <b>Where did you live?</b>", "<i>What you do exactly?</i> → <b>What do you do exactly?</b>", "<i>Can you tell me what is your role?</i> → <b>what your role is</b>"]))))
+    S.append(("b6b", "Фрази з відео", sec("b6b", "4D–4F Фрази з відео (екран «4 Video phrases»)", "5–7 хв",
+      G("Він бере готові фрази з відео (Option A) і одразу використовує їх у розмові: спершу як Beata, потім про реальне життя."),
+      Q("<p><b>4D</b> Complete: I ___ you lived in Tokyo. · Oh, really? ___ in Tokyo? · How long ___ you in Japan? · Please, ___ me Jessica. · You must have ___ a lot at MediLink. · I’m ___ to learn even more here. · Let’s meet in a couple of weeks to catch ___. · He’s just a bit of a ___.</p>"
+        "<p><b>4E</b> Act out Option A: he is Beata, you are Alex, then Jessica. Then swap: he is Alex.<br><b>4F</b> You say a fact about yourself — he answers with a 4D phrase + a follow-up question.</p>"),
+      T("Complete the phrases from the video and press Check. Then read each one aloud.",
+        "Now let’s act out Option A. You are Beata. I’m Alex. <i>Hi Beata! I hear you lived in Tokyo.</i>",
+        "Now I’m Jessica. <i>Hello, I’m Jessica Scott. You worked at MediLink, didn’t you?</i>",
+        "Swap: you are Alex. Ask about my life. Fact: <i>I lived in Italy for four years.</i>"),
+      A("<p><b>4D:</b> hear · Whereabouts · were · call · learned · eager · up · joker</p>"
+        "<p><b>4E (він — Beata):</b> <i>Yes, in Suidobashi. Have you been there? — Nice to meet you, Ms Scott. — Thank you, Jessica. Yes, I learned a lot there, and I’m eager to learn even more here.</i></p>"
+        "<p><b>4F:</b> <i>Oh, really? Whereabouts? — How long were you there? — What was it like? Do you miss it?</i></p>"),
+      F(["<i>How long you were</i> → <b>How long were you</b>", "<i>Where about?</i> → <b>Whereabouts?</b> (одне слово)", "Після «Please call me Jessica» знову «Ms Scott» → тільки <b>Jessica</b>", "<i>I’m eager for learn</i> → <b>eager to learn</b>"]))))
     S.append(("b7", "40–55 Рольові ігри", sec("b7", "5 Task: рольові ігри (екран 5)", "15 хв",
       G("Головна частина: він веде розмову-знайомство 3–5 хв — питає, слухає, ставить уточнюючі питання, знаходить спільне. Ти говориш мало."),
       Q("<p><b>Situation 1 · First video call.</b> You have just joined a US product company as a senior .NET engineer. Your onboarding buddy calls you for 5 minutes before the stand-up. Get to know each other.</p>"
