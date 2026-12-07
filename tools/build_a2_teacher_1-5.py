@@ -22,7 +22,7 @@ overview = ('<div class="bsec">1.5 Business workshop · огляд</div>'
         "<p>Soft skill: <b>професійно домовитися про зустріч</b> — запропонувати час, ввічливо відмовити, уточнити часовий пояс, підсумувати наступні кроки.</p>"
         "<p>IT-сюжет (варіант A): BrightCode — невелика IT-агенція з Києва; Ewa з варшавського стартапу Zdrowo (доставка здорових обідів) хоче мобільний застосунок. Марина = Project Manager у BrightCode. Без поїздок — усе онлайн.</p>")
   + blk("run", "План уроку (≈ 60 хв)", ul(["1A–B сторінка компанії — 8 хв", "2A–B лист Еви — 8 хв", "3A календар і часові пояси — 7 хв", "3B чат + усна домовленість — 10 хв",
-        "4A підготовка до дзвінка — 7 хв", "4B відеодзвінок (рольова гра) — 12 хв", "5 повідомлення після дзвінка — 5 хв / вдома + самооцінка"]))
+        "4A підготовка до дзвінка — 7 хв", "4B–4E лексика з уроку + план дзвінка — вдома", "4F відеодзвінок, веде Марина — 12 хв", "5 повідомлення після дзвінка — 5 хв / вдома + самооцінка"]))
   + blk("tgt", "Матеріали", ul(['<a href="%slesson.html" target="_blank">Lesson</a>' % BASE, "Якщо пришлеш сторінки воркшопу з книжки — звірю нумерацію і завдання з оригіналом."])))
 
 S = []
@@ -67,8 +67,17 @@ S.append(("s7", "4A", step("s7", "4A · Підготовка до дзвінка
  "<p>Короткі відповіді-«шпаргалка» про себе й команду — повторення всього Unit 1.</p>",
  ["Before the call, let’s prepare. What do you do? What do you usually do every day?"],
  ul(["Можна про BrightCode або про її справжню роботу.", "Перевірте 3-тю особу (<i>She designs</i>) і Present Continuous для цього тижня (<i>I’m working on…</i>)."]), [], "", "")))
-S.append(("s8", "4B", step("s8", "4B · Відеодзвінок (рольова гра)", "12 хв",
- "<p>Головна мовленнєва частина: перший дзвінок із клієнткою. Марина веде дзвінок, ви — Ewa.</p>",
+S.append(("s7b", "4B–4E", step("s7b", "4B–4E · Лексика з уроку → план дзвінка (вдома / на уроці)", "вдома + 5 хв перевірка",
+ "<p>Опрацьовуємо вирази, які ви давали на уроці 7.12: <i>set / meet / miss / agree on a deadline, track tasks, plan meetings, organize the work in my team, talk to clients, hire ≠ fire, a team player, It doesn’t work for me because…, We’d love to meet you</i>. "
+ "Лексичний ланцюжок: 4B колокації → 4C вибір форми (‑s, I’m, hire/fire) → 4D її розповідь про себе з пропусками (читає вголос) → 4E <b>її план дзвінка</b>, з яким вона в четвер веде зустріч.</p>",
+ ["Before Thursday, look at your call plan. On Thursday you lead the call. I am Ewa."],
+ ul(["4B–4D перевіряються автоматично; на початку уроку попросіть прочитати 4D вголос (≈1 хв) і перевірте вимову <i>free, plan, sprint</i>.", "4E (план) видно в адмінці — прочитайте до уроку, щоб знати, які питання вона вам поставить."]),
+ ["Do you always meet your deadlines?", "Who hires new people in your company?"],
+ "<p>4B: set deadlines · meet a deadline · miss a deadline · agree on a deadline · track tasks · plan meetings · organize the work in my team · talk to clients · hire new people · test new features · work in teams<br>"
+ "4C: 1 hires · 2 missed · 3 meet · 4 doesn’t work · 5 works · 6 I’m · 7 to meet · 8 tests · 9 with · 10 player<br>"
+ "4D: I’m · a · in · plan · organize · to · set · track · meet · works</p>", "")))
+S.append(("s8", "4F", step("s8", "4F · Відеодзвінок: веде Марина", "12 хв",
+ "<p>Головна мовленнєва частина: перший дзвінок із клієнткою. <b>Марина веде дзвінок за своїм планом 4E</b>, ви — Ewa: відповідаєте і ставите прості уточнення.</p>",
  ["Hi, I’m Ewa from Zdrowo. Nice to meet you!"],
  "<p><b>Ваш сценарій (Ewa):</b><br>1 <i>Nice to meet you, Maryna. Thank you for your time.</i><br>2 <i>So, what do you do at BrightCode?</i><br>3 <i>What do you usually do every day?</i><br>"
  "4 <i>Who works in your team? Who designs the apps?</i><br>5 <i>What are you working on this week?</i><br>6 Відповідайте на її питання: <i>12 people work at Zdrowo. Our clients are offices in Warsaw. We need the app in March.</i><br>"

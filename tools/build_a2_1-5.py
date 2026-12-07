@@ -22,7 +22,7 @@ CSS = r"""document.head.insertAdjacentHTML("beforeend",`<style>.ua{display:block
 .msg{border:1px solid #d6dbe4;border-radius:12px;background:#fff;padding:12px 18px;margin:10px 0;font-size:16.5px;line-height:1.6}.msg .mh{color:#666;font-size:14px;margin-bottom:6px}
 .chat .m{margin:6px 0;padding:8px 12px;border-radius:12px;max-width:85%;font-size:16px}.chat .me{background:#e3eefb;margin-left:auto}.chat .th{background:#f3f4f6}
 .cal{border-collapse:collapse;width:100%;font-size:14.5px;margin:8px 0}.cal th,.cal td{border:1px solid #dde2ea;padding:6px;text-align:center}.cal th{background:#f1f3f7}.cal .b{background:#fde8ea;color:#a23}.cal .f{background:#eaf7ee;color:#1f7a45}
-.role{border-radius:8px;padding:10px 14px;margin:8px 0}.r1{background:#e3eefb}.r2{background:#eaf7ee}.card{background:#fff7e0;border:1.5px dashed #f2b631;border-radius:8px;padding:10px 14px;margin:10px 0}</style>`);"""
+.role{border-radius:8px;padding:10px 14px;margin:8px 0}.r1{background:#e3eefb}.r2{background:#eaf7ee}.post{border:1px solid #d6dbe4;border-radius:10px;background:#fff;padding:12px 18px;margin:8px 0}.post .fb{display:inline!important;margin:0 4px 0 2px}.post .fb .h{display:inline}.box{background:#f1f3f7;border-radius:8px;padding:8px 12px;margin:8px 0}.card{background:#fff7e0;border:1.5px dashed #f2b631;border-radius:8px;padding:10px 14px;margin:10px 0}</style>`);"""
 
 WEB = ('<div class="web"><div class="bar">🔒 brightcode.ua/about</div><div class="hero"><h3>BrightCode</h3>We build web and mobile apps for small companies.</div><div class="in">'
        '<p><b>About us</b><br>BrightCode is a small IT company in Kyiv. 25 people work here. We build apps and websites for clients in Ukraine and Poland. '
@@ -109,8 +109,52 @@ def build():
               ("p4_3", "What do you usually do every day?", "I usually … I often …"), ("p4_4", "What are you doing this week?", "This week I’m working on …"),
               ("p4_5", "Who do you work with?", "I work with … She / He …")]) +
           '<p class="hint">Use Unit 1: daily tasks (1.1) · plans for this week (1.2) · questions (1.3) · people and roles (1.4).</p>')
-    s8 = ('<div class="bsec">Task 3</div><p class="ins"><b class="x">4</b><b>B</b> Role-play the video call. Your teacher is Ewa. '
-          + ua("Рольова гра: перший відеодзвінок з клієнткою.") + '</p>'
+
+    # 4B–4E: lexical work on the expressions from class (7 Dec) → Maryna leads the call on Thursday
+    COL = [("set", "deadlines"), ("meet", "a deadline"), ("miss", "a deadline"), ("agree on", "a deadline"), ("track", "tasks"), ("plan", "meetings"),
+           ("organize", "the work in my team"), ("talk to", "clients"), ("hire", "new people"), ("test", "new features"), ("work in", "teams")]
+    ends = [b for _, b in COL]
+    for i, (_, b) in enumerate(COL): K["j4_%d" % (i + 1)] = [b]
+    sJ = ('<div class="bsec">Task 3 <span class="sub">Words for your job</span></div><p class="ins"><b class="x">4</b><b>B</b> Words from our lesson. Make phrases. '
+          + ua("Фрази, які ми говорили на уроці. Склади пари: дієслово + слово.") + '</p>' +
+          "".join('<div class="row"><b class="w" style="min-width:110px">%s</b> %s%s</div>' % (a, sel("j4_%d" % (i + 1), ends, 240), fb("j4_%d" % (i + 1))) for i, (a, _) in enumerate(COL)) + ctl("j4") +
+          '<div class="card" style="font-size:15.5px">📌 <b>meet</b> a deadline = <i>вкластися в дедлайн</i> · <b>miss</b> a deadline = <i>зірвати</i> · <b>set</b> = <i>поставити</i> · <b>agree on</b> = <i>домовитися про</i> · <b>hire</b> = <i>взяти на роботу</i> ≠ <b>fire</b> = <i>звільнити</i></div>')
+    CH = [("Kateryna works in HR. She ___ new people.", ["hires", "fires"], "hires"),
+          ("Oh no! We ___ the deadline. The app isn’t ready.", ["missed", "met"], "missed"),
+          ("I’m a good PM: I always ___ deadlines.", ["meet", "miss"], "meet"),
+          ("Tuesday at 12? Sorry, it ___ for me. I have sprint planning.", ["doesn’t work", "works"], "doesn’t work"),
+          ("Thursday at 11? Yes, that ___ for me!", ["works", "work"], "works"),
+          ("___ free on Thursday morning.", ["I’m", "I"], "I’m"),
+          ("Hi Ewa! We’d love ___ you.", ["to meet", "meet"], "to meet"),
+          ("Sofiia ___ new features and finds bugs.", ["tests", "test"], "tests"),
+          ("We start the day ___ a short daily call.", ["with", "from"], "with"),
+          ("I’m a team ___. I like working in teams.", ["player", "worker"], "player")]
+    for i, (_, _, a) in enumerate(CH): K["k4_%d" % (i + 1)] = [a]
+    sK = ('<div class="bsec">Task 3</div><p class="ins"><b class="x">4</b><b>C</b> Choose the correct word. '
+          + ua("Обери правильне слово. Подумай про -s, I’m і hire / fire.") + '</p>' +
+          "".join('<div class="row">%d. %s%s</div>' % (i + 1, q.replace("___", sel("k4_%d" % (i + 1), o, 160)), fb("k4_%d" % (i + 1))) for i, (q, o, _) in enumerate(CH)) + ctl("k4"))
+    GP = [("I’m", ["I’m", "I am"]), ("a", ["a"]), ("in", ["in"]), ("plan", ["plan"]), ("organize", ["organize", "organise"]), ("to", ["to", "with"]),
+          ("set", ["set"]), ("track", ["track"]), ("meet", ["meet"]), ("works", ["works"])]
+    txt = ("Hi, ___ Maryna. I’m ___ project manager at BrightCode. I work ___ the IT department, in a small team. "
+           "Every day I ___ meetings and ___ the work in my team. I talk ___ clients every week. "
+           "I ___ deadlines and I ___ tasks in Jira. It’s not always easy, but we usually ___ our deadlines. "
+           "Our team ___ well together!")
+    for i, (_, acc) in enumerate(GP):
+        k = "g4p_%d" % (i + 1); K[k] = acc; txt = txt.replace("___", inp(k, 95) + fb(k), 1)
+    sG = ('<div class="bsec">Task 3 <span class="sub">About me</span></div><p class="ins"><b class="x">4</b><b>D</b> Complete Maryna’s introduction. One word in each gap. Then read it aloud. '
+          + ua("Це твоя розповідь про себе для дзвінка. Встав одне слово. Потім прочитай уголос 2 рази.") + '</p>'
+          '<div class="box">a · in · to · plan · organize · set · track · meet · works · I’m</div><div class="post" style="font-size:17px;line-height:2.1">' + txt + '</div>' + ctl("g4p"))
+    PLAN = [("cp_1", "1 👋 Start the call", "Hi Ewa! Nice to meet you. Thank you for your time.", "Привітайся і подякуй."),
+            ("cp_2", "2 🙋 About me (2–3 sentences)", "I’m a project manager at BrightCode. I plan meetings and …", "Хто ти і що робиш (з 4D)."),
+            ("cp_3", "3 👥 My team (2 people)", "Iryna is our UX designer. She designs … · Andrii works on …", "Хто є хто: designs / works on / tests."),
+            ("cp_4", "4 ❓ Questions for Ewa (3 questions)", "How many people work at Zdrowo? · What do your clients need? · When do you need the app?", "Три питання клієнтці."),
+            ("cp_5", "5 ✅ Next steps + goodbye", "Next steps: I send you our prices by Friday. Does that work for you? Talk soon!", "Що далі і коли + прощання.")]
+    sP = ('<div class="bsec">Task 3 <span class="sub">Your call plan</span></div><p class="ins"><b class="x">4</b><b>E</b> On Thursday <b>you lead the call</b> with Ewa (your teacher). Write your plan — short sentences. '
+          + ua("У четвер ти ведеш дзвінок. Напиши свій план: що скажеш на кожному кроці. Можна дивитися в нього під час дзвінка.") + '</p>' +
+          "".join('<p class="ins" style="margin:14px 0 4px"><b>%s</b> %s</p>%s' % (t, ua(u), ta(k, ph, 52)) for k, t, ph, u in PLAN) +
+          '<div class="card">🎙 Read your plan aloud 2 times before Thursday. You can send me a voice message in Telegram.</div>')
+    s8 = ('<div class="bsec">Task 3</div><p class="ins"><b class="x">4</b><b>F</b> The video call: <b>you lead it</b>. Your teacher is Ewa. Use your plan from 4E. '
+          + ua("Відеодзвінок: ти ведеш розмову за своїм планом, вчителька — Ева.") + '</p>'
           '<div class="role r1"><b>You — Maryna, Project Manager at BrightCode</b><br>1 Say hello and thank Ewa. 2 Introduce yourself and your job. 3 Talk about your team (who does what). '
           '4 Ask Ewa 2–3 questions about Zdrowo. 5 Agree on next steps.</div>'
           '<div class="role r2"><b>Teacher — Ewa, Marketing Manager at Zdrowo</b><br>Ask about Maryna’s job, the team and a usual day. Answer her questions about Zdrowo.</div>'
@@ -128,8 +172,8 @@ def build():
           '<div style="margin-top:20px">%s</div>' % (SELF % "I can read a company webpage, arrange a video call and talk about my job and my team. How well can you do this now?"))
     JS = CSS + r"""
 document.addEventListener("input",e=>{if(e.target.dataset&&e.target.dataset.k==="w5"){const n=(e.target.value.trim().match(/\S+/g)||[]).length;$("w5n").textContent=n+" words"}});"""
-    secs = [("1A", s1), ("1B", s2), ("2A", s3), ("2B", s4), ("3A", s5), ("3B", s6), ("4A", s7), ("4B", s8), ("5", s9)]
-    sk = {"b1": "reading", "b1b": "reading", "m2": "reading", "m2b": "vocabulary", "c3": "reading", "h3": "vocabulary"}
+    secs = [("1A", s1), ("1B", s2), ("2A", s3), ("2B", s4), ("3A", s5), ("3B", s6), ("4A", s7), ("4B", sJ), ("4C", sK), ("4D", sG), ("4E", sP), ("4F", s8), ("5", s9)]
+    sk = {"b1": "reading", "b1b": "reading", "m2": "reading", "m2b": "vocabulary", "c3": "reading", "h3": "vocabulary", "j4": "vocabulary", "k4": "grammar:he / she / it + -s, I’m", "g4p": "vocabulary"}
     return page("1.5", "Business workshop: We want to meet you", "LESSON", "Learners can read a company webpage, arrange a video call and talk about their job and team.",
                 "BP A2 1.5 Business workshop: We want to meet you · Lesson", CODE, secs, K, VOC, acc=ACC, acc2=ACC2, dark=DARK, grad2=GR2,
                 footer="Business workshop 1 · IT version: BrightCode × Zdrowo. ", extra_js=VJS + JS, skills=sk)

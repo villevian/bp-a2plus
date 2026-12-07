@@ -67,6 +67,16 @@ VOCAB = [
    ("Kyiv time / Warsaw time", "за київським / варшавським часом", "the time in a city (time zones!)", "11:00 Warsaw time is 12:00 Kyiv time.", ["time zone"]),
    ("send an invite", "надіслати запрошення (в календар)", "send a calendar invitation", "I’ll send you a Google Meet invite.", ["a calendar invite"]),
   ]),
+  ("From our lesson: my job", [
+   ("set / meet / miss a deadline", "поставити / вкластися / зірвати дедлайн", "deadline words a PM uses every day", "We usually meet our deadlines.", ["agree on a deadline"]),
+   ("track tasks", "відстежувати задачі", "check the status of the work", "I track tasks in Jira.", ["set goals"]),
+   ("plan meetings", "планувати зустрічі", "put meetings in the calendar", "I plan meetings for my team.", ["plan the budget"]),
+   ("organize the work in my team", "організовувати роботу в команді", "decide who does what and when", "I organize the work in my team.", ["talk to clients"]),
+   ("hire ≠ fire", "взяти на роботу ≠ звільнити", "HR hires new people; a bad worker can get fired", "Kateryna hires new people.", ["a new hire"]),
+   ("a team player / work in teams", "командний гравець / працювати в командах", "a person who works well with others", "I’m a team player. I like working in teams.", ["teamwork"]),
+   ("It doesn’t work for me because …", "Мені не підходить, бо …", "say no to a time and give a reason", "Tuesday? It doesn’t work for me because I have sprint planning.", ["I’m busy then."]),
+   ("We’d love to meet you.", "Будемо раді з вами познайомитися.", "a warm, polite way to say ‘we want to meet you’", "Thank you for your message — we’d love to meet you!", ["We’d like to meet you."]),
+  ]),
   ("After the call", [
    ("Thank you for the call.", "Дякую за дзвінок.", "what you write after a meeting", "Hi Ewa, thank you for the call today!", ["It was nice to talk to you."]),
    ("next steps", "наступні кроки", "what we do after the meeting", "Next steps: I send you our prices by Friday.", ["the plan"]),

@@ -58,8 +58,8 @@ LESSONS = [{
    ("4. Deadlines", "<ul><li><b>set</b> a deadline · <b>meet</b> a deadline · <b>miss</b> a deadline · <b>agree on</b> a deadline</li><li><b>set goals</b> · <b>track</b> tasks</li></ul>"),
    ("5. Useful phrases", "<ul><li><b>work in teams</b> / <b>I’m a team player</b></li><li><b>I work in the IT department.</b></li><li><b>We’d love to meet you.</b> (softer than <i>We want to</i>)</li><li><b>a soft toy</b> = м’яка іграшка</li></ul>")],
  "extra": [
-   ("Materials", "<ul><li>🧩 <a href='../lessons/1-5/all/lesson.html'>Workshop 1.5: We want to meet you</a> — 4A: write your short answers</li><li>📚 <a href='../vocab.html'>My vocabulary</a> — practise the 1.5 phrases</li></ul>")],
- "next": "<b>Thursday, 10 December.</b> Before the lesson: finish <b>4A</b> on the workshop page — five short answers about you and your team. In class we have the video call with Eva (4B) and write the message after the call (5).",
+   ("Materials", "<ul><li>🧩 <a href='../lessons/1-5/all/lesson.html'>Workshop 1.5: We want to meet you</a> — 4A–4E: words from our lesson + your call plan</li><li>📚 <a href='../vocab.html'>My vocabulary</a> — practise the 1.5 phrases</li></ul>")],
+ "next": "<b>Thursday, 10 December — you lead the call with Eva!</b> Before the lesson, on the workshop page: <b>4A</b> short answers, <b>4B–4D</b> words from our lesson (deadlines, hire / fire, It doesn’t work for me because…), and <b>4E your call plan</b>. In class: the video call (4F) and the message after the call (5).",
  "ua": {
  "datehuman": "7 грудня 2026", "focus": FOCUS_UA,
  "lead": "Дуже добрий робочий урок. Ти прочитала сторінку компанії й лист Еви англійською, пояснила, хто що робить у команді, і домовилася з клієнткою про дзвінок — ще й з причиною: <i>It doesn’t work for me because I have sprint planning with my team.</i> Головне зараз: маленькі слова — <i>-s</i> після he / she / it, <i>a / an</i> і <i>I’m</i>.",
@@ -102,7 +102,7 @@ LESSONS = [{
    ("4. Дедлайни", "<ul><li><b>set</b> a deadline — <i>поставити</i> · <b>meet</b> a deadline — <i>вкластися</i> · <b>miss</b> a deadline — <i>зірвати</i> · <b>agree on</b> a deadline — <i>домовитися про</i></li><li><b>set goals</b> — <i>ставити цілі</i> · <b>track</b> tasks — <i>відстежувати задачі</i></li></ul>"),
    ("5. Корисні фрази", "<ul><li><b>work in teams</b> / <b>I’m a team player</b> — <i>працюю в команді</i></li><li><b>I work in the IT department.</b> — <i>я працюю в ІТ-відділі</i></li><li><b>We’d love to meet you.</b> — <i>м’якше, ніж We want to</i></li><li><b>a soft toy</b> — <i>м’яка іграшка</i></li></ul>")],
  "extra": [
-   ("Матеріали", "<ul><li>🧩 <a href='../lessons/1-5/all/lesson.html'>Воркшоп 1.5: We want to meet you</a> — 4A: напиши короткі відповіді</li><li>📚 <a href='../vocab.html'>Мої слова</a> — потренуй фрази з 1.5</li></ul>")],
- "next": "<b>Четвер, 10 грудня.</b> До уроку: закінчи <b>4A</b> на сторінці воркшопу — п’ять коротких відповідей про себе і команду. На уроці — відеодзвінок з Евою (4B) і повідомлення після дзвінка (5)."
+   ("Матеріали", "<ul><li>🧩 <a href='../lessons/1-5/all/lesson.html'>Воркшоп 1.5: We want to meet you</a> — 4A–4E: слова з уроку + твій план дзвінка</li><li>📚 <a href='../vocab.html'>Мої слова</a> — потренуй фрази з 1.5</li></ul>")],
+ "next": "<b>Четвер, 10 грудня — ти ведеш дзвінок з Евою!</b> До уроку на сторінці воркшопу: <b>4A</b> короткі відповіді, <b>4B–4D</b> слова з нашого уроку (дедлайни, hire / fire, It doesn’t work for me because…) і <b>4E твій план дзвінка</b>. На уроці — відеодзвінок (4F) і повідомлення після дзвінка (5)."
  }
 }]
