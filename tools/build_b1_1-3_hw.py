@@ -223,10 +223,16 @@ for i, (t, a_, why) in enumerate(D5):
     d5 += '<div class="row">%s) %s%s</div>' % (L[i], t.replace("___", inp(k, 120, "…")), fb(k))
 s5 = ('<div class="card" style="background:#fbfbfd"><b>“What do I ask? There’s a silence…”</b> Here is your <b>rapport toolkit</b>. Read it aloud and choose 2 phrases from each group you’ll really use. <span class="hint">🇺🇦 Набір питань і фраз: що питати, щоб розмова не зупинялась.</span>' +
       "".join('<p style="margin:8px 0 0"><b>%s</b><br>%s</p>' % (h, " · ".join("<i>%s</i>" % x for x in xs)) for h, xs in BANK) + '</div>' +
-      '<p class="ins" style="margin-top:20px">' + X(5, "A") + '<b>OK or not OK</b> at a first meeting with a new colleague?</p>' + ok5 + ctl("ok5") +
-      '<p class="ins" style="margin-top:20px">' + X(5, "B") + '<b>Follow-up.</b> Choose the best answer.</p>' + fu5 + ctl("fu5") +
+      '<p class="ins" style="margin-top:20px">' + X(5, "A") + '<b>Your opinion.</b> A new colleague wants to build rapport and asks you these questions at your first meeting:</p>' +
+      '<div class="card" style="background:#fbfbfd">' + " · ".join("<i>%s</i>" % q for q, a_, w in OK) + '</div>' +
+      '<p class="ins">Which <b>two</b> would you never ask a new colleague? <b>Why?</b> Which question is the <b>best</b> one for a first meeting, and why? Write 5–6 sentences. <span class="hint">Useful: <i>I wouldn’t ask… because… · It might sound intrusive · In my experience… · I think the best one is… because…</i></span></p>' +
+      ta("c5a", "I would never ask “…” because … In my experience … The best question is “…” because …", 100) +
+      '<div class="card" style="background:#eef7ff;border-left:4px solid #2a9df4">🎙 Prefer to speak? Record it as a <b>Telegram voice message</b> (about 1 minute) and send it to your teacher. Write “voice” in the box.</div>' +
+      '<p class="ins" style="margin-top:20px">' + X(5, "B") + '<b>Your follow-up.</b> A new colleague says something. React and ask <b>your own</b> follow-up question (open: What…? How…? Why…?).</p>' +
+      "".join('<div class="row">%s) Colleague: <i>“%s”</i><br>%s</div>' % (L[i], q, ta("fu5w_%d" % (i + 1), "Really? … What / How …?", 40)) for i, (q, a_, o, w) in enumerate(FU5 + [("I’ve been working remotely for three years.", "", [], ""), ("I’m a bit nervous, it’s my first week.", "", [], "")])) +
       '<p class="ins" style="margin-top:20px">' + X(5, "C") + '<b>Like in the video.</b> Complete the dialogue between Alex and Beata.</p>' + d5 + ctl("d5") +
-      '<p class="ins" style="margin-top:20px">' + X(5, "D") + '<b>rapport or relationship?</b></p>' + choose("rr5", RR, 150) +
+      '<p class="ins" style="margin-top:20px">' + X(5, "D") + '<b>rapport or relationship?</b> <span class="hint"><b>rapport</b> = good, easy contact (always positive): <i>build / establish rapport</i>. <b>relationship</b> = a long-term connection, good or bad: <i>a good working relationship, a difficult relationship</i>.</span> Write <b>one true sentence</b> with each word about your work.</p>' +
+      ta("c5d", "With my new team lead I built rapport quickly because … · I have a good working relationship with …", 60) +
       '<p class="ins" style="margin-top:20px">' + X(5, "E") + '<b>Rapport chunks.</b> Complete the phrases.</p>' + typed("r5", C5, 130) +
       '<p class="ins" style="margin-top:20px">' + X(5, "F") + 'A new developer from the US team writes to you in Slack: <i>“Hi Taras! I’m Mike, I’ve just joined the platform team. Nice to e-meet you!”</i> Reply in 4–5 sentences: welcome him, ask 2 questions (one follow-up), make one suggestion (<i>How about…?</i>).</p>' +
       ta("c5", "Hi Mike, welcome to the team! …", 90))
@@ -244,7 +250,7 @@ VOC = [("Building rapport", ["build rapport", "establish rapport", "rapport ≠ 
        ("From 1.1", [("integrity", "доброчесність"), ("determination", "цілеспрямованість"), ("a can-do attitude", "«все зроблю»"), ("resourceful", "винахідливий"), ("inspired", "натхненний"), ("side hustle", "підробіток, свій проєкт")])]
 for _g in VOC: R.shuffle(_g[1])
 XJS = "window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
-html = tagged({"c1": "grammar:Review 07.12", "pf": "grammar:Present perfect", "tx": "grammar:Present perfect vs past simple", "dga": "grammar:Present perfect vs past simple", "dgb": "grammar:Present perfect vs past simple", "dgc": "grammar:Present perfect vs past simple", "dgd": "grammar:Present perfect vs past simple", "w3": "vocabulary", "g3": "vocabulary", "a4": "grammar:Adjective or adverb", "r5": "vocabulary", "ok5": "speaking", "fu5": "speaking", "d5": "vocabulary", "rr5": "vocabulary"})(
+html = tagged({"c1": "grammar:Review 07.12", "pf": "grammar:Present perfect", "tx": "grammar:Present perfect vs past simple", "dga": "grammar:Present perfect vs past simple", "dgb": "grammar:Present perfect vs past simple", "dgc": "grammar:Present perfect vs past simple", "dgd": "grammar:Present perfect vs past simple", "w3": "vocabulary", "g3": "vocabulary", "a4": "grammar:Adjective or adverb", "r5": "vocabulary", "d5": "vocabulary"})(
     "1.3", "Building rapport", "HOMEWORK",
     "After the lesson: correct your mistakes, practise the present perfect and the phrases that build rapport.",
     "BP B1 1.3 Building rapport · Homework", CODE,
