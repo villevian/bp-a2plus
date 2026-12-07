@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teacher's Book · 1.3 Small talk — картки ситуацій</title>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--acc:#3fa9ad;--acc2:#e6f4f4;--dark:#2b8185;--ink:#22303a;--mut:#6b7780;--line:#dfe8e8;--y:#fff6e0;--yb:#f2c46b;--p:#f3effd;--pb:#9b8cf0}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 "Fira Sans",system-ui,sans-serif;color:var(--ink);background:#f7fafa}
+header{background:#fff;border-bottom:3px solid var(--acc);position:sticky;top:0;z-index:10}
+.hw{max-width:1040px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header a{color:var(--dark);text-decoration:none;font-weight:500;font-size:14px}header h1{margin:0;font-size:19px;font-weight:600}
+.roll{margin-left:auto;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:9px 18px;font:600 15px inherit;font-family:inherit;cursor:pointer;min-height:42px}
+nav{max-width:1040px;margin:0 auto;padding:0 18px 10px;display:flex;flex-wrap:wrap;gap:6px}
+nav a{font-size:13.5px;background:var(--acc2);color:var(--dark);border-radius:999px;padding:4px 11px;text-decoration:none}
+main{max-width:1040px;margin:0 auto;padding:16px 18px 60px}
+.intro{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:16px}
+.intro h2{margin:0 0 6px;font-size:18px;color:var(--dark)}
+.intro ol{margin:6px 0 0;padding-left:20px}.intro li{margin:3px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}@media(max-width:780px){.grid2{grid-template-columns:1fr}}
+.box{border-radius:12px;padding:12px 14px;font-size:15px}.box h4{margin:0 0 6px;font-size:14px;text-transform:uppercase;letter-spacing:.04em}
+.box.ph{background:var(--acc2)}.box.ph h4{color:var(--dark)}.box.ex{background:var(--y)}.box.ex h4{color:#9a6a00}
+.box ul{margin:0;padding-left:18px}.box li{margin:2px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:18px 0;scroll-margin-top:190px}
+.card .top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.card .no{background:linear-gradient(120deg,var(--dark),#5cc1c4);color:#fff;font-weight:600;border-radius:10px;padding:4px 10px}
+.card h3{margin:0;font-size:19px}.tag{font-size:12.5px;background:#eef1f4;color:var(--mut);border-radius:999px;padding:2px 9px}
+.show{margin-left:auto;border:1.5px solid var(--acc);background:#fff;color:var(--dark);border-radius:999px;padding:7px 14px;font:500 14px inherit;font-family:inherit;cursor:pointer;min-height:40px}
+.bg{margin:10px 0 0;color:#33434d}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}@media(max-width:780px){.cols{grid-template-columns:1fr}}
+.stu{background:var(--acc2);border:2px dashed var(--acc);border-radius:12px;padding:12px 14px}
+.stu .l{font-size:12px;font-weight:600;color:var(--dark);text-transform:uppercase;letter-spacing:.05em}
+.stu p{margin:6px 0}.stu ul{margin:4px 0;padding-left:18px}
+.me{background:var(--p);border:1.5px solid #d9d1fb;border-radius:12px;padding:12px 14px}
+.me .l{font-size:12px;font-weight:600;color:#5b4bd6;text-transform:uppercase;letter-spacing:.05em}.me p{margin:6px 0}.me ul{margin:4px 0;padding-left:18px}
+.dl{margin-top:12px;border-left:4px solid var(--acc);padding:4px 0 4px 12px}
+.dl p{margin:3px 0}.dl b{display:inline-block;min-width:64px;color:var(--dark)}.dl i{color:#2d4a5a}
+table.if{width:100%;border-collapse:collapse;margin-top:12px;font-size:14.5px}
+table.if th{background:#fafafa;text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mut)}
+table.if td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}table.if td i{color:#2d4a5a}
+.tw{margin-top:10px;background:var(--y);border-left:4px solid var(--yb);border-radius:6px;padding:8px 12px;font-size:15px}
+.bridge{border:2px solid #f2a65a}.bridge .no{background:linear-gradient(120deg,#d4782b,#f2a65a)}
+#ov{position:fixed;inset:0;background:rgba(240,247,247,.97);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+#ov.on{display:flex}#ov .big{max-width:760px;width:100%;background:#fff;border:3px solid var(--acc);border-radius:22px;padding:28px 32px;font-size:21px;line-height:1.5;box-shadow:0 20px 60px rgba(43,129,133,.18)}
+#ov .big h2{margin:0 0 6px;color:var(--dark);font-size:27px}#ov .big .sit{color:var(--mut);font-size:17px;margin-bottom:10px}
+#ov .big ul{padding-left:24px}#ov .x{position:fixed;top:16px;right:18px;border:0;background:var(--acc);color:#fff;border-radius:999px;padding:10px 18px;font:600 16px inherit;font-family:inherit;cursor:pointer}
+#ov .tm{font-size:15px;color:var(--mut);margin-top:12px}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:20px}
+</style></head><body>
+<header><div class="hw"><a href="index.html">← Teacher's Book</a><h1>1.3 Small talk · картки ситуацій</h1><button class="roll" onclick="roll()">🎲 Випадкова картка</button></div>
+<nav id="nav"></nav></header>
+<main>
+<div class="intro"><h2>Як вести</h2>
+<p style="margin:0">Мета: Лариса веде small talk у реальних ділових ситуаціях за моделлю <b>AAA — Answer → Add → Ask</b>, показує інтерес і вміє ввічливо закінчити розмову. Наприкінці картка 9 перетворює small talk на проблему й підводить до <b>1.4 Dealing with problems</b>.</p>
+<ol>
+<li>Обираєш картку або тиснеш 🎲. Кнопка <b>«Показати Ларисі»</b> відкриває її картку англійською на весь екран, її можна показати в демонстрації.</li>
+<li>Читаєш їй ситуацію, 30 секунд на підготовку. Твою роль вона не бачить.</li>
+<li>Розмова 3 хвилини. У непарних картках починає вона, у парних ти.</li>
+<li>Після розмови питаєш: <i>What did you learn about me?</i> Хай скаже 3–4 речення про тебе (third person).</li>
+<li>Одне виправлення після кожної картки, решту записуєш і розбираєш наприкінці. Оцінки 1–5 ставиш у Teacher mode.</li>
+</ol>
+<div class="grid2">
+<div class="box ph"><h4>Фрази, які мають прозвучати</h4><ul>
+<li><b>Почати:</b> <i>Is this seat free? · Hi, I don't think we've met. I'm Larysa. · How's your day going?</i></li>
+<li><b>Інтерес:</b> <i>Really? · Oh, that's interesting! · Lucky you! · Oh no! What happened?</i></li>
+<li><b>Питання у відповідь:</b> <i>And you? · What about you? · Do you know it?</i></li>
+<li><b>Закінчити:</b> <i>It was nice talking to you. · I'd better go — my meeting starts in five minutes. · See you at the next session!</i></li></ul></div>
+<div class="box ex"><h4>Що слухаєш (фокус)</h4><ul>
+<li>AAA: чи є <b>Add</b> і <b>Ask</b>, а не одне слово.</li>
+<li><b>-ed / -ing</b>: <i>I'm tired / It was tiring, interested / interesting</i>.</li>
+<li><b>Past Simple</b> в історіях: <i>came, went, met, was</i>.</li>
+<li><b>have to</b>, а не <i>must</i>.</li></ul></div>
+</div></div>
+<div id="cards"></div>
+</main>
+<div id="ov"><button class="x" onclick="closeOv()">✕ Закрити</button><div class="big" id="ovc"></div></div>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+<script>
+const C=[
+{t:"Before an online meeting",tag:"онлайн · найчастіша ситуація",who:"вона",
+ bg:"Зустріч у Google Meet з новим клієнтом (компанія з Варшави) о 10:00. Ви з Ларисою зайшли першими, решта запізнюється. Чекаєте 3–4 хвилини.",
+ stu:{sit:"An online meeting starts in 5 minutes. You and a person from the client's company are the first to join. The others are late.",you:"You are an accountant. You work with Ukrainian and Portuguese companies.",do:["Start the small talk — say hello and ask a first question.","Talk about the weather where you are, your day, the other person's city.","Use AAA: answer, add something, ask back.","When the others join, finish politely."]},
+ me:{role:"Ти — Anna, project manager з Варшави. Вперше на зустрічі з Ларисою.",facts:["У Варшаві сніг, −3°, ти щойно повернулася з кави.","Ти працюєш у компанії 2 роки, у тебе дуже напружений тиждень (кінець року, звіти).","Ти колись була в Лісабоні на конференції, тобі сподобалася їжа."],twist:"На 3-й хвилині скажи: <i>Oh, I think the others are joining now.</i> — вона має ввічливо закінчити."},
+ dl:[["Вона","Hi! I think we're the first ones. How's your day going?"],["Ти","Busy, as always! It's the end of the year. How about you?"],["Вона","Me too — I have a lot of reports this week. Where are you joining from?"],["Ти","Warsaw. It's snowing here! And you?"],["Вона","I'm in Portugal — it's sunny but a bit cold. Have you ever been to Portugal?"]],
+ iff:[["відповідає одним словом («Busy.»)","мовчки чекаєш 2 секунди, потім: <i>Oh really? Why?</i>"],["не питає у відповідь","<i>…and what about you?</i> — і покажи на екрані «Ask»"],["каже «I'm boring today»","<i>Bored or tired?</i> 🙂 — швидко виправ -ed / -ing"]]},
+{t:"Coffee break at a conference",tag:"конференція · Лісабон",who:"ти",
+ bg:"Конференція «Finance & Tax 2026» у Лісабоні. Кавова перерва після нудної першої доповіді. Ви стоїте біля кави, ви незнайомі.",
+ stu:{sit:"A coffee break at a finance conference in Lisbon. The first talk was very boring. A stranger is standing next to you at the coffee machine.",you:"You are here for work. You live in Portugal.",do:["Answer the questions with AAA.","Say something about the first talk (boring? interesting? confusing?).","Ask about the other person's work and city.","Find one thing you have in common."]},
+ me:{role:"Ти — Marco, HR-консультант з Мілана. Ти теж вважаєш першу доповідь нудною.",facts:["Ти вперше в Лісабоні, тобі все дуже подобається, але пагорби втомливі (tiring!).","Твоя компанія консультує компанії щодо найму (advises companies on recruitment).","Ти любиш каву і шукаєш хорошу кав'ярню."],twist:"Попроси порадити місце, куди піти ввечері: <i>Can you recommend a nice place for dinner?</i>"},
+ dl:[["Ти","Is this the coffee queue? — Great. What did you think of the first talk?"],["Вона","Honestly, it was a bit boring. He read every word from his slides! What about you?"],["Ти","Same! I was so bored. Are you from Lisbon?"],["Вона","No, I'm from Ukraine, but I live in Portugal now. And you?"],["Ти","I'm from Milan. It's my first time here. The hills are so tiring!"]],
+ iff:[["каже «I'm boring»","<i>You mean bored?</i> — і посміхнися"],["питає лише «And you?» без деталей","дай коротку відповідь і замовкни — хай додає сама"],["не може порадити місце","<i>No problem! What do you usually do in the evening?</i>"]]},
+{t:"Hotel breakfast in Barcelona",tag:"bleisure · сюжет юніту",who:"вона",
+ bg:"Ви обидві в Барселоні на виставці, живете в одному готелі. Сніданок, вільних столиків немає, Лариса підходить до твого.",
+ stu:{sit:"Breakfast at your hotel in Barcelona. There are no free tables. One person is sitting alone at a table for two.",you:"You are in Barcelona for a trade fair. You plan to stay for the weekend too.",do:["Ask if you can sit down.","Talk about the hotel, the food, the city, your plans for the weekend.","Use one -ed and one -ing adjective.","Finish politely — you have a meeting at 9:30."]},
+ me:{role:"Ти — Sophie, маркетологиня з Ліону, на тій самій виставці.",facts:["Ти в Барселоні третій раз, знаєш хороший ресторан тапас.","Вчора ти застрягла в пробці на 40 хвилин — було жахливо.","Ти теж залишаєшся на вихідні: плануєш піти на Саграду Фамілію."],twist:"Запитай її пораду: <i>Is it your first time in Barcelona? What would you like to see?</i>"},
+ dl:[["Вона","Excuse me, is this seat free?"],["Ти","Yes, of course! Are you here for the trade fair?"],["Вона","Yes, I am. And I'm staying for the weekend too. What about you?"],["Ти","Me too! Yesterday I was stuck in traffic for 40 minutes. So annoying!"],["Вона","Oh no! I was lucky — I took the metro. Have you been to Barcelona before?"]],
+ iff:[["не знає, що сказати далі","покажи на страву: <i>The coffee here is great, isn't it?</i>"],["розповідає дуже довго (як Shaun)","<i>Sorry, can I ask…</i> — і після вправи нагадай про Shaun"],["забуває закінчити","подивись на годинник: <i>Oh, it's 9:20 already…</i>"]]},
+{t:"A new colleague in the office kitchen",tag:"офіс · новенька",who:"ти",
+ bg:"Перший день нової стажерки (trainee) у фірмі, де працює Лариса. Ви зустрілися на кухні біля кавомашини.",
+ stu:{sit:"In the office kitchen. A new trainee started today. She doesn't know anyone.",you:"You work here. You know the office and the team well.",do:["Welcome her and introduce yourself.","Ask about her first day — is it tiring? confusing? interesting?","Give her one useful tip about the office.","Offer help: Let me show you… / If you need anything, …"]},
+ me:{role:"Ти — Katie, нова стажерка (trainee), перший день, трохи розгублена.",facts:["Ти щойно закінчила університет у Порту.","Кавомашина для тебе — загадка (the coffee machine is confusing).","Ти ще не знаєш, де обідають колеги."],twist:"Скажи: <i>I'm a bit confused — everything is new.</i> Подивись, чи вона підтримає й запропонує допомогу (<i>Let me show you</i>)."},
+ dl:[["Ти","Sorry, do you know how this coffee machine works? It's so confusing!"],["Вона","Sure, let me show you. Are you new here?"],["Ти","Yes, it's my first day. I'm a trainee."],["Вона","Welcome! I'm Larysa, I'm an accountant here. How's your first day?"],["Ти","Interesting, but a bit tiring. Everything is new!"]],
+ iff:[["не пропонує допомогу","<i>Where do people usually have lunch here?</i>"],["плутає trainer / trainee","<i>Trainer or trainee?</i> — коротко"],["говорить лише про роботу","<i>And what do you like doing after work?</i>"]]},
+{t:"Meeting a client at the airport",tag:"клієнт · таксі до офісу",who:"вона",
+ bg:"Лариса зустрічає в аеропорту Лісабона клієнта з Києва (через Варшаву, дорога 10 годин). Далі 30 хвилин на таксі до офісу.",
+ stu:{sit:"You meet a client at Lisbon airport. He travelled from Kyiv via Warsaw. Now you take a taxi to your office.",you:"You organised the meeting. Today the plan is: office, lunch, a meeting at 15:00.",do:["Greet him and ask about the trip.","React to his story (Oh no! / Really?).","Tell him the plan for today.","Recommend one place or thing in Lisbon."]},
+ me:{role:"Ти — Oleh, клієнт із Києва, втомлений після дороги.",facts:["Дорога була дуже довга: потяг до Варшави, потім літак — 10 годин.","У Варшаві рейс затримали на годину.","Ти вперше в Португалії, хочеш спробувати pastel de nata."],twist:"Скажи: <i>I'm really tired. Do we have time for a coffee before the meeting?</i>"},
+ dl:[["Вона","Hello, Oleh! Welcome to Lisbon! How was your trip?"],["Ти","Long and very tiring! The train to Warsaw, then the flight was delayed."],["Вона","Oh no! You must be tired. Here's the plan for today: …"],["Ти","Sounds good. How long have you lived in Portugal?"],["Вона","No, I've lived here for a while. Have you ever tried pastel de nata?"]],
+ iff:[["каже «you must be tired» — добре!","похвали після вправи: тут must = мабуть, це інше значення"],["не розповідає план","<i>So what's the plan for today?</i>"],["помилки в минулому часі","запиши, розбери наприкінці"]]},
+{t:"Welcome dinner for new staff",tag:"як у відео з Jasmine",who:"ти",
+ bg:"Вечеря для нових співробітників (як у відео TGC). Лариса — нова, сидить поруч із тобою. Вона запізнилася на 15 хвилин.",
+ stu:{sit:"A welcome dinner for new people at your new company. You arrived 15 minutes late. You sit down next to someone.",you:"You are new. You start on Monday.",do:["Say sorry and explain why you are late.","Answer the questions with AAA.","Ask at least three questions back.","Don't be like Shaun! 🙂"]},
+ me:{role:"Ти — Tom, працюєш у компанії 3 роки, дуже доброзичливий.",facts:["Ти родом із Дубліна, але жив у Лондоні.","Ти любиш хайкінг (go hiking) і готуєш до походу в гори.","Ти знаєш Україну — твій друг з Харкова."],twist:"Спитай: <i>Which do you prefer, your old job or the new one?</i>"},
+ dl:[["Ти","Hi, you must be the new accountant! I'm Tom."],["Вона","Hi Tom, I'm Larysa. Sorry I'm late — I was stuck in traffic."],["Ти","No problem! Friday traffic is terrible. Where are you from?"],["Вона","I'm from Ukraine, but I live in Portugal now. Do you know Ukraine?"],["Ти","A little! My friend is from Kharkiv."]],
+ iff:[["скаже «I stayed in traffic»","<i>Stuck in traffic</i> — швидко"],["питає менше трьох питань","покажи 3 пальці 🙂"],["відповідає про Україну сумно","ок, підтримай: <i>That must be really hard.</i> і м'яко зміни тему"]]},
+{t:"Bumping into a former client",tag:"на вулиці · неочікувано",who:"вона",
+ bg:"Ринок або вулиця в Кашкайші, вихідні. Лариса неочікувано (unexpectedly) зустрічає колишню клієнтку, з якою не бачилася рік.",
+ stu:{sit:"On Saturday in Cascais you unexpectedly meet a former client. You haven't seen her for a year.",you:"You are with your family. You don't have much time.",do:["Show you are surprised and happy: What a surprise!","Ask what she is doing now.","Say what's new in your life (work, family).","Finish politely: you have to go."]},
+ me:{role:"Ти — Helena, колишня клієнтка, тепер відкрила свою кав'ярню.",facts:["Ти відкрила кав'ярню в Кашкайші 3 місяці тому.","Дуже втомлена, але щаслива.","Хочеш, щоб Лариса знову вела твою бухгалтерію."],twist:"Наприкінці: <i>By the way, could you help me with my accounts again?</i> — вона має домовитися про дзвінок."},
+ dl:[["Вона","Helena! What a surprise! How are you?"],["Ти","Larysa! I'm great, thanks. I opened a café here!"],["Вона","Really? That's amazing! When did you open it?"],["Ти","Three months ago. It's tiring, but I love it. And you?"],["Вона","I'm fine, I'm here with my family. Sorry, I have to go, but…"]],
+ iff:[["не знає, як закінчити","<i>Let's have a coffee next week!</i>"],["каже «I must go»","<i>have to go</i>"],["забуває домовитися про дзвінок","<i>So can I call you on Monday?</i>"]]},
+{t:"After the meeting: ending small talk",tag:"як закінчити",who:"ти",
+ bg:"Зустріч закінчилася, ви йдете до ліфта. Співрозмовник балакучий, а Лариса поспішає на наступну зустріч. Тренуємо ввічливо закінчити.",
+ stu:{sit:"The meeting is over. You walk to the lift with a very talkative colleague. You have another meeting in 5 minutes.",you:"You like this colleague, but you are in a hurry.",do:["Answer 1–2 questions politely.","Then finish the conversation politely (not rudely!).","Suggest talking later: Let's continue at lunch / Let's have a coffee later."]},
+ me:{role:"Ти — Peter, дуже балакучий колега, розповідаєш довгу історію про свою відпустку.",facts:["Ти щойно повернувся з Мадейри, все було чудово.","Хочеш показати 50 фото 🙂","Не помічаєш, що вона поспішає."],twist:"Не зупиняйся, поки вона не скаже фразу на завершення."},
+ dl:[["Ти","…and then we went hiking, and the views were amazing, and…"],["Вона","Wow, it sounds amazing! Sorry, Peter, I'd better go — my next meeting starts in five minutes."],["Ти","Oh, of course!"],["Вона","Let's have a coffee later — I want to see your photos!"]],
+ iff:[["перебиває грубо («Stop, I must go»)","розбери: <i>Sorry to interrupt, but I have to go.</i>"],["не може вставити слово","зроби паузу, хай спробує"],["закінчила ввічливо","похвали — це найважча частина small talk"]]},
+{t:"Bridge to 1.4 · Small talk → a problem",tag:"місток до 1.4 Dealing with problems",who:"вона",bridge:true,
+ bg:"Готель у Барселоні, рецепція. Лариса підходить із small talk до адміністратора, але в неї проблема: у номері не працює Wi-Fi, а о 19:00 у неї онлайн-зустріч. Так ми входимо в тему 1.4.",
+ stu:{sit:"Hotel reception in Barcelona. You come to say hello, but there is a problem: the Wi-Fi in your room doesn't work. You have an online meeting at 7 pm.",you:"You are polite but you need a solution today.",do:["Start with small talk (1–2 lines).","Explain the problem clearly: There's a problem with… / The Wi-Fi isn't working.","Ask for a solution: Could you… ? / Is it possible to… ?","Agree on a solution and thank the receptionist."]},
+ me:{role:"Ти — адміністратор готелю, дуже ввічливий.",facts:["Сьогодні в готелі проблеми з Wi-Fi на 4-му поверсі.","Технік прийде тільки о 20:00.","Ти можеш запропонувати: інший номер, бізнес-центр на 1-му поверсі, мобільний роутер."],twist:"Спочатку пропонуєш поганий варіант (технік о 20:00). Вона має пояснити, чому це не підходить, і домовитися про інше."},
+ dl:[["Вона","Good evening! It's a lovely hotel. But I'm afraid there's a problem with the Wi-Fi in my room."],["Ти","Oh, I'm sorry to hear that. Our technician can come at 8 pm."],["Вона","Hmm, that's a bit late — I have an online meeting at 7. Is it possible to change rooms?"],["Ти","Let me check… Yes, we have a room on the 2nd floor."],["Вона","Great, thank you so much!"]],
+ iff:[["каже «I have a problem with Wi-Fi» — ок","запиши фрази: <i>I'm afraid… · There's a problem with… · Could you…?</i> — це мова 1.4"],["приймає поганий варіант","<i>Is that OK for you?</i> — дай шанс заперечити"],["забуває подякувати","<i>Anything else I can help with?</i>"]],
+ after:"<b>Після картки:</b> запитай <i>What do you do when there's a problem in a hotel? Have you ever had a problem on a business trip?</i> — це lead-in до 1.4 (Dealing with problems: hotel Wi-Fi, a broken projector, a lost parcel)."}
+];
+const nav=document.getElementById("nav"),box=document.getElementById("cards");
+C.forEach((c,i)=>{const n=i+1;nav.insertAdjacentHTML("beforeend",`<a href="#c${n}">${n}. ${c.t}</a>`);
+ box.insertAdjacentHTML("beforeend",`<section class="card${c.bridge?" bridge":""}" id="c${n}"><div class="top"><span class="no">${n}</span><h3>${c.t}</h3><span class="tag">${c.tag}</span><span class="tag">починає: ${c.who}</span><button class="show" onclick="show(${i})">👁 Показати Ларисі</button></div>
+ <p class="bg"><b>Бекграунд:</b> ${c.bg}</p>
+ <div class="cols"><div class="stu"><div class="l">Картка Лариси (EN)</div><p><b>Situation:</b> ${c.stu.sit}</p><p><b>You:</b> ${c.stu.you}</p><ul>${c.stu.do.map(x=>"<li>"+x+"</li>").join("")}</ul></div>
+ <div class="me"><div class="l">Твоя роль</div><p>${c.me.role}</p><ul>${c.me.facts.map(x=>"<li>"+x+"</li>").join("")}</ul></div></div>
+ <div class="tw">🎯 <b>Поворот:</b> ${c.me.twist}</div>
+ <div class="dl"><p style="color:var(--mut);font-size:13.5px;margin-bottom:4px">Приблизний діалог (початок)</p>${c.dl.map(d=>`<p><b>${d[0]}:</b> <i>${d[1]}</i></p>`).join("")}</div>
+ <table class="if"><tr><th>Якщо вона…</th><th>Ти…</th></tr>${c.iff.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</table>
+ ${c.after?`<div class="tw" style="background:#fdeee0;border-color:#f2a65a">${c.after}</div>`:""}</section>`)});
+function show(i){const c=C[i];document.getElementById("ovc").innerHTML=`<h2>${c.t}</h2><div class="sit">Card ${i+1} · ${c.who==="вона"?"You start the conversation.":"Your partner starts."}</div><p><b>Situation:</b> ${c.stu.sit}</p><p><b>You:</b> ${c.stu.you}</p><ul>${c.stu.do.map(x=>"<li>"+x+"</li>").join("")}</ul><div class="tm">⏱ 3 minutes · Answer → Add → Ask</div>`;document.getElementById("ov").classList.add("on")}
+function closeOv(){document.getElementById("ov").classList.remove("on")}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeOv()});
+const used=new Set();function roll(){if(used.size>=C.length-1)used.clear();let i;do{i=Math.floor(Math.random()*(C.length-1))}while(used.has(i));used.add(i);location.hash="c"+(i+1);document.getElementById("c"+(i+1)).scrollIntoView({behavior:"smooth"})}
+</script></body></html>
