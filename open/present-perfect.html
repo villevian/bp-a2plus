@@ -146,9 +146,9 @@ footer{margin-top:50px;text-align:center;color:var(--mut);font-size:14px}
 
 <section id="ex">
 <h2>Вправи <small>натисни варіант, потім «Перевірити»</small></h2>
-<div class="card" id="exA"><h3 style="margin-top:0">A. Present Perfect чи Past Simple?</h3><div id="qa"></div>
+<div class="card" id="exA"><h3 style="margin-top:0">A. Fill in the gaps: Present Perfect</h3><p class="ua" style="margin-top:0">Впиши дієслово в Present Perfect (have / has + V3).</p><div id="qa"></div>
 <div class="ctl"><button class="btn" onclick="checkA()">Перевірити</button><span class="score" id="sa"></span></div></div>
-<div class="card" id="exB"><h3 style="margin-top:0">B. Який це випадок?</h3><div id="qb"></div>
+<div class="card" id="exB"><h3 style="margin-top:0">B. Past Simple чи Present Perfect? Текст</h3><p class="ua" style="margin-top:0">Прочитай Slack-апдейт і впиши дієслова в правильній формі.</p><div id="qb" style="line-height:2.4"></div>
 <div class="ctl"><button class="btn" onclick="checkB()">Перевірити</button><span class="score" id="sb"></span></div></div>
 <div class="card" id="exC"><h3 style="margin-top:0">C. Знайди і виправ помилку</h3><p class="ua" style="margin-top:0">Перепиши речення правильно.</p><div id="qc"></div>
 <div class="ctl"><button class="btn" onclick="checkC()">Перевірити</button><button class="btn l" onclick="showC()">Показати відповіді</button><span class="score" id="sc"></span></div></div>
@@ -156,26 +156,22 @@ footer{margin-top:50px;text-align:center;color:var(--mut);font-size:14px}
 <footer>Valentyna Hordiienko · Middle Learning Architect</footer>
 </div>
 <script>
+const $=id=>document.getElementById(id);
+const nz=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/\bi've\b/g,"i have").replace(/\bhaven't\b/g,"have not").replace(/\bhasn't\b/g,"has not").replace(/'ve\b/g," have").replace(/'s\b/g," has").replace(/\s+/g," ").replace(/[.!?]+$/,"").trim();
 const A=[
- ["I ___ the report. You can check it now.",["’ve finished","finished"],0,"Результат зараз, без часу → Present Perfect."],
- ["I ___ the report yesterday at 6.",["’ve finished","finished"],1,"yesterday = конкретний час → Past Simple."],
- ["___ you ever ___ for a US company?",["Have … worked","Did … work"],0,"ever = досвід у житті → Present Perfect."],
- ["When ___ you ___ at EPAM?",["have … started","did … start"],1,"When…? = питання про час → Past Simple."],
- ["This week we ___ five tickets. (it’s Wednesday)",["’ve closed","closed"],0,"Тиждень ще триває → Present Perfect."],
- ["Last week we ___ five tickets.",["’ve closed","closed"],1,"last week = закінчений період → Past Simple."],
- ["I ___ Claude since 2023.",["’ve been using","use"],0,"since + досі → have been + -ing."],
- ["I ___ him for ten years. We’re good friends.",["’ve known","’ve been knowing"],0,"know — дієслово стану, без -ing."],
- ["Oh no, the build ___ again! We can’t deploy.",["has failed","failed"],0,"Результат зараз (не можемо задеплоїти)."],
- ["I ___ my keys last week, but I found them the next day.",["’ve lost","lost"],1,"Закінчена історія в минулому → Past Simple."],
- ["We haven’t started the migration ___ .",["yet","already"],0,"Заперечення + yet = ще не."],
- ["She ___ the company in 2019.",["has joined","joined"],1,"in 2019 → Past Simple."]];
-const B=[
- ["I’ve lost my keys. I can’t get into my flat.",["результат зараз","досвід"],0,"Важливий стан на зараз."],
- ["I’ve never been to Belgium.",["досвід","незакінчений період"],0,"never = досвід у житті."],
- ["We’ve just shipped the new version!",["свіжі новини","як довго"],0,"just = щойно."],
- ["This year our users have doubled.",["незакінчений період","досвід"],0,"this year триває."],
- ["I’ve been working remotely for four years.",["як довго","результат зараз"],0,"for + триває досі."],
- ["Have you ever led a team?",["досвід","свіжі новини"],0,"ever = за все життя."]];
+ ["I ___ (finish) the report. You can check it now.",["have finished"],"Результат зараз → have + V3."],
+ ["She ___ (lose) her keys. She can’t get into the office.",["has lost"],"she → has + V3. lose – lost – lost."],
+ ["I ___ (never / have) a MacBook.",["have never had"],"Досвід → have never + V3."],
+ ["We ___ (just / ship) the new version!",["have just shipped"],"Свіжа новина → have just + V3."],
+ ["I ___ (not / start) the migration yet.",["have not started"],"Заперечення → haven’t + V3 … yet."],
+ ["This week our team ___ (close) twelve tickets.",["has closed"],"Тиждень триває; team = it → has."],
+ ["I ___ (know) Andriy for ten years.",["have known"],"Дієслово стану → have known, без -ing."],
+ ["I ___ (use) Claude since 2023.",["have been using","have used"],"since + досі → have been using."],
+ ["___ (you / ever / work) for a US company?",["have you ever worked"],"Питання: Have + you + ever + V3."]];
+const T=[["close",["have closed"],"This week = тиждень триває → Present Perfect."],["fix",["fixed"],"Yesterday → Past Simple."],["find",["found"],"on Monday → Past Simple."],
+ ["not / start",["have not started"],"yet → Present Perfect."],["change",["changed"],"last night → Past Simple."],["work",["have been working","have worked"],"for two years + досі → have been working."],
+ ["never / see",["have never seen"],"Досвід до зараз → have never seen."],["use (question)",["have you ever used","have … used"],"Have you ever used…?"],["try",["tried"],"last Friday → Past Simple."],["save",["saved"],"Історія в минулому → Past Simple."]];
+const TXT="Hi team, quick update 👋 This week I {0} four tickets. Yesterday I {1} the payment bug that we {2} on Monday. I {3} the migration yet, because the client {4} the requirements last night. I {5} on this project for two years, and I {6} so many changes in one week! 😅 By the way, {7} the new logging tool? I {8} it last Friday and it {9} me a lot of time.";
 const C=[
  ["I use it several years.",["I've been using it for several years.","I have been using it for several years.","I've used it for several years.","I have used it for several years."],"Як довго до зараз → have (been) + V3/-ing + for."],
  ["I am not finished everything.",["I haven't finished everything.","I have not finished everything."],"Present Perfect: have + V3, не am."],
@@ -183,19 +179,12 @@ const C=[
  ["On this week I had finished two tasks.",["This week I've finished two tasks.","This week I have finished two tasks."],"this week без on; період триває → have finished."],
  ["I never have a MacBook.",["I've never had a MacBook.","I have never had a MacBook."],"Досвід → have never had."],
  ["I'm not hearing this word before.",["I haven't heard this word before.","I have not heard this word before."],"Досвід до зараз → haven't heard … before."]];
-const $=id=>document.getElementById(id);
-const nz=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/\bi'll\b/g,"i will").replace(/\bi'd\b/g,"i would").replace(/\s+/g," ").replace(/[.!?]+$/,"").trim();
-function opts(prefix,list){return list.map((q,i)=>`<div class="q"><div class="s">${i+1}. ${q[0].replace("___","<b>___</b>")}</div><div class="opts" data-q="${prefix}${i}">${q[1].map((o,j)=>`<button type="button" data-j="${j}" onclick="pick(this)">${o}</button>`).join("")}</div><div class="why" id="w${prefix}${i}"></div></div>`).join("")}
-$("qa").innerHTML=opts("a",A);$("qb").innerHTML=opts("b",B);
+$("qa").innerHTML=A.map((q,i)=>`<div class="q"><div class="s">${i+1}. ${q[0].replace("___",`<input class="fix" style="width:190px;display:inline-block" id="a${i}" autocomplete="off" placeholder="…">`).replace("___","")}</div><div class="why" id="wa${i}"></div></div>`).join("");
+$("qb").innerHTML='<div class="card" style="background:#fafbfe;line-height:2.4"><b>#team-platform · Slack</b><br>'+TXT.replace(/\{(\d)\}/g,(m,n)=>`<b>${+n+1}</b> <input class="fix" style="width:170px;display:inline-block" id="b${n}" autocomplete="off" placeholder="(${T[n][0]})">`)+'</div>'+T.map((t,i)=>`<div class="why" id="wb${i}"></div>`).join("");
 $("qc").innerHTML=C.map((q,i)=>`<div class="q"><div class="s">${i+1}. <s style="color:#9aa4bb">${q[0]}</s></div><input class="fix" id="c${i}" placeholder="Correct sentence…" autocomplete="off"><div class="why" id="wc${i}"></div></div>`).join("");
-function pick(b){b.parentElement.querySelectorAll("button").forEach(x=>x.classList.remove("sel","right","wrong"));b.classList.add("sel")}
-function check(prefix,list,out){let ok=0;list.forEach((q,i)=>{const box=document.querySelector(`[data-q="${prefix}${i}"]`),s=box.querySelector(".sel"),w=$("w"+prefix+i);
- box.querySelectorAll("button").forEach(x=>x.classList.remove("right","wrong"));if(!s){w.className="why";return}
- const good=+s.dataset.j===q[2];s.classList.add(good?"right":"wrong");if(good)ok++;w.className="why show "+(good?"ok":"no");w.innerHTML=(good?"✓ ":"✗ Подумай ще: ")+q[3]});
- $(out).textContent=ok+" / "+list.length+(ok===list.length?" — чудово!":"")}
-function checkA(){check("a",A,"sa")} function checkB(){check("b",B,"sb")}
-function checkC(){let ok=0;C.forEach((q,i)=>{const e=$("c"+i),w=$("wc"+i),v=e.value.trim();e.classList.remove("right","wrong");if(!v){w.className="why";return}
- const good=q[1].some(a=>nz(a)===nz(v));e.classList.add(good?"right":"wrong");if(good)ok++;w.className="why show "+(good?"ok":"no");w.innerHTML=(good?"✓ ":"✗ Підказка: ")+q[2]});$("sc").textContent=ok+" / "+C.length}
+function run(ids,list,out,pre){let ok=0;list.forEach((q,i)=>{const e=$(pre+i),w=$("w"+pre+i),v=e.value.trim();e.classList.remove("right","wrong");if(!v){w.className="why";return}
+ const good=q[1].some(a=>nz(a.replace(" … "," "))===nz(v));e.classList.add(good?"right":"wrong");if(good)ok++;w.className="why show "+(good?"ok":"no");w.innerHTML=(good?"✓ ":"✗ "+(pre==="b"?(i+1)+": ":"")+"Підказка: ")+q[pre==="c"?2:2]});$(out).textContent=ok+" / "+list.length+(ok===list.length?" — чудово!":"")}
+function checkA(){run(null,A,"sa","a")} function checkB(){run(null,T,"sb","b")} function checkC(){run(null,C,"sc","c")}
 function showC(){C.forEach((q,i)=>{const w=$("wc"+i);w.className="why show ok";w.innerHTML="✓ "+q[1][0]+" <span style='opacity:.8'>— "+q[2]+"</span>"})}
 </script>
 </body>

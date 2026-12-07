@@ -46,26 +46,65 @@ C1 = [("I use it several years.", ["I’ve been using it for several years.", "I
 s1 = (BQ + GUIDE("Your own sentences from Monday. Write the whole correct sentence.", "Твої речення з понеділка. Напиши правильне речення повністю.") +
       '<p class="ins">' + X(1, "A") + '<b>Clean your English.</b> Correct the sentences.</p>' + fix("c1", C1))
 
-PP = [("I ___ Claude for three years. (use – and I still use it)", "’ve been using", ["’ve been using", "use", "used"], "Started in the past, still going → <b>have been + -ing</b>."),
-      ("This week I ___ two tasks. (the week isn’t over)", "’ve finished", ["’ve finished", "finished", "finish"], "Unfinished time (this week) → <b>present perfect</b>."),
-      ("I ___ two tasks yesterday.", "finished", ["finished", "’ve finished", "have finish"], "Finished time (yesterday) → <b>past simple</b>."),
-      ("I ___ to Belgium. Maybe one day!", "’ve never been", ["’ve never been", "never was", "didn’t go never"], "Life experience → <b>have never been</b>."),
-      ("Oh no! I ___ my keys. I can’t get into my flat.", "’ve lost", ["’ve lost", "lost", "lose"], "Result now (I can’t get in) → <b>have lost</b>."),
-      ("I ___ my keys last week, but I found them.", "lost", ["lost", "’ve lost", "have been losing"], "Finished story in the past → <b>past simple</b>."),
-      ("Good news! We ___ the release. (just now)", "’ve just shipped", ["’ve just shipped", "just ship", "shipped just"], "Recent news → <b>have just + V3</b>."),
-      ("In 2021 I ___ an offer from EasyPay.", "got", ["got", "’ve got", "have been getting"], "In 2021 = finished time → <b>past simple</b>.")]
-s2 = ('<div class="card" style="background:#fbfbfd"><b>Present perfect = past + now.</b> Use it when:'
-      '<ul style="margin:6px 0 0;padding-left:20px;line-height:1.7"><li><b>unfinished time</b>: today, this week, this year → <i>I’ve finished two tasks this week.</i></li>'
+def V(*xs):
+    out = []
+    for x in xs:
+        out += [x, x.replace("’", "'")]
+        if x.startswith("’"): pass
+    return list(dict.fromkeys(out))
+def H(base):  # have/’ve variants: "finished" -> ’ve finished / have finished
+    return V("’ve " + base, "have " + base)
+PF = [("I ___ (finish) the report. You can check it now.", H("finished"), "Результат зараз → <b>have + V3</b>: have finished."),
+      ("She ___ (lose) her keys. She can’t get into the office.", V("’s lost", "has lost"), "he / she / it → <b>has</b> + V3: has lost."),
+      ("I ___ (never / have) a MacBook.", H("never had"), "Досвід → <b>have never + V3</b>. have – had – <b>had</b>."),
+      ("We ___ (just / ship) the new version!", H("just shipped"), "Свіжа новина → <b>have just + V3</b>."),
+      ("I ___ (not / start) the migration yet.", V("haven’t started", "have not started"), "Заперечення → <b>haven’t + V3</b> … yet."),
+      ("This week our team ___ (close) twelve tickets.", V("’s closed", "has closed"), "Тиждень триває → present perfect. team = it → <b>has</b>."),
+      ("I ___ (know) Andriy for ten years.", H("known"), "Як довго + дієслово стану → <b>have known</b> (не -ing). know – knew – <b>known</b>."),
+      ("I ___ (use) Claude since 2023.", H("been using") + H("used"), "since + досі → <b>have been using</b> (або have used)."),
+      ("___ you ever ___ (work) for a US company?", None, None)]
+pf = ""
+n = 0
+for t, a, why in PF:
+    if a is None:
+        k1, k2 = "pf_q1", "pf_q2"; K[k1] = ["Have", "have"]; K[k2] = ["worked"]
+        WHY[k1] = "Питання: <b>Have</b> + you + ever + V3."; WHY[k2] = "work – worked – <b>worked</b>."
+        pf += '<div class="row">%s) %s you ever %s (work) for a US company?%s%s</div>' % (L[n], inp(k1, 80, "…"), inp(k2, 110, "…"), fb(k1), fb(k2)); n += 1; continue
+    k = "pf_%d" % (n + 1); K[k] = a; WHY[k] = why
+    pf += '<div class="row">%s) %s%s</div>' % (L[n], t.replace("___", inp(k, 170, "…")), fb(k)); n += 1
+TX = [("tx1", "close", H("closed"), "This week = тиждень ще триває → present perfect."),
+      ("tx2", "fix", ["fixed"], "Yesterday = конкретний час → past simple."),
+      ("tx3", "find", ["found"], "on Monday → past simple. find – <b>found</b>."),
+      ("tx4", "not / start", V("haven’t started", "have not started"), "yet → present perfect, заперечення."),
+      ("tx5", "change", ["changed"], "last night → past simple."),
+      ("tx6", "work", H("been working") + H("worked"), "for two years + досі → <b>have been working</b>."),
+      ("tx7", "never / see", H("never seen"), "Досвід до зараз → <b>have never seen</b>. see – saw – <b>seen</b>."),
+      ("tx8a", "", ["Have", "have"], "Питання в present perfect: <b>Have</b> you ever…"),
+      ("tx8b", "use", ["used"], "<b>used</b> (V3)."),
+      ("tx9", "try", ["tried"], "last Friday → past simple."),
+      ("tx10", "save", ["saved"], "Історія в минулому (last Friday) → past simple.")]
+for k, v, a, w in TX: K[k.replace('tx', 'tx_')] = a; WHY[k.replace('tx', 'tx_')] = w
+def G(k, v, w=150): return inp(k, w, "…") + (' <span class="hint">(%s)</span>' % v if v else "") + fb(k)
+TXT = {k: G(k.replace('tx', 'tx_'), v) for k, v, a, w in TX}
+txt = ('<div class="card" style="background:#fff;line-height:2.3">'
+       '<b>#team-platform · Slack</b><br>'
+       'Hi team, quick update 👋 This week I %(tx1)s four tickets. Yesterday I %(tx2)s the payment bug that we %(tx3)s on Monday. '
+       'I %(tx4)s the migration yet, because the client %(tx5)s the requirements last night. '
+       'I %(tx6)s on this project for two years, and I %(tx7)s so many changes in one week! 😅 '
+       'By the way, %(tx8a)s you ever %(tx8b)s the new logging tool? I %(tx9)s it last Friday and it %(tx10)s me a lot of time.</div>') % TXT
+s2 = ('<div class="card" style="background:#fbfbfd"><b>Present perfect = past + now.</b> <b>have / has + V3.</b> Use it when:'
+      '<ul style="margin:6px 0 0;padding-left:20px;line-height:1.7"><li><b>result now</b> → <i>I’ve lost my keys</i> (I can’t get in).</li>'
       '<li><b>life experience</b>: ever, never → <i>I’ve never had a MacBook.</i></li>'
-      '<li><b>result now</b> → <i>I’ve lost my keys</i> (I can’t get in).</li>'
       '<li><b>recent news</b>: just, already, yet → <i>I’ve just started.</i></li>'
-      '<li><b>still going</b> + for / since → <i>I’ve been using it for years.</i></li></ul>'
-      '<p style="margin:8px 0 0">Finished time (yesterday, in 2021, last week) → <b>past simple</b>.</p>'
-      '<span class="hint">🇺🇦 Present perfect — коли минуле пов’язане з «зараз». Якщо час закінчився (вчора, у 2021) — past simple.</span>' +
-      '<p style="margin:8px 0 0">📘 <a href="https://villevian.github.io/bp-a2plus/open/present-perfect.html" target="_blank"><b>All the rules + more practice: Present Perfect</b></a></p></div>' +
-      '<p class="ins">' + X(2, "A") + 'Choose the right form.</p>' + choose("p2", PP, 170) +
-      '<p class="ins" style="margin-top:20px">' + X(2, "B") + 'Write 3 true sentences about you: one with <b>this week</b>, one with <b>never</b>, one with <b>for … years</b>.</p>' +
-      ta("c2", "This week I’ve … · I’ve never … · I’ve been … for … years.", 70))
+      '<li><b>unfinished time</b>: today, this week, this year → <i>I’ve finished two tasks this week.</i></li>'
+      '<li><b>how long</b> + for / since → <i>I’ve been using it for years.</i></li></ul>'
+      '<p style="margin:8px 0 0">There is <b>when</b> (yesterday, in 2021, last week, ago) → <b>past simple</b>.</p>'
+      '<span class="hint">🇺🇦 Present perfect — статус на зараз. Є «коли» — past simple.</span>' +
+      '<p style="margin:8px 0 0">📘 <a href="https://villevian.github.io/bp-a2plus/open/present-perfect.html" target="_blank"><b>All the rules: Present Perfect</b></a></p></div>' +
+      '<p class="ins">' + X(2, "A") + '<b>Fill in the gaps.</b> Write the verb in the <b>present perfect</b>.</p>' + pf + ctl("pf") +
+      '<p class="ins" style="margin-top:22px">' + X(2, "B") + '<b>Past simple or present perfect?</b> Read your Slack update and write the verbs in the right form.</p>' + txt + ctl("tx") +
+      '<p class="ins" style="margin-top:22px">' + X(2, "C") + 'Now about <b>you</b>. Write 3 true sentences: one with <b>this week</b>, one with <b>never</b>, one with <b>for … years</b>. Then one sentence with <b>yesterday</b>.</p>' +
+      ta("c2", "This week I’ve … · I’ve never … · I’ve been … for … years. · Yesterday I …", 80))
 
 W3 = [("Hiding a bug from the client shows a lack of ___ (доброчесність).", "integrity", "integrity = being honest and having strong principles."),
       ("She never gives up. She has real ___ (цілеспрямованість).", "determination", "determined → <b>determination</b>."),
@@ -160,7 +199,7 @@ VOC = [("Building rapport", ["build rapport", "establish rapport", "rapport ≠ 
        ("From 1.1", [("integrity", "доброчесність"), ("determination", "цілеспрямованість"), ("a can-do attitude", "«все зроблю»"), ("resourceful", "винахідливий"), ("inspired", "натхненний"), ("side hustle", "підробіток, свій проєкт")])]
 for _g in VOC: R.shuffle(_g[1])
 XJS = "window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
-html = tagged({"c1": "grammar:Review 07.12", "p2": "grammar:Present perfect", "w3": "vocabulary", "g3": "vocabulary", "a4": "grammar:Adjective or adverb", "r5": "vocabulary", "ok5": "speaking", "fu5": "speaking", "d5": "vocabulary", "rr5": "vocabulary"})(
+html = tagged({"c1": "grammar:Review 07.12", "pf": "grammar:Present perfect", "tx": "grammar:Present perfect vs past simple", "w3": "vocabulary", "g3": "vocabulary", "a4": "grammar:Adjective or adverb", "r5": "vocabulary", "ok5": "speaking", "fu5": "speaking", "d5": "vocabulary", "rr5": "vocabulary"})(
     "1.3", "Building rapport", "HOMEWORK",
     "After the lesson: correct your mistakes, practise the present perfect and the phrases that build rapport.",
     "BP B1 1.3 Building rapport · Homework", CODE,
