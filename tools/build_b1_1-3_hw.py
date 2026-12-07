@@ -249,6 +249,7 @@ VOC = [("Building rapport", ["build rapport", "establish rapport", "rapport ≠ 
        ("People", [("genuine", "щирий, справжній"), ("authentic", "автентичний, оригінальний"), ("arrogant", "зарозумілий"), ("confident", "впевнений"), ("intrusive", "нав’язливий"), ("pushy", "настирливий")]),
        ("From 1.1", [("integrity", "доброчесність"), ("determination", "цілеспрямованість"), ("a can-do attitude", "«все зроблю»"), ("resourceful", "винахідливий"), ("inspired", "натхненний"), ("side hustle", "підробіток, свій проєкт")])]
 for _g in VOC: R.shuffle(_g[1])
+for _k in [k for k in K if k.split('_')[0] in ('ok5', 'fu5', 'rr5')]: K.pop(_k); WHY.pop(_k, None)
 XJS = "window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
 html = tagged({"c1": "grammar:Review 07.12", "pf": "grammar:Present perfect", "tx": "grammar:Present perfect vs past simple", "dga": "grammar:Present perfect vs past simple", "dgb": "grammar:Present perfect vs past simple", "dgc": "grammar:Present perfect vs past simple", "dgd": "grammar:Present perfect vs past simple", "w3": "vocabulary", "g3": "vocabulary", "a4": "grammar:Adjective or adverb", "r5": "vocabulary", "d5": "vocabulary"})(
     "1.3", "Building rapport", "HOMEWORK",
