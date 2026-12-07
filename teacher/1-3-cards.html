@@ -43,6 +43,7 @@ table.if td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:
 #ov .big h2{margin:0 0 6px;color:var(--dark);font-size:27px}#ov .big .sit{color:var(--mut);font-size:17px;margin-bottom:10px}
 #ov .big ul{padding-left:24px}#ov .x{position:fixed;top:16px;right:18px;border:0;background:var(--acc);color:#fff;border-radius:999px;padding:10px 18px;font:600 16px inherit;font-family:inherit;cursor:pointer}
 #ov .tm{font-size:15px;color:var(--mut);margin-top:12px}
+.scr{margin-top:12px;background:#fff;border:2px solid #5b4bd6;border-radius:12px;padding:12px 16px}.scr .l{font-size:12.5px;font-weight:600;color:#5b4bd6;text-transform:uppercase;letter-spacing:.05em}.scr ol{margin:6px 0 0;padding-left:22px}.scr li{margin:5px 0;font-size:16.5px;font-style:italic;color:#1f2a44}.scr .st{font-style:normal;font-size:13px;color:#7a6fd0;background:#f3effd;border-radius:6px;padding:1px 6px}.scr .sub{margin:10px 0 0;font-size:13px;color:var(--mut);font-weight:600}
 footer{text-align:center;color:var(--mut);font-size:13px;padding:20px}
 </style></head><body>
 <header><div class="hw"><a href="index.html">← Teacher's Book</a><h1>1.3 Small talk · картки ситуацій</h1><button class="roll" onclick="roll()">🎲 Випадкова картка</button></div>
@@ -57,7 +58,7 @@ footer{text-align:center;color:var(--mut);font-size:13px;padding:20px}
 <li>Після розмови питаєш: <i>What did you learn about me?</i> Хай скаже 3–4 речення про тебе (third person).</li>
 <li>Одне виправлення після кожної картки, решту записуєш і розбираєш наприкінці. Оцінки 1–5 ставиш у Teacher mode.</li>
 </ol>
-<div class="grid2">
+<div class="scr" id="run"></div><div class="grid2">
 <div class="box ph"><h4>Фрази, які мають прозвучати</h4><ul>
 <li><b>Почати:</b> <i>Is this seat free? · Hi, I don't think we've met. I'm Larysa. · How's your day going?</i></li>
 <li><b>Інтерес:</b> <i>Really? · Oh, that's interesting! · Lucky you! · Oh no! What happened?</i></li>
@@ -131,18 +132,103 @@ const C=[
  iff:[["каже «I have a problem with Wi-Fi» — ок","запиши фрази: <i>I'm afraid… · There's a problem with… · Could you…?</i> — це мова 1.4"],["приймає поганий варіант","<i>Is that OK for you?</i> — дай шанс заперечити"],["забуває подякувати","<i>Anything else I can help with?</i>"]],
  after:"<b>Після картки:</b> запитай <i>What do you do when there's a problem in a hotel? Have you ever had a problem on a business trip?</i> — це lead-in до 1.4 (Dealing with problems: hotel Wi-Fi, a broken projector, a lost parcel)."}
 ];
+
+const SCRIPT=[
+/*1*/["(чекаєш, поки вона почне) Hi! Yes, I think we're the first ones. I'm Anna, from the Warsaw office.",
+ "Busy, as always! It's the end of the year, so we have a lot of reports. How about you?",
+ "(якщо питає звідки) I'm in Warsaw. It's snowing here — minus three! What's the weather like in Portugal?",
+ "Lucky you! I was in Lisbon once, for a conference. I loved the food.",
+ "Have you been in Portugal for a long time?",
+ "Really? That's interesting. Do you like living there?",
+ "(3-тя хвилина) Oh, I think the others are joining now."],
+/*2*/["Hi! Is this the coffee queue? — Great, thanks.",
+ "So, what did you think of the first talk?",
+ "Same! I was so bored. He read every word from his slides!",
+ "Are you from Lisbon?",
+ "Oh, really? I'm from Milan. It's my first time in Lisbon. It's beautiful, but the hills are so tiring!",
+ "What do you do?",
+ "Interesting! I'm an HR consultant. We advise companies on recruitment.",
+ "By the way, can you recommend a nice place for dinner? I'm here until Friday.",
+ "Great, thank you! It was nice talking to you. See you at the next session!"],
+/*3*/["(вона питає, чи вільно) Yes, of course! Please, sit down.",
+ "Are you here for the trade fair too?",
+ "Me too! I'm Sophie, I'm from Lyon. I work in marketing.",
+ "Oh, yesterday was terrible. I was stuck in traffic for forty minutes!",
+ "Are you staying for the weekend?",
+ "Lucky you! I'm staying too. I want to see the Sagrada Família. Is it your first time in Barcelona?",
+ "What would you like to see?",
+ "Oh, I know a great tapas bar near the beach. I can send you the name.",
+ "(якщо вона не закінчує) Oh, it's 9:20 already… Do you have a meeting?"],
+/*4*/["Sorry, do you know how this coffee machine works? It's so confusing!",
+ "Thank you! Yes, I'm new. It's my first day. I'm a trainee.",
+ "I'm Katie. Nice to meet you.",
+ "Interesting, but a bit tiring. Everything is new! I'm a bit confused.",
+ "I finished university in Porto this summer. How long have you worked here?",
+ "Wow! Where do people usually have lunch here?",
+ "Thank you so much, that's very kind!"],
+/*5*/["(вона вітається) Hello! Nice to meet you in person!",
+ "Long and very tiring! First the train to Warsaw — twelve hours. Then the flight was delayed for an hour.",
+ "Thank you. Yes, I'm really tired.",
+ "Sounds good. What's the plan for today?",
+ "Great. Do we have time for a coffee before the meeting?",
+ "How long have you lived in Portugal?",
+ "And what should I try here? It's my first time in Portugal.",
+ "Pastel de nata? I've heard about it! I must try it."],
+/*6*/["Hi! You must be the new accountant! I'm Tom.",
+ "No problem! Friday traffic is always terrible. Sit down, please.",
+ "So, where are you from?",
+ "A little! My friend is from Kharkiv. I was there before the war.",
+ "I'm from Dublin, but I lived in London for five years.",
+ "What do you do in your free time?",
+ "Oh, I love hiking. Next month I'm going hiking in the mountains.",
+ "So which do you prefer — your old job or the new one?",
+ "Ha-ha, good answer! Welcome to the team."],
+/*7*/["(вона вітається) Larysa! What a surprise! How are you?",
+ "I'm great, thanks! Guess what — I opened a café here, three months ago!",
+ "Yes! It's tiring, but I love it. Come and try our coffee!",
+ "And you? Are you here with your family?",
+ "How lovely! How old are your kids now?",
+ "By the way… could you help me with my accounts again? I really need a good accountant.",
+ "Perfect! Can I call you on Monday?",
+ "Great! Bye, see you soon!"],
+/*8*/["…and then on the third day we went hiking, and the views were amazing! The ocean, the mountains…",
+ "And the food! Every evening we had fish, and the wine was…",
+ "Wait, I have some photos — look at this one! And this one…",
+ "(не зупиняйся, поки вона не скаже фразу на завершення)",
+ "(коли закінчить) Oh, of course! Sorry! Yes, let's have a coffee later. Good luck with your meeting!"],
+/*9*/["Good evening! How can I help you?",
+ "Thank you! Are you enjoying your stay in Barcelona?",
+ "Oh, I'm sorry to hear that. Which room are you in?",
+ "Let me check… Yes, we have some problems with the Wi-Fi on the fourth floor today.",
+ "Our technician can come at eight pm.",
+ "(якщо вона погоджується — спитай) Is that OK for you?",
+ "I see. Well, we have a business centre on the first floor — the Wi-Fi works there. Or I can give you another room on the second floor.",
+ "Of course. Here is your new key card. Room 205.",
+ "You're welcome. Anything else I can help with? — Have a good meeting!"]
+];
+const RUN={start:["OK, Larysa, today we're going to practise small talk in real business situations.",
+ "I'll show you a card. You read it — you have thirty seconds to prepare.",
+ "Then we talk for three minutes. Remember: Answer — Add — Ask.",
+ "Ready? Here's the first card."],
+ between:["Great job! Let me ask you: what did you learn about me?",
+ "Good! One small thing: … (одне виправлення). OK, next card!"],
+ end:["Well done! You used AAA, you asked questions and you finished politely.",
+ "Here are three things to remember: … (3 помилки з нотаток).",
+ "Now let me ask you: have you ever had a problem on a business trip? What happened?",
+ "That's our next topic — dealing with problems."]};
 const nav=document.getElementById("nav"),box=document.getElementById("cards");
 C.forEach((c,i)=>{const n=i+1;nav.insertAdjacentHTML("beforeend",`<a href="#c${n}">${n}. ${c.t}</a>`);
  box.insertAdjacentHTML("beforeend",`<section class="card${c.bridge?" bridge":""}" id="c${n}"><div class="top"><span class="no">${n}</span><h3>${c.t}</h3><span class="tag">${c.tag}</span><span class="tag">починає: ${c.who}</span><button class="show" onclick="show(${i})">👁 Показати Ларисі</button></div>
  <p class="bg"><b>Бекграунд:</b> ${c.bg}</p>
  <div class="cols"><div class="stu"><div class="l">Картка Лариси (EN)</div><p><b>Situation:</b> ${c.stu.sit}</p><p><b>You:</b> ${c.stu.you}</p><ul>${c.stu.do.map(x=>"<li>"+x+"</li>").join("")}</ul></div>
  <div class="me"><div class="l">Твоя роль</div><p>${c.me.role}</p><ul>${c.me.facts.map(x=>"<li>"+x+"</li>").join("")}</ul></div></div>
- <div class="tw">🎯 <b>Поворот:</b> ${c.me.twist}</div>
+ <div class="tw">🎯 <b>Поворот:</b> ${c.me.twist}</div><div class="scr"><div class="l">🗣 Твій скрипт — читай по порядку</div><ol>${SCRIPT[i].map(x=>"<li>"+x.replace(/^\(([^)]*)\)\s*/,'<span class="st">$1</span> ')+"</li>").join("")}</ol></div>
  <div class="dl"><p style="color:var(--mut);font-size:13.5px;margin-bottom:4px">Приблизний діалог (початок)</p>${c.dl.map(d=>`<p><b>${d[0]}:</b> <i>${d[1]}</i></p>`).join("")}</div>
  <table class="if"><tr><th>Якщо вона…</th><th>Ти…</th></tr>${c.iff.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("")}</table>
  ${c.after?`<div class="tw" style="background:#fdeee0;border-color:#f2a65a">${c.after}</div>`:""}</section>`)});
 function show(i){const c=C[i];document.getElementById("ovc").innerHTML=`<h2>${c.t}</h2><div class="sit">Card ${i+1} · ${c.who==="вона"?"You start the conversation.":"Your partner starts."}</div><p><b>Situation:</b> ${c.stu.sit}</p><p><b>You:</b> ${c.stu.you}</p><ul>${c.stu.do.map(x=>"<li>"+x+"</li>").join("")}</ul><div class="tm">⏱ 3 minutes · Answer → Add → Ask</div>`;document.getElementById("ov").classList.add("on")}
 function closeOv(){document.getElementById("ov").classList.remove("on")}
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeOv()});
+document.getElementById("run").innerHTML='<div class="l">🗣 Скрипт ведення</div><p class="sub">На початку</p><ol>'+RUN.start.map(x=>"<li>"+x+"</li>").join("")+'</ol><p class="sub">Після кожної картки</p><ol>'+RUN.between.map(x=>"<li>"+x+"</li>").join("")+'</ol><p class="sub">Наприкінці (перехід до 1.4)</p><ol>'+RUN.end.map(x=>"<li>"+x+"</li>").join("")+'</ol>';
 const used=new Set();function roll(){if(used.size>=C.length-1)used.clear();let i;do{i=Math.floor(Math.random()*(C.length-1))}while(used.has(i));used.add(i);location.hash="c"+(i+1);document.getElementById("c"+(i+1)).scrollIntoView({behavior:"smooth"})}
 </script></body></html>
