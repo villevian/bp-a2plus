@@ -217,6 +217,7 @@ if __name__ == "__main__":
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     try: D = importlib.import_module("feedback_" + st)
     except ModuleNotFoundError: D = type("D", (), {"LESSONS": [], "GOAL": None})
+    if getattr(D, "LV", None): LV[:] = D.LV  # per-student scale (e.g. A1…B2)
     os.makedirs(out, exist_ok=True)
     for L in D.LESSONS: L.setdefault("focus", getattr(D, "FOCUS", None))
     open(os.path.join(out, "index.html"), "w").write(index(D.LESSONS))
