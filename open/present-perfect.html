@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Present Perfect: статус-апдейт на зараз — правила і вправи</title>
+<meta name="description" content="Present Perfect і Present Perfect Continuous: 5 випадків, різниця з Past Simple, маркери, типові помилки і вправи з перевіркою.">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2433;--mut:#5d6880;--bd:#e4e7ef;--bg:#f7f8fc;--to:#2f6fe0;--tobg:#eaf1ff;--ing:#d9466f;--ingbg:#ffeef3;--both:#7b4fd6;--bothbg:#f2ecff;--ok:#1f9d63;--okbg:#e8f7ef;--bad:#d64545;--badbg:#fdeeee;--y:#fff6dd;--ybd:#f0c94a}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Fira Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px 60px}
+header{background:linear-gradient(135deg,#eef3ff 0%,#fff0f5 100%);border-bottom:1px solid var(--bd)}
+header .wrap{padding:44px 18px 34px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.1;margin:0 0 10px;font-weight:700;letter-spacing:-.5px}
+h1 .t{color:var(--to)} h1 .i{color:var(--ing)}
+.lead{font-size:19px;color:#36405a;max-width:640px;margin:0}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav.toc a{font-size:14px;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--bd);border-radius:20px;padding:6px 12px}
+nav.toc a:hover{border-color:var(--to)}
+section{margin-top:34px}
+h2{font-size:26px;margin:0 0 6px}
+h2 small{font-size:15px;font-weight:400;color:var(--mut);display:block;margin-top:2px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:20px 22px;margin-top:14px}
+.big{font-size:20px}
+.pill{display:inline-block;font-weight:600;border-radius:8px;padding:1px 8px}
+.p-to{background:var(--tobg);color:var(--to)} .p-ing{background:var(--ingbg);color:var(--ing)} .p-both{background:var(--bothbg);color:var(--both)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.g{border-radius:16px;padding:18px 20px;border:1.5px solid}
+.g h3{margin:0 0 8px;font-size:19px}
+.g.to{background:var(--tobg);border-color:#c9d9fb} .g.to h3{color:var(--to)}
+.g.ing{background:var(--ingbg);border-color:#f6c9d6} .g.ing h3{color:var(--ing)}
+.g.both{background:var(--bothbg);border-color:#ddd0f7} .g.both h3{color:var(--both)}
+.verbs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}
+.verbs span{background:#fff;border-radius:8px;padding:3px 9px;font-size:15px;font-weight:500}
+.ex{font-style:italic;color:#36405a;margin:4px 0}
+.anchor{background:var(--y);border:1.5px solid var(--ybd);border-radius:12px;padding:10px 14px;margin-top:10px;font-size:15.5px}
+.anchor b:first-child{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.5px;color:#8a6a00;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--bd);vertical-align:top}
+th{font-size:14px;color:var(--mut);font-weight:600;background:#fafbfe}
+td i{color:#36405a}
+.tbl{overflow-x:auto}
+.ua{color:var(--mut);font-size:15px}
+.rule{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--bd)}
+.rule:first-child{border-top:0}
+.rule .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px}
+/* exercises */
+.q{padding:12px 0;border-top:1px solid var(--bd)}
+.q:first-of-type{border-top:0}
+.q .s{margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{font:inherit;font-size:15.5px;background:#fff;border:1.5px solid var(--bd);border-radius:10px;padding:6px 14px;cursor:pointer}
+.opts button:hover{border-color:#a9b3cc}
+.opts button.sel{border-color:var(--ink);background:#f1f3f9}
+.opts button.right{border-color:var(--ok);background:var(--okbg);color:#0f6b41}
+.opts button.wrong{border-color:var(--bad);background:var(--badbg);color:#9a2a2a}
+input.fix{font:inherit;font-size:16px;width:100%;padding:9px 12px;border:1.5px solid var(--bd);border-radius:10px}
+input.fix.right{border-color:var(--ok);background:var(--okbg)} input.fix.wrong{border-color:var(--bad);background:var(--badbg)}
+.why{display:none;margin-top:8px;font-size:15px;border-radius:10px;padding:8px 12px}
+.why.show{display:block}
+.why.ok{background:var(--okbg);color:#0f6b41} .why.no{background:var(--badbg);color:#8a2626}
+.ctl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.btn{font:inherit;font-weight:600;font-size:16px;border:0;border-radius:12px;padding:10px 20px;background:var(--ink);color:#fff;cursor:pointer}
+.btn.l{background:#fff;color:var(--ink);border:1.5px solid var(--bd)}
+.score{font-weight:600}
+footer{margin-top:50px;text-align:center;color:var(--mut);font-size:14px}
+@media(max-width:520px){body{font-size:16px}.card{padding:16px}}
+.f{font-family:ui-monospace,Menlo,monospace;font-size:15px;background:#fff;border-radius:8px;padding:6px 10px;display:inline-block;margin:4px 0}
+.g.z{background:#eef7f2;border-color:#cfe9db}.g.z h3{color:#1f8a57}
+.g.t{background:#fff4e8;border-color:#f6dcbc}.g.t h3{color:#c26a12}
+</style>
+</head><body>
+<header><div class="wrap">
+<h1><span class="t">have</span> + <span class="i">done</span></h1>
+<p class="lead"><b>Present Perfect</b> — це статус-апдейт на зараз: що вже є на цей момент. Минуле, яке важливе <b>зараз</b>. П’ять випадків, різниця з Past Simple і вправи з перевіркою.</p>
+<nav class="toc"><a href="#idea">Головна ідея</a><a href="#uses">5 випадків</a><a href="#vs">vs Past Simple</a><a href="#cont">have been doing</a><a href="#mistakes">Типові помилки</a><a href="#ex">Вправи</a></nav>
+</div></header>
+<div class="wrap">
+
+<section id="idea">
+<h2>Головна ідея <small>статус-апдейт, а не історія</small></h2>
+<div class="card">
+<div class="f">have / has + V3 (третя форма)</div> <div class="f">I’ve finished · She’s left · They haven’t started yet · Have you ever…?</div>
+<p class="big">Уяви таску в Jira. Тебе питають: <b>«Що по ній зараз?»</b> — це Present Perfect: <i>I’ve started. I’ve fixed two bugs. I haven’t tested it yet.</i></p>
+<p>Питають: <b>«Коли ти це зробив?»</b> — як тільки з’являється конкретний час у минулому, це Past Simple: <i>I fixed them yesterday.</i></p>
+<div class="anchor"><b>Якір</b>Perfect = «на цей момент» (by now). Ніби стіна-дедлайн: що є на зараз. <b>Без конкретного часу в минулому.</b></div>
+</div>
+</section>
+
+<section id="uses">
+<h2>5 випадків <small>коли потрібен Present Perfect</small></h2>
+<div class="grid">
+<div class="g to"><h3>1 · Результат зараз</h3><p class="ex">I’ve lost my keys. <span class="ua">(і досі не знайшла — не можу зайти)</span></p><p class="ex">The build has failed.</p>
+<div class="anchor"><b>Історія</b>Італійка каже: <i>“I lost my keys.”</i> — я думаю: ну, втратила, потім знайшла. А вона мала на увазі: <i>“I’ve lost my keys”</i> — ключів досі немає! Різниця граматики = різниця змісту.</div></div>
+<div class="g ing"><h3>2 · Досвід у житті</h3><p class="ex">I’ve never had a MacBook.</p><p class="ex">Have you ever worked for a US company?</p>
+<div class="anchor"><b>Маркери</b>ever, never, before, once, twice. Як галочки: де був, що робив — за все життя.</div></div>
+<div class="g z"><h3>3 · Свіжі новини</h3><p class="ex">I’ve just finished the task.</p><p class="ex">We’ve already shipped the release.</p><p class="ex">I haven’t started yet.</p>
+<div class="anchor"><b>Маркери</b>just, already, yet, recently. «Тільки-но» — без точного часу.</div></div>
+<div class="g t"><h3>4 · Незакінчений період</h3><p class="ex">This week I’ve closed five tickets.</p><p class="ex">This year our sales have grown by 30%.</p>
+<div class="anchor"><b>Маркери</b>today, this week / month / year, so far. Період ще триває — результат ще може змінитися.</div></div>
+<div class="g both"><h3>5 · Як довго (до зараз)</h3><p class="ex">I’ve worked here for three years.</p><p class="ex">I’ve been using Claude since 2023.</p>
+<div class="anchor"><b>Маркери</b>for (протягом), since (з якогось моменту), How long…? Почалося тоді — триває досі.</div></div>
+</div>
+</section>
+
+<section id="vs">
+<h2>Present Perfect чи Past Simple? <small>факт на зараз vs час у минулому</small></h2>
+<div class="card tbl"><table>
+<tr><th>Present Perfect · факт на зараз</th><th>Past Simple · коли саме</th></tr>
+<tr><td><i>I’ve finished the report.</i></td><td><i>I finished it yesterday / at 10 / last week.</i></td></tr>
+<tr><td><i>This week I’ve closed five tickets.</i> <span class="ua">(тиждень триває)</span></td><td><i>Last week I closed five tickets.</i></td></tr>
+<tr><td><i>I’ve had two coffees this morning.</i> <span class="ua">(ще ранок — може, буде третя)</span></td><td><i>I had two coffees this morning.</i> <span class="ua">(вже вечір)</span></td></tr>
+<tr><td><i>Have you ever been to Belgium?</i></td><td><i>When did you go there?</i></td></tr>
+<tr><td><i>I’ve worked at EPAM for 3 years.</i> <span class="ua">(і досі там)</span></td><td><i>I worked at EPAM for 3 years.</i> <span class="ua">(вже не там)</span></td></tr>
+</table>
+<div class="anchor"><b>Правило одного питання</b>Є слово «коли» (yesterday, in 2021, last week, ago, when…?) → <b>Past Simple</b>. Немає конкретного часу, важливий стан на зараз → <b>Present Perfect</b>.</div>
+</div>
+</section>
+
+<section id="cont">
+<h2>have been doing <small>Present Perfect Continuous</small></h2>
+<div class="card">
+<div class="f">have / has been + -ing</div>
+<p class="ex">I’ve been learning English for two months. · We’ve been waiting for the client since Monday.</p>
+<p>Фокус на <b>процесі і тривалості</b> (скільки часу), а не на результаті.</p>
+<div class="tbl"><table><tr><th>Результат · скільки зроблено</th><th>Процес · скільки часу</th></tr>
+<tr><td><i>I’ve fixed three bugs today.</i></td><td><i>I’ve been fixing bugs all day.</i></td></tr>
+<tr><td><i>I’ve written 200 lines.</i></td><td><i>I’ve been writing code since 9.</i></td></tr></table></div>
+<div class="anchor"><b>Увага</b>Дієслова стану (know, have = мати, like, want, believe) — без -ing: <i>I’ve known him for years</i>, не <s>I’ve been knowing</s>.</div>
+</div>
+</section>
+
+<section id="mistakes">
+<h2>Типові помилки українців</h2>
+<div class="card">
+<div class="rule"><div class="n">1</div><div><b>Present замість Perfect для «як довго»</b><p class="ex"><s>I use it several years.</s> → I’ve been using it for several years.</p></div></div>
+<div class="rule"><div class="n">2</div><div><b>am замість have</b><p class="ex"><s>I am not finished everything.</s> → I haven’t finished everything.</p></div></div>
+<div class="rule"><div class="n">3</div><div><b>Perfect з конкретним часом</b><p class="ex"><s>I have finished it yesterday.</s> → I finished it yesterday.</p></div></div>
+<div class="rule"><div class="n">4</div><div><b>on / in з this, last</b><p class="ex"><s>On this week I had finished.</s> → This week I’ve finished…</p></div></div>
+<div class="rule"><div class="n">5</div><div><b>Досвід у Present Simple</b><p class="ex"><s>I never have MacBook.</s> → I’ve never had a MacBook. · <s>I’m not hearing this word previous.</s> → I haven’t heard this word before.</p></div></div>
+<div class="rule"><div class="n">6</div><div><b>for vs since</b><p class="ex">for + період (for 3 years, for a week) · since + точка (since 2023, since Monday).</p></div></div>
+</div>
+</section>
+
+<section id="ex">
+<h2>Вправи <small>натисни варіант, потім «Перевірити»</small></h2>
+<div class="card" id="exA"><h3 style="margin-top:0">A. Present Perfect чи Past Simple?</h3><div id="qa"></div>
+<div class="ctl"><button class="btn" onclick="checkA()">Перевірити</button><span class="score" id="sa"></span></div></div>
+<div class="card" id="exB"><h3 style="margin-top:0">B. Який це випадок?</h3><div id="qb"></div>
+<div class="ctl"><button class="btn" onclick="checkB()">Перевірити</button><span class="score" id="sb"></span></div></div>
+<div class="card" id="exC"><h3 style="margin-top:0">C. Знайди і виправ помилку</h3><p class="ua" style="margin-top:0">Перепиши речення правильно.</p><div id="qc"></div>
+<div class="ctl"><button class="btn" onclick="checkC()">Перевірити</button><button class="btn l" onclick="showC()">Показати відповіді</button><span class="score" id="sc"></span></div></div>
+</section>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+</div>
+<script>
+const A=[
+ ["I ___ the report. You can check it now.",["’ve finished","finished"],0,"Результат зараз, без часу → Present Perfect."],
+ ["I ___ the report yesterday at 6.",["’ve finished","finished"],1,"yesterday = конкретний час → Past Simple."],
+ ["___ you ever ___ for a US company?",["Have … worked","Did … work"],0,"ever = досвід у житті → Present Perfect."],
+ ["When ___ you ___ at EPAM?",["have … started","did … start"],1,"When…? = питання про час → Past Simple."],
+ ["This week we ___ five tickets. (it’s Wednesday)",["’ve closed","closed"],0,"Тиждень ще триває → Present Perfect."],
+ ["Last week we ___ five tickets.",["’ve closed","closed"],1,"last week = закінчений період → Past Simple."],
+ ["I ___ Claude since 2023.",["’ve been using","use"],0,"since + досі → have been + -ing."],
+ ["I ___ him for ten years. We’re good friends.",["’ve known","’ve been knowing"],0,"know — дієслово стану, без -ing."],
+ ["Oh no, the build ___ again! We can’t deploy.",["has failed","failed"],0,"Результат зараз (не можемо задеплоїти)."],
+ ["I ___ my keys last week, but I found them the next day.",["’ve lost","lost"],1,"Закінчена історія в минулому → Past Simple."],
+ ["We haven’t started the migration ___ .",["yet","already"],0,"Заперечення + yet = ще не."],
+ ["She ___ the company in 2019.",["has joined","joined"],1,"in 2019 → Past Simple."]];
+const B=[
+ ["I’ve lost my keys. I can’t get into my flat.",["результат зараз","досвід"],0,"Важливий стан на зараз."],
+ ["I’ve never been to Belgium.",["досвід","незакінчений період"],0,"never = досвід у житті."],
+ ["We’ve just shipped the new version!",["свіжі новини","як довго"],0,"just = щойно."],
+ ["This year our users have doubled.",["незакінчений період","досвід"],0,"this year триває."],
+ ["I’ve been working remotely for four years.",["як довго","результат зараз"],0,"for + триває досі."],
+ ["Have you ever led a team?",["досвід","свіжі новини"],0,"ever = за все життя."]];
+const C=[
+ ["I use it several years.",["I've been using it for several years.","I have been using it for several years.","I've used it for several years.","I have used it for several years."],"Як довго до зараз → have (been) + V3/-ing + for."],
+ ["I am not finished everything.",["I haven't finished everything.","I have not finished everything."],"Present Perfect: have + V3, не am."],
+ ["I have finished it yesterday.",["I finished it yesterday."],"yesterday → Past Simple."],
+ ["On this week I had finished two tasks.",["This week I've finished two tasks.","This week I have finished two tasks."],"this week без on; період триває → have finished."],
+ ["I never have a MacBook.",["I've never had a MacBook.","I have never had a MacBook."],"Досвід → have never had."],
+ ["I'm not hearing this word before.",["I haven't heard this word before.","I have not heard this word before."],"Досвід до зараз → haven't heard … before."]];
+const $=id=>document.getElementById(id);
+const nz=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/\bi'll\b/g,"i will").replace(/\bi'd\b/g,"i would").replace(/\s+/g," ").replace(/[.!?]+$/,"").trim();
+function opts(prefix,list){return list.map((q,i)=>`<div class="q"><div class="s">${i+1}. ${q[0].replace("___","<b>___</b>")}</div><div class="opts" data-q="${prefix}${i}">${q[1].map((o,j)=>`<button type="button" data-j="${j}" onclick="pick(this)">${o}</button>`).join("")}</div><div class="why" id="w${prefix}${i}"></div></div>`).join("")}
+$("qa").innerHTML=opts("a",A);$("qb").innerHTML=opts("b",B);
+$("qc").innerHTML=C.map((q,i)=>`<div class="q"><div class="s">${i+1}. <s style="color:#9aa4bb">${q[0]}</s></div><input class="fix" id="c${i}" placeholder="Correct sentence…" autocomplete="off"><div class="why" id="wc${i}"></div></div>`).join("");
+function pick(b){b.parentElement.querySelectorAll("button").forEach(x=>x.classList.remove("sel","right","wrong"));b.classList.add("sel")}
+function check(prefix,list,out){let ok=0;list.forEach((q,i)=>{const box=document.querySelector(`[data-q="${prefix}${i}"]`),s=box.querySelector(".sel"),w=$("w"+prefix+i);
+ box.querySelectorAll("button").forEach(x=>x.classList.remove("right","wrong"));if(!s){w.className="why";return}
+ const good=+s.dataset.j===q[2];s.classList.add(good?"right":"wrong");if(good)ok++;w.className="why show "+(good?"ok":"no");w.innerHTML=(good?"✓ ":"✗ Подумай ще: ")+q[3]});
+ $(out).textContent=ok+" / "+list.length+(ok===list.length?" — чудово!":"")}
+function checkA(){check("a",A,"sa")} function checkB(){check("b",B,"sb")}
+function checkC(){let ok=0;C.forEach((q,i)=>{const e=$("c"+i),w=$("wc"+i),v=e.value.trim();e.classList.remove("right","wrong");if(!v){w.className="why";return}
+ const good=q[1].some(a=>nz(a)===nz(v));e.classList.add(good?"right":"wrong");if(good)ok++;w.className="why show "+(good?"ok":"no");w.innerHTML=(good?"✓ ":"✗ Підказка: ")+q[2]});$("sc").textContent=ok+" / "+C.length}
+function showC(){C.forEach((q,i)=>{const w=$("wc"+i);w.className="why show ok";w.innerHTML="✓ "+q[1][0]+" <span style='opacity:.8'>— "+q[2]+"</span>"})}
+</script>
+</body>
+</html>
