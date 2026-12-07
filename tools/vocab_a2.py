@@ -51,6 +51,28 @@ VOCAB = [
    ("QA engineer", "тестувальник / QA-інженер", "a person who tests the product and finds bugs", "Sofiia is a QA engineer. She tests new features.", ["test new features", "find bugs"]),
   ]),
  ]),
+ ("1.5", "Business workshop: We want to meet you", [
+  ("A company webpage", [
+   ("About us", "Про нас", "the part of a website about the company", "Read the About us page before the call.", ["Our team", "Our services"]),
+   ("build apps", "створювати застосунки", "make programs for phones and computers", "We build web and mobile apps for small companies.", ["build websites"]),
+   ("a client", "клієнт", "a person or company that pays for your work", "Our clients are in Ukraine and Poland.", ["a customer"]),
+  ]),
+  ("Arranging a call", [
+   ("We want to meet you.", "Ми хочемо з вами познайомитися.", "we want to talk to you for the first time", "We like your work. We want to meet you!", ["Can we have a call?"]),
+   ("Are you free on …?", "Ти вільна в …?", "a question: do you have time on this day?", "Are you free on Tuesday at 11?", ["Are you available on …?"]),
+   ("How about …?", "Як щодо …?", "you suggest a day or time", "How about Wednesday at 2 p.m.?", ["What about …?"]),
+   ("Does … work for you?", "Тобі підходить …?", "a polite question: is this time OK?", "Does Thursday at 10 work for you?", ["Is … OK for you?"]),
+   ("That works for me.", "Мені підходить.", "yes, this time is OK", "Thursday at 10? That works for me.", ["Perfect!"]),
+   ("Sorry, I’m busy then.", "Вибач, тоді я зайнята.", "no, I don’t have time", "Monday morning? Sorry, I’m busy then.", ["I have a meeting then."]),
+   ("Kyiv time / Warsaw time", "за київським / варшавським часом", "the time in a city (time zones!)", "11:00 Warsaw time is 12:00 Kyiv time.", ["time zone"]),
+   ("send an invite", "надіслати запрошення (в календар)", "send a calendar invitation", "I’ll send you a Google Meet invite.", ["a calendar invite"]),
+  ]),
+  ("After the call", [
+   ("Thank you for the call.", "Дякую за дзвінок.", "what you write after a meeting", "Hi Ewa, thank you for the call today!", ["It was nice to talk to you."]),
+   ("next steps", "наступні кроки", "what we do after the meeting", "Next steps: I send you our prices by Friday.", ["the plan"]),
+   ("Talk soon!", "До зв’язку!", "an informal goodbye in a message", "Talk soon! Maryna", ["Best regards"]),
+  ]),
+ ]),
  ("7.2", "Services and subscriptions", [
   ("Fees", [
    ("fee", "плата, збір", "money you pay for a service", "What is the fee for this course?", ["pay a fee", "charge a fee", "a small / high fee", "the fee includes …"]),
