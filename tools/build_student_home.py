@@ -135,6 +135,14 @@ a.card{text-decoration:none;display:block}a.card:hover{border-color:var(--acc3)}
 .msg{margin-top:14px;background:#fffaf0;border:1px solid #f6dfb5;border-radius:var(--r);padding:13px 16px;color:#5b4a2a}
 .warn{margin-bottom:16px;background:var(--wa2);border:1px solid #f0d9a8;border-radius:var(--r2);padding:11px 15px;color:#6b531d;font-size:13.5px;display:none}
 .warn.on{display:block}
+.mt{display:flex;flex-direction:column}.matr{display:grid;grid-template-columns:200px 1fr;gap:10px 16px;padding:14px 0;border-top:1px solid #eceef4;align-items:start}.matr:first-child{border-top:0;padding-top:2px}
+.matr .matl b{display:block;font-size:16px}.matr .matl small{color:#6a7590}.matc{display:flex;flex-wrap:wrap;gap:8px}
+.matc a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:inherit;border:1.5px solid #e1e5ee;border-radius:10px;padding:7px 12px;font-size:14.5px;background:#fff}
+.matc a:hover{border-color:var(--acc,#4a78e0)}.matc a.ok{border-color:#bfe5cf;background:#f1faf5}.matc a.todo{border-color:#f3cf9b;background:#fff8ee}.matc a.late{border-color:#f0b5b5;background:#fff3f3}
+.matc a i{font-style:normal;font-size:12px;font-weight:600}.matc a.ok i{color:#1f8a57}.matc a.todo i{color:#b86b00}.matc a.late i{color:#c03a3a}
+#mat .matr{display:grid!important;grid-template-columns:200px minmax(0,1fr)!important;justify-content:start!important}#mat .matc{justify-content:flex-start!important}
+@media(max-width:640px){#mat .matr{grid-template-columns:1fr!important}}
+#stats>.card:not(#assignments){display:none}#stats{grid-template-columns:1fr!important}
 .hwr{display:flex;align-items:center;gap:12px;padding:12px 14px;margin-top:8px;border:1.5px solid #e6e9f1;border-radius:12px;text-decoration:none;color:inherit;background:#fff;transition:border-color .15s}.hwr:hover{border-color:var(--acc,#4a78e0)}.hwr .hwt{display:flex;flex-direction:column;gap:2px}.hwr small{color:#6a7590}.hwr .go{flex:none;margin-left:auto;font-weight:700;color:var(--acc,#4a78e0);white-space:nowrap}.hwr.dn{opacity:.7}.hwr.dn .go{color:#9aa4bb}
 .hwall{margin-top:10px}.hwall summary{font-size:13px;color:#6a7590;cursor:pointer;width:max-content}.hwx{border:0;background:none;color:#b04a4a;font-size:12px;cursor:pointer;padding:2px 4px}
 .hw{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;padding:12px 0;border-top:1px solid #f1f3f7}.hwt{flex:1 1 200px;min-width:0}.hwa{display:flex;align-items:center;gap:8px;flex:none;margin-left:auto}.hwa .pill{white-space:nowrap}.hwa .btn{padding:8px 16px}
@@ -175,7 +183,7 @@ h2.sec{font-size:20px;margin:0 0 12px;letter-spacing:-.3px;scroll-margin-top:12p
 .sk .v{font-size:27px;font-weight:700;letter-spacing:-.8px;margin:5px 0 2px}
 .sk .v small{font-size:13px;color:var(--mut);font-weight:600}
 .src{font-size:11.5px;color:var(--mut);margin-top:7px}
-.mr{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13.5px;margin-top:11px}
+.matr{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13.5px;margin-top:11px}
 .mr .n{color:var(--ink2)}.mr .vv{font-weight:600}
 .bd{display:flex;gap:4px}.bd span{width:13px;height:13px;border-radius:50%;background:#e7eaf2}.bd span.on{background:var(--acc)}
 .br{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid #f1f3f7}
@@ -223,9 +231,7 @@ footer{color:var(--mut);font-size:12.5px;margin-top:30px}
  <div class="me"><div class="av" id="av" aria-hidden="true"></div><div><b id="nm"></b><span>Student</span></div></div>
  <nav aria-label="Sections" style="display:contents">
   <a class="nv" aria-current="true" href="#top"><i aria-hidden="true">🏠</i>Dashboard</a>
-  <a class="nv" href="#myplan"><i aria-hidden="true">📆</i>My plan</a>
-  <a class="nv" href="#progress"><i aria-hidden="true">📊</i>My progress</a>
-  <a class="nv" href="#course"><i aria-hidden="true">📘</i>My course</a>
+  <a class="nv" href="#materials"><i aria-hidden="true">📂</i>My materials</a>
   <span id="xl" style="display:contents"></span>
  </nav>
  <div class="sp"></div>
@@ -247,8 +253,12 @@ footer{color:var(--mut);font-size:12.5px;margin-top:30px}
   <div class="card" id="assignments"><h3 style="display:flex;align-items:center;gap:8px">📝 Assignments<span id="hwn" style="margin-left:auto"></span></h3><div id="hwl"><p class="empty">Loading…</p></div></div>
  </div>
 
- <div id="plan"></div>
+ <h2 class="sec" id="materials">📂 My materials</h2>
+ <div class="card" id="mat"><p class="empty">Loading…</p></div>
 
+ <div id="plan" hidden></div>
+
+ <div id="oldsec" hidden>
  <h2 class="sec" id="progress">📊 My progress</h2>
  <div class="card" id="gradeCard" style="display:none;margin-bottom:14px"></div>
  <div class="card" id="speechEdit" style="display:none;margin-bottom:14px"></div>
@@ -258,6 +268,7 @@ footer{color:var(--mut);font-size:12.5px;margin-top:30px}
 
  <h2 class="sec" id="course">📘 My course</h2>
  <div id="units"></div>
+ </div>
 
  <div class="tfoot"><button type="button" id="bTeacher2">Teacher mode</button></div>
  <footer>Valentyna Hordiienko · Middle Learning Architect</footer>
@@ -402,8 +413,17 @@ function skillState(k){
   return {status:daysAgo(last)>STALE?"stale":"ok",value:v,n:rev.length,delta:p==null?null:v-p,last};
 }
 
+
+// all open materials: one row per lesson, one chip per page, status from SENT + assignments
+function renderMat(){ const AL=assignList(); const ORDER=["flip","lesson","hw","extra","speak","words","clean","games","present","drill","review","test"];
+ const rows=OPEN.slice().reverse().map(l=>{ const pages=(l.pages||[]).slice().sort((a,b)=>ORDER.indexOf(a)-ORDER.indexOf(b));
+  const chips=pages.map(pg=>{ const sent=!!SENT[l.n+"/"+pg], a=AL.find(x=>x.lesson===l.n&&x.page===pg);
+   let cls="",st=""; if(sent){cls="ok";st="✓ sent";} else if(a){ const late=a.due&&daysAgo(a.due)>0; cls=late?"late":"todo"; st=a.due?(late?"was due ":"due ")+fdate(a.due,{day:"numeric",month:"short"}):"to do"; }
+   return `<a class="${cls}" href="${esc(path(l.n,l.tr||"all",pg))}">${esc(NM[pg]||pg)}${st?` <i>${st}</i>`:""}</a>`; }).join("");
+  return `<div class="matr"><div class="matl"><b>${esc(l.n)} ${esc(l.t||"")}</b><small>${esc(l.d||"")}</small></div><div class="matc">${chips}</div></div>`; }).join("");
+ $("mat").innerHTML=rows?`<div class="mt">${rows}</div>`:'<p class="empty">No materials yet.</p>'; }
 function render(){
- greet();
+ greet(); try{renderMat()}catch(e){console.error(e)}
  const cur=OPEN.find(l=>CAB.current_lesson&&String(CAB.current_lesson).startsWith(l.n))||OPEN[OPEN.length-1];
  const done=OPEN.filter(l=>status(l.n)==="done").length, pct=OPEN.length?Math.round(done/OPEN.length*100):0;
 
@@ -516,9 +536,9 @@ function renderProgress(){
  $("vocabCard").innerHTML=(!v||!v.total)?'<h3>📚 My vocabulary</h3><p class="empty">Choose your words in the trainer and start learning.</p><div style="margin-top:13px"><a class="btn" href="vocab.html">Open the trainer</a></div>'
   :`<h3>📚 My vocabulary</h3><div class="num" style="font-size:30px">${v.known}<span style="font-size:15px;color:var(--mut);font-weight:600"> of ${v.total} words</span></div>
     <div class="bar"><i style="width:${Math.round(v.known/v.total*100)}%"></i></div>
-    <div class="mr"><span class="n">● ● ● know well</span><span class="vv">${v.known}</span></div>
-    <div class="mr"><span class="n">● ● still learning</span><span class="vv">${v.learning}</span></div>
-    <div class="mr"><span class="n">● not started</span><span class="vv">${newW}</span></div>
+    <div class="matr"><span class="n">● ● ● know well</span><span class="vv">${v.known}</span></div>
+    <div class="matr"><span class="n">● ● still learning</span><span class="vv">${v.learning}</span></div>
+    <div class="matr"><span class="n">● not started</span><span class="vv">${newW}</span></div>
     <div style="margin-top:13px"><a class="btn" href="vocab.html">Train my words</a></div>
     <div class="src">● counted by the trainer, not by your teacher</div>`;
 
@@ -527,7 +547,7 @@ function renderProgress(){
    let right,w,col;
    if(t.value==null){ right='<span style="color:var(--mut);font-weight:400">learning now</span>'; w=0; col="var(--mut)"; }
    else{ right=t.value+"%"; w=t.value; col=t.status==="stale"?"var(--mut)":t.value>=75?"var(--ok)":t.value>=50?"var(--wa)":"var(--bad)"; }
-   return `<div class="mr"><span class="n">${esc(t.topic)}${t.status==="stale"?' <span class="pill p-no">needs review</span>':""}</span><span class="vv">${right}</span></div><div class="bar"><i style="width:${w}%;background:${col}"></i></div>`;
+   return `<div class="matr"><span class="n">${esc(t.topic)}${t.status==="stale"?' <span class="pill p-no">needs review</span>':""}</span><span class="vv">${right}</span></div><div class="bar"><i style="width:${w}%;background:${col}"></i></div>`;
   }).join("")+'<div class="src" style="margin-top:11px">● a new topic is scored only after you come back to it</div>'
   :'<p class="empty">No grammar tasks yet.</p>');
 }

@@ -2,7 +2,7 @@ GOAL = {"level": 5, "label": "B2+ by Dec 2027"}
 
 # What we work on until it becomes automatic (shown on every feedback page; a lesson can override with "focus")
 FOCUS = [
- ("1. The right time for the verb", "Past for finished things: <i>I watched, I tried, I didn’t understand</i>. Not <i>I am + verb</i>. Promises with <i>I’ll</i>."),
+ ("1. The right time for the verb", "Past for finished things: <i>I watched, I didn’t understand</i>. Present perfect for past + now: <i>I’ve been using it for years, I haven’t finished yet</i>. Not <i>I am + verb</i>."),
  ("2. -ing or to after a verb", "<i>enjoy / finish + -ing</i>, <i>try to</i> = effort, <i>can / should + verb</i> without <i>to</i>."),
  ("3. a / an / the", "<i>a team, an IT specialist, the video you sent</i>, and no article with plurals: <i>Skills are important</i>.")]
 
@@ -205,4 +205,50 @@ LESSONS = [{
    ("10. Pronunciation", "<ul><li><b>T, D</b>: tongue behind the teeth, more air and more energy than in Ukrainian.</li><li><b>regularly</b> /ˈreɡjələli/, <b>technically</b> /ˈteknɪkli/, <b>vacancy</b> /ˈveɪkənsi/, <b>niche</b> /niːʃ/.</li></ul>"),
    ("11. Useful phrases", "<ul><li><b>a passive job seeker</b> = не шукаю активно</li><li><b>tailor your CV to the vacancy</b> = адаптувати CV під вакансію</li><li><b>Nothing ventured, nothing gained.</b> = Хто не ризикує, той не п’є шампанського</li><li><b>on the border of</b> Kyiv and the region</li></ul>")],
  "next": "<b>Monday, 7 December.</b> 1.3 Building rapport: short videos about Beata, a new employee. Before the lesson, prepare one of your stories (conflict or failure) and tell it to me in 2 minutes, without notes."},
+{
+ "date": "2026-12-07", "datehuman": "7 December 2026",
+ "title": "Building rapport: confident, not arrogant",
+ "points": ["Beata, Option A vs B: confident, not arrogant", "Present perfect: past + now", "genuine vs authentic", "follow-up questions, build rapport", "sounds good (not well)"],
+ "lead": "A lesson about first impressions and a big grammar step: the present perfect. Good news first: you said <i>I am not alone anymore</i> with the verb, and you corrected yourself twice during the lesson. The words from 1.1 didn’t stay yet (integrity, determination, can-do attitude), so we repeat them in the homework.",
+ "level": {"overall": 2.3, "label": "B1",
+   "skills": [("Speaking with people", 3.0, "B1+"), ("Vocabulary", 2.5, "B1"), ("Grammar accuracy", 1.8, "B1−"), ("Fluency", 2.5, "B1"), ("Pronunciation", 2, "B1")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. The grey dots are your previous lessons."},
+ "speed": {"wpm": 95, "fillers": 8, "fillgoal": 8, "real": 87, "share": 40, "note": "",
+   "tip": "Today I explained a lot of grammar, so you spoke less than on 03.12. That’s normal for a grammar lesson. On Thursday we’ll speak more."},
+ "better": [
+   "<b>The verb is there:</b> <i>I am not alone anymore. So I’m good.</i> On 03.12 it was <i>I still alone</i>.",
+   "<b>You correct yourself:</b> <i>we don’t should → we shouldn’t · when he finished → when he finishes · in dialogue → in a dialogue</i>.",
+   "<b>You give advice naturally:</b> <i>My recommendation: just buy the 100-dollar subscription.</i>",
+   "<b>A long story in English:</b> your PlayStation 4 → 5 → 6 story, about a minute without stopping."],
+ "well": [
+   "<b>You understood the main idea of the video:</b> <i>be confident, but not arrogant</i>.",
+   "<b>Your own ideas about rapport:</b> listen, don’t interrupt, keep the conversation going, 50/50 speaking and listening.",
+   "<b>You connect English to your work:</b> follow-up question = follow-up task in Jira.",
+   "<b>A nice Ukrainian proverb in English:</b> people can hear, but not listen."],
+ "did": [
+   "<b>Homework check:</b> listening done, the writing parts still to do.",
+   "<b>Words from 1.1:</b> integrity, side hustle, determination, can-do attitude, resourceful, inspired.",
+   "<b>Present perfect:</b> unfinished time, life experience, result now, recent news; <i>I’ve been using it for years</i>.",
+   "<b>Video:</b> Beata, Option A and B; confident vs arrogant.",
+   "<b>Rapport:</b> genuine interest, follow-up questions, build / establish rapport.",
+   "<b>sounds good / feel good:</b> adjective after sense verbs."],
+ "errors": [
+   ("1. Present perfect " + U("нова тема"), "I use it several years. I am not finished everything. I’m not hearing this word previous. I never have MacBook.", "I’ve been using it for several years. I haven’t finished everything. I haven’t heard this word before. I’ve never had a MacBook."),
+   ("2. Question without do", "You use $20 subscription only?", "Do you only use the $20 subscription?"),
+   ("3. plan + to", "I plan finish with it tomorrow.", "I plan to finish it tomorrow."),
+   ("4. Days", "in Tuesday · On this week", "on Tuesday · this week"),
+   ("5. Wrong word", "Not people can listen. · when my son increase his years · make about yourself some positive opinion", "Not everyone can listen. · when my son gets older · make a good impression"),
+   ("6. fruit", "some fruits", "some fruit " + U("зазвичай незлічуване")),
+   ("7. who, not which (people)", "some guys which has MacBooks", "some guys who have MacBooks")],
+ "checktip": "Is the time finished (yesterday, in 2021)? → past simple. Is it connected to now (this week, never, for years)? → present perfect.",
+ "rules": [
+   ("1. Present perfect: past + now", "<ul><li><b>unfinished time</b>: <i>I’ve finished two tasks this week.</i></li><li><b>life experience</b>: <i>I’ve never had a MacBook. Have you ever been to Belgium?</i></li><li><b>result now</b>: <i>I’ve lost my keys</i> (I can’t get in).</li><li><b>recent news</b>: <i>I’ve just started. I haven’t finished yet.</i></li><li><b>still going</b>: <i>I’ve been using it for years.</i></li></ul><p>Finished time → past simple: <i>I finished it yesterday. In 2021 I had an interview.</i></p>"),
+   ("2. this morning", "<p>Still morning → <i>I’ve had two coffees this morning.</i> Afternoon already → <i>I had two coffees this morning.</i></p>"),
+   ("3. Adjective after sense verbs", "<p><b>sound, look, feel, taste, seem + adjective</b>: <i>Sounds good! I feel great. You look tired.</i><br>Action + adverb: <i>speak <b>well</b>, answer <b>confidently</b></i>.</p>"),
+   ("4. genuine vs authentic", "<ul><li><b>genuine</b> = real, sincere (feelings, people): <i>genuine interest, a genuine apology</i>. Opposite: <i>fake</i>.</li><li><b>authentic</b> = original, traditional: <i>an authentic recipe, an authentic painting</i>.</li></ul>"),
+   ("5. Confident or arrogant", "<ul><li><b>confident</b> = sure of yourself, open to others</li><li><b>arrogant</b> = you feel smarter than others: <i>She came across as a bit arrogant.</i></li><li><b>pushy / intrusive</b> = нав’язливий</li></ul>"),
+   ("6. Rapport chunks", "<ul><li><b>build / establish rapport</b></li><li><b>keep the conversation going</b></li><li><b>show genuine interest in</b> someone</li><li><b>a follow-up question / email / call / task</b></li><li><b>make a good first impression</b></li></ul>"),
+   ("7. Words from 1.1 (again!)", "<ul><li><b>integrity</b> = доброчесність, чесність</li><li><b>determination</b> = цілеспрямованість</li><li><b>a can-do attitude</b> = «все зроблю»</li><li><b>resourceful</b> = винахідливий</li><li><b>inspired</b> = натхненний</li><li><b>a side hustle</b> = свій проєкт крім роботи</li></ul>"),
+   ("8. Small things", "<ul><li><b>on</b> Tuesday, <b>this</b> week (no on/in)</li><li><b>not everyone</b> = не всі</li><li>people → <b>who</b>, things → <b>which</b></li><li><b>when he gets older</b> = коли він виросте</li><li><b>a slap on the wrist</b> = легке покарання 😉</li><li><b>See you later, alligator! — In a while, crocodile!</b></li></ul>")],
+ "next": "<b>Thursday, 10 December.</b> 1.4 Networking: how to talk to a recruiter at a careers event. Before that: finish Before class 1.3 and the homework 1.3."},
 ]
