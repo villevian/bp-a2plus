@@ -92,6 +92,50 @@ txt = ('<div class="card" style="background:#fff;line-height:2.3">'
        'I %(tx4)s the migration yet, because the client %(tx5)s the requirements last night. '
        'I %(tx6)s on this project for two years, and I %(tx7)s so many changes in one week! 😅 '
        'By the way, %(tx8a)s you ever %(tx8b)s the new logging tool? I %(tx9)s it last Friday and it %(tx10)s me a lot of time.</div>') % TXT
+
+def HV(*xs): return V(*xs)
+DLG = [
+ ("dga", "☕ Stand-up, Monday morning", "Olena, PM · Taras", [
+   ("Olena", "Morning, Taras! %s the payment fix?", ("you / finish", HV("Have you finished", "have you finished"), "Статус на зараз, без часу → <b>Have you finished…?</b>")),
+   ("Taras", "Almost. I %s the bug on Friday, but I %s it yet.", ("find", ["found"], "on Friday → past simple."), ("not / test", HV("haven’t tested", "have not tested"), "yet → <b>haven’t tested</b>.")),
+   ("Olena", "You %s “almost” on Friday too 😏", ("say", ["said"], "on Friday → past simple. say – <b>said</b>.")),
+   ("Taras", "I know, I know. But this time I %s the tests already. Integrity, remember?", ("write", HV("’ve written", "have written"), "already → present perfect. write – wrote – <b>written</b>.")),
+   ("Olena", "Sounds %s. I’ll believe it when I see it 😄", ("good / well", ["good"], "<b>sounds + adjective</b>: sounds good."))]),
+ ("dgb", "👋 Slack huddle with a new colleague", "Mike (US) · Taras", [
+   ("Mike", "Hi, I’m Mike. I %s the platform team.", ("just / join", HV("’ve just joined", "have just joined"), "Свіжа новина → <b>have just joined</b>.")),
+   ("Taras", "Welcome! How long %s with .NET?", ("you / work", HV("have you been working", "have you worked"), "How long + досі → <b>have you been working</b>.")),
+   ("Mike", "About six years. Before that I %s at a fintech start-up in Austin.", ("work", ["worked"], "Закінчений період (before that) → past simple.")),
+   ("Taras", "Really? I %s to Texas. What was it like?", ("never / be", HV("’ve never been", "have never been"), "Досвід → <b>have never been</b>.")),
+   ("Mike", "Hot. And my boss %s us do demos every Friday at 6 pm.", ("make", ["made"], "Історія в минулому → <b>made</b>.")),
+   ("Taras", "Wow. That’s a real can-do %s… or a can’t-go-home one 😅", ("установка", ["attitude"], "<b>a can-do attitude</b>."))]),
+ ("dgc", "🌙 1:1 with your team lead", "Andriy, team lead · Taras", [
+   ("Andriy", "Taras, you look tired. %s at all this week?", ("you / sleep", HV("Have you slept", "have you slept"), "this week триває → <b>Have you slept…?</b>")),
+   ("Taras", "Not much. I %s on my side hustle every night since Monday.", ("work", HV("’ve been working", "have been working"), "since Monday + досі → <b>have been working</b>.")),
+   ("Andriy", "Your Telegram bot? How many users %s so far?", ("it / get", HV("has it got", "has it gotten", "has it had"), "so far = до цього моменту → <b>has it got</b>.")),
+   ("Taras", "Twelve. Eleven of them are my relatives.", None),
+   ("Andriy", "Ha! That’s real %s. When %s it?", ("цілеспрямованість", ["determination"], "determined → <b>determination</b>."), ("you / launch", HV("did you launch"), "When…? = питання про час → <b>did you launch</b>.")),
+   ("Taras", "I %s it last month. Don’t laugh, it’s growing!", ("launch", ["launched"], "last month → past simple."))]),
+ ("dgd", "🎤 Call with a US recruiter", "Sarah, recruiter · Taras", [
+   ("Sarah", "So, Taras, %s a team?", ("you / ever / lead", HV("have you ever led"), "ever = досвід → <b>have you ever led</b>. lead – led – <b>led</b>.")),
+   ("Taras", "Yes, I %s a team lead for two years at my previous company.", ("be", ["was"], "Попередня компанія — закінчено → <b>was</b>.")),
+   ("Sarah", "Great. And why %s ?", ("you / leave", HV("did you leave"), "Питання про конкретну подію в минулому → <b>did you leave</b>.")),
+   ("Taras", "I %s! They %s me a counteroffer, so I stayed.", ("not / leave", HV("didn’t leave", "did not leave"), "Past simple, заперечення → <b>didn’t leave</b>."), ("make", ["made"], "make – <b>made</b>.")),
+   ("Sarah", "Interesting… So you %s your current job for how long?", ("have", HV("’ve had", "have had"), "Досі ця робота + for how long → <b>have had</b>.")),
+   ("Taras", "Five years. But I’m %s in a new challenge — and I don’t sound arrogant, right? 😇", ("щиро", ["genuinely"], "<b>genuinely</b> interested = щиро зацікавлений (adverb before adjective)."))])]
+dlg_html = ""
+for pre, title, who, lines in DLG:
+    n = 0; body = ""
+    for line in lines:
+        sp, text = line[0], line[1]
+        gaps = [g for g in line[2:] if g]
+        fields = []; fbs = ""
+        for hint, ans, why in gaps:
+            n += 1; k = "%s_%d" % (pre, n); K[k] = ans; WHY[k] = why
+            fields.append(inp(k, 160, "(" + hint + ")")); fbs += fb(k)
+        body += '<div class="row" style="line-height:2.2"><b>%s:</b> %s%s</div>' % (sp, text % tuple(fields) if fields else text, fbs)
+    dlg_html += ('<div class="card" style="background:#fff;margin-top:12px"><div style="font-weight:700">%s</div><div class="hint" style="margin-bottom:6px">%s</div>%s%s</div>'
+                 % (title, who, body, ctl(pre)))
+
 s2 = ('<div class="card" style="background:#fbfbfd"><b>Present perfect = past + now.</b> <b>have / has + V3.</b> Use it when:'
       '<ul style="margin:6px 0 0;padding-left:20px;line-height:1.7"><li><b>result now</b> → <i>I’ve lost my keys</i> (I can’t get in).</li>'
       '<li><b>life experience</b>: ever, never → <i>I’ve never had a MacBook.</i></li>'
@@ -103,7 +147,8 @@ s2 = ('<div class="card" style="background:#fbfbfd"><b>Present perfect = past + 
       '<p style="margin:8px 0 0">📘 <a href="https://villevian.github.io/bp-a2plus/open/present-perfect.html" target="_blank"><b>All the rules: Present Perfect</b></a></p></div>' +
       '<p class="ins">' + X(2, "A") + '<b>Fill in the gaps.</b> Write the verb in the <b>present perfect</b>.</p>' + pf + ctl("pf") +
       '<p class="ins" style="margin-top:22px">' + X(2, "B") + '<b>Past simple or present perfect?</b> Read your Slack update and write the verbs in the right form.</p>' + txt + ctl("tx") +
-      '<p class="ins" style="margin-top:22px">' + X(2, "C") + 'Now about <b>you</b>. Write 3 true sentences: one with <b>this week</b>, one with <b>never</b>, one with <b>for … years</b>. Then one sentence with <b>yesterday</b>.</p>' +
+      '<p class="ins" style="margin-top:22px">' + X(2, "C") + '<b>Work dialogues.</b> Read the dialogues and write the verbs in the <b>past simple</b> or <b>present perfect</b>. Some gaps need a word from our lessons: the Ukrainian hint is in the box. Then read each dialogue aloud — both roles.</p>' + dlg_html +
+      '<p class="ins" style="margin-top:22px">' + X(2, "D") + 'Now about <b>you</b>. Write 3 true sentences: one with <b>this week</b>, one with <b>never</b>, one with <b>for … years</b>. Then one sentence with <b>yesterday</b>.</p>' +
       ta("c2", "This week I’ve … · I’ve never … · I’ve been … for … years. · Yesterday I …", 80))
 
 W3 = [("Hiding a bug from the client shows a lack of ___ (доброчесність).", "integrity", "integrity = being honest and having strong principles."),
@@ -199,7 +244,7 @@ VOC = [("Building rapport", ["build rapport", "establish rapport", "rapport ≠ 
        ("From 1.1", [("integrity", "доброчесність"), ("determination", "цілеспрямованість"), ("a can-do attitude", "«все зроблю»"), ("resourceful", "винахідливий"), ("inspired", "натхненний"), ("side hustle", "підробіток, свій проєкт")])]
 for _g in VOC: R.shuffle(_g[1])
 XJS = "window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
-html = tagged({"c1": "grammar:Review 07.12", "pf": "grammar:Present perfect", "tx": "grammar:Present perfect vs past simple", "w3": "vocabulary", "g3": "vocabulary", "a4": "grammar:Adjective or adverb", "r5": "vocabulary", "ok5": "speaking", "fu5": "speaking", "d5": "vocabulary", "rr5": "vocabulary"})(
+html = tagged({"c1": "grammar:Review 07.12", "pf": "grammar:Present perfect", "tx": "grammar:Present perfect vs past simple", "dga": "grammar:Present perfect vs past simple", "dgb": "grammar:Present perfect vs past simple", "dgc": "grammar:Present perfect vs past simple", "dgd": "grammar:Present perfect vs past simple", "w3": "vocabulary", "g3": "vocabulary", "a4": "grammar:Adjective or adverb", "r5": "vocabulary", "ok5": "speaking", "fu5": "speaking", "d5": "vocabulary", "rr5": "vocabulary"})(
     "1.3", "Building rapport", "HOMEWORK",
     "After the lesson: correct your mistakes, practise the present perfect and the phrases that build rapport.",
     "BP B1 1.3 Building rapport · Homework", CODE,
