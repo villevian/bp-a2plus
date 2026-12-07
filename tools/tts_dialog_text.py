@@ -146,3 +146,35 @@ A2_81HW = [("E", "Hi Oleh, thanks for joining the call. Can you tell me about yo
  ("E", "Nice. Do you have any questions for me?"),
  ("O", "Yes. What training opportunities are there in your company?"),
  ("E", "Every developer gets a budget for courses and certificates. OK, thank you, Oleh. We'll call you on Friday.")]
+
+# A2 8.1 HW v3 (lexical): job interview series. K = Karen (HR), T = Tom (team lead), D = Dmytro (candidate)
+A2_81L1 = [("K", "Hi Tom, come in. You said it was urgent?"),
+ ("T", "Yes, sorry. Mark is leaving on Friday, and we have a big release in March. We need a junior C sharp developer, and we need him or her quickly."),
+ ("K", "OK. What exactly are you looking for?"),
+ ("T", "Hard skills first: C sharp, dot NET and SQL. But honestly, for a junior, soft skills are just as important. I need someone who can complete tasks on time and meet deadlines. We missed a deadline last month, and the client wasn't happy."),
+ ("K", "Understood. What else?"),
+ ("T", "Someone analytical. A person who can collect data, analyse it and draw conclusions, not just write code. And someone who can express ideas clearly in English, because we have daily stand-ups with the team in Poland."),
+ ("K", "What about experience? Do they need commercial experience?"),
+ ("T", "Not necessarily. A good capstone project or a project for their portfolio is enough. Experience in technical support is a plus. Those people know how to work with development teams."),
+ ("K", "And personality?"),
+ ("T", "A can-do attitude. People who put in a lot of effort, ask questions and fit in with the team. I don't need a genius. I need someone reliable and well organised."),
+ ("K", "Great. I'll post the vacancy today and send you the first CVs on Wednesday.")]
+A2_81L2 = [("K", "Hi Dmytro, thanks for joining the call. Can you tell me a little about yourself?"),
+ ("D", "Sure. For three years I worked as a technical support engineer in an e-commerce company. My job was to assess information about users' problems, explore the problem and provide the information to the development team. So I worked with other people on projects every day."),
+ ("K", "And why did you decide to change your career?"),
+ ("D", "I liked the developers' work more than mine! So I completed a course in C sharp and dot NET. Now I've been learning A S P dot NET for about a year, and I'm improving my skills in development every day."),
+ ("K", "Have you worked on any real projects?"),
+ ("D", "Yes. My capstone project was an expense tracker. It collects data about your spending and helps you compare different options, for example, two mobile plans. Now I'm working on a project for my portfolio, but it isn't ready yet."),
+ ("K", "Why do you think this vacancy fits you best?"),
+ ("D", "Because I know both sides: the users and the developers. And I'm well organised. In support, we always completed tasks on time.")]
+A2_81L3 = [("K", "OK, Dmytro, a few more questions. What is your biggest weakness?"),
+ ("D", "Hmm. Sometimes I'm too detailed. I can miss the big picture. So now I plan my day in Jira, and I check the main goal first."),
+ ("K", "Have you ever missed a deadline?"),
+ ("D", "Yes, once. In my capstone project, I made a bad decision about the database, and I had to rewrite it. I missed the deadline by two days. I learnt to ask for help earlier."),
+ ("K", "That's honest. How good is your English?"),
+ ("D", "I'd say I'm OK at it. An A two to B one level. I can express my ideas in a stand-up, but I need to improve my speaking. I've been taking lessons twice a week."),
+ ("K", "How do you work in a team?"),
+ ("D", "I work well with other people. When there's a problem, we resolve it together. I analyse the data, interpret the results, and then we make a decision."),
+ ("K", "Last one. Why should we hire you, and not a candidate with more experience?"),
+ ("D", "Because I have a can-do attitude. I put in a lot of effort to get better results, and I learn fast. I'm sure I'll fit in with your team."),
+ ("K", "Thank you, Dmytro. We'll contact you by Friday.")]
