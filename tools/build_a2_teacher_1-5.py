@@ -22,7 +22,7 @@ overview = ('<div class="bsec">1.5 Business workshop · огляд</div>'
         "<p>Soft skill: <b>професійно домовитися про зустріч</b> — запропонувати час, ввічливо відмовити, уточнити часовий пояс, підсумувати наступні кроки.</p>"
         "<p>IT-сюжет (варіант A): BrightCode — невелика IT-агенція з Києва; Ewa з варшавського стартапу Zdrowo (доставка здорових обідів) хоче мобільний застосунок. Марина = Project Manager у BrightCode. Без поїздок — усе онлайн.</p>")
   + blk("run", "План уроку (≈ 60 хв)", ul(["1A–B сторінка компанії — 8 хв", "2A–B лист Еви — 8 хв", "3A календар і часові пояси — 7 хв", "3B чат + усна домовленість — 10 хв",
-        "4A підготовка до дзвінка — 7 хв", "4B–4E лексика з уроку + план дзвінка — вдома", "4F відеодзвінок, веде Марина — 12 хв", "5 повідомлення після дзвінка — 5 хв / вдома + самооцінка"]))
+        "4A підготовка до дзвінка — 7 хв", "4B–4E вирази з уроку в історії (Slack) + план дзвінка — вдома", "4F відеодзвінок, веде Марина — 12 хв", "5 повідомлення після дзвінка — 5 хв / вдома + самооцінка"]))
   + blk("tgt", "Матеріали", ul(['<a href="%slesson.html" target="_blank">Lesson</a>' % BASE, "Якщо пришлеш сторінки воркшопу з книжки — звірю нумерацію і завдання з оригіналом."])))
 
 S = []
@@ -67,15 +67,15 @@ S.append(("s7", "4A", step("s7", "4A · Підготовка до дзвінка
  "<p>Короткі відповіді-«шпаргалка» про себе й команду — повторення всього Unit 1.</p>",
  ["Before the call, let’s prepare. What do you do? What do you usually do every day?"],
  ul(["Можна про BrightCode або про її справжню роботу.", "Перевірте 3-тю особу (<i>She designs</i>) і Present Continuous для цього тижня (<i>I’m working on…</i>)."]), [], "", "")))
-S.append(("s7b", "4B–4E", step("s7b", "4B–4E · Лексика з уроку → план дзвінка (вдома / на уроці)", "вдома + 5 хв перевірка",
- "<p>Опрацьовуємо вирази, які ви давали на уроці 7.12: <i>set / meet / miss / agree on a deadline, track tasks, plan meetings, organize the work in my team, talk to clients, hire ≠ fire, a team player, It doesn’t work for me because…, We’d love to meet you</i>. "
- "Лексичний ланцюжок: 4B колокації → 4C вибір форми (‑s, I’m, hire/fire) → 4D її розповідь про себе з пропусками (читає вголос) → 4E <b>її план дзвінка</b>, з яким вона в четвер веде зустріч.</p>",
- ["Before Thursday, look at your call plan. On Thursday you lead the call. I am Ewa."],
- ul(["4B–4D перевіряються автоматично; на початку уроку попросіть прочитати 4D вголос (≈1 хв) і перевірте вимову <i>free, plan, sprint</i>.", "4E (план) видно в адмінці — прочитайте до уроку, щоб знати, які питання вона вам поставить."]),
- ["Do you always meet your deadlines?", "Who hires new people in your company?"],
- "<p>4B: set deadlines · meet a deadline · miss a deadline · agree on a deadline · track tasks · plan meetings · organize the work in my team · talk to clients · hire new people · test new features · work in teams<br>"
- "4C: 1 hires · 2 missed · 3 meet · 4 doesn’t work · 5 works · 6 I’m · 7 to meet · 8 tests · 9 with · 10 player<br>"
- "4D: I’m · a · in · plan · organize · to · set · track · meet · works</p>", "")))
+S.append(("s7b", "4B–4E", step("s7b", "4B–4E · Вирази з уроку в контексті → план дзвінка", "вдома + 5 хв перевірка",
+ "<p>Вирази з уроку 7.12 (<i>meet / miss / set / agree on a deadline, hire ≠ fire, test new features, find bugs, plan a meeting, organize the work in my team, track tasks, It works / doesn’t work for me, team player</i>) — не окремими вправами, а <b>в одній історії</b>: Ева хоче демо раніше, і команда BrightCode обговорює це в Slack. "
+ "4B — читає тред і відповідає на питання (розуміння через фрази, з тултипами) → 4C — шукає ці фрази в чаті вже без підказок (UA→EN) → 4D — сама стає Мариною: усі їй пишуть, вона обирає правильну відповідь (фраза + форма: ‑s, I’m) → 4E — план дзвінка.</p>",
+ ["Big news: Ewa wants the demo on Friday! Read the team chat. What’s the problem?"],
+ ul(["На уроці: попросіть переказати тред 3–4 реченнями: <i>Ewa wants… Andrii thinks we can miss… Kateryna will hire… I will…</i>", "У 4F (дзвінок) як Ева спитайте про новий дедлайн: <i>So, can you meet the deadline on Thursday?</i> → чекаємо <i>Yes, we agreed on Thursday. I track tasks every day.</i>"]),
+ ["Do you often miss deadlines? What do you do then?"],
+ "<p>4B: 1 Ewa wants the demo earlier · 2 They can miss the deadline · 3 hire a freelance QA · 4 set new deadlines and agree on a deadline with Ewa · 5 track tasks in Jira · 6 She’s off<br>"
+ "4C: meet the deadline · miss the deadline · hire · set new deadlines · agree on a deadline · track tasks · doesn’t work for me · works for me<br>"
+ "4D: у кожному — відповідь з правильною фразою і формою (it doesn’t work for me because… / That works for me / We agreed on a deadline / She tests… / I’m sure)</p>", "")))
 S.append(("s8", "4F", step("s8", "4F · Відеодзвінок: веде Марина", "12 хв",
  "<p>Головна мовленнєва частина: перший дзвінок із клієнткою. <b>Марина веде дзвінок за своїм планом 4E</b>, ви — Ewa: відповідаєте і ставите прості уточнення.</p>",
  ["Hi, I’m Ewa from Zdrowo. Nice to meet you!"],
