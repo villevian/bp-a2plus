@@ -163,7 +163,9 @@ G3 = [("She asked about my trip and really listened. Her interest was ___ .", "g
       ("She told the CEO his strategy was wrong on her first day. She came across as ___ .", "arrogant", ["arrogant", "confident", "genuine"], "Criticising before you know people → <b>arrogant</b>."),
       ("He spoke calmly about his experience and asked questions. He seemed ___ , not arrogant.", "confident", ["confident", "intrusive", "arrogant"], "Calm + interested in others → <b>confident</b>.")]
 s3 = ('<p class="ins">' + X(3, "A") + '<b>Words you forgot on Monday.</b> Write the word from memory.</p>' + typed("w3", W3, 170) +
-      '<p class="ins" style="margin-top:20px">' + X(3, "B") + '<b>genuine, authentic, arrogant…</b> Choose the best word.</p>' + choose("g3", G3, 150))
+      '<p class="ins" style="margin-top:20px">' + X(3, "B") + '<b>genuine, authentic, arrogant…</b> Choose the best word.</p>' + choose("g3", G3, 150) +
+      '<p class="ins" style="margin-top:20px">' + X(3, "C") + '<b>Make them yours.</b> Choose <b>3 words</b> from 3A–3B and write one true sentence with each about <b>your</b> work or life. Use the present perfect in at least one.</p>' +
+      ta("c3", "I’ve always tried to keep my integrity, for example … · My side hustle is … · I think … sounds arrogant because …", 80))
 
 A4 = [("Your plan sounds ___ .", "good", ["good", "well"], "After <b>sound, look, feel, taste, smell, seem</b> → adjective (good), not adverb."),
       ("You speak English really ___ .", "well", ["well", "good"], "How you <b>do</b> something → adverb: speak <b>well</b>."),
@@ -171,9 +173,20 @@ A4 = [("Your plan sounds ___ .", "good", ["good", "well"], "After <b>sound, look
       ("This coffee tastes ___ .", "amazing", ["amazing", "amazingly"], "taste + adjective."),
       ("She looked ___ before the interview.", "nervous", ["nervous", "nervously"], "look (= seem) + adjective."),
       ("He answered the questions ___ .", "confidently", ["confidently", "confident"], "answered <b>how</b>? → adverb (-ly).")]
-s4 = ('<div class="card" style="background:#fbfbfd"><b>sound / look / feel / taste / seem + adjective</b>: <i>Sounds good! You look tired. I feel great.</i><br>'
-      '<b>action verb + adverb</b>: <i>speak well, answer confidently, work quickly</i>. <span class="hint">🇺🇦 Звучить добре = sounds <b>good</b> (не well).</span></div>' +
-      '<p class="ins">' + X(4, "A") + 'Adjective or adverb?</p>' + choose("a4", A4, 140))
+SIT4 = [("Your PM: “Let’s release on Friday at 6 pm.”", "That sounds risky! How about Thursday morning?"),
+        ("A colleague shows you the new dark-mode UI.", "It looks great! / It looks really clean."),
+        ("After a 3-hour meeting your team lead asks: “How are you?”", "I feel exhausted, to be honest. / I feel a bit tired."),
+        ("Someone brings homemade borscht to the office.", "It smells amazing! / It tastes delicious."),
+        ("Your new colleague seems quiet on the first call.", "She seems a bit nervous. Let’s make her feel welcome."),
+        ("You explain your idea and the CTO replies quickly with numbers.", "He answered confidently. / He explained it clearly.")]
+sit4 = ""
+for n, (sit, mdl) in enumerate(SIT4, 1):
+    sit4 += ('<div class="row">%s) %s<br>%s<button class="btn l" style="padding:2px 10px" onclick="model(\'m4_%d\')">Model answer</button>'
+             '<div class="model" id="m4_%d">%s</div></div>') % (L[n - 1], sit, ta("c4_%d" % n, "It sounds … / It looks … / I feel … / He …ly", 40), n, n, mdl)
+s4 = ('<div class="card" style="background:#fbfbfd"><b>sound / look / feel / taste / smell / seem + adjective</b>: <i>Sounds good! You look tired. I feel great.</i> = <b>what it is like</b> (a state).<br>'
+      '<b>action verb + adverb</b>: <i>speak well, answer confidently</i> = <b>how</b> you do it. <span class="hint">🇺🇦 Звучить добре = sounds <b>good</b> (не well). Стан → прикметник, дія → прислівник.</span></div>' +
+      '<p class="ins">' + X(4, "A") + '<b>React like a native.</b> Write a short natural reaction to each situation. Use <b>sound / look / feel / taste / smell / seem + adjective</b> — and in the last one an <b>adverb</b>.</p>' + sit4 +
+      '<p class="ins" style="margin-top:20px">' + X(4, "B") + '<b>Explain the rule in your own words</b> (English or Ukrainian): why do we say <i>It sounds good</i> but <i>He speaks well</i>?</p>' + ta("c4why", "Because after sound / look / feel …", 50))
 
 BANK = [("Start the conversation", ["Hi, I don’t think we’ve met. I’m Taras.", "How’s your first week going?", "How are you settling in?", "So, what brings you to…?"]),
         ("Ask about them", ["What are you working on at the moment?", "How long have you been working here?", "What did you do before you joined?", "Where are you based?"]),
@@ -221,21 +234,37 @@ d5 = ""
 for i, (t, a_, why) in enumerate(D5):
     k = "d5_%d" % (i + 1); K[k] = a_; WHY[k] = why
     d5 += '<div class="row">%s) %s%s</div>' % (L[i], t.replace("___", inp(k, 120, "…")), fb(k))
-s5 = ('<div class="card" style="background:#fbfbfd"><b>“What do I ask? There’s a silence…”</b> Here is your <b>rapport toolkit</b>. Read it aloud and choose 2 phrases from each group you’ll really use. <span class="hint">🇺🇦 Набір питань і фраз: що питати, щоб розмова не зупинялась.</span>' +
+REW = [("“I’ve worked on three projects like this, so I already know what’s wrong with yours.”",
+        "“I’ve worked on a few similar projects, so I hope I can help. Could you tell me how the project has gone so far?”"),
+       ("“I don’t really need an onboarding. I can start coding today.”",
+        "“Thanks for the onboarding plan! I’d love to start coding soon – who should I ask if I get stuck?”"),
+       ("“At MediLink we did this much better.”",
+        "“At MediLink we tried a different approach – I’m happy to share it if it’s useful. How do you usually do it here?”")]
+rew = ""
+for n, (bad, good) in enumerate(REW, 1):
+    rew += ('<div class="row"><b>%d.</b> In the style of Option B: <i>%s</i><br>%s'
+            '<button class="btn l" style="padding:2px 10px" onclick="model(\'m5r_%d\')">Model answer</button>'
+            '<div class="model" id="m5r_%d">%s</div></div>') % (n, bad, ta("c5r_%d" % n, "Same idea, but confident and friendly: …", 50), n, n, good)
+s5 = ('<div class="card" style="background:#fbfbfd"><b>Rapport toolkit.</b> Read it aloud. Choose <b>2 phrases from each group</b> you’ll really use. <span class="hint">🇺🇦 Що питати, щоб розмова не зупинялась.</span>' +
       "".join('<p style="margin:8px 0 0"><b>%s</b><br>%s</p>' % (h, " · ".join("<i>%s</i>" % x for x in xs)) for h, xs in BANK) + '</div>' +
-      '<p class="ins" style="margin-top:20px">' + X(5, "A") + '<b>Your opinion.</b> A new colleague wants to build rapport and asks you these questions at your first meeting:</p>' +
-      '<div class="card" style="background:#fbfbfd">' + " · ".join("<i>%s</i>" % q for q, a_, w in OK) + '</div>' +
-      '<p class="ins">Which <b>two</b> would you never ask a new colleague? <b>Why?</b> Which question is the <b>best</b> one for a first meeting, and why? Write 5–6 sentences. <span class="hint">Useful: <i>I wouldn’t ask… because… · It might sound intrusive · In my experience… · I think the best one is… because…</i></span></p>' +
-      ta("c5a", "I would never ask “…” because … In my experience … The best question is “…” because …", 100) +
-      '<div class="card" style="background:#eef7ff;border-left:4px solid #2a9df4">🎙 Prefer to speak? Record it as a <b>Telegram voice message</b> (about 1 minute) and send it to your teacher. Write “voice” in the box.</div>' +
-      '<p class="ins" style="margin-top:20px">' + X(5, "B") + '<b>Your follow-up.</b> A new colleague says something. React and ask <b>your own</b> follow-up question (open: What…? How…? Why…?).</p>' +
-      "".join('<div class="row">%s) Colleague: <i>“%s”</i><br>%s</div>' % (L[i], q, ta("fu5w_%d" % (i + 1), "Really? … What / How …?", 40)) for i, (q, a_, o, w) in enumerate(FU5 + [("I’ve been working remotely for three years.", "", [], ""), ("I’m a bit nervous, it’s my first week.", "", [], "")])) +
-      '<p class="ins" style="margin-top:20px">' + X(5, "C") + '<b>Like in the video.</b> Complete the dialogue between Alex and Beata.</p>' + d5 + ctl("d5") +
-      '<p class="ins" style="margin-top:20px">' + X(5, "D") + '<b>rapport or relationship?</b> <span class="hint"><b>rapport</b> = good, easy contact (always positive): <i>build / establish rapport</i>. <b>relationship</b> = a long-term connection, good or bad: <i>a good working relationship, a difficult relationship</i>.</span> Write <b>one true sentence</b> with each word about your work.</p>' +
+      # ANALYSE
+      '<p class="ins" style="margin-top:20px">' + X(5, "A") + '<b>Analyse.</b> Watch Option A again (from the start). Find <b>3 things Beata does</b> to build rapport with Alex and Jessica. For each: <b>what</b> she does → <b>why</b> it works. Then: what is the <b>one</b> mistake in Option B that made Jessica think she was arrogant?</p>' +
+      '<p class="hint">Watch: <a href="https://www.youtube.com/watch?v=YsZWUt4CO60" target="_blank">1.3.2 First impressions</a></p>' +
+      ta("c5an", "1 She asks Alex about … → it works because … · 2 … · 3 … · In Option B, her main mistake was …", 110) +
+      # EVALUATE
+      '<p class="ins" style="margin-top:20px">' + X(5, "B") + '<b>Evaluate.</b> A new colleague asks you at your first meeting: ' + " · ".join("<i>%s</i>" % q for q, a_, w in OK) + '. Which <b>two</b> would you never ask, and <b>why</b>? Which is the <b>best</b> one? 5–6 sentences, or a 1-minute Telegram voice message.</p>' +
+      ta("c5a", "I would never ask “…” because it might sound intrusive. In my experience … The best question is “…” because …", 90) +
+      # CREATE (transform)
+      '<p class="ins" style="margin-top:20px">' + X(5, "C") + '<b>Rewrite Beata.</b> These lines sound like Beata in Option B — arrogant. Keep the <b>idea</b> and her <b>experience</b>, but make each line <b>confident, not arrogant</b>: add interest in <b>them</b> and a question. Then compare with the model.</p>' + rew +
+      # APPLY
+      '<p class="ins" style="margin-top:20px">' + X(5, "D") + '<b>Your follow-up.</b> React and ask <b>your own</b> open follow-up question. Try to use the present perfect in at least two.</p>' +
+      "".join('<div class="row">%s) Colleague: <i>“%s”</i><br>%s</div>' % (L[i], q, ta("fu5w_%d" % (i + 1), "Really? … How long have you …? / What was it like?", 40)) for i, (q, a_, o, w) in enumerate(FU5 + [("I’ve been working remotely for three years.", "", [], ""), ("I’m a bit nervous, it’s my first week.", "", [], "")])) +
+      # rapport vs relationship
+      '<p class="ins" style="margin-top:20px">' + X(5, "E") + '<b>rapport or relationship?</b> <span class="hint"><b>rapport</b> = good, easy contact (always positive): <i>build / establish rapport</i>. <b>relationship</b> = long-term, good or bad: <i>a good working relationship, a difficult relationship</i>.</span> Write <b>one true sentence</b> with each word about your work.</p>' +
       ta("c5d", "With my new team lead I built rapport quickly because … · I have a good working relationship with …", 60) +
-      '<p class="ins" style="margin-top:20px">' + X(5, "E") + '<b>Rapport chunks.</b> Complete the phrases.</p>' + typed("r5", C5, 130) +
-      '<p class="ins" style="margin-top:20px">' + X(5, "F") + 'A new developer from the US team writes to you in Slack: <i>“Hi Taras! I’m Mike, I’ve just joined the platform team. Nice to e-meet you!”</i> Reply in 4–5 sentences: welcome him, ask 2 questions (one follow-up), make one suggestion (<i>How about…?</i>).</p>' +
-      ta("c5", "Hi Mike, welcome to the team! …", 90))
+      # CREATE (own script + voice)
+      '<p class="ins" style="margin-top:20px">' + X(5, "F") + '<b>Create: your first 5 minutes.</b> Monday, your first video call with a new US team (your buddy Mike, the CTO, two developers). Write your plan for the first 5 minutes: how you introduce yourself (confident, not arrogant), <b>3 questions</b> you’ll ask, one <b>follow-up</b>, one <b>suggestion</b> (<i>How about…?</i>). Use at least 4 phrases from the toolkit and 2 sentences in the present perfect. Then <b>record it as a Telegram voice message</b> without reading.</p>' +
+      ta("c5", "Hi everyone, I’m Taras. I’ve been working with .NET for 8 years … Mike, how long have you … ? … How about …?", 120))
 
 s6 = ('<p class="ins">' + X(6, "A") + '<b>Finish Before class 1.3.</b> You didn’t do these parts yet:</p>'
       '<div class="card" style="background:#fbfbfd"><a href="flip.html" target="_blank"><b>Open Before class 1.3 →</b></a><ul style="margin:6px 0 0;padding-left:20px;line-height:1.7">'
@@ -249,9 +278,9 @@ VOC = [("Building rapport", ["build rapport", "establish rapport", "rapport ≠ 
        ("People", [("genuine", "щирий, справжній"), ("authentic", "автентичний, оригінальний"), ("arrogant", "зарозумілий"), ("confident", "впевнений"), ("intrusive", "нав’язливий"), ("pushy", "настирливий")]),
        ("From 1.1", [("integrity", "доброчесність"), ("determination", "цілеспрямованість"), ("a can-do attitude", "«все зроблю»"), ("resourceful", "винахідливий"), ("inspired", "натхненний"), ("side hustle", "підробіток, свій проєкт")])]
 for _g in VOC: R.shuffle(_g[1])
-for _k in [k for k in K if k.split('_')[0] in ('ok5', 'fu5', 'rr5')]: K.pop(_k); WHY.pop(_k, None)
+for _k in [k for k in K if k.split('_')[0] in ('ok5', 'fu5', 'rr5', 'd5', 'r5', 'a4')]: K.pop(_k); WHY.pop(_k, None)
 XJS = "window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
-html = tagged({"c1": "grammar:Review 07.12", "pf": "grammar:Present perfect", "tx": "grammar:Present perfect vs past simple", "dga": "grammar:Present perfect vs past simple", "dgb": "grammar:Present perfect vs past simple", "dgc": "grammar:Present perfect vs past simple", "dgd": "grammar:Present perfect vs past simple", "w3": "vocabulary", "g3": "vocabulary", "a4": "grammar:Adjective or adverb", "r5": "vocabulary", "d5": "vocabulary"})(
+html = tagged({"c1": "grammar:Review 07.12", "pf": "grammar:Present perfect", "tx": "grammar:Present perfect vs past simple", "dga": "grammar:Present perfect vs past simple", "dgb": "grammar:Present perfect vs past simple", "dgc": "grammar:Present perfect vs past simple", "dgd": "grammar:Present perfect vs past simple", "w3": "vocabulary", "g3": "vocabulary"})(
     "1.3", "Building rapport", "HOMEWORK",
     "After the lesson: correct your mistakes, practise the present perfect and the phrases that build rapport.",
     "BP B1 1.3 Building rapport · Homework", CODE,
