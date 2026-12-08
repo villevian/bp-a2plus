@@ -26,6 +26,24 @@ L1 = AUD(1, "Listening 1 · Tom (team lead) and Karen (HR): “We need a junior 
 L2 = AUD(2, "Listening 2 · The interview, part 1: Dmytro talks about himself")
 L3 = AUD(3, "Listening 3 · The interview, part 2: Karen’s tricky questions")
 
+
+from tts_dialog_text import A2_81L1, A2_81L2, A2_81L3
+def _clean(t): return t.replace("C sharp", "C#").replace("A S P dot NET", "ASP.NET").replace("dot NET", ".NET").replace("A two to B one", "A2–B1")
+NM = {"K": "Karen", "T": "Tom", "D": "Dmytro"}
+SCRIPTS = "".join('<details style="margin:6px 0"><summary><b>📄 Script · %s</b></summary><div style="padding:6px 12px;line-height:1.7">%s</div></details>' % (t, "".join("<p style='margin:4px 0'><b>%s:</b> %s</p>" % (NM[sp], _clean(x)) for sp, x in L))
+                  for t, L in (("Listening 1", A2_81L1), ("Listening 2", A2_81L2), ("Listening 3", A2_81L3)))
+HOW = ('<div class="card" style="max-width:740px;background:#f3f8ff;border:1px solid #cfe0f7;margin:10px 0 16px">'
+       '<p style="margin:0 0 6px;font-size:17px"><b>🎧 Listening approach: catch the stressed words</b></p>'
+       '<p style="margin:4px 0">English speakers say the <b>important words</b> louder, longer and clearer — nouns, main verbs, numbers, names: '
+       '<i>We MISSED a DEADline last MONTH.</i> The small words (<i>a, of, to, the, and</i>) are quick and weak: <i>a lot of</i> sounds like /əˈlɒtəv/.</p>'
+       '<ol style="margin:6px 0 4px;padding-left:22px;line-height:1.6">'
+       '<li><b>Before:</b> read the task and <b>predict</b> 5–6 words you will hear (deadlines, C#, skills…).</li>'
+       '<li><b>Listen 1 — gist:</b> don’t stop. Catch only the stressed words: <i>who? what problem? why?</i></li>'
+       '<li><b>Listen 2 — detail:</b> pause after each line. Write the <b>stressed words first</b>, then add the small words around them.</li>'
+       '<li><b>Chunks:</b> a collocation sounds like one long word — <i>putinalotofeffort</i>. Listen for the whole block, not word by word.</li>'
+       '<li><b>After:</b> open the script (task 6), listen again and <b>notice</b> what you missed. Then shadow 2–3 lines.</li></ol>'
+       '<p class="hint" style="margin:6px 0 0">🇺🇦 Важливі слова (іменники, дієслова, числа, імена) звучать голосніше й чіткіше — ловіть саме їх. Маленькі слова (a, of, to, the) «ковтаються». '
+       'Порядок: передбачити слова → послухати без пауз (загальний зміст) → з паузами (деталі: спочатку наголошені слова) → колокації як один блок → скрипт і shadowing.</p></div>')
 # 1 — L1 gist → detail → production
 N1 = [("Hard skills: C#, .NET and …", ["sql"]),
       ("He / she must complete tasks …", ["on time"]),
@@ -38,7 +56,7 @@ N1 = [("Hard skills: C#, .NET and …", ["sql"]),
       ("People who put in …", ["a lot of effort", "lots of effort"]),
       ("Karen sends the first CVs on …", ["wednesday"])]
 for i, (_, a) in enumerate(N1): K["n1_%d" % (i + 1)] = a
-s1 = (H("Listening 1 · Gist", "1A", "Tom comes to Karen’s office. Listen <b>once</b>, without stopping. <b>Why</b> does Tom need a new person — and why <b>quickly</b>? Write two reasons.") + L1 +
+s1 = (HOW + H("Listening 1 · Gist", "1A", "Tom comes to Karen’s office. Listen <b>once</b>, without stopping. <b>Why</b> does Tom need a new person — and why <b>quickly</b>? Write two reasons.") + L1 +
       UA("Послухайте один раз без пауз. Чому Тому потрібна нова людина і чому терміново? Дві причини англійською.") + ta("g1", "1) … 2) …", 50) +
       H("Listening 1 · Detail", "1B", "Listen again — now you can pause. You are Karen: complete your <b>notes</b> for the vacancy. Write the exact words you hear.") + L1 +
       '<table class="tb" style="max-width:660px"><tr><th colspan="2">📝 Vacancy: junior C# developer · team lead: Tom</th></tr>' +
@@ -104,7 +122,8 @@ s5 = (H("Writing · About me 2.0", "5", "Remember your <b>About me</b> from our 
 Q6 = ["Can you tell me a little about yourself? (your About me 2.0 — don’t read it!)", "What is your biggest weakness?", "Have you ever missed a deadline? What happened?",
       "How good is your English?", "How do you work in a team?", "Why should we hire you and not a candidate with more experience?"]
 s6 = (H("Speaking · Karen interviews you", "6", "Now you are the candidate. Record a <b>voice message</b> (2–3 min) and send it to your teacher in <b>Telegram</b>: answer Karen’s six questions. Look only at key words — don’t read.") +
-      L3 + '<ol>' + "".join("<li style='margin:5px 0'>%s</li>" % q for q in Q6) + '</ol>' +
+      '<p class="ins"><b>Before you record — shadowing.</b> Open the scripts. Play Listening 2 or 3, pause after Dmytro’s answers and say them <b>together with him</b>, with the same stress and rhythm. Do it 2–3 times.</p>' + UA("Shadowing: відкрийте скрипт, вмикайте аудіо і говоріть одночасно з Дмитром — та сама інтонація і наголоси. 2–3 рази.") + SCRIPTS +
+      '<p class="ins" style="margin-top:14px">Now answer Karen’s questions:</p>' + L3 + '<ol>' + "".join("<li style='margin:5px 0'>%s</li>" % q for q in Q6) + '</ol>' +
       UA("Голосове 2–3 хв у Telegram. Використайте колокації з завдань 3–5. Не читайте з екрана.") +
       '<label class="row" style="cursor:pointer"><input type="checkbox" class="c6" onchange="document.querySelector(\'.g[data-k=\\\'s6\\\']\').value=this.checked?\'sent\':\'\';if(typeof later===\'function\')later()"> I’ve sent my voice message ✅</label><input type="hidden" class="g" data-k="s6">' +
       '<div style="margin-top:20px">%s</div>' % (SELF % "I can use work collocations to talk about my skills and experience in a job interview."))
