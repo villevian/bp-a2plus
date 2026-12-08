@@ -214,7 +214,9 @@ function intro(){const g=x=>$(x).value.trim();const nm=g("t_name")||"…",job=g(
  $("o7a").style.display=$("o7b").style.display="block"}
 function sc(b){document.querySelectorAll("#score button").forEach(x=>x.classList.remove("on"));b.classList.add("on")}
 function wcnt(){const n=document.querySelectorAll(".chk input:checked").length;$("wc").textContent=n+" words used"+(n>=10?" — great!":"")}
-document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button,.sec").forEach(x=>x.classList.remove("on"));b.classList.add("on");$(b.dataset.s).classList.add("on");scrollTo(0,0)});
+const _SK="step:"+location.pathname;
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button,.sec").forEach(x=>x.classList.remove("on"));b.classList.add("on");$(b.dataset.s).classList.add("on");try{localStorage.setItem(_SK,b.dataset.s)}catch(e){}scrollTo(0,0)});
+(function(){let s=null;try{s=localStorage.getItem(_SK)}catch(e){}if(!s||!$(s))return;const b=document.querySelector(`nav button[data-s="${s}"]`);if(!b)return;document.querySelectorAll("nav button,.sec").forEach(x=>x.classList.remove("on"));b.classList.add("on");$(s).classList.add("on")})();
 for(const k in D){ord[k]=D[k].map((_,i)=>i);st[k]=0;render(k)}ordInit();$("s1").classList.add("on");
 """
 html = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

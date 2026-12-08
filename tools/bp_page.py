@@ -171,7 +171,7 @@ function goStep(b){if(!b)return;b.click();setTimeout(()=>{const s=document.query
   const p=b.getAttribute("onclick").match(/chk[A-Za-z]*\(\s*'([^']+)'/)[1];
   const r=document.createElement("button");r.type="button";r.className="btn l redo";r.style.cssText="margin-left:8px;min-height:40px";r.textContent="↺ Try again";r.title="Clear your answers in this exercise and do it again";
   let armed=0,tm=null;r.onclick=()=>{if(!armed){armed=1;r.textContent="Clear answers? Tap again";clearTimeout(tm);tm=setTimeout(()=>{armed=0;r.textContent="↺ Try again"},3500);return}
-   armed=0;r.textContent="↺ Try again";const els=[...document.querySelectorAll("[data-k]")].filter(e=>e.dataset.k!=="_hist"&&pref(e.dataset.k)===p&&!e.classList.contains("shown"));const old={};
+   armed=0;r.textContent="↺ Try again";const els=[...document.querySelectorAll("[data-k]")].filter(e=>e.dataset.k!=="_hist"&&pref(e.dataset.k)===p);const old={};if(window.akUnreveal)akUnreveal(p);
    els.forEach(e=>{if(e.type==="radio"){if(e.checked)old[e.dataset.k]=e.value;e.checked=false}else{if(e.value)old[e.dataset.k]=e.value;if(e.tagName==="SELECT")e.selectedIndex=0;else e.value=""}e.classList.remove("right","wrong");const f=document.getElementById("fb_"+e.dataset.k);if(f){const h=f.querySelector(".h");if(h)h.innerHTML="";else f.innerHTML="";f.className=f.className.replace(/\b(show|ok|no)\b/g,"").trim()}});
    if(Object.keys(old).length){const h=hist();let a=[];try{a=JSON.parse(h.value||"[]")}catch(e){}a.push({ex:p,at:new Date().toISOString(),answers:old});h.value=JSON.stringify(a)}
    const res=document.getElementById("r_"+p);if(res)res.textContent="";if(typeof ECT!=="undefined")Object.keys(ECT).forEach(k=>{if(pref(k)===p)delete ECT[k]});

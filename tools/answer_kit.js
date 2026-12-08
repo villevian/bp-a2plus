@@ -23,13 +23,14 @@ function after(p,user){const ks=keysOf(p);if(!ks.length)return;ks.forEach(k=>{if
  const c=ctlOf(p);if(!c||VW)return;const old=c.querySelector(".akshow");const wrong=ks.filter(k=>!REV.has(k)&&!good(k));
  if(!wrong.length||(TR[p]||0)<1){if(old)old.remove();const n=c.querySelector(".aknote");if(n&&!wrong.length)n.remove();return}
  if(old)return;const b=document.createElement("button");b.type="button";b.className="akshow";b.textContent="👁 Show answer";
- b.title="After this you can't change these answers · після цього змінити відповідь не можна";
- b.onclick=()=>{if(!b.dataset.sure){b.dataset.sure=1;b.textContent="👁 Sure? You won't be able to change it";return}
+ b.title="Shows the right answers. Press ↺ Try again to do the exercise again";
+ b.onclick=()=>{if(!b.dataset.sure){b.dataset.sure=1;b.textContent="👁 Sure? Show the answers";return}
   keysOf(p).filter(k=>!REV.has(k)&&!good(k)).forEach(reveal);b.remove();const cb=c.querySelector('button[onclick^="chk"]');if(cb){quiet=true;try{(new Function(cb.getAttribute("onclick")))()}catch(e){}quiet=false}
-  const n=document.createElement("span");n.className="aknote";n.textContent="👁 answers shown, locked";c.appendChild(n);if(typeof later==="function")later()};
+  const n=document.createElement("span");n.className="aknote";n.textContent="👁 answers shown · ↺ Try again to do it yourself";c.appendChild(n);if(typeof later==="function")later()};
  const r=document.getElementById("r_"+p);c.insertBefore(b,r)}
 Object.getOwnPropertyNames(window).filter(n=>/^chk/.test(n)&&typeof window[n]==="function").forEach(n=>{const f=window[n];
  window[n]=function(){const r=f.apply(this,arguments);try{let p=typeof arguments[0]==="string"?arguments[0]:(n==="chkTF"?"tf":"");if(p)after(p,!quiet)}catch(e){}return r}});
+window.akUnreveal=function(p){keysOf(p).forEach(k=>{if(!REV.has(k))return;REV.delete(k);els(k).forEach(e=>{e.classList.remove("shown");e.disabled=false;e.readOnly=false})});TR[p]=0;const c=ctlOf(p);if(c){const n=c.querySelector(".aknote");if(n)n.remove();const o=c.querySelector(".akshow");if(o)o.remove()}};
 if(typeof collect==="function"){const oc=collect;window.collect=function(){const a=oc.apply(this,arguments);a._rev=[...REV];a._chk=[...CHK];a._try=TR;return a}}
 if(typeof scores==="function"){const os=scores;window.scores=function(){const o=os.apply(this,arguments);REV.forEach(k=>{const p=pre(k);if(o[p]){const m=String(o[p]).split("/");o[p]=Math.max(0,+m[0]-(good(k)?1:0))+"/"+m[1]}});return o}}
 function restore(){if(VW)return;const sv=window.save,lt=window.later;quiet=true;try{window.save=function(){};window.later=function(){};
