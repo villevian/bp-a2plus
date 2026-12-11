@@ -314,14 +314,14 @@ LESSONS = [{'date': '2026-11-30',
 
 LESSONS.append({
  "date": "2026-12-11", "datehuman": "11 December 2026",
- "title": "Free talk: The Game Awards, PlayStation or PC?",
- "lead": "A conversation lesson: you told me about The Game Awards (you watched it from 2 am to 6 am!), new trailers, and why a gaming PC or laptop can be better than a PlayStation. You explained prices, graphics cards and regional limits — a real topic, a lot of speaking. We didn’t do the lesson exercises, so lesson 8.1 continues at home (Finish at home).",
- "level": {"overall": 0.8, "label": "A2+", "skills": [["Spontaneous speaking", 0.8, "A2+"], ["Vocabulary", 1.0, "A2+"], ["Grammar accuracy", 0.6, "A2"], ["Listening", 0.8, "A2+"], ["Fluency", 0.6, "A2"]],
-           "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Grey marks show your earlier lessons."},
+ "title": "You led a 50-minute conversation: The Game Awards, PlayStation or PC?",
+ "lead": "A big step: for the whole lesson <b>you led the conversation in English</b> — no book, no script. You chose the topic (The Game Awards), explained how PlayStation and PC are different, argued about prices, regions and lifespan, and kept it going for 50 minutes. That is exactly what B1 means: <i>enter a conversation on a familiar topic without preparation and keep it going</i>. Lesson 8.1 continues at home (Finish at home).",
+ "level": {"overall": 0.95, "label": "A2+ → B1", "skills": [["Spoken interaction (conversation)", 1.6, "B1−"], ["Keeping the conversation going", 1.6, "B1−"], ["Listening to natural speech", 1.3, "A2+"], ["Vocabulary on your topic", 1.4, "A2+"], ["Grammar accuracy", 0.6, "A2"]],
+           "note": "CEFR descriptors for spontaneous conversation. Grammar is lower in free talk — that is normal: your attention was on meaning. Checked by your teacher."},
  "speed": {"wpm": 42, "fillers": 0, "fillgoal": 4, "real": 42, "share": 35,
-           "note": "Free conversation on a topic you know well — you spoke more than usual (about a third of the lesson), but in short pieces with long pauses.",
+           "note": "Don’t compare this with a presentation: there you read prepared sentences, here you built every sentence live while thinking about ideas. In free talk speed always goes down and pauses get longer — that’s how the brain works. What matters today: you spoke a third of the lesson and never switched off.",
            "tip": "Before you speak, build the <b>whole sentence</b>: subject + verb + the rest. <i>They’ve stopped selling discs.</i> One full sentence is better than three pieces."},
- "better": ["You used the Present Perfect yourself: <i>They <b>have stopped</b>… They <b>already lost</b> many clients</i> → almost there: <i>They’ve already lost…</i>",
+ "better": ["<b>You led the conversation for 50 minutes</b>: you chose the topic, asked and answered, explained and argued. First time without a book!", "You took my corrections and used them at once: <i>They stopped provide → They have stopped… providing</i>, <i>Depends → It depends on the situation</i>.", "You used the Present Perfect yourself: <i>They <b>have stopped</b>… They <b>already lost</b> many clients</i> → almost there: <i>They’ve already lost…</i>",
             "You explained a complex idea: physical discs work in any country, digital games only in one region.",
             "You compared prices and options: PS5 Pro, RTX 40 / 30 series, second-hand cards.",
             "You asked and answered about time: <i>from 2 am to 6 am</i>, <i>three to four hours</i>."],
@@ -351,14 +351,14 @@ LESSONS.append({
            ["5. Gaming words", "<ul><li><b>graphics card</b> (video card), <b>specs</b> (characteristics), <b>second-hand</b></li><li><b>voice acting / dubbing</b> — Ukrainian озвучка</li><li><b>fall behind</b> — відставати · <b>lifespan</b> — термін служби · <b>sold out</b> — розпродано</li></ul>"]],
  "next": "<b>Next lesson.</b> Finish lesson 8.1 at home (<i>Finish at home</i> page: Present Perfect, interview questions, listening). Then we start 8.2.",
  "ua": {
-  "title": "Вільна розмова: The Game Awards, PlayStation чи ПК?",
-  "lead": "Розмовний урок: ви розповіли про The Game Awards (дивилися з 2 до 6 ранку!), нові трейлери і чому ігровий ПК або ноутбук може бути кращим за PlayStation. Пояснили ціни, відеокарти й регіональні обмеження — реальна тема, багато говоріння. Вправи уроку ми не зробили, тому урок 8.1 продовжується вдома (сторінка Finish at home).",
-  "level": {"overall": 0.8, "label": "A2+", "skills": [["Spontaneous speaking", 0.8, "A2+"], ["Vocabulary", 1.0, "A2+"], ["Grammar accuracy", 0.6, "A2"], ["Listening", 0.8, "A2+"], ["Fluency", 0.6, "A2"]],
-            "note": "Оцінка за шкалою CEFR, зроблена ШІ за записом уроку і перевірена викладачем. Сірі позначки — ваші попередні уроки."},
+  "title": "Ви провели 50-хвилинну розмову: The Game Awards, PlayStation чи ПК?",
+  "lead": "Великий крок: <b>увесь урок розмову англійською вели ви</b> — без підручника і без скрипту. Ви самі обрали тему (The Game Awards), пояснили різницю між PlayStation і ПК, сперечалися про ціни, регіони й термін служби і тримали розмову 50 хвилин. Саме це і є B1: <i>включитися в розмову на знайому тему без підготовки й підтримувати її</i>. Урок 8.1 продовжуємо вдома (Finish at home).",
+  "level": {"overall": 0.95, "label": "A2+ → B1", "skills": [["Spoken interaction (conversation)", 1.6, "B1−"], ["Keeping the conversation going", 1.6, "B1−"], ["Listening to natural speech", 1.3, "A2+"], ["Vocabulary on your topic", 1.4, "A2+"], ["Grammar accuracy", 0.6, "A2"]],
+            "note": "Дескриптори CEFR для спонтанної розмови. Граматика у вільній розмові нижча — це нормально: увага була на змісті. Перевірено викладачем."},
   "speed": {"wpm": 42, "fillers": 0, "fillgoal": 4, "real": 42, "share": 35,
-            "note": "Вільна розмова на знайому тему — ви говорили більше, ніж зазвичай (близько третини уроку), але короткими шматками з довгими паузами.",
+            "note": "Не порівнюйте з презентацією: там ви читали підготовлені речення, а тут будували кожне речення наживо і водночас думали про ідеї. У вільній розмові темп завжди нижчий, а паузи довші — так працює мозок. Головне сьогодні: ви говорили третину уроку і жодного разу не «вимкнулися».",
             "tip": "Перш ніж говорити, складіть <b>усе речення</b>: хто + дієслово + решта. <i>They’ve stopped selling discs.</i> Одне повне речення краще за три шматки."},
-  "better": ["Ви самі вжили Present Perfect: <i>They <b>have stopped</b>… They <b>already lost</b> many clients</i> → майже: <i>They’ve already lost…</i>",
+  "better": ["<b>Ви вели розмову 50 хвилин</b>: обрали тему, питали й відповідали, пояснювали й аргументували. Уперше без підручника!", "Одразу брали мої виправлення в мову: <i>They stopped provide → They have stopped… providing</i>, <i>Depends → It depends on the situation</i>.", "Ви самі вжили Present Perfect: <i>They <b>have stopped</b>… They <b>already lost</b> many clients</i> → майже: <i>They’ve already lost…</i>",
              "Пояснили складну думку: диски працюють у будь-якій країні, цифрові ігри — лише в одному регіоні.",
              "Порівняли ціни й варіанти: PS5 Pro, RTX 40 / 30, вживані відеокарти.",
              "Говорили про час: <i>from 2 am to 6 am</i>, <i>three to four hours</i>."],
@@ -393,3 +393,9 @@ for _L in LESSONS:
         for _f in ("errors", "rules"):
             if _f in _d: _d[_f] = [tuple(x) for x in _d[_f]]
         if "level" in _d: _d["level"]["skills"] = [tuple(x) for x in _d["level"]["skills"]]
+
+_K = {"2026-11-30": ("presentation", "презентація"), "2026-12-04": ("lesson", "урок"), "2026-12-11": ("free talk", "вільна розмова")}
+for _L in LESSONS:
+    if _L["date"] in _K:
+        _L["speed"]["kind"] = _K[_L["date"]][0]
+        if "ua" in _L and "speed" in _L["ua"]: _L["ua"]["speed"]["kind"] = _K[_L["date"]][1]

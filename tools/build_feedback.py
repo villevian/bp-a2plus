@@ -33,9 +33,9 @@ h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 
 .zone b{position:absolute;top:-6px;width:4px;height:24px;background:#1d2433;border-radius:2px;transform:translateX(-50%);transition:left 1.2s}
 .zl{position:relative;height:16px;font-size:11px;color:#6a7590}.zl span{position:absolute;transform:translateX(-50%);white-space:nowrap}.leg{font-size:12px;color:#6a7590;margin-top:6px}
 .focus{border:2px solid #ffd7a8;background:#fffaf3}.focus .fi{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-top:1px solid #f6e6d0}.focus .fi:first-of-type{border-top:0}.focus .fi span{font-size:14px;color:#4a5570}
-.hist{display:flex;align-items:flex-end;gap:8px;height:70px;margin-top:14px;border-bottom:1px solid #e6e9f1}
+.hist{display:flex;align-items:flex-end;gap:30px;padding-left:12px;height:70px;margin-top:14px;border-bottom:1px solid #e6e9f1}
 .hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
-.hist div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
+.hist div span{position:absolute;top:100%;margin-top:4px;text-align:center;line-height:1.25;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
 .hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
 .stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}.stat div{min-width:0;background:#f7f9fd;border-radius:12px;padding:10px 12px}
 .stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
@@ -73,7 +73,7 @@ def _page(L, hist, goal, raw=False):
     sp = L["speed"]; zmax = 180
     bars = ""; mx = max(h["speed"]["wpm"] for h in hist)
     for h in hist:
-        bars += '<div class="%s" style="height:%d%%"><em>%d</em><span>%s</span></div>' % ("cur" if h is L else "", h["speed"]["wpm"] / max(mx, 140) * 100, h["speed"]["wpm"], h["date"][8:10] + "." + h["date"][5:7])
+        bars += '<div class="%s" style="height:%d%%"><em>%d</em><span>%s</span></div>' % ("cur" if h is L else "", h["speed"]["wpm"] / max(mx, 140) * 100, h["speed"]["wpm"], h["date"][8:10] + "." + h["date"][5:7] + (("<br>" + h["speed"]["kind"]) if h["speed"].get("kind") else ""))
     rows = "".join('<tr><td class="p">%s</td><td class="bad">%s</td><td class="good">%s</td></tr>' % r for r in L["errors"])
     rules = "".join('<details><summary>%s</summary>%s</details>' % r for r in L["rules"])
     body = """
@@ -90,7 +90,7 @@ def _page(L, hist, goal, raw=False):
 <div class="grid"><div><div class="big">{wpm}<small>words / min</small></div>
 <div class="zone"><b style="left:{realpct:.1f}%"></b><b class="raw" style="left:{wpmpct:.1f}%"></b></div><div class="zl"><span style="left:16%">&lt; 60 slow</span><span style="left:44%">60–100 B1</span><span style="left:67%">100–140 B2</span><span style="left:89%">140+ fluent</span></div><div class="leg">▌ your real pace without uh (≈{real}) · ┆ total with uh ({wpm})</div>
 <div class="stat"><div><b>{fill}</b><span>uh / um per 100 words · goal &lt; {fillgoal}</span></div><div><b>≈{real}</b><span>words / min without uh</span></div><div><b>{share}%</b><span>of the lesson you spoke · goal 60%</span></div></div></div>
-<div><div class="muted">Your speaking speed progress</div><div class="hist">{bars}</div><div style="height:22px"></div></div></div>
+<div><div class="muted">Your speaking speed progress</div><div class="hist">{bars}</div><div style="height:34px"></div><p class="muted" style="margin:0;font-size:13px">{speednote}</p></div></div>
 <div class="tip">{speedtip}</div></div>
 
 <div class="grid"><div class="card"><h2>Better since last time{hu_better}</h2><ul class="ok">{better}</ul></div>
