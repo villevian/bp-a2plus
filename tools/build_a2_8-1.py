@@ -91,26 +91,41 @@ OPT7 = [k + " " + v for k, v in A7.items()]
 for i, a in enumerate(KEY7): K["g7b_%d" % (i + 1)] = [a + " " + A7[a]]
 s8 = (H("Communicative grammar", "7", "<b>B</b> Match the answers (a–f) with the questions (1–6) in Exercise 7A. Then ask and answer the questions with your teacher.") +
       "".join('<div class="row">%d %s<br>%s%s</div>' % (i + 1, a, sel("g7b_%d" % (i + 1), OPT7, 520), fb("g7b_%d" % (i + 1))) for i, (_, a) in enumerate(W7)) + ctl("g7b"))
-# 8 video (audio)
-AUD = '<div class="aud" style="margin:10px 0"><b>🎧 8.1.1 Skills and experience (2 min 25 sec)</b><br><audio controls preload="none" src="../audio/8-1-1.mp3" style="width:100%;max-width:520px"></audio></div>'
-K["v8a_1"] = ["an education company"]; K["v8a_2"] = ["an advertising agency"]
-s9 = (H("Video", "8", "<b>A</b> Listen to the start. What type of companies do the two speakers work for?") + AUD +
-      '<div class="row">James works for %s%s</div><div class="row">Polly works for %s%s</div>' % (sel("v8a_1", ["an IT company", "an education company", "a bank"], 200), fb("v8a_1"), sel("v8a_2", ["an advertising agency", "a TV channel", "a recruitment agency"], 220), fb("v8a_2")) + ctl("v8a"))
+# 8 listening — Vandergrift metacognitive cycle: predict → verify (gist) → detail → noticing the target form (PP vs PS)
+AUD = '<div class="aud" style="margin:10px 0"><b>🎧 8.1.1 Skills and experience</b><br><audio controls preload="none" src="../audio/8-1-1.mp3" style="width:100%;max-width:520px"></audio></div>'
+PPL = [("James Warwick", "Senior Content Developer", "an education company (online courses)"), ("Polly Barnes", "Client Services Director", "Creature, an advertising agency"), ("Dan Cullen-Shute", "CEO (the boss)", "Creature, an advertising agency")]
+BOX8 = "analytical skills · communication skills · decisive · organised · positive attitude · reliable · team worker · write well"
+s9 = (H("Listening · Before you listen", "8", "<b>A</b> You will hear three people talk about their skills and experience. Read their jobs. <b>Predict:</b> which <b>two</b> skills or qualities from the box does each person need? Why?") +
+      '<div class="ext">' + BOX8 + '</div>' +
+      "".join('<div class="row"><b>%s</b> — %s, %s<br>%s</div>' % (n, j, c, inp("p8_%d" % i, 360)) for i, (n, j, c) in enumerate(PPL)) +
+      '<p class="hint">🇺🇦 Спершу прогноз, без аудіо: так мозок готує слова, які ви почуєте. Потім перевіримо.</p>')
 B8 = [("analytical skills", "James"), ("communication skills", "James, Polly"), ("decisive", "Dan"), ("organised", "Dan"), ("positive attitude", "Polly"), ("reliable", "Polly"), ("team worker", "Dan"), ("write well", "Dan")]
 for i, (_, a) in enumerate(B8): K["v8b_%d" % (i + 1)] = [a]
-s10 = (H("Video", "8", "<b>B</b> Listen to the complete recording. What skills and personal qualities does each person need? Choose James, Polly or Dan.") + AUD +
-       "".join('<div class="row">%s %s%s</div>' % (w, sel("v8b_%d" % (i + 1), ["James", "Polly", "Dan", "James, Polly"], 140), fb("v8b_%d" % (i + 1))) for i, (w, _) in enumerate(B8)) + ctl("v8b"))
-C8 = ["four/five", "teacher", "managed", "two", "2014", "2016", "nine", "Germany", "three", "television", "eight", "three", "hard-working"]
-acc = {"four/five": ["five", "5", "four", "4"], "two": ["two", "2"], "nine": ["nine", "9"], "three": ["three", "3"], "eight": ["eight", "8"]}
-TXT = ("James has worked for ¹{0} companies as a ²{1} and an editor. He’s also ³{2} his own company. James was an English teacher in Malta for ⁴{3} years. "
-       "He also worked in Valencia, Spain, from ⁵{4} to {5}. He worked in Singapore as an editor for ⁶{6} months.<br><br>"
-       "Polly has worked in Amsterdam, Eindhoven, ⁷{7} and Paris. In Paris, she spent ⁸{8} months working on a ⁹{9} project.<br><br>"
-       "Dan set up the advertising agency ¹⁰{10} years ago. He worked for ¹¹{11} large businesses before Creature. The team at Creature are very ¹²{12}.")
+s10 = (H("Listening · Check your predictions", "8", "<b>B</b> Listen once, without stopping. Were your predictions right? Who needs each skill or quality?") + AUD +
+       "".join('<div class="row">%s %s%s</div>' % (w, sel("v8b_%d" % (i + 1), ["James", "Polly", "Dan", "James, Polly"], 140), fb("v8b_%d" % (i + 1))) for i, (w, _) in enumerate(B8)) + ctl("v8b") +
+       '<p class="ins">Which prediction surprised you? Why do you think Dan needs to be <i>decisive</i>?</p>')
+C8 = ["five", "teacher", "managed", "three", "2014", "2016", "nine", "Germany", "three", "television", "eight", "three", "hard-working"]
+acc = {"five": ["five", "5"], "three": ["three", "3"], "nine": ["nine", "9"], "eight": ["eight", "8"]}
+TXT = ("<b>James</b> has worked for ¹{0} companies as a ²{1} and an editor. He’s also ³{2} his own company. He has lived and worked in ⁴{3} countries. "
+       "He ran his own business in Valencia, Spain, from ⁵{4} to {5}. He worked in Singapore as an editor for ⁶{6} months.<br><br>"
+       "<b>Polly</b> has worked in Amsterdam, Eindhoven, ⁷{7} and Paris. In Paris, she spent ⁸{8} months working on a ⁹{9} project.<br><br>"
+       "<b>Dan</b> set up the advertising agency ¹⁰{10} years ago. He worked for ¹¹{11} large businesses before Creature. The team at Creature are very ¹²{12}.")
 gs = []
 for i, a in enumerate(C8):
     K["v8c_%d" % (i + 1)] = acc.get(a, [a]); gs.append(inp("v8c_%d" % (i + 1), 110) + fb("v8c_%d" % (i + 1)))
-s11 = (H("Video", "8", "<b>C</b> Listen again. Complete the notes. Write <b>one word or number</b> in each gap.") + AUD +
+s11 = (H("Listening · Detail", "8", "<b>C</b> Listen again and complete their <b>career notes</b>. Pause when you need. One word or number in each gap.") + AUD +
        '<div class="card" style="max-width:760px;line-height:2.4">' + TXT.format(*gs) + '</div>' + ctl("v8c"))
+D8 = [("James: I", "for five different companies in the past.", ["’ve worked", "'ve worked", "have worked"]),
+      ("James: I", "an English teacher in Malta from 2012 to 2014.", ["was"]),
+      ("James: I", "my own business in Valencia for two years.", ["ran"]),
+      ("James: I", "in the USA or in South America.", ["’ve never worked", "'ve never worked", "have never worked"]),
+      ("Polly: I", "for three different advertising agencies.", ["’ve worked", "'ve worked", "have worked"]),
+      ("Dan: We’re an agency that I", "eight years ago.", ["set up"])]
+for i, (_, _, a) in enumerate(D8): K["v8d_%d" % (i + 1)] = a
+s11b = (H("Listening · Notice the grammar", "8", "<b>D</b> Listen to James and Dan again. Write the verb exactly as you hear it. Then answer: <b>why</b> does James say <i>I’ve worked</i> in sentence 1 but <i>I was</i> in sentence 2?") + AUD +
+        "".join('<div class="row">%d %s %s%s %s</div>' % (i + 1, a, inp("v8d_%d" % (i + 1), 170), fb("v8d_%d" % (i + 1)), b) for i, (a, b, _) in enumerate(D8)) + ctl("v8d") +
+        '<p class="ins">Why? Look at sentences 1, 2 and 6.</p>' + ta("v8d_why", "Sentence 1 has no …, sentence 2 has …", 40) +
+        '<p class="hint">🇺🇦 Досвід без дати → Present Perfect. Є коли саме (2012–2014, eight years ago) → Past Simple. Так і на співбесіді: <i>I’ve worked in support. I worked at Epam from 2021 to 2024.</i></p>')
 # 9 task
 s12 = (H("Task", "9", "Ask and answer the questions in Exercise 7A with your teacher. Give real examples and add one detail.") +
        '<div class="ext"><i>Yes, I have. I’ve written emails to clients in Germany.</i> · <i>No, I’ve never been to another country for work, but I’ve been to lots of places on holiday.</i></div>' +
@@ -120,8 +135,8 @@ s12 = (H("Task", "9", "Ask and answer the questions in Exercise 7A with your tea
 XJS = (CSS + JS.replace("__VI__", json.dumps(VITEMS, ensure_ascii=False))).replace("ACC2", ACC2).replace("ACC", ACC).replace("DARK", DARK)
 XJS += 'document.head.insertAdjacentHTML("beforeend","<style>table.tb{border-collapse:collapse;margin:10px 0;background:#fff}table.tb th,table.tb td{border:1px solid #d5d6d7;padding:7px 10px;text-align:left;vertical-align:top}table.tb th{background:#e3eefb}</style>");'
 OUTC = "Learners can talk about their previous work experience."
-secs = [("1", s1), ("2", s2), ("3", s3), ("4", s4), ("5", s5), ("6", s6), ("7A", s7), ("7B", s8), ("8A", s9), ("8B", s10), ("8C", s11), ("9", s12)]
-SKL = {"v3": "vocabulary", "v4": "vocabulary", "g6": "grammar:Present Perfect", "g7": "grammar:Present Perfect", "g7b": "reading", "v8a": "listening", "v8b": "listening", "v8c": "listening"}
+secs = [("1", s1), ("2", s2), ("3", s3), ("4", s4), ("5", s5), ("6", s6), ("7A", s7), ("7B", s8), ("8A", s9), ("8B", s10), ("8C", s11), ("8D", s11b), ("9", s12)]
+SKL = {"v3": "vocabulary", "v4": "vocabulary", "g6": "grammar:Present Perfect", "g7": "grammar:Present Perfect", "g7b": "reading", "v8d": "grammar:Present Perfect", "v8b": "listening", "v8c": "listening"}
 h = page("8.1", "Work experience", "VOCABULARY · GRAMMAR", OUTC, "BP A2 8.1 Work experience · Lesson", CODE, secs, K, VOC, acc=ACC, acc2=ACC2, dark=DARK, grad2=GR2,
          footer="The blog post is adapted for IT. Audio 8.1.1 is the coursebook video script, recorded with synthetic voices. ", extra_js=XJS, skills=SKL)
 d = os.path.join(ROOT, "all"); os.makedirs(d, exist_ok=True); open(os.path.join(d, "lesson.html"), "w").write(h)
