@@ -150,3 +150,26 @@ a = os.path.join(ROOT, "audio"); os.makedirs(a, exist_ok=True)
 import shutil; src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "lessons", "8-1", "audio", "8-1-1.mp3")
 if os.path.exists(src) and os.path.abspath(src) != os.path.abspath(os.path.join(a, "8-1-1.mp3")): shutil.copy(src, a)
 print("ok", d, len(h))
+# ── finish.html: the part of the lesson not done in class, as homework. SAME lesson key → answers land in lesson.html.
+# Sections not shown here are carried as hidden fields so saving never wipes them.
+import re as _re
+SHOW = {"4", "6", "7A", "7B", "8A", "8B", "8C", "8D", "9"}
+vis = [(n, x) for n, x in secs if n in SHOW]
+vis_keys = set(_re.findall(r'data-k="([^"]+)"', "".join(x for _, x in vis)))
+hid = []
+for n, x in secs:
+    if n in SHOW: continue
+    for k in _re.findall(r'class="g[^"]*"[^>]*data-k="([^"]+)"|data-k="([^"]+)"[^>]*class="g', x):
+        k = k[0] or k[1]
+        if k and k not in vis_keys and k not in hid: hid.append(k)
+HID = "".join('<input type="hidden" class="g" data-k="%s">' % k for k in hid)
+INTRO = ('<div class="card" style="max-width:760px;background:#f3f8ff;border:1px solid #cfe0f7;margin:0 0 14px">'
+         '<b>🏠 Finish lesson 8.1 at home</b><br>We didn’t finish these exercises in class. Do them here — your answers appear in the <b>Lesson</b> page automatically.'
+         '<p class="hint" style="margin:6px 0 0">🇺🇦 Ці вправи — частина уроку 8.1, які ми не встигли. Відповіді автоматично зберігаються в самому уроці. '
+         'Граматика: <b>have/has + 3-тя форма</b> — коли говоримо про досвід без точного часу (<i>I’ve worked in support</i>). Якщо є коли саме (<i>in 2023, last year</i>) — Past Simple (<i>I worked there in 2023</i>).</p></div>')
+vis[0] = (vis[0][0], INTRO + HID + vis[0][1])
+hf = page("8.1", "Finish the lesson at home", "HOMEWORK", OUTC, "BP A2 8.1 Work experience · Lesson", CODE, vis, K, VOC, acc=ACC, acc2=ACC2, dark=DARK, grad2=GR2,
+          footer="Same exercises as the lesson — answers are shared with the Lesson page. ", extra_js=XJS, skills=SKL)
+open(os.path.join(d, "finish.html"), "w").write(hf)
+print("ok finish", len(hid), "hidden fields")
+
