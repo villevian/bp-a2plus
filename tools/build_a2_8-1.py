@@ -101,13 +101,28 @@ GL8 = [("an advertising agency", "/ədˈvɜːtaɪzɪŋ ˌeɪdʒənsi/", "рек�
 GLB = ('<details open style="margin:10px 0;max-width:760px"><summary><b>📖 Words you’ll hear</b></summary><table class="tb" style="max-width:760px">' +
        "".join('<tr><td><b>%s</b></td><td style="color:#6b7387;font-family:Georgia,serif">%s</td><td>%s</td></tr>' % w for w in GL8) + '</table></details>')
 BOX8 = "analytical skills · communication skills · decisive · organised · positive attitude · reliable · team worker · write well"
-s9 = (H("Listening · Before you listen", "8", "<b>A</b> You will hear three people talk about their skills and experience. Read their jobs. <b>Predict:</b> which <b>two</b> skills or qualities from the box does each person need? Why?") +
+_S = __import__("tts_dialog_text").A2_811
+_Q = [b for a, b in _S if a == "N"]
+_J = [b for a, b in _S if a == "J"]; _P = [b for a, b in _S if a == "P"]; _D = [b for a, b in _S if a == "D"]
+SCRIPT811 = ([("Narrator", _Q[0]), ("James", _J[0])] + sum([[("Narrator", _Q[i + 1]), ("James", _J[i + 1])] for i in range(3)], []) +
+             [("Narrator", "And now Polly."), ("Polly", _P[0])] + sum([[("Narrator", _Q[i + 1]), ("Polly", _P[i + 1])] for i in range(3)], []) +
+             [("Narrator", _Q[4]), ("Dan", _D[0])])
+HOWL = ('<div class="card" style="max-width:760px;background:#f3f8ff;border:1px solid #cfe0f7;margin:0 0 14px">'
+        '<p style="margin:0 0 6px;font-size:17px"><b>🎧 How to listen: 4 steps</b></p>'
+        '<ol style="margin:4px 0;padding-left:22px;line-height:1.7">'
+        '<li><b>Before (8A).</b> Read the task and <b>predict</b>: what words will you hear? No audio yet.</li>'
+        '<li><b>Listen 1 — the whole thing, don’t stop (8B).</b> Don’t try to understand every word. Catch the <b>stressed words</b> — names, jobs, skills, numbers. Who is talking? What about? Check your predictions.</li>'
+        '<li><b>Listen 2 — in parts, with pauses (8C).</b> Play one person, pause, write. Play again if you need. Write the stressed word first, then the small words around it.</li>'
+        '<li><b>Listen 3 — focus on the grammar (8D).</b> Listen only to the sentences you need. Then open the <b>script</b>, listen again with your eyes on the text and notice what you missed.</li></ol>'
+        '<p class="hint" style="margin:6px 0 0">🇺🇦 <b>Як слухати:</b> 1) спершу прочитай завдання і передбач слова; 2) перше прослуховування — <b>все підряд, без зупинок</b>, лови лише головне (хто, про що, наголошені слова); '
+        '3) друге — <b>частинами, з паузами</b>, записуй деталі; 4) третє — тільки потрібні речення, потім відкрий <b>скрипт</b> і послухай ще раз, дивлячись у текст. Не переклада́й кожне слово — це нормально, що з першого разу зрозуміло не все.</p></div>')
+s9 = (HOWL + H("Listening · Before you listen", "8", "<b>A</b> You will hear three people talk about their skills and experience. Read their jobs. <b>Predict:</b> which <b>two</b> skills or qualities from the box does each person need? Why?") +
       '<div class="ext">' + BOX8 + '</div>' + GLB +
       "".join('<div class="row"><b>%s</b> — %s, %s<br>%s</div>' % (n, j, c, inp("p8_%d" % i, 360)) for i, (n, j, c) in enumerate(PPL)) +
       '<p class="hint">🇺🇦 Спершу прогноз, без аудіо: так мозок готує слова, які ви почуєте. Потім перевіримо.</p>')
 B8 = [("analytical skills", "James"), ("communication skills", "James, Polly"), ("decisive", "Dan"), ("organised", "Dan"), ("positive attitude", "Polly"), ("reliable", "Polly"), ("team worker", "Dan"), ("write well", "Dan")]
 for i, (_, a) in enumerate(B8): K["v8b_%d" % (i + 1)] = [a]
-s10 = (H("Listening · Check your predictions", "8", "<b>B</b> Listen once, without stopping. Were your predictions right? Who needs each skill or quality?") + AUD +
+s10 = (H("Listening · Check your predictions", "8", "<b>B</b> 🎧 <b>Listen 1:</b> listen once, without stopping. Were your predictions right? Who needs each skill or quality?") + AUD +
        "".join('<div class="row">%s %s%s</div>' % (w, sel("v8b_%d" % (i + 1), ["James", "Polly", "Dan", "James, Polly"], 140), fb("v8b_%d" % (i + 1))) for i, (w, _) in enumerate(B8)) + ctl("v8b") +
        '<p class="ins">Which prediction surprised you? Why do you think Dan needs to be <i>decisive</i>?</p>')
 C8 = ["five", "teacher", "managed", "three", "2014", "2016", "nine", "Germany", "three", "television", "eight", "three", "hard-working"]
@@ -119,7 +134,7 @@ TXT = ("<b>James</b> has worked for ¹{0} companies as a ²{1} and an editor. He
 gs = []
 for i, a in enumerate(C8):
     K["v8c_%d" % (i + 1)] = acc.get(a, [a]); gs.append(inp("v8c_%d" % (i + 1), 110) + fb("v8c_%d" % (i + 1)))
-s11 = (H("Listening · Detail", "8", "<b>C</b> Listen again and complete their <b>career notes</b>. Pause when you need. One word or number in each gap.") + AUD +
+s11 = (H("Listening · Detail", "8", "<b>C</b> 🎧 <b>Listen 2:</b> listen in parts and complete their <b>career notes</b>. Pause after each person. One word or number in each gap.") + AUD +
        '<div class="card" style="max-width:760px;line-height:2.4">' + TXT.format(*gs) + '</div>' + ctl("v8c"))
 D8 = [("James: I", "for five different companies in the past.", ["’ve worked", "'ve worked", "have worked"]),
       ("James: I", "an English teacher in Malta from 2012 to 2014.", ["was"]),
@@ -128,10 +143,10 @@ D8 = [("James: I", "for five different companies in the past.", ["’ve worked",
       ("Polly: I", "for three different advertising agencies.", ["’ve worked", "'ve worked", "have worked"]),
       ("Dan: We’re an agency that I", "eight years ago.", ["set up"])]
 for i, (_, _, a) in enumerate(D8): K["v8d_%d" % (i + 1)] = a
-s11b = (H("Listening · Notice the grammar", "8", "<b>D</b> Listen to James and Dan again. Write the verb exactly as you hear it. Then answer: <b>why</b> does James say <i>I’ve worked</i> in sentence 1 but <i>I was</i> in sentence 2?") + AUD +
+s11b = (H("Listening · Notice the grammar", "8", "<b>D</b> 🎧 <b>Listen 3:</b> listen to James and Dan again. Write the verb exactly as you hear it. Then answer: <b>why</b> does James say <i>I’ve worked</i> in sentence 1 but <i>I was</i> in sentence 2?") + AUD +
         "".join('<div class="row">%d %s %s%s %s</div>' % (i + 1, a, inp("v8d_%d" % (i + 1), 170), fb("v8d_%d" % (i + 1)), b) for i, (a, b, _) in enumerate(D8)) + ctl("v8d") +
         '<p class="ins">Why? Look at sentences 1, 2 and 6.</p>' + ta("v8d_why", "Sentence 1 has no …, sentence 2 has …", 40) +
-        '<p class="hint">🇺🇦 Досвід без дати → Present Perfect. Є коли саме (2012–2014, eight years ago) → Past Simple. Так і на співбесіді: <i>I’ve worked in support. I worked at Epam from 2021 to 2024.</i></p>')
+        (lambda L: '<details style="margin:12px 0;max-width:760px"><summary><b>📄 Script — open it after you finish</b></summary><div style="padding:6px 12px;line-height:1.7">' + "".join("<p style='margin:4px 0'><b>%s:</b> %s</p>" % x for x in L) + '</div></details>')(SCRIPT811) + '<p class="hint">🇺🇦 Досвід без дати → Present Perfect. Є коли саме (2012–2014, eight years ago) → Past Simple. Так і на співбесіді: <i>I’ve worked in support. I worked at Epam from 2021 to 2024.</i></p>')
 # 9 task
 s12 = (H("Task", "9", "Ask and answer the questions in Exercise 7A with your teacher. Give real examples and add one detail.") +
        '<div class="ext"><i>Yes, I have. I’ve written emails to clients in Germany.</i> · <i>No, I’ve never been to another country for work, but I’ve been to lots of places on holiday.</i></div>' +
