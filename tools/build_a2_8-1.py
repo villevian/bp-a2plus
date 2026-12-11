@@ -94,9 +94,15 @@ s8 = (H("Communicative grammar", "7", "<b>B</b> Match the answers (a–f) with t
 # 8 listening — Vandergrift metacognitive cycle: predict → verify (gist) → detail → noticing the target form (PP vs PS)
 AUD = '<div class="aud" style="margin:10px 0"><b>🎧 8.1.1 Skills and experience</b><br><audio controls preload="none" src="../audio/8-1-1.mp3" style="width:100%;max-width:520px"></audio></div>'
 PPL = [("James Warwick", "Senior Content Developer", "an education company (online courses)"), ("Polly Barnes", "Client Services Director", "Creature, an advertising agency"), ("Dan Cullen-Shute", "CEO (the boss)", "Creature, an advertising agency")]
+GL8 = [("an advertising agency", "/ədˈvɜːtaɪzɪŋ ˌeɪdʒənsi/", "рекламна агенція"), ("a client services director", "/ˈklaɪənt ˈsɜːvɪsɪz dəˌrektə/", "директор з роботи з клієнтами"),
+       ("a content developer", "/ˈkɒntent dɪˌveləpə/", "розробник навчального контенту"), ("an editor", "/ˈedɪtə/", "редактор"), ("abroad", "/əˈbrɔːd/", "за кордоном"),
+       ("run a business", "/rʌn ə ˈbɪznəs/", "вести бізнес"), ("set up a company", "/ˌset ˈʌp ə ˈkʌmpəni/", "заснувати компанію"), ("the final decision", "/ðə ˈfaɪnl dɪˈsɪʒn/", "остаточне рішення"),
+       ("fluently", "/ˈfluːəntli/", "вільно (говорити)"), ("hugely important", "/ˈhjuːdʒli ɪmˈpɔːtnt/", "надзвичайно важливо")]
+GLB = ('<details open style="margin:10px 0;max-width:760px"><summary><b>📖 Words you’ll hear</b></summary><table class="tb" style="max-width:760px">' +
+       "".join('<tr><td><b>%s</b></td><td style="color:#6b7387;font-family:Georgia,serif">%s</td><td>%s</td></tr>' % w for w in GL8) + '</table></details>')
 BOX8 = "analytical skills · communication skills · decisive · organised · positive attitude · reliable · team worker · write well"
 s9 = (H("Listening · Before you listen", "8", "<b>A</b> You will hear three people talk about their skills and experience. Read their jobs. <b>Predict:</b> which <b>two</b> skills or qualities from the box does each person need? Why?") +
-      '<div class="ext">' + BOX8 + '</div>' +
+      '<div class="ext">' + BOX8 + '</div>' + GLB +
       "".join('<div class="row"><b>%s</b> — %s, %s<br>%s</div>' % (n, j, c, inp("p8_%d" % i, 360)) for i, (n, j, c) in enumerate(PPL)) +
       '<p class="hint">🇺🇦 Спершу прогноз, без аудіо: так мозок готує слова, які ви почуєте. Потім перевіримо.</p>')
 B8 = [("analytical skills", "James"), ("communication skills", "James, Polly"), ("decisive", "Dan"), ("organised", "Dan"), ("positive attitude", "Polly"), ("reliable", "Polly"), ("team worker", "Dan"), ("write well", "Dan")]
