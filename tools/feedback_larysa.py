@@ -212,3 +212,107 @@ LESSONS = [{
  }
 }
 ]
+FOCUS_F = [
+ ("1. Plans 🟢 or events 🩷?", "First decide: is it <b>my plan / decision</b> or <b>a prediction</b>? Then choose: <i>I'll …</i> (decision now), <i>I'm going to …</i> (decided before), <i>I'm meeting …</i> (arranged), <i>It's going to …</i> (I can see it)."),
+ ("2. No will after when / if / until", "<i>I'll call you <b>when I arrive</b>.</i> Not <i>when I will arrive</i>."),
+ ("3. going to + verb", "<i>I<b>'m</b> going to <b>cook</b>.</i> Don't forget <i>am / is / are</i>, and no <i>-ing</i> after <i>going to</i>.")]
+FOCUS_F_UA = [
+ ("1. План 🟢 чи подія 🩷?", "Спочатку визначте: це <b>моє рішення / план</b> чи <b>прогноз</b>? Потім форма: <i>I'll …</i> (вирішила зараз), <i>I'm going to …</i> (вирішила раніше), <i>I'm meeting …</i> (домовилися), <i>It's going to …</i> (бачу ознаки)."),
+ ("2. Після when / if / until — без will", "<i>I'll call you <b>when I arrive</b>.</i> Не <i>when I will arrive</i>."),
+ ("3. going to + дієслово", "<i>I<b>'m</b> going to <b>cook</b>.</i> Не забувайте <i>am / is / are</i>, і після <i>going to</i> — без <i>-ing</i>.")]
+LESSONS.append({
+ "date": "2026-12-11", "datehuman": "11 December 2026",
+ "title": "Talking about the future · bear",
+ "points": ["will, going to, present continuous, present simple", "Plans 🟢 vs events 🩷", "when / if / until + present", "bear, unbearable, bear responsibility", "missile, evidence, since"],
+ "lead": "A hard morning for both of us, and still a strong lesson. You told me about February 2022 in Kharkiv region in English — a difficult story, and you found the words. Then we split the future into two branches: <b>plans</b> and <b>events</b>. You argued, asked and checked every rule — and at the very end you said, absolutely correctly: <i>I'm going to do it.</i>",
+ "focus": FOCUS_F,
+ "level": {"overall": 1.2, "label": "A2+",
+   "skills": [("Speaking with people", 1.3, "A2+"), ("Vocabulary", 2, "B1"), ("Grammar accuracy", 0.8, "A2"), ("Fluency", 1.3, "A2+"), ("Listening (native speed)", 1, "A2+")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Today was mostly a grammar lesson, so you spoke less English than usual; the level is the same as last time."},
+ "speed": {"wpm": 88, "fillers": 9, "fillgoal": 8, "real": 80, "share": 25,
+   "note": "Approximate: today you spoke English mostly in short sentences from the exercise and in your story at the start.",
+   "tip": "<b>Fewer <i>uh</i> than before</b> — about 1 in 11 words. Keep the quiet pause instead of <i>uh</i>: <i>Let me think…</i>"},
+ "better": [
+   "<b>A long story in the past:</b> <i>we could see Russian military planes above our house… I could see it from the window of my house.</i>",
+   "<b>You built a new sentence yourself:</b> <i>He will bear responsibility for this agreement.</i>",
+   "<b>You found the key word:</b> <i>John <b>has decided</b></i> → <i>he is going to start</i>. That is exactly how to choose.",
+   "<b>A perfect ending:</b> <i>I'm going to do it.</i> — a plan, said with going to."],
+ "well": [
+   "<b>You don't accept a rule without a reason:</b> «I have a reason to cook — so why not going to?» This is how a lawyer reads grammar 🙂",
+   "<b>Your own word for it:</b> <i>волевиявлення</i> — an offer made at the moment of speaking. Exactly!",
+   "<b>Precise questions:</b> <i>will</i> or <i>can</i> in a meeting? <i>I'm not doing</i> or <i>I don't do</i>? What happens with <i>if</i> in the past?",
+   "<b>You think in examples from your life:</b> the court, the market, the meeting."],
+ "did": [
+   "<b>Warm-up:</b> the attack on Cherkasy region; your story about the first days of the war; <i>I can't imagine what you felt.</i>",
+   "<b>bear:</b> <i>a bear</i> (ведмідь) and <i>to bear</i> (терпіти, нести): <i>it's unbearable, unbearably cold, I can't bear that noise, bear responsibility.</i>",
+   "<b>Future forms:</b> the rules card «Let's talk about future» — plans in green, predictions in pink.",
+   "<b>when, as soon as, after, before, until, if</b> + present simple; a first look at <i>would</i>: <i>I would call you if I came.</i>",
+   "<b>Exercise «Let's practice»:</b> sentences 1–5 together; <i>I'm not doing that</i> vs <i>I don't do that, and I'm not going to start</i>."],
+ "errors": [
+   ("1. Prediction with evidence <br>" + U("найважливіше"), "Look at the sky! It is raining any minute now.", "Look at the sky! <b>It's going to rain</b> any minute now."),
+   ("2. Offer at the moment of speaking", "Since you are not feeling well, I am going to cook dinner tonight.", "Since you're not feeling well, <b>I'll cook</b> dinner tonight."),
+   ("3. promise + will", "I will promise to do it, but…", "<b>I promise I'll</b> do it. · I'm <b>not going to</b> do it."),
+   ("4. am / is / are", "And I not going to do it in future.", "I don't do that, and I<b>'m not going to</b> start."),
+   ("5. Past Simple", "planes flied very near ground", "the planes <b>flew</b> very low, just <b>above</b> the ground"),
+   ("6. news (uncountable)", "I saw a news in Telegram.", "I saw <b>the news</b> on Telegram."),
+   ("7. Word order", "Are you now in Cherkasy?", "Are you in Cherkasy <b>now</b>?"),
+   ("8. Little words", "any minutes now · condition sentences", "any <b>minute</b> now · <b>conditional</b> sentences")],
+ "checktip": "Before you say a future sentence, ask yourself: is it my plan or a prediction? Did I decide now or before?",
+ "rules": [
+   ("1. Two branches: plans 🟢 and events 🩷", "<ul><li><b>🟢 Plans, decisions, arrangements:</b> <i>I'll open the window</i> (now) · <i>I'm going to start</i> (decided before) · <i>I'm meeting a client at 10</i> (arranged) · <i>The train leaves at 6</i> (timetable).</li><li><b>🩷 Events, predictions:</b> <i>I think it will rain</i> (opinion) · <i>Look at the clouds — it's going to rain</i> (evidence) · <i>I'll call you when I arrive</i>.</li><li>Present continuous is <b>never</b> for predictions.</li><li>Full rules: <a href='https://villevian.github.io/bp-a2plus/grammar/future.html'>Grammar · Talking about the future</a></li></ul>"),
+   ("2. will is not «the universal future»", "<ul><li>With <i>will</i> everywhere people understand you, but it sounds like a promise or a sudden decision.</li><li><i>I'll send you an email</i> = I promise, you can count on it. · <i>I'm going to send you an email after the meeting</i> = it's my plan / our usual routine.</li><li><b>Will you do that?</b> — No, <b>I'll do that.</b> (a meeting: who finds the document?)</li></ul>"),
+   ("3. when / if / until + present", "<ul><li><i>I'll call you <b>when / as soon as / after / if</b> I <b>arrive</b>.</i></li><li>No <i>will</i> after these words — the same rule as in conditional sentences (умовні речення).</li><li><b>would</b> = the past form of <i>will</i>: <i>I would call you if I came</i> — about something imaginary. We'll study it separately.</li></ul>"),
+   ("4. Saying no", "<ul><li><b>I'm not doing that.</b> — Я цього не робитиму, не розраховуйте (refusing a plan): <i>A party all night? I'm not doing that, I need sleep.</i></li><li><b>I don't do that, and I'm not going to start.</b> — Я цього взагалі не роблю і не збираюся.</li><li><b>I won't</b> = I will not.</li></ul>"),
+   ("5. bear", "<ul><li><b>a bear</b> — <i>ведмідь</i> · <b>to bear</b> — <i>терпіти; нести</i></li><li><b>unbearable</b> — <i>нестерпний</i>: <i>It's unbearable.</i> · <b>unbearably</b> — <i>нестерпно</i>: <i>It's unbearably cold today.</i></li><li><b>I can't bear</b> that noise. — <i>Не витримую цього шуму.</i></li><li><b>bear responsibility for</b> — <i>нести відповідальність за</i>: <i>He will bear responsibility for this agreement.</i></li></ul>"),
+   ("6. Useful words", "<ul><li><b>evidence</b> — <i>докази, підстави</i> (uncountable): <i>I have no evidence.</i></li><li><b>since</b> = <i>так як</i>: <i>Since you're not feeling well…</i> · <b>since</b> = <i>з (якогось часу)</i>: <i>I haven't smoked since morning.</i></li><li><b>any minute now</b> — <i>ось-ось</i> · <b>in a minute</b> — <i>за хвилину</i></li><li><b>a missile</b> — <i>ракета</i> (AmE /ˈmɪsəl/, BrE /ˈmɪsaɪl/) · <b>a cruise / ballistic missile</b> · <b>a missile strike</b> · <b>shoot down</b> — <i>збити</i></li><li><b>just above the ground</b> · <b>I can't imagine what you felt.</b></li></ul>")],
+ "extra": [
+   ("Materials", "<ul><li>📐 <a href='https://villevian.github.io/bp-a2plus/grammar/future.html'>Grammar: Talking about the future</a></li><li>✏️ <a href='../lessons/grammar/all/future-forms.html'>Practice: will or going to? + dialogues</a></li></ul>")],
+ "next": "<b>Monday.</b> We finish «Let's practice» (sentences 6–15) and continue with the future and conditional sentences.",
+ "ua": {
+ "datehuman": "11 грудня 2026",
+ "lead": "Важкий ранок для нас обох, і все одно сильний урок. Ви розповіли англійською про лютий 2022-го на Харківщині — складна історія, і ви знайшли слова. Потім ми розділили майбутнє на дві гілки: <b>плани</b> і <b>події</b>. Ви сперечалися, питали й перевіряли кожне правило — а в самому кінці сказали абсолютно правильно: <i>I'm going to do it.</i>",
+ "focus": FOCUS_F_UA,
+ "level": {"overall": 1.2, "label": "A2+",
+   "skills": [("Розмова з людьми", 1.3, "A2+"), ("Словниковий запас", 2, "B1"), ("Граматика", 0.8, "A2"), ("Плавність", 1.3, "A2+"), ("Аудіювання (носії)", 1, "A2+")],
+   "note": "Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителем. Сьогодні урок був переважно граматичний, тож англійською ви говорили менше, ніж зазвичай; рівень такий самий, як минулого разу."},
+ "speed": {"wpm": 88, "fillers": 9, "fillgoal": 8, "real": 80, "share": 25,
+   "note": "Приблизно: сьогодні англійською ви говорили переважно короткими реченнями з вправи та в історії на початку.",
+   "tip": "<b>«Е-е» менше, ніж раніше</b> — приблизно 1 на 11 слів. Тримайте тиху паузу замість «е-е»: <i>Let me think…</i>"},
+ "better": [
+   "<b>Довга історія в минулому:</b> <i>we could see Russian military planes above our house… I could see it from the window of my house.</i>",
+   "<b>Нове речення — самостійно:</b> <i>He will bear responsibility for this agreement.</i>",
+   "<b>Ви знайшли ключове слово:</b> <i>John <b>has decided</b></i> → <i>he is going to start</i>. Саме так і обирають.",
+   "<b>Ідеальне завершення:</b> <i>I'm going to do it.</i> — план, сказаний через going to."],
+ "well": [
+   "<b>Ви не приймаєте правило без обґрунтування:</b> «У мене є підстава приготувати — чому ж не going to?» Так граматику читає юрист 🙂",
+   "<b>Своє слово для цього:</b> <i>волевиявлення</i> — пропозиція в момент розмови. Саме так!",
+   "<b>Точні питання:</b> <i>will</i> чи <i>can</i> на мітингу? <i>I'm not doing</i> чи <i>I don't do</i>? Що з <i>if</i> у минулому?",
+   "<b>Думаєте прикладами зі свого життя:</b> суд, ринок, мітинг."],
+ "did": [
+   "<b>Розминка:</b> атака на Черкащину; ваша історія про перші дні війни; <i>I can't imagine what you felt.</i>",
+   "<b>bear:</b> <i>a bear</i> (ведмідь) і <i>to bear</i> (терпіти, нести): <i>it's unbearable, unbearably cold, I can't bear that noise, bear responsibility.</i>",
+   "<b>Майбутнє:</b> картка «Let's talk about future» — плани зеленим, прогнози рожевим.",
+   "<b>when, as soon as, after, before, until, if</b> + present simple; перший погляд на <i>would</i>: <i>I would call you if I came.</i>",
+   "<b>Вправа «Let's practice»:</b> речення 1–5 разом; <i>I'm not doing that</i> і <i>I don't do that, and I'm not going to start</i>."],
+ "errors": [
+   ("1. Прогноз за ознаками <br>" + U("найважливіше"), "Look at the sky! It is raining any minute now.", "Look at the sky! <b>It's going to rain</b> any minute now."),
+   ("2. Пропозиція в момент розмови", "Since you are not feeling well, I am going to cook dinner tonight.", "Since you're not feeling well, <b>I'll cook</b> dinner tonight."),
+   ("3. promise + will", "I will promise to do it, but…", "<b>I promise I'll</b> do it. · I'm <b>not going to</b> do it."),
+   ("4. am / is / are", "And I not going to do it in future.", "I don't do that, and I<b>'m not going to</b> start."),
+   ("5. Past Simple", "planes flied very near ground", "the planes <b>flew</b> very low, just <b>above</b> the ground"),
+   ("6. news (незлічуване)", "I saw a news in Telegram.", "I saw <b>the news</b> on Telegram."),
+   ("7. Порядок слів", "Are you now in Cherkasy?", "Are you in Cherkasy <b>now</b>?"),
+   ("8. Дрібниці", "any minutes now · condition sentences", "any <b>minute</b> now · <b>conditional</b> sentences")],
+ "checktip": "Перед реченням про майбутнє спитайте себе: це мій план чи прогноз? Я вирішила зараз чи раніше?",
+ "rules": [
+   ("1. Дві гілки: плани 🟢 і події 🩷", "<ul><li><b>🟢 Плани, рішення, домовленості:</b> <i>I'll open the window</i> (зараз) · <i>I'm going to start</i> (вирішила раніше) · <i>I'm meeting a client at 10</i> (домовилися) · <i>The train leaves at 6</i> (розклад).</li><li><b>🩷 Події, прогнози:</b> <i>I think it will rain</i> (думка) · <i>Look at the clouds — it's going to rain</i> (є ознаки) · <i>I'll call you when I arrive</i>.</li><li>Present continuous для прогнозів <b>не</b> вживаємо.</li><li>Усі правила: <a href='https://villevian.github.io/bp-a2plus/grammar/future.html'>Grammar · Talking about the future</a></li></ul>"),
+   ("2. will — не «універсальне майбутнє»", "<ul><li>З <i>will</i> вас зрозуміють завжди, але звучатиме як обіцянка або раптове рішення.</li><li><i>I'll send you an email</i> — обіцяю, можете на це розраховувати. · <i>I'm going to send you an email after the meeting</i> — це мій план / наша звичайна рутина.</li><li><b>Will you do that?</b> — No, <b>I'll do that.</b> (мітинг: хто знайде документ?)</li></ul>"),
+   ("3. when / if / until + present", "<ul><li><i>I'll call you <b>when / as soon as / after / if</b> I <b>arrive</b>.</i></li><li>Після цих слів <i>will</i> не ставимо — те саме правило, що в умовних реченнях (conditional sentences).</li><li><b>would</b> — це <i>will</i> у минулій формі: <i>I would call you if I came</i> — про уявне. Розберемо окремо.</li></ul>"),
+   ("4. Як сказати «ні»", "<ul><li><b>I'm not doing that.</b> — Я цього не робитиму, не розраховуйте: <i>A party all night? I'm not doing that, I need sleep.</i></li><li><b>I don't do that, and I'm not going to start.</b> — Я цього взагалі не роблю і не збираюся.</li><li><b>I won't</b> = I will not.</li></ul>"),
+   ("5. bear", "<ul><li><b>a bear</b> — <i>ведмідь</i> · <b>to bear</b> — <i>терпіти; нести</i></li><li><b>unbearable</b> — <i>нестерпний</i>: <i>It's unbearable.</i> · <b>unbearably</b> — <i>нестерпно</i>: <i>It's unbearably cold today.</i></li><li><b>I can't bear</b> that noise. — <i>Не витримую цього шуму.</i></li><li><b>bear responsibility for</b> — <i>нести відповідальність за</i>: <i>He will bear responsibility for this agreement.</i></li></ul>"),
+   ("6. Корисні слова", "<ul><li><b>evidence</b> — <i>докази, підстави</i> (незлічуване): <i>I have no evidence.</i></li><li><b>since</b> = <i>так як</i>: <i>Since you're not feeling well…</i> · <b>since</b> = <i>з (якогось часу)</i>: <i>I haven't smoked since morning.</i></li><li><b>any minute now</b> — <i>ось-ось</i> · <b>in a minute</b> — <i>за хвилину</i></li><li><b>a missile</b> — <i>ракета</i> (амер. /ˈmɪsəl/, брит. /ˈmɪsaɪl/) · <b>a cruise / ballistic missile</b> · <b>a missile strike</b> · <b>shoot down</b> — <i>збити</i></li><li><b>just above the ground</b> — <i>над самою землею</i> · <b>I can't imagine what you felt.</b> — <i>Не можу уявити, що ви відчували.</i></li></ul>")],
+ "extra": [
+   ("Матеріали", "<ul><li>📐 <a href='https://villevian.github.io/bp-a2plus/grammar/future.html'>Граматика: Talking about the future</a></li><li>✏️ <a href='../lessons/grammar/all/future-forms.html'>Практика: will чи going to? + діалоги</a></li></ul>")],
+ "next": "<b>Понеділок.</b> Закінчуємо «Let's practice» (речення 6–15) і продовжуємо майбутнє та умовні речення."
+ }
+})

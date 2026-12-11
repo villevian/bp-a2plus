@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grammar: talking about the future</title>
+<style>
+:root{--bg:#f6f7f8;--card:#fff;--ink:#1a1a1b;--muted:#6b6f73;--line:#e3e5e8;--or:#ff4500;--ex:#2f6fb3;
+--plan:#0f8a6c;--plan-soft:#dff6ee;--ev:#c2387a;--ev-soft:#fde8f1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.top{max-width:1000px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top a{color:var(--or);text-decoration:none;font-weight:700;font-size:14px}h1{font-size:19px;margin:0}
+nav{max-width:1000px;margin:0 auto;padding:0 16px 10px;display:flex;gap:6px;flex-wrap:wrap}
+nav a{font-size:14px;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+main{max-width:1000px;margin:0 auto;padding:18px 16px 60px}
+h2{font-size:18px;margin:28px 0 10px;scroll-margin-top:120px}
+.lead{margin:0 0 12px;color:#333}
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 4px}
+.legend span{border-radius:10px;padding:8px 14px;font-weight:600}
+.pl{background:var(--plan-soft);color:#0b5e4a}.evt{background:var(--ev-soft);color:#9b2462}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card h3{margin:0 0 8px;font-size:20px;text-transform:uppercase;letter-spacing:.02em}
+.ln{border-radius:8px;padding:8px 10px;margin:6px 0;font-size:15px}
+.ln.pl{background:var(--plan-soft);color:var(--ink)}.ln.evt{background:var(--ev-soft);color:var(--ink)}
+.ln b.k{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em}.ln.pl b.k{color:var(--plan)}.ln.evt b.k{color:var(--ev)}
+.ex{color:var(--ex);font-style:italic;margin:3px 0 0}.ua{color:var(--muted);font-size:13.5px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left;font-size:15px}th{background:#fafafa}
+td.bad{color:#b91c1c}td.bad s{color:#b91c1c}td.good{color:#0b6b4a;font-weight:600}
+.tip{background:#fff6e0;border:1px solid #f5d79e;border-radius:10px;padding:12px 14px;font-size:15px;margin-top:14px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px 10px 46px;margin:8px 0;position:relative}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:12px;top:10px;width:24px;height:24px;border-radius:50%;background:#1a1a1b;color:#fff;font-size:13px;display:grid;place-items:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}@media(max-width:600px){.pair{grid-template-columns:1fr}}
+.pair div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:0 0 30px}
+@media print{header{position:static}nav{display:none}}
+</style></head><body>
+<header><div class="top"><a href="index.html">← Grammar</a><h1>🔮 Talking about the future</h1></div>
+<nav><a href="#colors">Два кольори</a><a href="#forms">4 форми</a><a href="#choose">Як обрати</a><a href="#pairs">Порівняй</a><a href="#time">when / until + present</a><a href="#neg">Заперечення й питання</a><a href="#mist">Типові помилки</a><a href="#signals">Слова-підказки</a></nav></header>
+<main>
+<p class="lead">В англійській немає одного «майбутнього часу». Форму обираємо за тим, <b>що саме</b> ми кажемо: це наше рішення чи план — чи прогноз, що щось станеться.</p>
+
+<h2 id="colors">1. Два кольори</h2>
+<div class="legend"><span class="pl">🟢 Плани, рішення, домовленості — те, що вирішуємо ми</span><span class="evt">🩷 Події та прогнози — те, що станеться</span></div>
+<p class="ua">Ці кольори — такі самі, як на картці з уроку. Спочатку визначте колір, потім форму.</p>
+
+<h2 id="forms">2. Чотири форми</h2>
+<div class="grid">
+<div class="card"><h3>will</h3>
+ <div class="ln pl"><b class="k">🟢 рішення зараз · пропозиція · обіцянка</b>Вирішую в момент розмови. <p class="ex">Are you hot? I'll open the window. · Since you're not feeling well, I'll cook dinner tonight. · I'll send it today, I promise.</p></div>
+ <div class="ln evt"><b class="k">🩷 прогноз-думка</b>Моя думка або віра, доказів немає (I think, I'm sure, I hope, probably). <p class="ex">I think it will rain tomorrow. · I think the weather will be sunny tomorrow.</p></div></div>
+<div class="card"><h3>going to</h3>
+ <div class="ln pl"><b class="k">🟢 намір, план</b>Вирішила раніше, до розмови. <p class="ex">We're going to organise a party this weekend. · John has decided he's going to start a new exercise routine.</p></div>
+ <div class="ln evt"><b class="k">🩷 прогноз за ознаками</b>Бачу докази прямо зараз. <p class="ex">Look at those clouds! It's going to rain any minute now.</p></div></div>
+<div class="card"><h3>present continuous</h3>
+ <div class="ln pl"><b class="k">🟢 домовленість</b>Є час, місце, інші люди; підтверджено, стоїть у календарі. <p class="ex">We're meeting at the coffee shop at 3 pm. · I'm flying to Paris tomorrow — I've already booked a flight. · I'm meeting Larysa at 6, so I can't meet you.</p></div>
+ <p class="ua">Для прогнозів не вживаємо.</p></div>
+<div class="card"><h3>present simple</h3>
+ <div class="ln pl"><b class="k">🟢 розклад, рутина</b>Як у розкладі: поїзд, урок, конференція. <p class="ex">The train leaves at 6 pm. · Our lesson starts at 6 on Monday.</p></div>
+ <div class="ln evt"><b class="k">🩷 подія після when, as soon as, after, before, until (і if)</b>Майбутнє, але без will. <p class="ex">I'll call you when I arrive. · I'll call you if I come.</p></div></div>
+</div>
+<div class="tip">🗣 У живій мові <b>going to</b> часто звучить як <b>gonna</b>: <i>I'm gonna call you.</i> У фільмах це на кожному кроці; писати в листах так не варто.</div>
+
+<h2 id="choose">3. Як обрати: 4 питання</h2>
+<ol class="steps">
+<li><b>Це прогноз?</b> Бачу ознаки зараз → <b>going to</b> (<i>It's going to rain</i>). Просто так думаю → <b>will</b> (<i>I think it will rain</i>).</li>
+<li><b>Це моє рішення, яке я приймаю просто зараз</b> (пропозиція, обіцянка)? → <b>will</b> (<i>I'll do it for you.</i>)</li>
+<li><b>Я вирішила раніше</b>? → <b>going to</b>. Якщо ще й домовилася з людьми, є час і місце → <b>present continuous</b> (<i>I'm meeting a client at 10</i>).</li>
+<li><b>Це розклад</b> або речення після <b>when / until / as soon as / before / after / if</b>? → <b>present simple</b>.</li>
+</ol>
+
+<h2 id="pairs">4. Порівняй</h2>
+<div class="pair"><div class="pl"><b>I'll cook dinner tonight.</b><br><span class="ua">Ви щойно дізналися, що людині погано, і вирішили зараз (пропозиція).</span></div>
+<div class="pl"><b>I'm going to cook dinner tonight.</b><br><span class="ua">Ви вирішили ще вранці: «Валі погано, тож я приготую».</span></div></div>
+<div class="pair"><div class="evt"><b>It's going to rain any minute now.</b><br><span class="ua">Прогноз: бачу хмари. Дощу ще немає.</span></div>
+<div><b>It's raining.</b><br><span class="ua">Дощ іде вже зараз — це не майбутнє.</span></div></div>
+<div class="pair"><div class="pl"><b>I'm meeting my friend today.</b><br><span class="ua">Домовилися, час відомий.</span></div>
+<div class="pl"><b>I'm going to meet my friend.</b><br><span class="ua">Намір; можливо, ще не домовилися про час.</span></div></div>
+<div class="pair"><div class="pl"><b>He will bear responsibility for this agreement.</b><br><span class="ua">Обіцянка / рішення.</span></div>
+<div class="pl"><b>He's going to bear responsibility.</b><br><span class="ua">План, вже вирішено.</span></div></div>
+
+<h2 id="time">5. when, as soon as, after, before, until (+ if)</h2>
+<p class="lead">Після цих слів — <b>present simple</b>, хоча мова про майбутнє. <b>will</b> залишається в іншій частині речення.</p>
+<table><tr><th>✗ Так не кажемо</th><th>✓ Правильно</th></tr>
+<tr><td class="bad"><s>I'll call you when I will arrive.</s></td><td class="good">I'll call you when I arrive.</td></tr>
+<tr><td class="bad"><s>I would call you when I came.</s> <span class="ua">(це вже інша конструкція — про уявне)</span></td><td class="good">I'll call you when I come.</td></tr>
+<tr><td class="bad"><s>As soon as I will finish, I'll email you.</s></td><td class="good">As soon as I finish, I'll email you.</td></tr>
+<tr><td class="bad"><s>If it will rain, we'll stay home.</s></td><td class="good">If it rains, we'll stay home. <span class="ua">(First conditional — продовжимо в понеділок)</span></td></tr>
+</table>
+
+<h2 id="neg">6. Заперечення й питання</h2>
+<table><tr><th>Форма</th><th>Заперечення</th><th>Питання</th></tr>
+<tr><td><b>will</b></td><td>I <b>won't</b> (= will not) do that.</td><td><b>Will</b> you do that? · <b>Shall</b> we go? <span class="ua">(пропозиція: «Ходімо?»)</span></td></tr>
+<tr><td><b>going to</b></td><td>I'm <b>not going to</b> do that.</td><td><b>Are</b> you going to call him?</td></tr>
+<tr><td><b>present continuous</b></td><td>I'm <b>not going</b> to the party. · I'm <b>not doing</b> that.</td><td><b>Are</b> you meeting her tomorrow?</td></tr>
+<tr><td><b>present simple</b></td><td>The train <b>doesn't</b> leave at 6.</td><td>When <b>does</b> the lesson start?</td></tr>
+</table>
+<div class="tip">💡 <b>I don't do that, and I'm not going to start.</b> — «Я цього не роблю і не збираюся починати». Present simple — звичка зараз, going to — намір на майбутнє.</div>
+
+<h2 id="mist">7. Типові помилки з уроку</h2>
+<table><tr><th>✗</th><th>✓</th><th>Чому</th></tr>
+<tr><td class="bad">Look at the sky! It is raining any minute now.</td><td class="good">It's going to rain any minute now.</td><td>Прогноз за ознаками → going to.</td></tr>
+<tr><td class="bad">Since you're not feeling well, I cooked dinner tonight.</td><td class="good">… I'll cook dinner tonight.</td><td>Пропозиція зараз → will. cooked — це минуле.</td></tr>
+<tr><td class="bad">I'm going to cooking dinner.</td><td class="good">I'm going to cook dinner.</td><td>Після going to — дієслово без -ing.</td></tr>
+<tr><td class="bad">I not going to do it.</td><td class="good">I'm not going to do it.</td><td>Не забуваємо am / is / are.</td></tr>
+<tr><td class="bad">I will promise to do it.</td><td class="good">I promise I'll do it.</td><td>promise — вже зараз; will — у самій обіцянці.</td></tr>
+</table>
+
+<h2 id="signals">8. Слова-підказки</h2>
+<div class="grid">
+<div class="card"><div class="ln evt"><b class="k">will (прогноз)</b>I think · I'm sure · I hope · probably · I believe</div><div class="ln pl"><b class="k">will (рішення / обіцянка)</b>OK, … · I promise · Wait, … · Don't worry, …</div></div>
+<div class="card"><div class="ln evt"><b class="k">going to (ознаки)</b>Look! · Listen! · Be careful!</div><div class="ln pl"><b class="k">going to / present continuous</b>has decided · already booked · already discussed · it's in my calendar · at 10 tomorrow</div></div>
+</div>
+</main>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+</body></html>

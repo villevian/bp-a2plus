@@ -2,7 +2,7 @@
 """A2+ · Grammar · Talking about the future (will / going to / present continuous / present simple).
 After the lesson of 11.12.2026 (ENG HUB rules card + «Let's practice» exercise done together in class).
 1 rules recap · 2 practice like the class exercise (new sentences) · 3 present simple: timetables and after when
-· 4 future in films and series (real lines) · 5 why? · ★6 your week.
+· 4 dialogues (plans 🟢 / events 🩷) · ★5 your week.
 Usage: python3 build_a2p_future_forms.py OUT_FILE [STUDENT_CODE]
 """
 import sys, json, html as H
@@ -46,11 +46,13 @@ S = []
 # ---------- 1 rules ----------
 S.append(("1", '<div class="bsec">Let\'s talk about the future</div>'
  '<p class="ins"><b class="x">1</b>Read the rules from our lesson. <span class="ua">Прочитайте правила з уроку. Наступні вправи — саме на них.</span></p>'
+ '<div class="leg"><span class="pl">🟢 Plans, decisions, arrangements · <i>плани, рішення, домовленості</i></span><span class="evt">🩷 Events and predictions · <i>події, прогнози</i></span></div>'
  '<div class="rules">'
- '<div class="rb"><h4>will</h4><p><b>Decision or offer now:</b> <i>Are you hot? I\'ll open the window.</i></p><p><b>Promise:</b> <i>I\'ll send it today, I promise.</i></p><p><b>Opinion / prediction</b> (I think, I\'m sure, probably): <i>I think it will rain tomorrow.</i></p></div>'
- '<div class="rb"><h4>going to</h4><p><b>Plan, decided before:</b> <i>We\'re going to organise a party this weekend.</i></p><p><b>Prediction — I can see it now:</b> <i>Look at those clouds! It\'s going to rain.</i></p><p class="m">In speech: <b>gonna</b> = going to</p></div>'
- '<div class="rb"><h4>present continuous</h4><p><b>Arrangement</b> — time, place, other people, it\'s in the calendar: <i>We\'re meeting at the coffee shop at 3 pm. I\'m flying to Paris tomorrow.</i></p></div>'
- '<div class="rb"><h4>present simple</h4><p><b>Timetable:</b> <i>The train leaves at 6 pm.</i></p><p><b>After when, as soon as, before, after, until:</b> <i>I\'ll call you when I arrive.</i> (not <s>when I will arrive</s>)</p></div>'
+ '<div class="rb"><h4>will</h4><p class="pl"><b>Decision or offer now:</b> <i>Are you hot? I\'ll open the window.</i></p><p class="pl"><b>Promise:</b> <i>I\'ll send it today, I promise.</i></p><p class="evt"><b>Opinion / prediction</b> (I think, I\'m sure, probably): <i>I think it will rain tomorrow.</i></p></div>'
+ '<div class="rb"><h4>going to</h4><p class="pl"><b>Plan, decided before:</b> <i>We\'re going to organise a party this weekend.</i></p><p class="evt"><b>Prediction — I can see it now:</b> <i>Look at those clouds! It\'s going to rain.</i></p><p class="m">In speech: <b>gonna</b> = going to</p></div>'
+ '<div class="rb"><h4>present continuous</h4><p class="pl"><b>Arrangement</b> — time, place, other people, it\'s in the calendar: <i>We\'re meeting at the coffee shop at 3 pm. I\'m flying to Paris tomorrow.</i></p></div>'
+ '<div class="rb"><h4>present simple</h4><p class="pl"><b>Timetable:</b> <i>The train leaves at 6 pm.</i></p><p class="evt"><b>Event after when, as soon as, before, after, until:</b> <i>I\'ll call you when I arrive.</i> (not <s>when I will arrive</s>)</p></div>'
+ '<p class="m">📘 Full explanation: <a href="https://villevian.github.io/bp-a2plus/grammar/future.html" target="_blank">Grammar · Talking about the future</a></p>'
  '</div>'
  '<div class="card">🔑 <b>Signal words</b> · <span class="ua">слова-підказки</span>: <i>I think / I\'m sure / probably</i> → will · <i>Look! / Listen!</i> → going to · <i>has decided / already discussed / booked</i> → going to або present continuous · <i>I promise / OK, …</i> → will</div>'))
 
@@ -95,41 +97,54 @@ S.append(("3", '<div class="bsec">Present simple for the future</div>'
  '<p class="ins"><b class="x">3</b>Timetables, and after <b>when, as soon as, before, until</b>. Write ONE word. '
  '<span class="ua">Розклад і речення після when / before / until — тут майбутнє, але без will.</span></p>' + rows + ctl("t3")))
 
-# ---------- 4 films ----------
-F = [("The Terminator", "1984", "film", "The Terminator can't get into the police station. Before he leaves, he tells the officer:", "I ___ (be) back.", forms("will be"), "prom", "I'll be back."),
-     ("Jaws", "1975", "film", "Chief Brody sees the giant shark for the first time. He walks back to the captain and says:", "You ___ (need) a bigger boat.", forms("are going to need"), "evid", "You're gonna need a bigger boat."),
-     ("The Godfather", "1972", "film", "Don Corleone already has a plan to help his godson. He says:", "I ___ (make) him an offer he can't refuse.", forms("am going to make"), "plan", "I'm gonna make him an offer he can't refuse."),
-     ("When Harry Met Sally…", "1989", "film", "In a café, a woman watches Sally at the next table. The waiter comes, and she decides:", "I ___ (have) what she's having.", forms("will have"), "dec", "I'll have what she's having."),
-     ("The Lord of the Rings: The Fellowship of the Ring", "2001", "film", "Everybody at the meeting is arguing. Suddenly Frodo stands up and decides:", "I ___ (take) the Ring to Mordor.", forms("will take"), "dec", "I will take the Ring to Mordor."),
-     ("Titanic", "1997", "film", "In the cold water, Rose holds Jack's hand and promises:", "I ___ (never / let) go, Jack.", forms("will never let"), "prom", "I'll never let go, Jack."),
-     ("Star Wars: The Empire Strikes Back", "1980", "film", "Darth Vader asks Luke to join him. Luke answers immediately:", "I ___ (never / join) you!", forms("will never join"), "dec", "I'll never join you!"),
-     ("E.T. the Extra-Terrestrial", "1982", "film", "E.T. is going home. He touches Elliott's head and promises:", "I ___ (be) right here.", forms("will be"), "prom", "I'll be right here."),
-     ("Mean Girls", "2004", "film", "The popular girls stop their car next to Cady. They already have plans for the afternoon:", "Get in, loser. We ___ (go) shopping.", forms("are going"), "arr", "Get in, loser. We're going shopping."),
-     ("The Hobbit: An Unexpected Journey", "2012", "film", "Bilbo has signed the contract. He runs out of his house and shouts to his neighbours:", "I ___ (go) on an adventure!", forms("am going"), "arr", "I'm going on an adventure!"),
-     ("Back to the Future", "1985", "film", "Doc explains how his time machine works:", "When this car ___ (hit) 88 miles per hour… (the rest of the line is not for class 🙂)", ["hits"], "tt", "When this baby hits 88 miles per hour… («baby» = his car)"),
-     ("Back to the Future", "1985", "film", "At the end of the film, Marty says they need a road to fly. Doc answers:", "Roads? Where we ___ (go), we don't need roads.", forms("are going"), "arr", "Roads? Where we're going, we don't need roads."),
-     ("Casablanca", "1942", "film", "Rick says goodbye to Ilsa at the airport. They will not be together, but he believes:", "We ___ (always / have) Paris.", forms("will always have"), "pred", "We'll always have Paris."),
-     ("Game of Thrones", "2011–2019", "series", "The motto of the Stark family. Everyone in the North knows that the cold, dangerous season is near — they can feel it:", "Winter ___ (come).", forms("is coming"), "evid", "Winter is coming.")]
-rows = ""
-OPTS = list(R.values())
-for n, (title, yr, kind, ctx, line, acc, rule, real) in enumerate(F, 1):
-    k = "f4_%d" % n; kw = "w5_%d" % n
-    K[k] = with_subj(line, acc); K[kw] = [R[rule]]
-    HINT[k] = "Прочитайте ситуацію ще раз: це рішення зараз, обіцянка, план, ознаки чи домовленість? Подивіться правила в кроці 1."
-    WHY[k] = "У фільмі: «%s»" % e(real)
-    HINT[kw] = "Що відбувається в ситуації? Людина вирішує зараз, обіцяє, має план, бачить ознаки чи вже домовилася?"
-    WHY[kw] = "✓"
-    parts = line.split("___")
-    gap = parts[0] + inp(k, 170, "…") + parts[1]
-    q = "%s %s" % (title, yr)
-    rows += ('<div class="film"><div class="ft">🎬 <b>%s</b> <span class="yr">(%s, %s)</span> <a class="yt" href="https://www.youtube.com/results?search_query=%s" target="_blank">▶ find the scene</a></div>'
-             '<p class="ctx">%s</p><p class="line">%d. “%s”</p>%s'
-             '<p class="why">Why? %s</p>%s</div>') % (e(title), kind, yr, e((q + " " + real.split("…")[0]).replace(" ", "+")), e(ctx), n, gap, fb(k), sel(kw, OPTS, 330), fb(kw))
-S.append(("4", '<div class="bsec">The future in films and series</div>'
- '<p class="ins"><b class="x">4</b>These are real lines from famous films and one series. Read the situation, write the verb in the right future form, then choose <b>why</b>. '
- '<span class="ua">Це справжні фрази з відомих фільмів і серіалу. Прочитайте ситуацію, напишіть дієслово в потрібній формі майбутнього і оберіть, чому саме так. Після перевірки побачите, як звучить фраза у фільмі. Сцену можна знайти на YouTube.</span></p>'
- '<div class="card">🗣 In films people often say <b>gonna</b> = going to: <i>You\'re gonna need a bigger boat.</i> In the exercise you can write <b>going to</b> or <b>gonna</b>.</div>'
- + rows + ctl("f4") + '<div style="margin-top:8px">' + ctl("w5") + '</div>'))
+# ---------- 4 dialogues ----------
+G, P_ = "🟢", "🩷"
+DLG = [
+ ("A", "Planning the week", "Larysa and her colleague Marta, at the office", [
+  ("Marta", "Are you free on Thursday afternoon?", []),
+  ("Larysa", "No, sorry. I ___ (meet) a client at 3. It's in my calendar.", [(forms("am meeting", "am going to meet"), G, "Час, людина, календар — це не рішення зараз і не прогноз.", "🟢 Домовленість у календарі → I'm meeting.")]),
+  ("Marta", "And on Friday?", []),
+  ("Larysa", "Friday is fine. Oh, wait — the court hearing ___ (start) at 10.", [(["starts"], G, "Це розклад суду.", "🟢 Розклад → present simple: starts.")]),
+  ("Marta", "OK, then I ___ (send) you an invitation for Friday at 2.", [(forms("will send"), G, "Марта вирішує прямо зараз, під час розмови.", "🟢 Рішення в момент розмови → I'll send.")]),
+  ("Larysa", "Great. I ___ (call) you as soon as the hearing ___ (finish).", [(forms("will call"), G, "Це обіцянка зараз.", "🟢 Обіцянка → I'll call."), (["finishes"], P_, "Після as soon as — не will. І не забудьте про it.", "🩷 Після as soon as → present simple: finishes.")])]),
+ ("B", "An evening at home", "Larysa and her daughter", [
+  ("Daughter", "Mum, look at those black clouds! It ___ (rain).", [(forms("is going to rain"), P_, "Look! — є ознаки прямо зараз.", "🩷 Прогноз за ознаками → it's going to rain.")]),
+  ("Larysa", "Oh no, the car windows are open! I ___ (go) and close them.", [(forms("will go"), G, "Вирішила щойно, побачивши хмари.", "🟢 Спонтанне рішення → I'll go.")]),
+  ("Daughter", "What are your plans for the weekend?", []),
+  ("Larysa", "I ___ (clean) the flat on Saturday. I decided this morning.", [(forms("am going to clean"), G, "I decided this morning — рішення вже було раніше.", "🟢 Вирішила раніше → I'm going to clean.")]),
+  ("Daughter", "Don't forget: we ___ (have) lunch with Grandma on Sunday at one!", [(forms("are having", "are going to have"), G, "Час, людина, домовилися заздалегідь.", "🟢 Домовленість → we're having.")]),
+  ("Larysa", "Of course! I think she ___ (love) the cake.", [(forms("will love"), P_, "I think — це думка, доказів немає.", "🩷 I think + will: прогноз-думка.")])]),
+ ("C", "A call with a client", "Larysa and her client, Mr Silva", [
+  ("Mr Silva", "Can you prepare the contract by Monday?", []),
+  ("Larysa", "Yes, I ___ (prepare) it by Monday, I promise.", [(forms("will prepare"), G, "I promise — що це?", "🟢 Обіцянка → I'll prepare.")]),
+  ("Mr Silva", "Do you think the court ___ (accept) our documents?", [(forms("will accept"), P_, "Do you think — питаємо думку про майбутнє.", "🩷 Думка-прогноз → will accept.")]),
+  ("Larysa", "I'm sure it ___ (accept) them. Everything is correct.", [(forms("will accept"), P_, "I'm sure — впевненість, думка.", "🩷 I'm sure + will.")]),
+  ("Mr Silva", "Good. Please call me when you ___ (get) the decision.", [(["get"], P_, "Після when — не will.", "🩷 Після when → present simple: get.")]),
+  ("Larysa", "Of course. And just so you know: I ___ (not / take) any new cases this month — I've already decided.", [(forms("am not going to take"), G, "I've already decided — рішення вже прийняте. Не забудьте am.", "🟢 Вирішила раніше → I'm not going to take.")])]),
+ ("D", "Saying no", "Larysa and her friend Ana", [
+  ("Ana", "We ___ (go) to a party tonight — the table is booked. Come with us!", [(forms("are going"), G, "Столик заброньовано — домовленість.", "🟢 Домовленість → we're going.")]),
+  ("Larysa", "A party all night? No, I ___ (not / do) that. I need sleep.", [(forms("am not doing", "am not going to do", "will not do"), G, "Як на уроці: «я цього не робитиму, не розраховуй».", "🟢 Відмова від плану → I'm not doing that (як на уроці). Також можна I'm not going to do / I won't do.")]),
+  ("Ana", "OK… Will you come next time?", []),
+  ("Larysa", "Maybe. I ___ (tell) you on Friday.", [(forms("will tell"), G, "Вирішує й обіцяє зараз.", "🟢 Обіцянка / рішення зараз → I'll tell.")]),
+  ("Ana", "Shall we have coffee tomorrow instead?", []),
+  ("Larysa", "Good idea! I ___ (finish) work at 5 every day, so let's meet at 5:30.", [(["finish"], G, "every day — це розклад, рутина.", "🟢 Розклад, рутина → present simple: finish.")])])]
+rows = ""; n = 0
+for letter, title, who, lines in DLG:
+    body = ""
+    for sp, text, gaps in lines:
+        parts = text.split("___"); html_line = parts[0]
+        for gi, (acc, cat, h, w) in enumerate(gaps):
+            n += 1; k = "d4_%d" % n
+            K[k] = with_subj(parts[gi] + "___", acc)
+            HINT[k] = h; WHY[k] = w
+            html_line += inp(k, 170, "…") + parts[gi + 1]
+        fbs = "".join(fb("d4_%d" % (n - len(gaps) + j + 1)) for j in range(len(gaps)))
+        body += '<div class="dl%s"><b class="sp">%s</b><span>%s</span>%s</div>' % (" me" if sp == "Larysa" else "", e(sp), html_line, fbs)
+    rows += '<div class="dlg"><div class="dh"><b>Dialogue %s · %s</b> <span>%s</span></div>%s</div>' % (letter, title, e(who), body)
+S.append(("4", '<div class="bsec">Future in real conversations</div>'
+ '<p class="ins"><b class="x">4</b>Read the dialogues. Write the verb in the right future form. After checking, read each dialogue aloud — you are Larysa. '
+ '<span class="ua">Прочитайте діалоги й напишіть дієслово в потрібній формі майбутнього. Після перевірки прочитайте кожен діалог уголос — ви Лариса. 🟢 — план чи рішення, 🩷 — подія чи прогноз: так буде в поясненні після перевірки.</span></p>'
+ + rows + ctl("d4")))
 
 # ---------- ★5 your week ----------
 S.append(("★5", '<div class="bsec">★ Your week</div>'
@@ -144,9 +159,9 @@ S.append(("★5", '<div class="bsec">★ Your week</div>'
 
 JS = r"""document.head.insertAdjacentHTML("beforeend",`<style>
 .rules{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}@media(max-width:640px){.rules{grid-template-columns:1fr}}
-.rb{background:#e6f4f4;border-radius:14px;padding:10px 14px}.rb h4{margin:0 0 4px;font-size:20px;color:#2b8185;text-transform:uppercase}.rb p{margin:4px 0}.rb .m{color:#4d5a62;font-size:14.5px}
+.rb{background:#fff;border:1px solid #dfe8e8;border-radius:14px;padding:10px 14px}.rb p.pl,.rb p.evt{border-radius:8px;padding:6px 9px}.pl{background:#dff6ee}.evt{background:#fde8f1}.leg{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.leg span{border-radius:10px;padding:6px 12px;font-weight:600;font-size:15px}.rb h4{margin:0 0 4px;font-size:20px;color:#2b8185;text-transform:uppercase}.rb p{margin:4px 0}.rb .m{color:#4d5a62;font-size:14.5px}
 .card{background:#effafa;border:1.5px dashed #3fa9ad;border-radius:8px;padding:10px 14px;margin:12px 0}
-.film{background:#fff;border:1px solid #dfe8e8;border-radius:14px;padding:12px 16px;margin:12px 0}
+.dlg{background:#fff;border:1px solid #dfe8e8;border-radius:14px;padding:10px 14px;margin:14px 0}.dh{margin-bottom:6px}.dh span{color:#6b7780;font-size:14px}.dl{margin:8px 0;padding:8px 10px;border-radius:12px;background:#f6f8f8}.dl.me{background:#eef8f8}.sp{display:block;font-size:13px;color:#2b8185}.film{background:#fff;border:1px solid #dfe8e8;border-radius:14px;padding:12px 16px;margin:12px 0}
 .ft{font-size:16.5px}.yr{color:#6b7780;font-size:14px}.yt{float:right;font-size:13.5px;color:#2b8185;text-decoration:none;border:1px solid #3fa9ad;border-radius:999px;padding:3px 10px}
 .ctx{margin:6px 0;color:#33434d}.line{margin:6px 0;font-size:18px}.why{margin:10px 0 4px;font-size:14.5px;color:#2b8185;font-weight:600}
 select.g{max-width:100%}textarea.g{overflow:hidden;resize:vertical}
@@ -164,8 +179,8 @@ window.afterFill=()=>{document.querySelectorAll("textarea.g").forEach(grow)};
   await orig();b.textContent="Надіслано ✓ · Надіслати ще раз";warned=false}})();
 """.replace("__HINT__", json.dumps(HINT, ensure_ascii=False)).replace("__WHY__", json.dumps(WHY, ensure_ascii=False))
 
-SK = {"p2": "grammar:Future forms", "t3": "grammar:Future forms", "f4": "grammar:Future forms", "w5": "grammar:Future forms"}
-html = page("G", "Talking about the future", "GRAMMAR", "Я розумію, коли кажу will, going to, present continuous або present simple про майбутнє, і чую це в живій мові.",
+SK = {"p2": "grammar:Future forms", "t3": "grammar:Future forms", "d4": "grammar:Future forms"}
+html = page("G", "Talking about the future", "GRAMMAR", "Я розумію, коли кажу will, going to, present continuous або present simple про майбутнє, і впізнаю це в живих діалогах.",
             "BP A2+ Grammar · Future forms (will / going to)", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=JS, skills=SK)
 UA = [(">Check<", ">Перевірити<"), ("Next step", "Наступний крок"), ("Send to my teacher", "Надіслати вчительці"), ("Well done", "Чудово"),
       ("Vocabulary of this lesson", "Головне з теми"), ("click to hide / show", "натисніть, щоб сховати / показати"), ("Try again", "Спробуйте ще раз"),
