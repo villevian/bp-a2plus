@@ -13,7 +13,7 @@ U = [
   ("1.4", "Work skills: Talking about people and roles", "Video: What do you do? · Talking about people and roles in a team", "kept", "ready"),
   ("1.5", "Business workshop: We want to meet you…", "A company webpage · Arranging to meet on a video call · Talking about your job", "updated", "ready")]),
  ("2", "Doing business", [
-  ("2.1", "Orders and deliveries", "Vocabulary: orders and deliveries · Things you can and can’t count (much / many / a lot of / some / any) · Listening: TechBox warehouse · Asking about quantities", "updated", "ready"),
+  ("2.1", "Orders and deliveries", "Vocabulary: orders and deliveries · Things you can and can’t count · December: Black Friday, parcels and New Year gifts for the team", "updated", "ready"),
   ("2.2", "Placing orders", "Vocabulary: an order by phone · can / can’t · Placing a simple order (call, chat or video call)", "updated", "soon"),
   ("2.3", "Enquiries", "Reading: FAQs · there is / there are · Replying to a customer enquiry", "both", "soon", "A response to an email enquiry"),
   ("2.4", "Work skills: Making agreements", "Video: Agreeing contract details · Making a simple business agreement", "kept", "soon"),
