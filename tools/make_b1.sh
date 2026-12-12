@@ -16,6 +16,7 @@ build() { D=$1; C=$2
   python3 build_b1_1-3_flip.py $D/lessons/1-3/all $C >/dev/null
   python3 build_b1_1-3.py $D/lessons/1-3/all $C >/dev/null
   python3 build_b1_1-3_hw.py $D/lessons/1-3/all $C >/dev/null
+  python3 build_b1_2-1.py $D/lessons/2-1/all $C >/dev/null
   python3 build_b1_4-2.py $D/lessons/4-2/all $C >/dev/null
   python3 build_b1_4-3.py $D/lessons/4-3/all $C >/dev/null
   python3 build_b1_4-4.py $D/lessons/4-4/all $C >/dev/null

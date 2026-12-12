@@ -292,7 +292,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const rpc=(f,b)=>fetch(SB+"/rest/v1/rpc/"+f,{method:"POST",headers:{apikey:SK,"Content-Type":"application/json"},body:JSON.stringify(b)})
  .then(async r=>{const t=await r.text();if(!r.ok){let m=t;try{m=JSON.parse(t).message||t}catch(e){}throw new Error(m||("HTTP "+r.status))}return t?JSON.parse(t):null});
-const NM={flip:"Before class",lesson:"Lesson",hw:"Homework",words:"Video words",clean:"Clean your English",extra:"Extra practice",games:"Speaking & games",present:"Presentation kit",speak:"Speaking practice",drill:"Vocabulary drill",review:"Grammar review",urev:"Unit review",fclass:"In class (flipped)",test:"Unit test",finish:"Finish at home"};
+const NM={flip:"Before class",miltech:"Lesson A · MilTech",saas:"Lesson B · SaaS",lesson:"Lesson",hw:"Homework",words:"Video words",clean:"Clean your English",extra:"Extra practice",games:"Speaking & games",present:"Presentation kit",speak:"Speaking practice",drill:"Vocabulary drill",review:"Grammar review",urev:"Unit review",fclass:"In class (flipped)",test:"Unit test",finish:"Finish at home"};
 const path=(n,tr,p)=>`lessons/${n.replace(".","-").toLowerCase()}/${tr}/${p}.html?v=${D.build}`;
 const dnum=v=>(String(v).trim()!==""&&Number.isFinite(Number(v)))?Number(v):null;
 function dt(v){ if(!v) return null; const s=String(v); const d=new Date(/^\d{4}-\d{2}-\d{2}$/.test(s)?s+"T12:00":s); return isNaN(d)?null:d; }
