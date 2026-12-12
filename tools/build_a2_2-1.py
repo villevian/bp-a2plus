@@ -21,34 +21,34 @@ s1 = ('<div class="bsec">Lead-in</div><p class="ins"><b class="x">1</b>Do you or
       '<div class="card">💬 <i>I order … from … · In December I usually order gifts … · I get my parcels at a parcel locker / at home · I never order …</i></div>' + ta("l1", "I often order … from …", 60))
 
 # 2A verbs or nouns
-TXT2 = ('<div class="web"><div class="hero"><h3>📦 What is Parcelly?</h3></div><div class="in">Parcelly ¹<b>delivers</b> parcels from online shops to your door or to a parcel locker near you. '
-        'You can ²<b>order</b> in any online shop — just choose Parcelly at checkout. Choose your gifts and place your ³<b>order</b>. The ⁴<b>supplier</b> packs your parcel and our courier '
-        '⁵<b>delivers</b> it in 1–2 days. We make ⁶<b>deliveries</b> every day, also on Sundays — even on Black Friday!</div></div>')
+TXT2 = ('<div class="web"><div class="hero"><h3>📦 What is Nova Poshta?</h3></div><div class="in">Nova Poshta is a real Ukrainian company. It ¹<b>delivers</b> parcels from online shops to your door, to a branch or to a parcel locker. '
+        'You can ²<b>order</b> in an online shop and choose Nova Poshta at checkout. Choose your gifts and place your ³<b>order</b>. The ⁴<b>supplier</b> packs your parcel and a courier '
+        '⁵<b>delivers</b> it. The company makes ⁶<b>deliveries</b> every day — and December is the busiest month!</div></div>')
 A2 = ["verb", "verb", "noun", "noun", "verb", "noun"]
 for i, a in enumerate(A2): K["v2_%d" % (i + 1)] = [a]
 s2 = ('<div class="bsec">Vocabulary <span class="sub">Orders and deliveries</span></div><p class="ins"><b class="x">2</b><b>A</b> Read the text. Are the words in bold verbs or nouns? '
       + ua("Слова в тексті — дієслова (verb) чи іменники (noun)?") + '</p>' + TXT2 +
       "".join('<div class="row">%s %s %s%s</div>' % ("¹²³⁴⁵⁶"[i], w, radio("v2_%d" % (i + 1), ["verb", "noun"]), fb("v2_%d" % (i + 1))) for i, w in enumerate(["delivers", "order", "order", "supplier", "delivers", "deliveries"])) + ctl("v2", "chkRad"))
-B2 = [("In December we often ___ gifts online. It’s quick and easy.", ["order"]), ("Parcelly ___ parcels to homes, offices and parcel lockers.", ["delivers"]),
-      ("Parcelly makes thousands of ___ every day in December.", ["deliveries"]), ("Parcelly isn’t a gift ___ — it’s a delivery service.", ["supplier"]),
+B2 = [("In December we often ___ gifts online. It’s quick and easy.", ["order"]), ("Nova Poshta ___ parcels to homes, offices and parcel lockers.", ["delivers"]),
+      ("Nova Poshta makes millions of ___ every December.", ["deliveries"]), ("Nova Poshta isn’t a gift ___ — it’s a delivery service.", ["supplier"]),
       ("BrightCode places a big ___ for New Year gifts every December.", ["order"])]
 for i, (_, a) in enumerate(B2): K["v2b_%d" % (i + 1)] = a
-s3 = ('<div class="bsec">Vocabulary</div><p class="ins"><b class="x">2</b><b>B</b> Complete the sentences about Parcelly with the correct form of the words in 2A. '
+s3 = ('<div class="bsec">Vocabulary</div><p class="ins"><b class="x">2</b><b>B</b> Complete the sentences about Nova Poshta with the correct form of the words in 2A. '
       + ua("Встав слово з 2A у правильній формі: order / delivers / deliveries / supplier.") + '</p>' +
       "".join('<div class="row">%d %s%s</div>' % (i + 1, q.replace("___", inp("v2b_%d" % (i + 1), 140)), fb("v2b_%d" % (i + 1))) for i, (q, _) in enumerate(B2)) + ctl("v2b"))
 
-# 3 Reading — Parcelly sorting centre in December
-PARA = ["We sort the parcels and send them to homes, offices and parcel lockers all over Ukraine. Online shops send their orders to us in the evening. In December we don’t have <b>much time</b> to deliver <b>an order</b> — people want their gifts fast!",
-        "In December about six hundred people work here — usually it’s three hundred. It’s <b>a big centre</b>. We work twenty-four hours a day before New Year.",
-        "Black Friday is our busiest day. We get <b>a lot of parcels</b>: clothes, phones, toys and food. People also ask for <b>some information</b> about their parcels in our app — the chat never stops!",
-        "It depends on the person. For example, a lot of people order <b>a gift</b> and <b>some chocolate</b> for friends. <b>Not many people</b> go to the post office now — they love parcel lockers."]
-QS3 = [("a", "What do people order?"), ("b", "What does a sorting centre do?"), ("c", "What’s Black Friday like for you?"), ("d", "How many people work at the centre in December?")]
+# 3 Reading — Nova Poshta in December (real facts)
+PARA = ["Terminals sort the parcels and send them to branches and parcel lockers. A big terminal can sort 20,000–50,000 parcels an hour. In December there isn’t <b>much time</b> to deliver <b>an order</b> — people want their gifts fast!",
+        "The company has a December tradition: office workers go to help at branches, at terminals, as couriers and in the contact centre. In 2025 about 1,000 colleagues joined. It’s <b>a big team</b>!",
+        "22 December 2025 was a record day: Nova Poshta processed over 2.4 million parcels — <b>a lot of parcels</b> in one day! People also ask for <b>some information</b> about their parcels in the app.",
+        "Ukrainians often send clothes, things for the home and cosmetics. A lot of people order <b>a gift</b> and <b>some chocolate</b> for friends. <b>Not many people</b> want to wait in a queue — Nova Poshta has over 34,000 parcel lockers, the most in Europe."]
+QS3 = [("a", "What do people send?"), ("b", "What does a terminal do?"), ("c", "What happened on 22 December 2025?"), ("d", "Who helps in December?")]
 ANS3 = ["b", "d", "c", "a"]
 for i, a in enumerate(ANS3): K["r3_%d" % (i + 1)] = [a]
-WH = ('<div class="web"><div class="bar">🔒 parcelly.ua/blog/december</div><div class="in"><b>🎄 Inside our Kyiv sorting centre in December — Olha Kravets, Operations Manager</b>' +
+WH = ('<div class="web"><div class="bar">🎄 Nova Poshta in December — a real Ukrainian company</div><div class="in"><b>📦 Nova Poshta: how the biggest delivery company in Ukraine works in December</b>' +
       "".join('<p><b>%d</b> %s %s%s</p>' % (i + 1, sel("r3_%d" % (i + 1), ["a", "b", "c", "d"], 60), p, fb("r3_%d" % (i + 1))) for i, p in enumerate(PARA)) + '</div></div>')
-s4 = ('<div class="bsec">Reading</div><p class="ins"><b class="x">3</b>Read the Parcelly blog post. Match the questions (a–d) with the paragraphs (1–4). '
-      + ua("Прочитай пост у блозі Parcelly про грудень. Яке питання (a–d) до якого абзацу (1–4)?") + '</p>' +
+s4 = ('<div class="bsec">Reading</div><p class="ins"><b class="x">3</b>Read about Nova Poshta. Match the questions (a–d) with the paragraphs (1–4). '
+      + ua("Прочитай про Нову пошту в грудні (реальні факти). Яке питання (a–d) до якого абзацу (1–4)?") + '</p>' +
       '<div class="card">' + "".join('<div><b>%s</b> %s</div>' % q for q in QS3) + '</div>' + WH + ctl("r3"))
 
 # Grammar box + 4A
@@ -56,7 +56,7 @@ GB = ('<div class="gbox"><div class="gh">Things you can and can’t count</div>'
       '<p><b>Things you can count</b> (a gift → gifts)<br><b>A</b> gift, <b>an</b> order, <b>a</b> parcel<br><b>How many</b> gifts do you need?<br>We have <b>a lot of / (not) many / some</b> boxes.<br>We don’t have <b>any</b> calendars.</p>'
       '<p><b>Things you can’t count</b> (no a / an, no -s)<br><b>some / a lot of / not much</b> + chocolate, coffee, information, money, time<br><b>How much</b> money do you spend on gifts?<br>We spend <b>a lot of</b> money. / We don’t spend <b>much</b> money. / We don’t spend <b>any</b> money.</p>'
       '<p class="ua">🇺🇦 chocolate, coffee, information, money, time — незлічувані: без a / an і без -s.</p></div>')
-W4 = ["time", "order", "centre", "parcels", "information", "gift", "chocolate", "people"]
+W4 = ["time", "order", "team", "parcels", "information", "gift", "chocolate", "people"]
 A4 = ["U", "C", "C", "C", "U", "C", "U", "C"]
 for i, a in enumerate(A4): K["g4_%d" % (i + 1)] = [a]
 s5 = ('<div class="bsec">Communicative grammar</div>' + GB + '<p class="ins"><b class="x">4</b><b>A</b> Look at the words in bold in Exercise 3. Write (C) for things you can count or (U) for things you can’t count. '
@@ -91,23 +91,24 @@ s8 = ('<div class="bsec">Communicative grammar</div><p class="ins"><b class="x">
       + ua("many — злічуване (people, emails, hours), much — незлічуване (money, time, coffee).") + '</p>' + rows + ctl("q6"))
 
 # 7 Listening (instead of the book video)
-AUD = ('<div class="aud"><b>🔊 2.1.1 Parcelly: Black Friday and the New Year rush</b> (≈ 1 min 30 sec)<br><audio controls preload="none" src="../audio/2-1-1.mp3" style="width:100%;max-width:520px"></audio>'
-       '<p class="hint">Olha Kravets, Operations Manager at Parcelly, talks about December.</p></div>')
-K["l7a"] = ["It delivers parcels from online shops."]
-s9 = ('<div class="bsec">Listening <span class="sub">Parcelly</span></div><p class="ins"><b class="x">7</b><b>A</b> Listen to the introduction. What does Parcelly do? '
-      + ua("Послухай початок. Чим займається Parcelly?") + '</p>' + AUD +
-      radio("l7a", ["It delivers parcels from online shops.", "It sells gifts online.", "It makes apps for shops."]) + fb("l7a") + ctl("l7a", "chkRad"))
-N7 = [("They work with around ", " online shops.", ["2,000", "2000", "two thousand", "2 000"]), ("In December, ", " people work at the Kyiv centre.", ["600", "six hundred"]),
-      ("On a normal December day they deliver ", " parcels.", ["40,000", "40000", "forty thousand", "40 000"]), ("They have over ", " parcel lockers.", ["3,000", "3000", "three thousand", "3 000"]),
-      ("A courier delivers about ", " parcels a day.", ["120", "a hundred and twenty", "one hundred and twenty"]), ("On Black Friday they get ", " parcels and ", ["80,000", "80000", "eighty thousand", "80 000"]), ("", " messages in the app chat.", ["5,000", "5000", "five thousand", "5 000"])]
+AUD = ('<div class="aud"><b>🔊 2.1.1 Nova Poshta: a real Ukrainian success story</b> (≈ 1 min 30 sec)<br><audio controls preload="none" src="../audio/2-1-1.mp3" style="width:100%;max-width:520px"></audio>'
+       '<p class="hint">A short podcast about the real company Nova Poshta.</p></div>')
+K["l7a"] = ["It’s Ukraine’s leading delivery company."]
+s9 = ('<div class="bsec">Listening <span class="sub">Nova Poshta</span></div><p class="ins"><b class="x">7</b><b>A</b> Listen to the introduction. What is Nova Poshta? '
+      + ua("Послухай початок. Що таке Нова пошта?") + '</p>' + AUD +
+      radio("l7a", ["It’s Ukraine’s leading delivery company.", "It’s an online gift shop.", "It’s a Polish bank."]) + fb("l7a") + ctl("l7a", "chkRad"))
+N7 = [("In 2025 Nova Poshta delivered ", " parcels.", ["522 million", "522,000,000", "522 000 000"]), ("", " of them were international.", ["29 million", "29,000,000"]),
+      ("It has almost ", " branches in Ukraine", ["16,000", "16000", "sixteen thousand", "16 000"]), (" and over ", " parcel lockers.", ["34,000", "34000", "thirty-four thousand", "34 000"]),
+      ("On its record day it processed ", " parcels.", ["2.4 million", "2,4 million"]), (" In December, about ", " office workers help at branches.", ["1,000", "1000", "a thousand", "one thousand", "1 000"]),
+      (" In 2025 it delivered ", " parcels for the military — free.", ["2.7 million", "2,7 million"])]
 for i, (_, _, a) in enumerate(N7): K["l7b_%d" % (i + 1)] = a
 txt = "".join('%s<sup>%d</sup>%s%s' % (a, i + 1, inp("l7b_%d" % (i + 1), 90), b) for i, (a, b, _) in enumerate(N7))
 s10 = ('<div class="bsec">Listening</div><p class="ins"><b class="x">7</b><b>B</b> Listen to the complete interview. Complete the information about the company with numbers. '
        + ua("Послухай усе інтерв’ю. Впиши числа.") + '</p>' + AUD + '<div class="card" style="line-height:2.3">' + txt + '</div>' + ctl("l7b"))
-C7 = [("Olha is ", ["Operations Manager", "CEO"], " at Parcelly."), ("Parcelly has sorting centres in Kyiv and ", ["Lviv", "Odesa"], "."), ("In December the most popular parcels are ", ["gifts", "documents"], "."),
-      ("In December they ", ["hire a lot of", "don’t hire many"], " new people."), ("Parcelly likes to work with ", ["local", "international"], " couriers."),
-      ("Olha speaks to ", ["online shops", "drivers"], " on the phone every morning."), ("Most new orders arrive in the ", ["evening", "morning"], "."), ("Most people choose ", ["parcel lockers", "home delivery"], ".")]
-ANS7 = ["Operations Manager", "Lviv", "gifts", "hire a lot of", "local", "online shops", "evening", "parcel lockers"]
+C7 = [("Nova Poshta is a company from ", ["Ukraine", "Poland"], "."), ("It has the most parcel lockers in ", ["Europe", "the world"], "."), ("Before New Year people often sent ", ["clothes", "phones"], ", things for the home and cosmetics."),
+      ("In December office workers ", ["help at branches", "stay at home"], "."), ("A big terminal can sort 50,000 parcels ", ["an hour", "a week"], "."),
+      ("The mega parcel locker No. 77777 is in ", ["Kyiv", "Lviv"], "."), ("Parcels for the military go ", ["at the company’s expense", "for a big fee"], "."), ("Nova Post also has branches ", ["in Europe", "in Asia"], ".")]
+ANS7 = ["Ukraine", "Europe", "clothes", "help at branches", "an hour", "Kyiv", "at the company’s expense", "in Europe"]
 for i, a in enumerate(ANS7): K["l7c_%d" % (i + 1)] = [a]
 s11 = ('<div class="bsec">Listening</div><p class="ins"><b class="x">7</b><b>C</b> Listen again. Choose the correct option. ' + ua("Послухай ще раз. Обери правильний варіант.") + '</p>' + AUD +
        "".join('<div class="row">%d %s%s%s%s</div>' % (i + 1, a, sel("l7c_%d" % (i + 1), o, 170), b, fb("l7c_%d" % (i + 1))) for i, (a, o, b) in enumerate(C7)) + ctl("l7c"))
@@ -131,5 +132,5 @@ XJS = r"""document.head.insertAdjacentHTML("beforeend",`<style>.ua{display:block
 secs = [("1", s1), ("2A", s2), ("2B", s3), ("3", s4), ("4A", s5), ("4B", s6), ("5", s7), ("6", s8), ("7A", s9), ("7B", s10), ("7C", s11), ("8A", s12), ("8B", s13)]
 SK = {"v2": "vocabulary", "v2b": "vocabulary", "r3": "reading", "g4": "grammar:Countable and uncountable", "g4b": "grammar:Countable and uncountable", "g5": "grammar:a / an / some", "q6": "grammar:How much / How many", "l7a": "listening", "l7b": "listening", "l7c": "listening"}
 h_ = page("2.1", "Orders and deliveries", "LESSON", "Learners can talk about deliveries, orders and quantities.", "BP A2 2.1 Orders and deliveries · Lesson", CODE, secs, K, VOC,
-          acc=ACC, acc2=ACC2, dark=DARK, grad2=GR2, footer="Unit 2: December at BrightCode — Black Friday, gifts and the office party. Parcelly is an invented company. ", extra_js=VJS + XJS, skills=SK)
+          acc=ACC, acc2=ACC2, dark=DARK, grad2=GR2, footer="Unit 2: December at BrightCode — gifts, deliveries, the office party. Facts about Nova Poshta: company reports (2025). ", extra_js=VJS + XJS, skills=SK)
 d = os.path.join(ROOT, "all"); os.makedirs(d, exist_ok=True); open(os.path.join(d, "lesson.html"), "w").write(h_); print("ok", d, len(h_))
