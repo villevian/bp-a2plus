@@ -30,6 +30,9 @@ def text_html(numbered=True, tips=False):
         out += '<p class="tp">%s%s</p>' % ('<span class="pn">%d</span>' % i if numbered else "", body)
     return '<div class="post"><div class="ph">💬 Slack · #mobile-team · <span style="font-weight:400">Oleh: “Please welcome Anna! 👋”</span></div>%s</div>' % out
 
+AI = ('<div class="card" style="background:#eef4ff;border:1.5px solid #3b7dd8">🤖 <b>А давай зробимо так:</b> спершу напиши <b>свою</b> версію — як вийде, помилки — це нормально. '
+      'Якщо потім захочеш перевірити в ChatGPT — супер, тільки <b>залиш обидві</b> одна під одною:<br><i>Моя версія: …<br>Виправлена (ChatGPT): …</i><br>'
+      'Тоді я побачу, що саме варто потренувати, і на уроці пояснимо це разом. 💙</div>')
 S = []
 S.append(("1", '<div class="bsec">Перед читанням</div><p class="ins"><b class="x">1</b>Подумай про свою роботу. Пиши англійською коротко, 1–2 речення.</p>'
           '<p class="ins"><span class="q">a</span>Who do you work with? What do they do?</p>' + ta("b1a", "I work with … He / She …", 44) +
@@ -85,8 +88,8 @@ for i, (t, opts) in enumerate(SK, 1):
     rows += '<div class="row"><b>%s</b>%s%s</div>' % (t, "".join('<label class="opt"><input type="radio" name="%s" data-k="%s" value="%s"> “%s”</label>' % (k, k, o, o) for o in opts), fb(k))
 S.append(("6", '<div class="bsec">Soft skill · Добре знайомство</div><p class="ins"><b class="x">6</b><b>A</b> Яке знайомство найкорисніше для новенької? Подумай: ім’я, роль, чим людина допоможе.</p>' + rows + ctl("s6", "chkRad") +
           '<p class="ins" style="margin-top:18px"><b>B</b> Чому воно корисне? Обери одне і поясни (можна українською).</p>' + ta("s6b", "Воно корисне, бо …", 56)))
-S.append(("7", '<div class="bsec wr">Пишемо · Твоє знайомство</div><p class="ins"><b class="x">7</b>Ти в новій команді. Напиши в Slack англійською, використовуй фрази з тексту.</p>'
-          '<p class="ins"><span class="q">a</span>👋 Tell us a little about yourself: your job, your team, what you do. <span class="ua">Розкажи про себе: робота, команда, що ти робиш.</span></p>' + ta("w7a", "Hi everyone! I’m … I’m a … I work in …", 56) +
+S.append(("7", '<div class="bsec wr">Пишемо · Твоє знайомство</div><p class="ins"><b class="x">7</b>Ти в новій команді. Напиши в Slack англійською, використовуй фрази з тексту.</p>' +
+          AI + '<p class="ins"><span class="q">a</span>👋 Tell us a little about yourself: your job, your team, what you do. <span class="ua">Розкажи про себе: робота, команда, що ти робиш.</span></p>' + ta("w7a", "Hi everyone! I’m … I’m a … I work in …", 56) +
           '<p class="ins"><span class="q">b</span>🤝 Introduce one colleague to Anna: name + job + what he / she does + “ask him / her about …”. <span class="ua">Познайом Анну з колегою.</span></p>' + ta("w7b", "Anna, this is … He / She …", 56) +
           '<p class="hint" id="w7n">0 слів</p><button class="btn l" id="w7btn" disabled onclick="model(\'w7m\')">Показати приклад (після 20 слів)</button>'
           '<div class="model" id="w7m">👋 Hi everyone! I’m Maryna. I’m a project manager and I work in the web team. I usually plan the work and I talk to clients.\n🤝 Anna, this is Taras. He’s a front-end developer. He builds new pages for our website. Do you have a question about the website? Ask Taras!</div>'))

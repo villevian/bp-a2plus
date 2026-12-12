@@ -30,9 +30,9 @@ def text_html(numbered=True, tips=False):
         out += '<p class="tp">%s%s</p>' % ('<span class="pn">%d</span>' % i if numbered else "", body)
     return '<div class="post"><div class="ph">📦 Nova Poshta in December · <span style="font-weight:400">a real Ukrainian company</span></div>%s</div>' % out
 
-AI = ('<div class="card" style="background:#eef4ff;border:1.5px solid #3b7dd8">🤖 <b>Якщо користуєшся ChatGPT:</b> спершу напиши <b>свою</b> версію сама. '
-      'Потім, якщо перевіряєш у ChatGPT, <b>не видаляй свою</b> — додай нижче виправлену:<br><i>Моя версія: …<br>Виправлена (ChatGPT): …</i><br>'
-      'Так я бачу твої помилки і можу пояснити їх на уроці. 💙</div>')
+AI = ('<div class="card" style="background:#eef4ff;border:1.5px solid #3b7dd8">🤖 <b>А давай зробимо так:</b> спершу напиши <b>свою</b> версію — як вийде, помилки — це нормально. '
+      'Якщо потім захочеш перевірити в ChatGPT — супер, тільки <b>залиш обидві</b> одна під одною:<br><i>Моя версія: …<br>Виправлена (ChatGPT): …</i><br>'
+      'Тоді я побачу, що саме варто потренувати, і на уроці пояснимо це разом. 💙</div>')
 BQ = '<div class="card">🎄 <b>Today’s question:</b> Why is December the craziest month for deliveries — and how do you order your gifts?</div>'
 S = []
 S.append(("1", '<div class="bsec">Розминка</div>' + BQ + '<p class="ins"><b class="x">1</b>Подумай про себе. Пиши англійською 1–2 речення.</p>' + AI +
