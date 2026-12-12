@@ -28,7 +28,7 @@ I1 = [("Oleh writes code every day. He’s a ", "(розробник)", ".", ["d
       ("Sofiia is a QA engineer. She tests new features and ", "(знаходить баги)", ".", ["finds bugs"])]                         # 1.4
 for i, (_, _, _, a) in enumerate(I1): K["t1_%d" % (i + 1)] = a
 s1 = (h("Language · Vocabulary (Unit 1)", "1", "Complete the sentences. The Ukrainian hint tells you the meaning. Write the English word or phrase.", "Слова з усіх уроків Unit 1. Напиши англійською — підказка в дужках.") +
-      '<div class="row"><i>0 Iryna draws app screens in Figma. She’s a <b>designer</b> <span class="hint">(дизайнерка)</span>.</i></div>' +
+      '<div class="row ex0"><i>0 Iryna draws app screens in Figma. She’s a <b>designer</b> <span class="hint">(дизайнерка)</span>.</i></div>' +
       "".join('<div class="row">%d %s%s <span class="hint">%s</span>%s</div>' % (i + 1, a, gap("t1_%d" % (i + 1), 200), u, c) for i, (a, u, c, _) in enumerate(I1)) + tc("t1") + pts(10))
 
 # 2 — PHRASES in one story, all lessons mixed (box, two extra)
@@ -58,7 +58,7 @@ I4 = [("you / How often / call customers / do", ["How often do you call customer
       ("Oleh / Which team / manage / does", ["Which team does Oleh manage?"]), ("free / on Monday / you / Are", ["Are you free on Monday?"])]
 for i, (_, a) in enumerate(I4): K["t4_%d" % (i + 1)] = a
 s4 = (h("Language · Questions (Unit 1)", "4", "Put the words in order to make questions.", "Склади питання з усіх уроків. Не забудь знак питання.") +
-      '<div class="row"><i>0 is / What / your job → <b>What is your job?</b></i></div>' +
+      '<div class="row ex0"><i>0 is / What / your job → <b>What is your job?</b></i></div>' +
       "".join('<div class="row">%d <i>%s</i><br>%s</div>' % (i + 1, q, gap("t4_%d" % (i + 1), 380)) for i, (q, _) in enumerate(I4)) + tc("t4") + pts(6))
 
 # 5 — READING, one text with everything from the unit
@@ -71,7 +71,7 @@ T5 = [("Anna is a new developer.", "F"), ("Anna often works from home on Fridays
       ("The quiet room is on the 1st floor.", "F"), ("Anna should ask Kateryna about the app.", "F"), ("Oleh wants a short call today.", "T")]
 for i, (_, a) in enumerate(T5): K["t5_%d" % (i + 1)] = [a]
 s5 = (h("Skills · Reading", "5", "Read Oleh’s message. True (T) or false (F)?", "Прочитай повідомлення. Правда (T) чи неправда (F)?") + TXT +
-      '<div class="row"><i>0 Anna works in the mobile team. → <b>T</b></i></div>' +
+      '<div class="row ex0"><i>0 Anna works in the mobile team. → <b>T</b></i></div>' +
       "".join('<div class="row">%d %s %s</div>' % (i + 1, q, sel("t5_%d" % (i + 1), ["T", "F"], 70)) for i, (q, _) in enumerate(T5)) + tc("t5") + pts(6))
 
 # 8 — writing (teacher marks)
@@ -96,7 +96,7 @@ XJS = XJS.replace("n>=80&&n<=100", "n>=40&&n<=60").replace("n>100", "n>60")
 XJS += """
 function c9(){const h=document.querySelector('.g[data-k="t9_used"]');h.value=[...document.querySelectorAll('.c9:checked')].map(x=>x.dataset.i).join(',');if(typeof later==='function')later()}
 (()=>{const _af=window.afterFill;window.afterFill=()=>{_af&&_af();const u=(_hv('t9_used')||'').split(',');document.querySelectorAll('.c9').forEach(x=>x.checked=u.includes(x.dataset.i))}})();
-document.head.insertAdjacentHTML("beforeend","<style>.ua{display:block;font-size:14px;color:#6d6e70;font-weight:400;margin-top:2px}</style>");
+document.head.insertAdjacentHTML("beforeend","<style>.ua{display:block;font-size:14px;color:#6d6e70;font-weight:400;margin-top:2px}.ex0{color:#2a5fb0;background:#eef4ff;border-left:4px solid #3b7dd8;border-radius:8px;padding:6px 12px}.ex0 b{color:#1d4fa0}.ex0 .hint{color:#5b7fc0}</style>");
 """
 OUT = "Unit 1 test — everything from 1.1–1.5 mixed in every task. ONE try per task: after Check you can’t change your answers. Vocabulary 10 · Phrases 8 · Grammar 8 · Questions 6 · Reading 6 · Writing 10 · Speaking 10. Total 58."
 SK = {"t1": "vocabulary", "t2": "vocabulary", "t3": "grammar:Present Simple vs Continuous", "t4": "grammar:Questions", "t5": "reading"}
