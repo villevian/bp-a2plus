@@ -83,6 +83,21 @@ VOCAB = [
    ("Talk soon!", "До зв’язку!", "an informal goodbye in a message", "Talk soon! Maryna", ["Best regards"]),
   ]),
  ]),
+ ("2.1", "Orders and deliveries", [
+  ("Orders and deliveries", [
+   ("order (v) / an order (n)", "замовляти / замовлення", "ask a company to send you something; the list of things you ask for", "We order laptops online. We place an order every month.", ["place an order"]),
+   ("deliver / a delivery", "доставляти / доставка", "bring something to a place; the act of bringing it", "TechBox delivers equipment to our office. We get two deliveries a week.", ["make deliveries"]),
+   ("a supplier", "постачальник", "a company that sells things to other companies", "TechBox is our main supplier of laptops.", ["a courier"]),
+   ("a warehouse", "склад", "a big building where a company keeps products", "Our orders leave the warehouse the next morning.", ["in stock"]),
+   ("equipment", "обладнання, техніка (U)", "laptops, monitors, cables… (uncountable!)", "We buy a lot of equipment for new people.", ["software (U)"]),
+  ]),
+  ("Quantities", [
+   ("How many …?", "Скільки …? (злічувані)", "for things you can count", "How many laptops do you need?", ["not many"]),
+   ("How much …?", "Скільки …? (незлічувані)", "for things you can’t count", "How much money do you spend on equipment?", ["not much"]),
+   ("a lot of", "багато", "a big number / amount (count + uncount)", "We sell a lot of laptops and a lot of software.", ["lots of"]),
+   ("some / any", "трохи, кілька / жодного (у запереченнях і питаннях)", "some in + sentences; any in − and ?", "We have some monitors. We don’t have any desktops.", ["Do you have any …?"]),
+  ]),
+ ]),
  ("7.2", "Services and subscriptions", [
   ("Fees", [
    ("fee", "плата, збір", "money you pay for a service", "What is the fee for this course?", ["pay a fee", "charge a fee", "a small / high fee", "the fee includes …"]),

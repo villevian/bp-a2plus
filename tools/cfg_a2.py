@@ -2,8 +2,8 @@ LEVEL = "A2"
 ACC, ACC2 = "#3b7dd8", "#e3eefb"          # blue
 GRAD = ("#2a5fb0", "#4f9be8")
 COLS = 5                                   # A2 book: 5 lessons per unit, x.5 = business workshop
-VARIANTS = {"1.1": ["all"], "1.2": ["all"], "1.3": ["all"], "1.4": ["all"], "1.5": ["all"], "7.2": ["all"], "7.3": ["all"], "7.4": ["all"], "7.5": ["all"], "8.1": ["all"]}
-PAGES = {"1.1": ["lesson", "hw"], "1.2": ["lesson", "hw"], "1.3": ["lesson", "hw", "extra", "review"], "1.4": ["lesson", "extra"], "1.5": ["lesson", "urev", "test"], "7.2": ["lesson", "hw", "extra", "games"], "7.3": ["lesson", "hw", "extra", "games"], "7.4": ["lesson", "hw", "extra", "present"], "7.5": ["lesson", "present", "test"], "8.1": ["lesson", "finish", "hw", "drill", "extra", "games"]}
+VARIANTS = {"1.1": ["all"], "1.2": ["all"], "1.3": ["all"], "1.4": ["all"], "1.5": ["all"], "2.1": ["all"], "7.2": ["all"], "7.3": ["all"], "7.4": ["all"], "7.5": ["all"], "8.1": ["all"]}
+PAGES = {"1.1": ["lesson", "hw"], "1.2": ["lesson", "hw"], "1.3": ["lesson", "hw", "extra", "review"], "1.4": ["lesson", "extra"], "1.5": ["lesson", "urev", "test"], "2.1": ["lesson"], "7.2": ["lesson", "hw", "extra", "games"], "7.3": ["lesson", "hw", "extra", "games"], "7.4": ["lesson", "hw", "extra", "present"], "7.5": ["lesson", "present", "test"], "8.1": ["lesson", "finish", "hw", "drill", "extra", "games"]}
 # (number, title, focus, tag kept|updated|new|both, status ready|soon[, classic focus])
 U = [
  ("1", "Working day", [
@@ -13,7 +13,7 @@ U = [
   ("1.4", "Work skills: Talking about people and roles", "Video: What do you do? · Talking about people and roles in a team", "kept", "ready"),
   ("1.5", "Business workshop: We want to meet you…", "A company webpage · Arranging to meet on a video call · Talking about your job", "updated", "ready")]),
  ("2", "Doing business", [
-  ("2.1", "Orders and deliveries", "Vocabulary: orders and deliveries · Things you can and can’t count (much / many / a lot of / some / any) · Video: The Good Eating Company · Asking about quantities", "updated", "soon"),
+  ("2.1", "Orders and deliveries", "Vocabulary: orders and deliveries · Things you can and can’t count (much / many / a lot of / some / any) · Listening: TechBox warehouse · Asking about quantities", "updated", "ready"),
   ("2.2", "Placing orders", "Vocabulary: an order by phone · can / can’t · Placing a simple order (call, chat or video call)", "updated", "soon"),
   ("2.3", "Enquiries", "Reading: FAQs · there is / there are · Replying to a customer enquiry", "both", "soon", "A response to an email enquiry"),
   ("2.4", "Work skills: Making agreements", "Video: Agreeing contract details · Making a simple business agreement", "kept", "soon"),
