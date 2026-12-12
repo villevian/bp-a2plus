@@ -39,7 +39,7 @@ g2 = [sel("t2_%d" % (i + 1), sorted(BOX2, key=str.lower), 210) for i in range(le
 s2 = (h("Language · Useful phrases (Unit 1)", "2", "Maryna’s first day. Complete the conversation with phrases from the box. There are <b>two extra</b> phrases.", "Фрази з усіх уроків в одній розмові. Дві фрази зайві.") +
       '<p class="hint">Box: <b>%s</b></p>' % " · ".join(sorted(BOX2, key=str.lower)) +
       ('<div class="card" style="max-width:740px;line-height:2.5"><b>Oleh:</b> Maryna, ¹%s Sofiia, our QA engineer.<br><b>Maryna:</b> Nice to meet you, Sofiia!<br><b>Sofiia:</b> ²%s! ³%s, Maryna?<br>'
-       '<b>Maryna:</b> I’m a project manager. And ⁴%s the QA team?<br><b>Sofiia:</b> I do! 🙂<br><b>Maryna:</b> ⁵%s do you have QA meetings?<br><b>Sofiia:</b> Every week. Let’s talk more. ⁶%s Monday at 10?<br>'
+       '<b>Maryna:</b> I’m a project manager. ⁴%s the QA team?<br><b>Sofiia:</b> I do! 🙂<br><b>Maryna:</b> ⁵%s do you have QA meetings?<br><b>Sofiia:</b> Every week. Let’s talk more. ⁶%s Monday at 10?<br>'
        '<b>Maryna:</b> Sorry, ⁷%s — I have the daily call. ⁸%s Monday at 11?<br><b>Sofiia:</b> Perfect! 👍</div>') % tuple(g2) + tc("t2") + pts(8))
 
 # 3 — GRAMMAR mixed in one text: Present Simple / Continuous / questions / he-she-it -s
