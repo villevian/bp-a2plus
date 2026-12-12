@@ -30,9 +30,12 @@ def text_html(numbered=True, tips=False):
         out += '<p class="tp">%s%s</p>' % ('<span class="pn">%d</span>' % i if numbered else "", body)
     return '<div class="post"><div class="ph">📦 Nova Poshta in December · <span style="font-weight:400">a real Ukrainian company</span></div>%s</div>' % out
 
+AI = ('<div class="card" style="background:#eef4ff;border:1.5px solid #3b7dd8">🤖 <b>Якщо користуєшся ChatGPT:</b> спершу напиши <b>свою</b> версію сама. '
+      'Потім, якщо перевіряєш у ChatGPT, <b>не видаляй свою</b> — додай нижче виправлену:<br><i>Моя версія: …<br>Виправлена (ChatGPT): …</i><br>'
+      'Так я бачу твої помилки і можу пояснити їх на уроці. 💙</div>')
 BQ = '<div class="card">🎄 <b>Today’s question:</b> Why is December the craziest month for deliveries — and how do you order your gifts?</div>'
 S = []
-S.append(("1", '<div class="bsec">Розминка</div>' + BQ + '<p class="ins"><b class="x">1</b>Подумай про себе. Пиши англійською 1–2 речення.</p>'
+S.append(("1", '<div class="bsec">Розминка</div>' + BQ + '<p class="ins"><b class="x">1</b>Подумай про себе. Пиши англійською 1–2 речення.</p>' + AI +
           '<p class="ins"><span class="q">a</span>What do you order online in December?</p>' + ta("b1a", "In December I order …", 44) +
           '<p class="ins"><span class="q">b</span>How do you get your parcels — at home, at the post office or …?</p>' + ta("b1b", "I usually get my parcels …", 44)))
 PIC = [("🛒 You choose gifts on a website and pay.", "place an order"), ("🚚 A man brings a box to your door.", "deliver a parcel"), ("🗄️ You get your box from a machine near your house.", "collect a parcel"),
@@ -92,11 +95,11 @@ S.append(("7", '<div class="bsec">Використай фрази</div><p class=
 TAB = ('<table class="tb"><tr><th></th><th>🏠 Home delivery</th><th>🗄️ Parcel locker</th><th>🏬 Post office</th></tr>'
        '<tr><td>Time</td><td>1–2 days, you wait at home</td><td>1 day, any time 24/7</td><td>1–2 days, open 9–19</td></tr>'
        '<tr><td>Price</td><td>💰💰</td><td>💰</td><td>💰</td></tr><tr><td>Return a gift?</td><td>a courier comes</td><td>yes, easy</td><td>yes, but queues</td></tr></table>')
-S.append(("8", '<div class="bsec">Твоя думка</div><p class="ins"><b class="x">8</b>Подивись на таблицю. Як найкраще отримати подарунки для команди (25 коробок) — і чому? Напиши 3 речення.</p>' + TAB +
+S.append(("8", '<div class="bsec">Твоя думка</div><p class="ins"><b class="x">8</b>Подивись на таблицю. Як найкраще отримати подарунки для команди (25 коробок) — і чому? Напиши 3 речення.</p>' + TAB + AI +
           '<div class="card" style="font-size:14.5px">I think … is the best because … · You don’t need to … · Not many / a lot of people … · We don’t have much time, so …</div>' + ta("e8", "I think a parcel locker is …", 70) +
           '<p class="hint" id="e8n">0 слів</p><button class="btn l" id="e8btn" disabled onclick="model(\'e8m\')">Показати приклад (після 20 слів)</button>'
           '<div class="model" id="e8m">I think home delivery to the office is the best for 25 boxes. A parcel locker is cheap, but 25 boxes are a lot of parcels! We don’t have much time in December, so the courier can deliver them to the office.</div>'))
-S.append(("9", '<div class="bsec">Готуємося до уроку</div>' + BQ + '<p class="ins"><b class="x">9</b>На уроці ти питатимеш мене про мої грудневі замовлення. Напиши 5 питань: How many…? How much…? Do you…? Where…?</p>'
+S.append(("9", '<div class="bsec">Готуємося до уроку</div>' + BQ + '<p class="ins"><b class="x">9</b>На уроці ти питатимеш мене про мої грудневі замовлення. Напиши 5 питань: How many…? How much…? Do you…? Where…?</p>' + AI
           + ta("q9", "1. How many parcels do you get in December?\n2. …", 110) +
           '<div class="card">★ Якщо хочеш більше: прочитай текст про Нову пошту вголос і надішли мені голосове в Telegram 🎙</div>'
           '<div style="margin-top:20px">%s</div>' % (SELF % "Я розумію текст про замовлення і доставки і знаю нові фрази. Наскільки добре зараз?")))
