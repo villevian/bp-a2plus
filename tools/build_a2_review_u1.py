@@ -58,7 +58,7 @@ CARDS = [("1.1", "ходити на зустрічі", "go to meetings"), ("1.1"
          ("1.5", "Ми хочемо з вами познайомитися.", "We want to meet you."), ("1.5", "Як щодо четверга?", "How about Thursday?"), ("1.5", "Мені підходить.", "That works for me."),
          ("1.5", "Мені не підходить, бо…", "It doesn’t work for me because…"), ("1.5", "вкластися в дедлайн", "meet the deadline"), ("1.5", "надіслати запрошення", "send an invite")]
 s4 = ('<div class="bsec">Review <span class="sub">Phrase cards</span></div><p class="ins"><b class="x">4</b>See the Ukrainian — say it in English. Then press <b>Show</b>. '
-      + ua("Бачиш українською — скажи англійською вголос. Потім «Show». Перемішай і пройди ще раз швидше.") + '</p>'
+      + ua("Бачиш українською — скажи англійською вголос. Потім «Show». Фрази з усіх уроків вперемішку. Потім натисни Mix і пройди ще раз швидше.") + '</p>'
       '<div class="prog" id="p4"></div><div class="fc"><div class="tag4" id="l4"></div><div class="uaw" id="u4"></div><div class="enw" id="e4"></div></div>'
       '<div style="text-align:center"><button class="btn l" onclick="sh4()">Show</button> <button class="btn" onclick="nx4()">Next →</button> <button class="btn l" onclick="mx4()">🔀 Mix</button></div>')
 
@@ -79,7 +79,7 @@ document.head.insertAdjacentHTML("beforeend",`<style>.ua{display:block;font-size
 let C4=""" + json.dumps(CARDS, ensure_ascii=False) + r""",i4=0;
 function d4(){const c=C4[i4];document.getElementById("l4").textContent="Lesson "+c[0];document.getElementById("u4").textContent=c[1];const e=document.getElementById("e4");e.textContent=c[2];e.style.visibility="hidden";document.getElementById("p4").textContent=(i4+1)+" / "+C4.length}
 function sh4(){document.getElementById("e4").style.visibility="visible"}function nx4(){i4=(i4+1)%C4.length;d4()}function mx4(){C4.sort(()=>Math.random()-.5);i4=0;d4()}
-d4();
+mx4();
 """
 secs = [("1", s1), ("2", s2), ("3", s3), ("4", s4), ("5", s5)]
 SK = {"r1": "grammar:Present Simple vs Continuous", "r3": "vocabulary"}
