@@ -13,11 +13,11 @@ U = [
   ("1.4", "Work skills: Talking about people and roles", "Video: What do you do? · Talking about people and roles in a team", "kept", "ready"),
   ("1.5", "Business workshop: We want to meet you…", "A company webpage · Arranging to meet on a video call · Talking about your job", "updated", "ready")]),
  ("2", "Doing business", [
-  ("2.1", "Orders and deliveries", "Vocabulary: orders and deliveries · Things you can and can’t count · Online orders and delivery tracking", "updated", "soon"),
-  ("2.2", "Placing an order", "can / can’t · Placing an order on a video call or in a chat (instead of the phone)", "updated", "soon"),
-  ("2.3", "Enquiries", "there is / there are · FAQ page · Answering a customer enquiry in a chat", "both", "soon", "Response to an email enquiry"),
-  ("2.4", "Work skills: Making agreements", "Video: Agreeing contract details · Making agreements", "kept", "soon"),
-  ("2.5", "Business workshop: Planning a team event", "Catering offers · Comparing information · Replying to an order in a chat", "updated", "soon")]),
+  ("2.1", "Orders and deliveries", "Vocabulary: orders and deliveries · Things you can and can’t count (much / many / a lot of / some / any) · Video: The Good Eating Company · Asking about quantities", "updated", "soon"),
+  ("2.2", "Placing orders", "Vocabulary: an order by phone · can / can’t · Placing a simple order (call, chat or video call)", "updated", "soon"),
+  ("2.3", "Enquiries", "Reading: FAQs · there is / there are · Replying to a customer enquiry", "both", "soon", "A response to an email enquiry"),
+  ("2.4", "Work skills: Making agreements", "Video: Agreeing contract details · Making a simple business agreement", "kept", "soon"),
+  ("2.5", "Business workshop: Planning a team event", "Reading: information from a catering company · Email enquiry · Comparing information about an order", "updated", "soon")]),
  ("3", "Changes", [
   ("3.1", "A company’s story", "Past Simple (1) · A startup story · Completing a timeline", "updated", "soon"),
   ("3.2", "New office or remote?", "Giving instructions · Rules for a hybrid office · Slack message with instructions", "both", "soon", "Email giving instructions"),
