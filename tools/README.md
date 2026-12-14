@@ -25,3 +25,9 @@ Note: scripts were written in a Claude session; paths inside point to /home/clau
 
 ## Student home design
 - Default theme is **glass** (`home_glass.py`, spec `drafts/DESIGN-glass.md`). `--theme=classic` = the previous look.
+
+## Teacher marks and richer word cards (14.12.2026)
+- `supabase_v7_page_notes.sql` (= bp-admin/sql/page_notes.sql) — table for teacher marks on lesson pages. Until it is run, marks stay in the teacher's browser.
+- Marks and word cards come from bp-admin (`mark-kit.js`, `vocab-kit.js`, `lexicon.json`). A builder that does not use `bp_page.py` should end the page with
+  `<script src="https://villevian.github.io/bp-admin/vocab-kit.js" defer></script>` (or at least `mark-kit.js`).
+- New words: add collocations, word family, nuances and synonyms to bp-admin/lexicon.json, not to each site.
