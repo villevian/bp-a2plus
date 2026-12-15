@@ -43,6 +43,10 @@ speak = ("<div class='card'><h3>🗣️ Speaking cards (tab «Урок 8 гру�
          "<li><b>Advice.</b> A new student is worried about an exam. Give her one piece of advice.</li>"
          "<li><b>Italian.</b> What are you going to do this winter? Why do you want to learn Italian?</li></ol></div>")
 body = "".join([
+ S("⏱ Timing plan · 60 min", [
+  "Note: 0–5 Opening · 5–12 Cheat sheet · 12–25 Her post from 8 December · 25–37 Speaking cards · 37–45 Quick sort ✂ · 45–55 Reddit dramas (post 2 ✂) · 55–60 Wrap-up.",
+  "Note: Checkpoints: start her post by minute 12, the speaking cards by 25, Reddit by 45.",
+  "Note: Running late? Cut the ✂ steps first: the quick sort (8 min, goes to homework) and Reddit post 2 (5 min). Keep the speaking cards."]),
  S("Opening · 0–5 min", [
   "You: Hi Maria! How are you? How was your week?",
   "Maria: (answers. Note one or two mistakes.)",
@@ -91,7 +95,7 @@ body = "".join([
   "You: Very good. Now a quick game. Open the tab «Швидке сортування»."]),
  "<div class='card'><h3>⚡ Quick sort (tab «Швидке сортування»)</h3><p>The page shows one verb at a time; Maria taps <b>to do</b>, <b>doing</b> or <b>do (without to)</b>. Full key:</p>"
  "<p><b class='lab to'>to do</b> %s</p><p><b class='lab ing'>doing</b> %s</p><p><b class='lab bare'>do (no to)</b> %s + smb</p></div>" % (", ".join(TO), ", ".join(ING), ", ".join(BARE)),
- S("Quick sort · 37–45 min", [
+ S("Quick sort · 37–45 min · ✂ cut if short → homework", [
   "You: The page shows a verb. You tap «to do», «doing» or «do without to». Say a short sentence with each verb before you tap. For example: «decide – I decided to go».",
   "Maria: (taps and says a sentence)",
   "Note: Do about 20 verbs, not all 60. If she gets one wrong, it comes back at the end. Stop after 8 minutes, the rest is homework.",
