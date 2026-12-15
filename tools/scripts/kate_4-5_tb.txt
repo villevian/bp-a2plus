@@ -1,0 +1,170 @@
+@fill __tickall | all
+@fill u3a | Too informal for a new client: "hey!!", "ur", "lol", "smth" and too many emoji. No order number, product, quantity or price. "coming soon" should be an exact date and place. "discount is ok" should be "8% for orders over 80 units". "pay whenever" should be "30 days after the invoice date". "some docs" should be "Our T&Cs are attached". No polite ending.
+@fill u3b | Hi Ms Liang 👋\nQuick confirmation of your order #WT3488 — received this morning ✅\nAs agreed at our meeting last week:\n• 100 × PR765 printers at €230/unit\n• 8% discount (orders over 80 units)\n• delivery on 5 May to your warehouse in Felton Business Park\nPayment terms: 30 days after the invoice date. Our terms & conditions are attached 📎\nThanks for your business — we look forward to supplying you again! If anything is unclear, don’t hesitate to message me here.\nBest regards,\nKate
+@fill u3c | I used 7 phrases from Exercise 2: Hi Ms Liang, Quick confirmation of your order, As agreed, Payment terms, attached, Thanks for your business, don't hesitate to message me here, Best regards. The model also says "received this morning ✅".
+@fill u4c | I used: Is now a good time? · Let me read that back to you. · …, is that right? · Just to double-check · Sorry, I think there may be a small mistake. · In my notes it says 120. · Let me check and come back to you. · So, to sum up. Mei's two mistakes: 150 seats (correct: 120 now, Warsaw 30 in March) and 15% (correct: 10%).
+@fill u4d | Hi Mei 👋\nQuick confirmation of your order #CL-2412, as agreed on our call today:\n• Clearline Pro, annual plan, 120 seats at €18/seat/month\n• 10% discount for annual payment → €23,328/year\n• start date: 12 January\n• 2 live onboarding sessions for your team leads: 13 and 14 January\nPayment terms: invoice on 5 January, 30 days. Our T&Cs and the DPA are attached 📎 I’ll send a separate quote for the 30 Warsaw seats in the thread.\nThanks for your business! Don’t hesitate to message me here.\nBest regards,\nKate
+@fill q | 4 – I can confirm an order on a call and in Slack. Next time I want to correct mistakes faster.
+@open | Opening · 0–3 min
+You: Hello, Kate! How are you today?
+Kate: (answers)
+You: Good to hear. How's your week going so far? Busy at work?
+Kate: (answers)
+You: Oh, really? Tell me more. What are you working on this week?
+Kate: (answers)
+You: Sounds like a lot. OK, let's start. Before we open the page, a quick question. When did you last confirm something important in writing at work? A deadline, a meeting, a decision?
+Kate: (answers, e.g. "Yesterday I confirmed a release date with the product team in Slack.")
+You: Nice. And has it ever happened that you agreed one thing on a call, and then the message or email said something different?
+Kate: (tells a story, or says no)
+You: That happens all the time, and that's exactly what today's lesson is about. Today's topic is confirming an order. By the end of the lesson you'll be able to confirm order details with a client on a call, and then write a short, clear confirmation in Slack. In the book it's a formal letter, but in real life you'd use Slack, so we'll do it as a Slack message.
+You: Quick question: why do we confirm an order in writing at all?
+Kate: (so both sides have a record / so there are no mistakes with the numbers)
+You: Exactly. OK, please open lesson 4.5 and go to section 1.
+@after u1 | 1 · Lead-in: Anna's confirmation · 3–10 min
+You: Look at section 1. This is a message in a shared Slack channel. Anna works for a supplier, and her client is Mr Chahal from a steel company in Mumbai. "Slack Connect" means the channel is shared between two companies. Have you ever used a channel like that with a client or a partner?
+Kate: (answers)
+You: OK. First, just read the message. Don't fill in anything yet. Then tell me: what is Anna confirming, and what information is in the message?
+Kate: (reads, about one minute)
+You: So, what's in it?
+Kate: (an order, number 674190; 1,000 units a week for 12 weeks; delivery every Monday to the factory in Mumbai, first delivery on 5 November; 4 dollars 40 a unit with a 10% discount, so 4,000 dollars a month; payment 30 days after the invoice; terms and conditions attached)
+You: Great, you got everything. Now fill in the gaps with the words in the box. There are eight gaps and eight words, so use each word once. When you finish, click Check.
+Kate: (fills in the gaps and clicks Check. Key: 1 order, 2 received, 3 agreed, 4 Payment, 5 attached, 6 Thanks, 7 hesitate, 8 regards)
+Answers: 1 order · 2 received · 3 agreed · 4 Payment · 5 attached · 6 Thanks · 7 hesitate · 8 regards
+You: Well done. (If there's a mistake: "Look at number ... again. What kind of word do we need here?")
+You: Let's look at three phrases more closely. First: "As agreed on our call last week." Did they agree on the call, or are they agreeing now?
+Kate: (on the call, before)
+You: Right, so we say "as agreed", not "as we agree". Second: "Our T&Cs are attached." What does T&Cs mean?
+Kate: (terms and conditions)
+You: And where are they?
+Kate: (in a file with the message)
+You: Exactly. Third: "Don't hesitate to message me here." Does Anna want him to message her or not?
+Kate: (yes, she does)
+You: Yes. And after "hesitate to" we need a verb: don't hesitate to message me, don't hesitate to contact us. One more thing: Mr Chahal is a client, but Anna writes "Hi Mr Chahal". In Slack that's polite enough. In a letter it would be "Dear Mr Chahal".
+You: So a good confirmation has a clear structure. Let's look at the parts. Go to section 2, please.
+@after u2 | 2 · Functional language: the parts of a confirmation · 10–15 min
+You: A good confirmation always has the same parts in the same order: Greeting, Opening, Order details, Delivery details, Payment terms, Enclosures, Ending and Closing. "Enclosures" means the documents you send with it. So, what part is "Hi Mr Chahal"?
+Kate: (Greeting)
+You: And "Best regards"?
+Kate: (Closing)
+You: Perfect. In section 2, read each phrase and choose its part from the list. Then click Check.
+Kate: (chooses the parts and clicks Check. Key: Hi Mr Chahal, Hi team = Greeting; Quick confirmation of your order, Just confirming your order = Opening; 1,000 units a week, Order number 01: 5 chairs = Order details; delivery every Monday, ETA 5 May = Delivery details; Payment terms 30 days, paid by card on delivery = Payment terms; T&Cs are attached, the invoice is in the thread = Enclosures; Thanks for your business, If anything is unclear = Ending; Best regards, Cheers = Closing)
+Answers: 1 Hi Mr Chahal → Greeting · 2 Hi team → Greeting · 3 Quick confirmation of your order #674190 → Opening · 4 Just confirming your order → Opening · 5 1,000 × 123/XC units a week → Order details · 6 Order #01: 5 chairs → Order details · 7 delivery every Monday to your factory → Delivery details · 8 ETA: 5 May, warehouse → Delivery details · 9 Payment terms: 30 days → Payment terms · 10 paid by card on delivery → Payment terms · 11 Our T&Cs are attached → Enclosures · 12 The invoice is in the thread → Enclosures · 13 Thanks for your business! → Ending · 14 If anything is unclear… → Ending · 15 Best regards → Closing · 16 Cheers → Closing
+@after ~write_to_sb | 2 · Letter → chat, verbs + prepositions · 15–18 min
+You: Very good. Now look at the table under the exercise: "Letter to chat: what changes?" On the left is a formal letter, on the right a Slack message. Could you read the right-hand column for me?
+Kate: (reads aloud)
+You: So what changes, and what stays the same?
+Kate: (changes: shorter sentences, bullet points, "Hi" instead of "Dear", "attached" instead of "we enclose", maybe one emoji. Stays the same: all the information, the exact numbers, a polite tone)
+You: Exactly. The chat is shorter, but the information is the same and just as precise. Now imagine your client is new. Would you write "Cheers" to her?
+Kate: (no)
+You: Right, "Cheers" is for people you know well. And what's the difference between "attached" and "in the thread"?
+Kate: (attached is a file in this message; in the thread is a reply under the message)
+You: Perfect. Last box: verbs with prepositions. Make a sentence about your work with two of them. For example: "I'm writing to my client about the deadline."
+Kate: (makes two or three sentences)
+You: (Correct on the spot if needed: "deliver TO the office", "thank you FOR your help", "I look forward to working with you", with -ing.) Good. So now you know the parts. Let's look at a message that gets them all wrong. Go to section 3.
+@after #m3a | 3A · Tom's bad message · 18–21 min
+You: Tom works for the same supplier. He's writing to Ms Liang, a new client from Lynx Logistics. Read his message, and imagine you're Ms Liang. How do you feel when you get this?
+Kate: (reads and reacts, e.g. "It's not professional.")
+You: What exactly is wrong with it, and how would you say it better?
+Kate: (too informal: "hey", "ur", "lol", too many emoji; no order number, product, quantity or price; "coming soon" instead of an exact date and place; "discount is ok" instead of 8% for orders over 80 units; "pay whenever" instead of 30 days after the invoice date; "some docs" instead of "our T&Cs are attached"; no polite ending)
+Answers: 3A: too informal (hey!!, ur, lol, smth, too many emoji) · no order number, product, quantity or price · coming soon → exact date and place · discount is ok → 8% for orders over 80 units · pay whenever → 30 days after the invoice date · some docs → Our T&Cs are attached · no polite ending
+You: Great analysis. Compare with the ideas in the green box above (on her page they are under "Show ideas"). Did you miss anything?
+Kate: (compares)
+@after #m3b | 3B · Write the confirmation to Ms Liang · 21–30 min
+You: Now you write the message Tom should have written. Look at the order form and the handwritten notes in blue. They're part of the task. Write 60 to 90 words. Under the box there's a counter. It shows your word count and which parts of the message you already have. Try to get all eight.
+You: Before you start: the note says "agreed at our meeting last week". What will you write?
+Kate: (As agreed at our meeting last week...)
+You: And when did we get the order?
+Kate: (this morning)
+You: Good. Off you go. Take about eight minutes.
+Kate: (writes)
+You: (When she finishes, read it.) Nice work. I really like ... (one thing). Two small things: ... (correct two or three things). Now click "Show model answer" and compare. Is there a phrase in the model you'd like to steal?
+Kate: (compares and names a phrase)
+Answers: 3B model: Hi Ms Liang 👋 Quick confirmation of your order #WT3488 — received this morning ✅ As agreed at our meeting last week: • 100 × PR765 printers at €230/unit • 8% discount (orders over 80 units) • delivery on 5 May to your warehouse in Felton Business Park. Payment terms: 30 days after the invoice date. Our terms & conditions are attached 📎 Thanks for your business — we look forward to supplying you again! If anything is unclear, don’t hesitate to message me here. Best regards, Kate
+You: (If time is short, say instead: "Let's finish this one at home, because the most important part of the lesson is next.")
+You: In real life, before you send a confirmation like this, you often call the client first. That's our final task, and this time it's your own company. Go to section 4.
+@after u3c | 3C · Compare (1:1 version) · 1 min
+Note: In a 1:1 lesson there is no partner. Use the model answer as the 'partner': ask Kate to count the phrases from Exercise 2 in her message and in the model.
+You: How many phrases from Exercise 2 did you use? And the model?
+Kate: (I used ... phrases. The model has all eight parts.)
+@after ~number_of_seats | 4A · The course case + prepare the call · 30–33 min
+You: This is our course case. You are Kate, Team Lead, Quality and Delivery, at Clearline. Your client is Lynx Logistics in Gdańsk, and your contact is Mei Liang, Head of Operations. Look at the box "This speaking task". Today we practise confirming an order live on a call: reading back the details and politely correcting a mistake. Why? Because numbers often get mixed up between the call and the invoice, and a three-minute call saves you from sending a wrong invoice.
+You: Step A. Before the call, you check the order in your CRM. Read the record and tick the details you must confirm with Mei.
+Kate: (reads and ticks seven details: 120 seats, 18 euros per seat, 10% discount, start date 12 January, onboarding dates, payment terms with the invoice on 5 January and 30 days, documents: T&Cs and DPA)
+Answers: 4A: tick all 7: number of seats (120) · price per seat (€18) · discount (10%) · start date (12 January) · onboarding dates · payment terms (invoice 5 January, 30 days) · documents (T&Cs, DPA)
+You: Good. What could go wrong between the call and the invoice?
+Kate: (wrong number of seats, wrong discount, wrong date)
+You: Exactly. And look at the handwritten note: Mei asked about adding the Warsaw team later. Keep that in mind.
+@after u4b | 4B · The read-back call · 33–38 min
+You: Step B. Read how a read-back call starts. Complete it with the phrases in the box, each phrase once. Then click Check.
+Kate: (fills in the gaps. Key: 1 confirm, 2 let me read that back to you, 3 is that right?, 4 Sorry, I think there may be a small mistake, 5 Just to double-check, 6 So, to sum up)
+Answers: 4B: 1 confirm · 2 let me read that back to you · 3 is that right? · 4 Sorry, I think there may be a small mistake. · 5 Just to double-check · 6 So, to sum up
+You: Let's read it aloud. I'm Mei, you're Kate.
+Kate: (reads the dialogue with you)
+You: Good. Now cover the text and start the call yourself, just the first three lines.
+Kate: (Hi Mei, thanks for taking the time. Is now a good time? I'd just like to confirm the details of your order before I send the confirmation.)
+You: Perfect. Two quick questions. Mei says something that isn't in your notes. What do you say?
+Kate: (Sorry, I think there may be a small mistake. In my notes it says...)
+You: And is "You are wrong" OK?
+Kate: (no, it's too direct)
+You: Right. And if she asks something you don't know?
+Kate: (Let me check and come back to you.)
+You: Great. Look at the phrase bank: open, read back and check, correct politely, and close. You'll need all four groups.
+@after u4c | 4C · The call with Mei (you are Mei) · 38–48 min
+You: Step C, the real call. I'm Mei. You call me on Google Meet. Your goals: confirm all seven details, notice if I get anything wrong and correct me politely, and close the call. Tick the phrases you use. Ready? Call me.
+You (as Mei): Hi Kate! Yes, I have about ten minutes, I've got another meeting after this. Go ahead.
+Kate: (Thanks for taking the time. I'd just like to confirm the details of your order. Let me read that back to you: Clearline Pro, the annual plan for 120 seats...)
+You (as Mei): Hmm, 150, right? We're adding the Warsaw team.
+Kate: (Sorry, I think there may be a small mistake. In my notes it says 120.)
+You (as Mei): Oh. How much more would Warsaw be?
+Kate: (Let me check and come back to you. / We can add 30 seats later.)
+You (as Mei): OK, let's keep 120 now and add the 30 Warsaw seats in March. Can you send me a separate quote for that?
+Kate: (Of course, I'll send you a separate quote.)
+You (as Mei): Great. And the discount was 15%, I think?
+Kate: (Actually, we agreed on 10% on our call on 9 December.)
+You (as Mei): Ah yes, you're right. 10% for annual payment.
+Kate: (Just to double-check, the price is 18 euros per seat per month, is that right?)
+You (as Mei): Correct.
+Kate: (And we start on 12 January, with onboarding for your team leads on 13 and 15 January.)
+You (as Mei): The training on the 15th is difficult for us. Can we do the 13th and 14th?
+Kate: (Let me check and come back to you.)
+You (as Mei): Sure. (If she skips something: "And what about the documents?")
+Kate: (The invoice goes out on 5 January, payment is 30 days after the invoice, and I'll send you our T&Cs and the DPA.)
+You (as Mei): Great, thanks Kate. Send me everything in Slack, please.
+Kate: (So, to sum up: 120 seats now, 30 more for Warsaw in March, 10% discount, start on 12 January. I'll send you a quick confirmation in our Slack channel today.)
+You (as Mei): Perfect. Thanks, Kate. Bye!
+You: OK, let's stop there. That was really good. How did it feel?
+Kate: (answers)
+You: Did you notice my two mistakes?
+Kate: (yes: 150 seats instead of 120, and 15% instead of 10%)
+Answers: 4C correct figures: 120 seats now (not 150), Warsaw 30 seats in March with a separate quote · discount 10% (not 15%) · €18 per seat per month · start 12 January · training 13 and 14 January · invoice 5 January, 30 days · T&Cs + DPA
+You: Exactly, and you corrected me very politely. (Give one or two language corrections from your notes.)
+@after #m4d | 4D · Slack confirmation to Mei · 48–53 min
+You: Step D. Read the note under D. It says what happened after the call: the trainer can do 13 and 14 January. Now write the confirmation to Mei in your Slack channel, 60 to 100 words. Use what we agreed on the call, not what's in the CRM. So, how many seats?
+Kate: (120 now)
+You: What about Warsaw?
+Kate: (30 seats in March, a separate quote)
+You: Training dates?
+Kate: (13 and 14 January)
+You: Great. Off you go. The counter will show you what's missing.
+Kate: (writes, then clicks "Show model answer" and compares)
+Answers: 4D model: Hi Mei 👋 Quick confirmation of your order #CL-2412, as agreed on our call today: • Clearline Pro, annual plan, 120 seats at €18/seat/month • 10% discount for annual payment → €23,328/year • start date: 12 January • 2 live onboarding sessions for your team leads: 13 and 14 January. Payment terms: invoice on 5 January, 30 days. Our T&Cs and the DPA are attached 📎 I’ll send a separate quote for the 30 Warsaw seats in the thread. Thanks for your business! Don’t hesitate to message me here. Best regards, Kate
+You: Very nice. (One thing she did well, one thing to fix.)
+@after #m4e | 4E · 45-second update to Oleh (you are Oleh) · 53–57 min
+You: Step E, the last one. I'm Oleh, your Head of Sales. We have a quick Slack huddle. Give me a 45-second update: what the client ordered, what changed on the call, and the next steps. Use the three-part box. Press the timer when you start.
+You (as Oleh): Hi Kate, quick update on Lynx? I've got a minute.
+Kate: (Quick update on Lynx Logistics. Mei has confirmed the order: Clearline Pro, 120 seats, 18 euros a seat with a 10% discount, so about 23,000 euros a year. There was a mix-up about the number of seats and the discount, but we sorted it out. The Warsaw team, 30 more seats, will join in March. We start on 12 January, and onboarding is on 13 and 14 January. Next steps: I've sent the confirmation in Slack, and I'll send the quote for Warsaw by Friday.)
+You (as Oleh): Great. So when will Warsaw join?
+Kate: (in March)
+You (as Oleh): Perfect, thanks Kate. (If she goes over 45 seconds: "Sorry, Kate, in one sentence: what's the next step?")
+@end | Wrap-up and goodbye · 57–60 min
+You: Great work today, Kate. Let's look back at the outcome. Can you now confirm order details on a call and in Slack?
+Kate: (yes)
+You: What three phrases will you use at work this week?
+Kate: (e.g. Let me read that back to you; Just to double-check; In my notes it says...)
+You: Perfect. Please scroll to the bottom of the page and rate yourself: how well can you confirm an order on a call and in Slack?
+Kate: (rates herself)
+You: One thing you did really well today was ... . One thing to work on is ... .
+You: For homework: if you didn't finish the message in section 3, please finish it. And if you like, write a Slack confirmation of a real agreement from your work this week, a meeting, a deadline or a task handover, using the same structure. Send it to me and I'll give you feedback.
+You: Any questions?
+Kate: (answers)
+You: Thank you, Kate. Have a great rest of the day, and see you next time. Bye!

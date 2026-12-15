@@ -8,6 +8,7 @@ SCRIPT.txt format:
                               or ~Some_text (the first top-level block in a section that contains that text)
   @end | title             -> block after the last section
   You: ... / Kate: ... / Anna: ... / Note: ... / Answers: ...   (one line each)
+  @fill __tickall | all     -> ticks every checkbox that has no data-k (tick lists)
   @fill <key> | model answer -> puts a model answer (green) into an open field that has no KEY (textarea etc.); \n = new line
 """
 import sys, re, json, html
@@ -53,7 +54,8 @@ function fillAll(){if(typeof KEY==='undefined')return;for(const k in KEY){const 
  else if(e[0].tagName==='SELECT'){const o=[...e[0].options].find(o=>a.some(v=>nz(v)===nz(o.value||o.textContent)));if(o)e[0].value=o.value||o.textContent;e[0].classList.add('tbok')}
  else if(e[0].type==='checkbox'){}
  else{e[0].value=a[0];e[0].classList.add('tbok');if(e[0].tagName==='INPUT'){e[0].style.width=Math.max(e[0].offsetWidth,(a[0].length*9+24))+'px'}}}
- for(const k in FILL){const e=document.querySelector('[data-k="'+k+'"]');if(!e)continue;e.value=FILL[k];e.classList.add('tbok');if(e.tagName==='TEXTAREA'){e.style.height='auto';e.style.height=(e.scrollHeight+6)+'px'}}
+ if(FILL.__tickall)document.querySelectorAll('input[type=checkbox]:not([data-k])').forEach(c=>{c.checked=true;if(c.parentElement)c.parentElement.classList.add('tbok')});
+ for(const k in FILL){if(k==='__tickall')continue;const e=document.querySelector('[data-k="'+k+'"]');if(!e)continue;e.value=FILL[k];e.classList.add('tbok');if(e.tagName==='TEXTAREA'){e.style.height='auto';e.style.height=(e.scrollHeight+6)+'px'}try{e.dispatchEvent(new Event('input',{bubbles:true}))}catch(x){}}
  document.querySelectorAll('details').forEach(d=>d.open=true);
  document.querySelectorAll('.model').forEach(m=>m.classList.add('show'));if(window.afterFill)try{afterFill()}catch(e){}}
 function anchorEl(a){if(!a)return null;if(a[0]==='~'){const t=a.slice(1).replace(/_/g,' ');for(const sec of document.querySelectorAll('section.sec'))for(const c of sec.children)if(!c.classList.contains('tbs')&&c.textContent.includes(t))return c;return null}if(a[0]==='#')return document.getElementById(a.slice(1));const r=document.getElementById('r_'+a);if(r)return r.closest('.ctl')||r.parentElement;
