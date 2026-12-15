@@ -96,13 +96,19 @@ u3 = ('<div class="bsec wr">TASK</div><p class="ins"><b class="x">3</b><b>A</b> 
       '<p class="ins"><b>B</b> Look at the order form and handwritten notes. Write an order confirmation message to Ms Liang in your shared Slack channel (60–90 words).</p>' + ORDER +
       ta("u3b", "Hi Ms Liang 👋 …", 200) + '<div class="res" id="wc_u3b"></div><div class="chk2" id="chk_u3b"></div>' +
       '<button class="btn l" onclick="model(\'m3b\')" style="margin-top:8px">Show model answer</button><div class="model" id="m3b">Hi Ms Liang 👋\nQuick confirmation of your order #WT3488 — received this morning ✅\nAs agreed at our meeting last week:\n• 100 × PR765 printers at €230/unit\n• 8% discount (orders over 80 units)\n• delivery on 5 May to your warehouse in Felton Business Park\nPayment terms: 30 days after the invoice date. Our terms &amp; conditions are attached 📎\nThanks for your business — we look forward to supplying you again! If anything is unclear, don’t hesitate to message me here.\nBest regards,\nKate</div>' +
-      '<p class="ins"><b>C</b> Exchange messages with your partner. Did your partner use different language from you? How many phrases from Exercise 2 did your partner use?</p>' + ta("u3c", "", 60) +
-      '<div style="margin-top:20px">%s</div>' % (SELF % "How well can you write an order confirmation message?"))
+      '<p class="ins"><b>C</b> Exchange messages with your partner. Did your partner use different language from you? How many phrases from Exercise 2 did your partner use?</p>' + ta("u3c", "", 60))
+# Speaking ending (every BP lesson ends with speaking): read-back call -> Slack confirmation -> 45-second update to the manager
+from b1_4_5_speak import speaking, CASES
+CASE = "kate" if CODE == "288e9be9ecc9b1871e5fc319d9782d5d" else "book"
+u4, K4, JS4 = speaking(CASE)
 PAT_U = '[["Greeting",["hi ms liang","dear ms liang","hello ms liang"]],["Opening",["confirm","confirmation"]],["Order details",["wt3488","pr765"]],["Delivery",["deliver","5 may","felton"]],["Payment terms",["payment","30 days","invoice"]],["Attachments",["attached","thread"]],["Ending",["thanks for","thank you for","hesitate","look forward"]],["Closing",["best regards","regards","best,","thanks,"]]]'
 VOC_U = [("Order confirmation", ["confirm an order", "order #", "unit price", "discount", "delivery / ETA", "payment terms", "invoice", "T&Cs (terms and conditions)", "attached 📎", "in the thread"]),
          ("Chat phrases", ["Quick confirmation of your order …", "Just confirming …", "As agreed …", "Our T&Cs are attached.", "Thanks for your business!", "Don’t hesitate to message me here.", "Best regards,"]),
          ("Verbs + prepositions", ["write to", "talk about", "pay for", "deliver to", "thank sb for", "look forward to"])]
+K.update(K4)
+VOC_U.append(("On the call", ["Is now a good time?", "Let me read that back to you.", "…, is that right?", "Just to double-check, …", "Sorry, I think there may be a small mistake.", "In my notes it says …", "Let me check and come back to you.", "So, to sum up, …"]))
 os.makedirs(os.path.join(ROOT, "all"), exist_ok=True)
-open(os.path.join(ROOT, "all", "lesson.html"), "w").write(page("4.5", "Confirming an order", "WRITING · UPDATED", "Learners can write an order confirmation message to a client in Slack or a CRM.",
-    "BP B1 4.5 Confirming an order · Updated", CODE, [("1", u1), ("2", u2), ("3", u3)], K, VOC_U, extra_js=CSS + counter_js("u3b", 60, 90, PAT_U)))
+open(os.path.join(ROOT, "all", "lesson.html"), "w").write(page("4.5", "Confirming an order", "WRITING + SPEAKING · UPDATED", "Learners can confirm order details with a client on a call and write an order confirmation message in Slack.",
+    "BP B1 4.5 Confirming an order · Updated", CODE, [("1", u1), ("2", u2), ("3", u3), ("4", u4)], K, VOC_U,
+    extra_js=CSS + counter_js("u3b", 60, 90, PAT_U) + counter_js("u4d", 60, 100, CASES[CASE]["pats"]) + JS4))
 print("ok")
