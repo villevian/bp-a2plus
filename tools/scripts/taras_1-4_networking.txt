@@ -1,3 +1,13 @@
+@open | ⏱ Timing plan · 60 min
+0–4 min: Opening (was / were, question order)
+4–9 min: 1 Lead-in (1A, 1B)
+9–19 min: 2 Do or don't + the recruiter's advice (2A, 2B, 2C ✂)
+19–32 min: 3 Phrases + your 30-second intro (3A, 3B, 3C)
+32–51 min: 4 Three conversations at the conference (4A, 4B, 4C) – never cut this
+51–55 min: 5 Slack message to Anna, said aloud ✂
+55–60 min: Final speaking + goodbye
+Note: Checkpoints: start section 2 by minute 9, section 3 by 19, section 4 by 32.
+Note: Running late? Cut the ✂ steps first: 2C (2 min), section 5 (4 min, goes to homework), and if needed Conversation 3 (5 min). Keep the final one-minute conversation: the lesson ends with speaking.
 @open | Opening · 0–4 min
 You: Hi Taras! How are you? Is the electricity OK today?
 Taras: (answers)
@@ -61,7 +71,7 @@ You: So, were you right in 2A?
 Taras: (Yes, I was right about... / I wasn't right about...)
 
 @fill r2c | The most useful tip for me is to prepare a 30-second introduction, because I always start badly. I never write to people the next day – I think I should start doing it.
-@after r2c | 2C · Your tip · 17–19 min
+@after r2c | 2C · Your tip · 17–19 min · ✂ cut if short
 You: Which tip is the most useful for you? And which one do you never do?
 Taras: (The most useful tip for me is... I never...)
 You: Why not?
@@ -132,6 +142,7 @@ Taras: (Really? How did you get into that? / What does your team do?)
 Note: Here he asks most of the questions. Check question order: "What are you working on?", "How long have you been...?", "Why do you want to change your job?"
 You (as developer): Do you have any open positions in your team?
 Taras: (We might have one next month. Could we keep in touch? Send me a message on LinkedIn.)
+Note: ✂ If you're past minute 46 here, skip Conversation 3 and go to 4C.
 You: Stop. Feedback, 30 seconds. Conversation 3.
 You: Conversation 3. I work for the company that makes Jira. Your team uses Jira every day. Tell me how your team uses it, and ask what we're building next. You start.
 Taras: (Hi, do you mind if I join you? I saw you're from Atlassian. My team uses Jira every day.)
@@ -159,7 +170,7 @@ You: I agree / I'd give you ... because ... Type your score.
 
 @fill s5a | Hi Anna! Great to meet you at the coffee break yesterday. Thanks for telling me about the AI tools you use at Northwind – sounds really interesting. Would you be up for a quick call next week? I'd love to hear more about your team.
 @fill s5b | Hi everyone 👋 I'm Taras, a team lead from Ukraine. My team builds software and we use AI agents for a lot of routine work. I'm really looking forward to working with you all – feel free to DM me anytime!
-@after ~Kind_regards | 5 · After the conference: Slack · 51–55 min
+@after ~Kind_regards | 5 · After the conference: Slack · 51–55 min · ✂ cut if short → homework
 You: The last tip from the recruiter: write to them the next day. Look at 5A: a Slack message to Anna. Read the model aloud.
 Taras: (reads it)
 You: Now say your own message to Anna, aloud, not written. Thank her, remind her what you talked about, suggest a next step.

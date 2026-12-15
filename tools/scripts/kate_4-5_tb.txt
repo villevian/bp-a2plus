@@ -5,6 +5,15 @@
 @fill u4c | I used: Is now a good time? · Let me read that back to you. · …, is that right? · Just to double-check · Sorry, I think there may be a small mistake. · In my notes it says 120. · Let me check and come back to you. · So, to sum up. Mei's two mistakes: 150 seats (correct: 120 now, Warsaw 30 in March) and 15% (correct: 10%).
 @fill u4d | Hi Mei 👋\nQuick confirmation of your order #CL-2412, as agreed on our call today:\n• Clearline Pro, annual plan, 120 seats at €18/seat/month\n• 10% discount for annual payment → €23,328/year\n• start date: 12 January\n• 2 live onboarding sessions for your team leads: 13 and 14 January\nPayment terms: invoice on 5 January, 30 days. Our T&Cs and the DPA are attached 📎 I’ll send a separate quote for the 30 Warsaw seats in the thread.\nThanks for your business! Don’t hesitate to message me here.\nBest regards,\nKate
 @fill q | 4 – I can confirm an order on a call and in Slack. Next time I want to correct mistakes faster.
+@open | ⏱ Timing plan · 60 min
+0–3 min: Opening
+3–10 min: 1 Lead-in: Anna's confirmation
+10–18 min: 2 Parts of a confirmation (Letter → chat part ✂)
+18–30 min: 3 Tom's message + write to Ms Liang (3B writing ✂, 3C ✂)
+30–57 min: 4 Speaking: prepare, read-back, the call with Mei, Slack, update to Oleh (4D writing ✂) – never cut the call
+57–60 min: Wrap-up and goodbye
+Note: Checkpoints: start section 2 by minute 10, section 3 by 18, section 4 by 30.
+Note: Running late? Cut the ✂ steps first: Letter → chat (3 min), 3B writing (8 min, homework), 3C (1 min), 4D writing (5 min, homework). Keep 4C and 4E: the lesson ends with speaking.
 @open | Opening · 0–3 min
 You: Hello, Kate! How are you today?
 Kate: (answers)
@@ -49,7 +58,7 @@ Kate: (Closing)
 You: Perfect. In section 2, read each phrase and choose its part from the list. Then click Check.
 Kate: (chooses the parts and clicks Check. Key: Hi Mr Chahal, Hi team = Greeting; Quick confirmation of your order, Just confirming your order = Opening; 1,000 units a week, Order number 01: 5 chairs = Order details; delivery every Monday, ETA 5 May = Delivery details; Payment terms 30 days, paid by card on delivery = Payment terms; T&Cs are attached, the invoice is in the thread = Enclosures; Thanks for your business, If anything is unclear = Ending; Best regards, Cheers = Closing)
 Answers: 1 Hi Mr Chahal → Greeting · 2 Hi team → Greeting · 3 Quick confirmation of your order #674190 → Opening · 4 Just confirming your order → Opening · 5 1,000 × 123/XC units a week → Order details · 6 Order #01: 5 chairs → Order details · 7 delivery every Monday to your factory → Delivery details · 8 ETA: 5 May, warehouse → Delivery details · 9 Payment terms: 30 days → Payment terms · 10 paid by card on delivery → Payment terms · 11 Our T&Cs are attached → Enclosures · 12 The invoice is in the thread → Enclosures · 13 Thanks for your business! → Ending · 14 If anything is unclear… → Ending · 15 Best regards → Closing · 16 Cheers → Closing
-@after ~write_to_sb | 2 · Letter → chat, verbs + prepositions · 15–18 min
+@after ~write_to_sb | 2 · Letter → chat, verbs + prepositions · 15–18 min · ✂ cut if short
 You: Very good. Now look at the table under the exercise: "Letter to chat: what changes?" On the left is a formal letter, on the right a Slack message. Could you read the right-hand column for me?
 Kate: (reads aloud)
 You: So what changes, and what stays the same?
@@ -69,7 +78,7 @@ Kate: (too informal: "hey", "ur", "lol", too many emoji; no order number, produc
 Answers: 3A: too informal (hey!!, ur, lol, smth, too many emoji) · no order number, product, quantity or price · coming soon → exact date and place · discount is ok → 8% for orders over 80 units · pay whenever → 30 days after the invoice date · some docs → Our T&Cs are attached · no polite ending
 You: Great analysis. Compare with the ideas in the green box above (on her page they are under "Show ideas"). Did you miss anything?
 Kate: (compares)
-@after #m3b | 3B · Write the confirmation to Ms Liang · 21–30 min
+@after #m3b | 3B · Write the confirmation to Ms Liang · 21–30 min · ✂ cut if short → homework
 You: Now you write the message Tom should have written. Look at the order form and the handwritten notes in blue. They're part of the task. Write 60 to 90 words. Under the box there's a counter. It shows your word count and which parts of the message you already have. Try to get all eight.
 You: Before you start: the note says "agreed at our meeting last week". What will you write?
 Kate: (As agreed at our meeting last week...)
@@ -82,7 +91,7 @@ Kate: (compares and names a phrase)
 Answers: 3B model: Hi Ms Liang 👋 Quick confirmation of your order #WT3488 — received this morning ✅ As agreed at our meeting last week: • 100 × PR765 printers at €230/unit • 8% discount (orders over 80 units) • delivery on 5 May to your warehouse in Felton Business Park. Payment terms: 30 days after the invoice date. Our terms & conditions are attached 📎 Thanks for your business — we look forward to supplying you again! If anything is unclear, don’t hesitate to message me here. Best regards, Kate
 You: (If time is short, say instead: "Let's finish this one at home, because the most important part of the lesson is next.")
 You: In real life, before you send a confirmation like this, you often call the client first. That's our final task, and this time it's your own company. Go to section 4.
-@after u3c | 3C · Compare (1:1 version) · 1 min
+@after u3c | 3C · Compare (1:1 version) · 1 min · ✂ cut if short
 Note: In a 1:1 lesson there is no partner. Use the model answer as the 'partner': ask Kate to count the phrases from Exercise 2 in her message and in the model.
 You: How many phrases from Exercise 2 did you use? And the model?
 Kate: (I used ... phrases. The model has all eight parts.)
@@ -138,7 +147,7 @@ You: Did you notice my two mistakes?
 Kate: (yes: 150 seats instead of 120, and 15% instead of 10%)
 Answers: 4C correct figures: 120 seats now (not 150), Warsaw 30 seats in March with a separate quote · discount 10% (not 15%) · €18 per seat per month · start 12 January · training 13 and 14 January · invoice 5 January, 30 days · T&Cs + DPA
 You: Exactly, and you corrected me very politely. (Give one or two language corrections from your notes.)
-@after #m4d | 4D · Slack confirmation to Mei · 48–53 min
+@after #m4d | 4D · Slack confirmation to Mei · 48–53 min · ✂ cut if short → homework
 You: Step D. Read the note under D. It says what happened after the call: the trainer can do 13 and 14 January. Now write the confirmation to Mei in your Slack channel, 60 to 100 words. Use what we agreed on the call, not what's in the CRM. So, how many seats?
 Kate: (120 now)
 You: What about Warsaw?

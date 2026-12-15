@@ -1,3 +1,13 @@
+@open | ⏱ Timing plan · 60 min
+0–3 min: Opening
+3–16 min: 1 Homework + your patterns (1B, 1C, 1D)
+16–26 min: 2 Compound nouns (2A, 2B, 2C, 2D ✂)
+26–37 min: 3 Nutrition words (3A, 3B, 3C, 3D ✂)
+37–47 min: 4 Allergy or intolerance (4A, 4B, 4C, 4D)
+47–55 min: 5 Final speaking (5A plan, 5B speak) – never cut this
+55–60 min: 5C ✂ + wrap-up and goodbye
+Note: Checkpoints: start section 2 by minute 16, section 3 by 26, section 4 by 37, section 5 by 47.
+Note: Running late? Cut the ✂ steps first: 2D (2 min), 3D (3 min), 5C (2 min, goes to homework). That gives you 7 minutes back. Keep 5B: the lesson ends with speaking.
 @open | Opening · 0–3 min
 You: Hi Anya! How are you? How was your week?
 Anna: (answers. Note one or two mistakes for later.)
@@ -48,7 +58,7 @@ You: Now complete each compound noun with the second noun from the box. Then rea
 Anna: (completes, clicks Check, reads aloud)
 Answers: 1 food · 2 size · 3 cravings · 4 products · 5 list · 6 label · 7 sugar · 8 prep
 Note: Pronunciation: dairy /ˈdeəri/ (not "daily") · portion /ˈpɔːʃn/.
-@after w2d | 2D · Coach talk · 24–26 min
+@after w2d | 2D · Coach talk · 24–26 min · ✂ cut if short
 You: Choose three compound nouns from this section and tell me how you use them with your clients.
 Anna: (I ask my clients to keep a food diary for two weeks, because...)
 You: Why? (push for a reason with "because" or "so that")
@@ -71,7 +81,7 @@ Answers: 1 c · 2 g · 3 e · 4 h · 5 a · 6 f · 7 d · 8 b (the letters on th
 You: Do you agree with the coach? What would you add?
 Anna: (talks for 1–2 minutes. This is her expert topic, let her talk.)
 Note: Note the words she needs, then give her the English chunk.
-@after w3d | 3D · High in / rich in · 34–37 min
+@after w3d | 3D · High in / rich in · 34–37 min · ✂ cut if short
 You: Tell me about three foods: one you always recommend, one you never recommend, and one that is "it depends". Use high in, low in, rich in, full of.
 Anna: (Herring is rich in omega-3...)
 Answers: Model: I always recommend oats, because they're high in fibre. I never recommend sweet yoghurts, because they're full of added sugar. Nuts are "it depends": they're rich in healthy fats, but they're high in calories, so the portion size is important.
@@ -113,7 +123,7 @@ You: Let's tick the chunks you really said. Your goal is five or six.
 Answers: Model: I'd recommend a place called Green Bowl in the city centre. It's healthy and there's plenty of choice, so it's perfect for you. Try the salmon bowl. They have dairy-free milk, but ask about the dressing, because it sometimes contains yoghurt. It's really good value, about 15 euros. It's always packed at the weekend, so book in advance.
 You: Now once more, 30 seconds, and add two chunks you missed.
 Note: Give 2–3 corrections after she finishes, not during.
-@after #m5 | 5C · Telegram message to Marta · 55–57 min (or homework)
+@after #m5 | 5C · Telegram message to Marta · 55–57 min · ✂ cut if short → homework
 You: Now write the same recommendation as a Telegram message to Marta, 50 to 80 words. The counter shows the chunks. If we don't have time, finish it at home.
 Anna: (writes, or leaves it for homework)
 Answers: The model answer is in the grey box above.
