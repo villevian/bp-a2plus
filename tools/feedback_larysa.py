@@ -316,3 +316,99 @@ LESSONS.append({
  "next": "<b>Понеділок.</b> Закінчуємо «Let's practice» (речення 6–15) і продовжуємо майбутнє та умовні речення."
  }
 })
+FOCUS_H = [
+ ("1. a / an with health problems", "<i>I've got <b>a</b> headache, <b>a</b> sore throat, <b>a</b> temperature, <b>an</b> upset stomach.</i> But <i><b>the</b> flu</i>, and no article with <i>asthma, hay fever</i>."),
+ ("2. Hard sounds", "<i>throat</i> /θrəʊt/, <i>breath</i> /breθ/, <i>cough</i> /kɒf/, <i>temperature</i> /ˈtemprətʃə/. Say them slowly, then at normal speed."),
+ ("3. Past Simple when you tell or read", "<i>the last time I <b>checked</b></i>, <i>I <b>took</b> some aspirin</i>, <i>it <b>didn't</b> work</i>.")]
+FOCUS_H_UA = [
+ ("1. a / an з проблемами здоров'я", "<i>I've got <b>a</b> headache, <b>a</b> sore throat, <b>a</b> temperature, <b>an</b> upset stomach.</i> Але <i><b>the</b> flu</i>, а з <i>asthma, hay fever</i> артикля немає."),
+ ("2. Складні звуки", "<i>throat</i> /θrəʊt/, <i>breath</i> /breθ/, <i>cough</i> /kɒf/, <i>temperature</i> /ˈtemprətʃə/. Скажіть повільно, потім у звичайному темпі."),
+ ("3. Past Simple, коли розповідаєте чи читаєте", "<i>the last time I <b>checked</b></i>, <i>I <b>took</b> some aspirin</i>, <i>it <b>didn't</b> work</i>.")]
+LESSONS.append({
+ "date": "2026-12-15", "datehuman": "15 December 2026",
+ "title": "Health: symptoms and remedies · under the weather",
+ "points": ["ache or pain: headache, backache, sore throat", "Illnesses and what helps: inhaler, thermometer, honey and lemon", "Guess the problem: 9 short texts", "under the weather, has to do with, get well soon", "Speaking speed: ≈76 words/min"],
+ "lead": "A vocabulary lesson about health: symptoms, illnesses and what helps. You read nine short texts aloud and found the right problem every time. You worked hard on difficult sounds like <i>throat, breath, temperature</i>, and you picked up a new phrase on the spot and kept using it: <i>Maybe oysters have to do with an upset stomach.</i>",
+ "focus": FOCUS_H,
+ "level": {"overall": 1.2, "label": "A2+",
+   "skills": [("Speaking with people", 1.3, "A2+"), ("Vocabulary", 2, "B1"), ("Grammar accuracy", 0.8, "A2"), ("Fluency", 1.3, "A2+"), ("Listening (native speed)", 1, "A2+")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Today was a vocabulary and reading lesson, so there was less free speaking than usual; the level is the same as last time."},
+ "speed": {"wpm": 76, "fillers": "—", "fillgoal": 8, "real": 76, "share": 30,
+   "note": "Approximate: today you mostly read short texts aloud and said single new words, so this is your reading pace, not free speech. The <i>uh</i> count was not measured today.",
+   "tip": "<b>Reading aloud is great practice for speed.</b> Read each short text twice: first slowly for the sounds, then at normal speed, as if you are telling a friend."},
+ "better": [
+   "<b>A new phrase, used again and again:</b> <i>Maybe oysters have to do with an upset stomach.</i> · <i>A thermometer has to do with a temperature.</i> · <i>The flu maybe has to do with some aspirin.</i>",
+   "<b>You built the idiom yourself:</b> <i>A person is feeling under the weather.</i>",
+   "<b>You corrected yourself:</b> <i>an allergy… oh no, hay fever.</i> Exactly right.",
+   "<b>Long sentences read clearly:</b> <i>If I eat any kind of chocolate, I get a horrible red rash all over my body.</i> · <i>I was sick three times last night and I still feel awful today.</i>"],
+ "well": [
+   "<b>You give a reason for your answer:</b> <i>I think it is the flu. Because…</i> high fever and a strong headache.",
+   "<b>You guess politely with I think and maybe:</b> <i>I think it is an allergy.</i> · <i>Maybe it is a sore throat.</i>",
+   "<b>You agree in natural English:</b> <i>You are right.</i> · <i>Maybe you're right.</i>",
+   "<b>You don't give up on a hard word:</b> you repeated <i>throat, temperature, appetite, awful</i> until they sounded right."],
+ "did": [
+   "<b>Warm-up:</b> <i>How are you?</i> and how to say how you feel: <i>I have a headache. / I've got a headache. She has a sore throat.</i>",
+   "<b>ache or pain:</b> <i>headache, backache, stomach ache</i>; <i>a little pain, a sharp pain, severe pain</i>; <i>It doesn't matter, mind over matter, under the weather</i>.",
+   "<b>Illnesses and what helps:</b> <i>an allergy, asthma, the flu, hay fever, a nosebleed, a sore throat, a temperature, an upset stomach</i> matched with <i>an inhaler, a thermometer, aspirin, honey and lemon, tissues, oysters, a bed</i>; <i>blow your nose</i>.",
+   "<b>Which is the most serious?</b> The flu, because of a high fever and possible <i>complications</i>; <i>totally, completely, absolutely, naturally, definitely</i>.",
+   "<b>Guess the problem:</b> nine short texts; <i>sneeze, a rash all over my body, get out of breath, cough, it hurts when I swallow, lose my voice, lose my appetite, sweat, up to 20 minutes, as well</i>; <i>Get well soon!</i>"],
+ "errors": [
+   ("1. a / an / the <br>" + U("найважливіше"), "Is flu. It is a flu. · Tissues have to do with nosebleed.", "It's <b>the</b> flu. · Tissues have to do with <b>a</b> nosebleed."),
+   ("2. Giving a reason", "Because with disease has high fever and silly hard headache.", "Because <b>with the flu you have a high</b> fever and a <b>strong</b> headache."),
+   ("3. under the weather", "All under weather.", "A person <b>is feeling under the</b> weather."),
+   ("4. Past Simple", "it was 40 degrees the last time I check it", "it was 40 degrees the last time I <b>checked</b>"),
+   ("5. Word choice", "It hot when I swallow. · some pills of aspirin", "It <b>hurts</b> when I swallow. · some <b>aspirin</b> / some aspirin <b>tablets</b>"),
+   ("6. Pronunciation", "throw · brave · I called · temperate temperature", "<b>throat</b> /θrəʊt/ · <b>breath</b> /breθ/ · I <b>cough</b> /kɒf/ · <b>temperature</b> /ˈtemprətʃə/")],
+ "checktip": "Before a health word, add the little word: <i>a headache, a sore throat, a temperature, an upset stomach, the flu</i>.",
+ "rules": [
+   ("1. ache or pain?", "<ul><li><b>-ache</b> for a few parts of the body: <i>a headache, a backache, a stomach ache, a toothache, an earache</i>.</li><li><b>pain</b> for everything else: <i>a pain in my back, a pain in my knee</i>.</li><li>How strong: <i>a little pain, a sharp pain</i> " + U("гострий") + ", <i>severe pain</i> " + U("сильний") + ", <i>a strong / bad headache</i>.</li><li><b>I have / I've got</b> a headache. · She <b>has / has got</b> a sore throat.</li></ul>"),
+   ("2. Illnesses and articles", "<ul><li><b>a / an:</b> <i>a headache, a sore throat, a temperature, a cough, a rash, a nosebleed, an upset stomach, an allergy</i>.</li><li><b>the:</b> <i>the flu</i> " + U("грип") + ".</li><li><b>No article:</b> <i>asthma, hay fever</i> " + U("сінна гарячка, алергія на пилок") + ".</li></ul>"),
+   ("3. What helps", "<ul><li><b>an inhaler</b> — <i>інгалятор</i> (asthma) · <b>a thermometer</b> /θəˈmɒmɪtə/ — <i>термометр</i></li><li><b>aspirin</b> /ˈæsprɪn/ · <b>honey and lemon</b> for a sore throat · <b>tissues</b> — <i>серветки</i></li><li><b>blow your nose</b> — <i>висякатися</i>: <i>I need to blow my nose.</i> · <b>stay in bed</b></li></ul>"),
+   ("4. Describing symptoms", "<ul><li><b>sneeze</b> — <i>чхати</i> · <b>cough</b> /kɒf/ — <i>кашляти; кашель</i></li><li><b>a rash all over my body</b> — <i>висип по всьому тілу</i></li><li><b>get out of breath</b> — <i>задихатися</i> · breath /breθ/ (noun), breathe /briːð/ (verb)</li><li><b>It hurts when I swallow</b> — <i>боляче ковтати</i> · <b>lose my voice</b> — <i>втрачати голос</i> · <b>lose my appetite</b> /ˈæpɪtaɪt/</li><li><b>sweat</b> /swet/ — <i>пітніти</i> · <b>feel hot and cold</b> · <b>feel awful</b> /ˈɔːfəl/</li></ul>"),
+   ("5. Useful phrases", "<ul><li><b>feel under the weather</b> — <i>нездужати</i>: <i>I'm feeling a bit under the weather.</i></li><li><b>It doesn't matter</b> — <i>неважливо</i> · <b>It matters</b> — <i>це важливо</i> · <b>mind over matter</b> — <i>сила духу над тілом</i></li><li><b>has to do with</b> — <i>пов'язаний з</i>: <i>Asthma has to do with an inhaler.</i></li><li><b>complications</b> — <i>ускладнення</i>: <i>After the flu, a person might have complications.</i></li><li><b>up to 20 minutes</b> — <i>до 20 хвилин</i> · <b>as well</b> = also, at the end: <i>I'm losing my voice as well.</i></li><li><b>Get well soon!</b> — <i>Одужуйте!</i> · <b>Thank you very much.</b></li></ul>"),
+   ("6. -ly words", "<ul><li><i>total → <b>totally</b>, complete → <b>completely</b>, absolute → <b>absolutely</b>, natural → <b>naturally</b>, normal → <b>normally</b>, definite → <b>definitely</b></i>.</li><li><b>-ly</b> works like <i>-mente</i> in Portuguese and Spanish.</li><li><i>I totally agree.</i> · <i>Definitely, it's an allergy.</i></li></ul>")],
+ "next": "<b>Next lesson:</b> your teacher will confirm the day. A tip before it: read the nine short texts aloud once more and check the sounds <i>throat, breath, cough, temperature</i>.",
+ "ua": {
+ "datehuman": "15 грудня 2026",
+ "lead": "Урок лексики про здоров'я: симптоми, хвороби і що допомагає. Ви прочитали вголос дев'ять коротких текстів і щоразу правильно визначили проблему. Ви старанно працювали над складними звуками, як-от <i>throat, breath, temperature</i>, а ще одразу підхопили нову фразу і вживали її знову й знову: <i>Maybe oysters have to do with an upset stomach.</i>",
+ "focus": FOCUS_H_UA,
+ "level": {"overall": 1.2, "label": "A2+",
+   "skills": [("Розмова з людьми", 1.3, "A2+"), ("Словниковий запас", 2, "B1"), ("Граматика", 0.8, "A2"), ("Плавність", 1.3, "A2+"), ("Аудіювання (носії)", 1, "A2+")],
+   "note": "Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителем. Сьогодні урок був про лексику й читання, тож вільного мовлення було менше, ніж зазвичай; рівень такий самий, як минулого разу."},
+ "speed": {"wpm": 76, "fillers": "—", "fillgoal": 8, "real": 76, "share": 30,
+   "note": "Приблизно: сьогодні ви переважно читали короткі тексти вголос і повторювали нові слова, тож це темп читання, а не вільного мовлення. «Е-е» сьогодні не рахували.",
+   "tip": "<b>Читання вголос добре тренує темп.</b> Читайте кожен короткий текст двічі: спершу повільно, стежачи за звуками, потім у звичайному темпі, ніби розповідаєте подрузі."},
+ "better": [
+   "<b>Нова фраза, яку ви вживали знову й знову:</b> <i>Maybe oysters have to do with an upset stomach.</i> · <i>A thermometer has to do with a temperature.</i> · <i>The flu maybe has to do with some aspirin.</i>",
+   "<b>Ви самі склали ідіому:</b> <i>A person is feeling under the weather.</i>",
+   "<b>Ви виправили себе:</b> <i>an allergy… oh no, hay fever.</i> Саме так.",
+   "<b>Довгі речення, прочитані чітко:</b> <i>If I eat any kind of chocolate, I get a horrible red rash all over my body.</i> · <i>I was sick three times last night and I still feel awful today.</i>"],
+ "well": [
+   "<b>Ви пояснюєте свою відповідь:</b> <i>I think it is the flu. Because…</i> висока температура і сильний головний біль.",
+   "<b>Ви ввічливо припускаєте через I think і maybe:</b> <i>I think it is an allergy.</i> · <i>Maybe it is a sore throat.</i>",
+   "<b>Ви погоджуєтеся природною англійською:</b> <i>You are right.</i> · <i>Maybe you're right.</i>",
+   "<b>Ви не здаєтеся на складному слові:</b> повторювали <i>throat, temperature, appetite, awful</i>, поки не зазвучало правильно."],
+ "did": [
+   "<b>Розминка:</b> <i>How are you?</i> і як сказати, як ви почуваєтеся: <i>I have a headache. / I've got a headache. She has a sore throat.</i>",
+   "<b>ache чи pain:</b> <i>headache, backache, stomach ache</i>; <i>a little pain, a sharp pain, severe pain</i>; <i>It doesn't matter, mind over matter, under the weather</i>.",
+   "<b>Хвороби і що допомагає:</b> <i>an allergy, asthma, the flu, hay fever, a nosebleed, a sore throat, a temperature, an upset stomach</i> разом з <i>an inhaler, a thermometer, aspirin, honey and lemon, tissues, oysters, a bed</i>; <i>blow your nose</i>.",
+   "<b>Що найсерйозніше?</b> Грип, бо висока температура і можливі <i>complications</i> (ускладнення); <i>totally, completely, absolutely, naturally, definitely</i>.",
+   "<b>Вгадайте проблему:</b> дев'ять коротких текстів; <i>sneeze, a rash all over my body, get out of breath, cough, it hurts when I swallow, lose my voice, lose my appetite, sweat, up to 20 minutes, as well</i>; <i>Get well soon!</i>"],
+ "errors": [
+   ("1. a / an / the <br>" + U("найважливіше"), "Is flu. It is a flu. · Tissues have to do with nosebleed.", "It's <b>the</b> flu. · Tissues have to do with <b>a</b> nosebleed."),
+   ("2. Пояснення причини", "Because with disease has high fever and silly hard headache.", "Because <b>with the flu you have a high</b> fever and a <b>strong</b> headache."),
+   ("3. under the weather", "All under weather.", "A person <b>is feeling under the</b> weather."),
+   ("4. Past Simple", "it was 40 degrees the last time I check it", "it was 40 degrees the last time I <b>checked</b>"),
+   ("5. Вибір слова", "It hot when I swallow. · some pills of aspirin", "It <b>hurts</b> when I swallow. · some <b>aspirin</b> / some aspirin <b>tablets</b>"),
+   ("6. Вимова", "throw · brave · I called · temperate temperature", "<b>throat</b> /θrəʊt/ · <b>breath</b> /breθ/ · I <b>cough</b> /kɒf/ · <b>temperature</b> /ˈtemprətʃə/")],
+ "checktip": "Перед словом про здоров'я додайте маленьке слово: <i>a headache, a sore throat, a temperature, an upset stomach, the flu</i>.",
+ "rules": [
+   ("1. ache чи pain?", "<ul><li><b>-ache</b> для кількох частин тіла: <i>a headache, a backache, a stomach ache, a toothache, an earache</i>.</li><li><b>pain</b> для всього іншого: <i>a pain in my back, a pain in my knee</i>.</li><li>Наскільки сильно: <i>a little pain</i> (трохи болить), <i>a sharp pain</i> (гострий), <i>severe pain</i> (сильний), <i>a strong / bad headache</i>.</li><li><b>I have / I've got</b> a headache. · She <b>has / has got</b> a sore throat.</li></ul>"),
+   ("2. Хвороби та артиклі", "<ul><li><b>a / an:</b> <i>a headache, a sore throat, a temperature, a cough, a rash, a nosebleed, an upset stomach, an allergy</i>.</li><li><b>the:</b> <i>the flu</i> (грип).</li><li><b>Без артикля:</b> <i>asthma, hay fever</i> (сінна гарячка, алергія на пилок).</li></ul>"),
+   ("3. Що допомагає", "<ul><li><b>an inhaler</b> — <i>інгалятор</i> (астма) · <b>a thermometer</b> /θəˈmɒmɪtə/ — <i>термометр</i></li><li><b>aspirin</b> /ˈæsprɪn/ · <b>honey and lemon</b> — <i>мед і лимон</i> від болю в горлі · <b>tissues</b> — <i>серветки</i></li><li><b>blow your nose</b> — <i>висякатися</i>: <i>I need to blow my nose.</i> · <b>stay in bed</b> — <i>лежати в ліжку</i></li></ul>"),
+   ("4. Як описати симптоми", "<ul><li><b>sneeze</b> — <i>чхати</i> · <b>cough</b> /kɒf/ — <i>кашляти; кашель</i></li><li><b>a rash all over my body</b> — <i>висип по всьому тілу</i></li><li><b>get out of breath</b> — <i>задихатися</i> · breath /breθ/ (іменник), breathe /briːð/ (дієслово)</li><li><b>It hurts when I swallow</b> — <i>боляче ковтати</i> · <b>lose my voice</b> — <i>втрачати голос</i> · <b>lose my appetite</b> /ˈæpɪtaɪt/ — <i>втратити апетит</i></li><li><b>sweat</b> /swet/ — <i>пітніти</i> · <b>feel hot and cold</b> — <i>кидає то в жар, то в холод</i> · <b>feel awful</b> /ˈɔːfəl/ — <i>почуватися жахливо</i></li></ul>"),
+   ("5. Корисні фрази", "<ul><li><b>feel under the weather</b> — <i>нездужати</i>: <i>I'm feeling a bit under the weather.</i></li><li><b>It doesn't matter</b> — <i>неважливо</i> · <b>It matters</b> — <i>це важливо</i> · <b>mind over matter</b> — <i>сила духу над тілом</i></li><li><b>has to do with</b> — <i>пов'язаний з</i>: <i>Asthma has to do with an inhaler.</i></li><li><b>complications</b> — <i>ускладнення</i>: <i>After the flu, a person might have complications.</i></li><li><b>up to 20 minutes</b> — <i>до 20 хвилин</i> · <b>as well</b> = also, у кінці речення: <i>I'm losing my voice as well.</i></li><li><b>Get well soon!</b> — <i>Одужуйте!</i> · <b>Thank you very much.</b> — <i>Дуже дякую.</i></li></ul>"),
+   ("6. Слова на -ly", "<ul><li><i>total → <b>totally</b>, complete → <b>completely</b>, absolute → <b>absolutely</b>, natural → <b>naturally</b>, normal → <b>normally</b>, definite → <b>definitely</b></i>.</li><li><b>-ly</b> працює як <i>-mente</i> у португальській та іспанській.</li><li><i>I totally agree.</i> · <i>Definitely, it's an allergy.</i></li></ul>")],
+ "next": "<b>Наступний урок:</b> день підтвердить вчитель. Порада до нього: ще раз прочитайте вголос дев'ять коротких текстів і перевірте звуки <i>throat, breath, cough, temperature</i>."
+ }
+})
