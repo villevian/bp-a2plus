@@ -1,0 +1,127 @@
+@open | Opening · 0–3 min
+You: Hi Anya! How are you? How was your week?
+Anna: (answers. Note one or two mistakes for later.)
+You: Did you eat out anywhere this week? Where did you go?
+Anna: (answers)
+You: Nice. Today's plan: first we check your restaurant chunks from the homework. Then you learn to talk like a nutrition coach in English: compound nouns like "food label" and "blood sugar", nutrition words like "high in fibre" and "added sugar", and the difference between an allergy and an intolerance.
+You: At the end of the lesson you'll recommend a café or a restaurant to a client who is lactose intolerant, in English, with five or six chunks. That's something you can really use with your clients. OK? Let's start with section 1.
+@after c1 | 1B · Homework check: chunks · 3–8 min
+You: Please close your homework. I'll read each sentence, and you say it with the full chunk. Then type the missing word. Let's go fast.
+Anna: (says the sentence, then types the word)
+You: (after each one) Say the chunk again as one long word: "plentyofchoice", "bookinadvance".
+Answers: 1 top · 2 packed · 3 ages · 4 wrong · 5 plenty · 6 value · 7 up · 8 in · 9 fancy · 10 to
+Note: Watch for "plenty of choice" (she said "plenty choice") and "allergic to" (not "allergic on / for"). If she is wrong, give the first letter: "p... plenty".
+You: Great. Click Check. Now let's look at some of your own sentences from last time.
+@after f1 | 1C · Your patterns from 7 December · 8–11 min
+You: These are your sentences from our last lesson. In each pair, which one sounds natural? And why?
+Anna: (chooses and explains)
+You: (ask for the reason each time) Why "I don't often eat out", not "I often don't eat out"? ... Why "the healthiest"?
+Answers: 1 I don't often eat out. · 2 once a week · 3 the healthiest · 4 plenty of choice · 5 Does that suit you? · 6 It's hard to continue.
+Note: Rules to elicit: a habit → present simple · short adjective → -iest (healthy → the healthiest) · it is + adjective + to (It's hard to continue).
+You: Now about you: how often do you eat out?
+Anna: (I don't often eat out, maybe once a week.)
+You: Perfect. Now tell me about the two places from your homework.
+@after w1d | 1D · Your two places · 11–16 min
+You: In your homework you wrote about two places, a good one and a bad one. Tell me about them. Don't read, just talk. Use the chunks in the box. One minute for each place.
+Anna: (tells about the good place, then the bad place. Count the chunks you hear.)
+You: (follow-up for the good place) Was it good value? Would you take a client there?
+You: (follow-up for the bad place) What went wrong? Would you go back?
+Answers: Model: My favourite place is a small café near my house. It's always packed, so you need to book in advance. The food is healthy and there's plenty of choice, and it's really good value. The bad place was a sushi place in the centre. We waited ages, and they got our order wrong.
+Note: Past forms in stories: "we waited ages", "they got our order wrong", "they'd put up the prices". Correct after she finishes, not during.
+You: Well done. You used ... chunks. Now let's learn a very useful type of word for a coach: compound nouns. Go to section 2.
+@before s2 | 2A · Compound nouns: the rules · 16–19 min
+You: Last time you said "fish place" and "sushi place". That's a compound noun: two nouns together, and the first noun says what kind. What other compound nouns do you use with clients?
+Anna: (food diary, meal plan, protein bar...)
+You: Great. Look at the rules box. Rule 2: the first noun works like an adjective, so it has no -s. We say "a vegetable soup", not "a vegetables soup", and "a two-week plan", not "a two-weeks plan".
+You: Rule 3: we stress the first noun. Say after me: FOOD diary. JUNK food. MEAL plan.
+Anna: (repeats)
+You: Rule 4, a quick question: "a coffee cup" or "a cup of coffee": which one can you drink?
+Anna: (a cup of coffee)
+You: Exactly. A coffee cup is the cup, maybe empty. A cup of coffee has coffee in it. Now practise in 2B.
+@after cn | 2B · Choose the form · 19–21 min
+You: Choose the correct form in each sentence. Think about the rules: what kind, no -s, container or content.
+Anna: (chooses, then clicks Check)
+Answers: 1 vegetable soup · 2 two-week meal plan · 3 a cup of tea · 4 salad bowl · 5 food label · 6 blood sugar · 7 a plate of pasta · 8 food diary
+You: (if wrong) Is it the container or what's in it? Can a "week" have -s here?
+@after cm | 2C · Complete the compound nouns · 21–24 min
+You: Now complete each compound noun with the second noun from the box. Then read all the sentences aloud with the stress on the first noun.
+Anna: (completes, clicks Check, reads aloud)
+Answers: 1 food · 2 size · 3 cravings · 4 products · 5 list · 6 label · 7 sugar · 8 prep
+Note: Pronunciation: dairy /ˈdeəri/ (not "daily") · portion /ˈpɔːʃn/.
+@after w2d | 2D · Coach talk · 24–26 min
+You: Choose three compound nouns from this section and tell me how you use them with your clients.
+Anna: (I ask my clients to keep a food diary for two weeks, because...)
+You: Why? (push for a reason with "because" or "so that")
+Answers: Model: I ask my clients to keep a food diary for two weeks, so that we can see their eating habits. I always teach them to read the food label, because many "healthy" products are full of added sugar. And we talk about portion size, because people often eat too much at dinner.
+You: Excellent. Now let's read what another nutrition coach writes. Go to section 3.
+@after r3a | 3A · Reading for the main idea · 26–28 min
+You: This is a blog post by a nutrition coach, like you. Read it in two minutes. What's the main idea? Choose one.
+Anna: (b: the label tells you quickly if a product is a good choice)
+Answers: b
+You: Why not a or c?
+Anna: (explains)
+@after r3b | 3B · True or false · 28–30 min
+You: Now read again more carefully. True or false? Show me the line in the text for each answer.
+Anna: (answers and shows the line)
+Answers: 1 True · 2 False · 3 False · 4 True · 5 False · 6 True
+@after r3c | 3C · Nutrition words · 30–34 min
+You: Match the words with the meanings. Then give me one example of food for each word.
+Anna: (matches, clicks Check, gives examples)
+Answers: 1 c · 2 g · 3 e · 4 h · 5 a · 6 f · 7 d · 8 b (the letters on the page check themselves)
+You: Do you agree with the coach? What would you add?
+Anna: (talks for 1–2 minutes. This is her expert topic, let her talk.)
+Note: Note the words she needs, then give her the English chunk.
+@after w3d | 3D · High in / rich in · 34–37 min
+You: Tell me about three foods: one you always recommend, one you never recommend, and one that is "it depends". Use high in, low in, rich in, full of.
+Anna: (Herring is rich in omega-3...)
+Answers: Model: I always recommend oats, because they're high in fibre. I never recommend sweet yoghurts, because they're full of added sugar. Nuts are "it depends": they're rich in healthy fats, but they're high in calories, so the portion size is important.
+Note: "high in sugar" (not "high of") · "full of calories" · processed /ˈprəʊsest/.
+You: Great. Now a very important topic for you and your clients: allergies. Section 4.
+@after w4a | 4A · Allergy or intolerance? · 37–39 min
+You: Read the table. Nina from our last lesson said: "I can't eat bread and things like that." Is that an allergy, an intolerance or something else?
+Anna: (maybe an intolerance, or coeliac disease)
+You: Good. How do you explain the difference to a client, in two sentences?
+Answers: Model: Nina probably has an intolerance, or maybe coeliac disease. An allergy is a reaction of the immune system, and even a very small amount can be dangerous. An intolerance is a problem with digestion: it's uncomfortable, but not dangerous.
+Note: "I'm allergic to nuts" · "I'm lactose intolerant" (adjective) · "I have lactose intolerance" (noun).
+@after a4b | 4B · Sort the cases · 39–41 min
+You: Read the six cases. Allergy or intolerance? Choose and check.
+Anna: (chooses, clicks Check)
+Answers: 1 allergy · 2 intolerance · 3 allergy · 4 intolerance · 5 allergy · 6 intolerance
+@after a4c | 4C · At the café · 41–44 min
+You: Now a dialogue in a café. Complete it with the words. Then we read it: you're the customer, I'm the waiter.
+Anna: (completes, clicks Check, reads the dialogue with you)
+Answers: 1 contain · 2 without · 3 dairy-free · 4 intolerant · 5 cross-contamination · 6 free
+@after w4d | 4D · Role-play: ordering for a client · 44–47 min
+You: Now I'm the waiter. Here's your card: your client is coeliac. Order for her, and ask me at least three questions.
+Anna: (Does the soup contain gluten? Could you make it without the bread? Is there a risk of cross-contamination?)
+You: (as a waiter who doesn't know much) Hmm, I think the soup is OK...
+Anna: (Could you check with the chef, please?)
+You: If time: swap the card. Now your client has a nut allergy.
+Answers: Useful questions: Does this contain...? · Can you make it without...? · Is it dairy-free / gluten-free? · Is there a risk of cross-contamination? · Could you check with the chef, please?
+You: Well done. Now the final task of the lesson. Section 5.
+@after w5a | 5A · Plan your recommendation · 47–50 min
+You: You're a coach, and I'm your client Marta. I'm visiting your city this weekend. I'm lactose intolerant and I want to eat healthier. Can you recommend a nice place to eat?
+You: First, two minutes to plan. Write notes, not sentences: the name of the place, why it's good, what to order, dairy-free options, price, booking.
+Anna: (writes notes)
+Answers: Model notes: Green Bowl, city centre · healthy, plenty of choice · try the salmon bowl or the vegetable soup · dairy-free milk for coffee, ask about the dressing · good value, about 15 euros · always packed, book in advance
+@after #trk | 5B · Speak: recommend the place · 50–55 min
+You: Now tell me. Speak for one to two minutes, don't stop. I'm Marta, I'm listening.
+Anna: (recommends the place)
+You: (follow-up 1) Is it expensive?
+You: (follow-up 2) What if I don't fancy fish? / Do I need to book?
+You: Let's tick the chunks you really said. Your goal is five or six.
+Answers: Model: I'd recommend a place called Green Bowl in the city centre. It's healthy and there's plenty of choice, so it's perfect for you. Try the salmon bowl. They have dairy-free milk, but ask about the dressing, because it sometimes contains yoghurt. It's really good value, about 15 euros. It's always packed at the weekend, so book in advance.
+You: Now once more, 30 seconds, and add two chunks you missed.
+Note: Give 2–3 corrections after she finishes, not during.
+@after #m5 | 5C · Telegram message to Marta · 55–57 min (or homework)
+You: Now write the same recommendation as a Telegram message to Marta, 50 to 80 words. The counter shows the chunks. If we don't have time, finish it at home.
+Anna: (writes, or leaves it for homework)
+Answers: The model answer is in the grey box above.
+@end | Wrap-up and goodbye · 57–60 min
+You: Great work today, Anya. What three new words or chunks will you use with your clients this week?
+Anna: (e.g. food label, rich in, I'm lactose intolerant)
+You: Perfect. One thing you did really well today was ... . One thing to work on is ... .
+You: For homework: please finish the Telegram message to Marta on the page and press "Send to my teacher". And record a one-minute voice message recommending a second place.
+You: Any questions?
+Anna: (answers)
+You: Thank you, Anya. Have a lovely day, see you next time. Bye!
