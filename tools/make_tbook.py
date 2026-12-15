@@ -4,16 +4,18 @@ Usage: python3 make_tbook.py STUDENT_LESSON.html SCRIPT.txt OUT.html "Student na
 SCRIPT.txt format:
   @open | title            -> block before the first section
   @after <anchor> | title  -> block after an exercise. anchor = key prefix (c1: after its Check row),
-                              a textarea/field key (w1d), an element id (#m5) or a section id (s3)
+                              a textarea/field key (w1d), an element id (#m5), a section id (s3)
+                              or ~Some_text (the first top-level block in a section that contains that text)
   @end | title             -> block after the last section
   You: ... / Kate: ... / Anna: ... / Note: ... / Answers: ...   (one line each)
+  @fill <key> | model answer -> puts a model answer (green) into an open field that has no KEY (textarea etc.); \n = new line
 """
 import sys, re, json, html
 src, scr, out, name = sys.argv[1:5]
 s = open(src, encoding="utf-8").read()
-s = re.sub(r'const STUDENT_CODE="[^"]*";', 'const STUDENT_CODE="";', s, 1)
-s = re.sub(r'const LESSON="([^"]*)";', lambda m: 'const LESSON="%s · TB";' % m.group(1), s, 1)
-s = re.sub(r'<title>(.*?)</title>', lambda m: "<title>Teacher’s Book · %s</title>" % m.group(1), s, 1)
+s = re.sub(r'const STUDENT_CODE="[^"]*";', 'const STUDENT_CODE="";', s, count=1)
+s = re.sub(r'const LESSON="([^"]*)";', lambda m: 'const LESSON="%s · TB";' % m.group(1), s, count=1)
+s = re.sub(r'<title>(.*?)</title>', lambda m: "<title>Teacher’s Book · %s</title>" % m.group(1), s, count=1)
 blocks = []; cur = None
 for line in open(scr, encoding="utf-8"):
     line = line.rstrip("\n")
@@ -32,6 +34,8 @@ def render(b):
         lab = who if cls != "note" else "✏️"
         rows.append('<div class="tl %s"><span class="w">%s</span> %s</div>' % (cls, html.escape(lab), t))
     return '<div class="tbs"><div class="tbh">🎙 %s</div>%s</div>' % (html.escape(b["title"]), "".join(rows))
+FILL = {b["anchor"]: b["title"].replace("\\n", "\n") for b in blocks if b["kind"] == "fill"}
+blocks = [b for b in blocks if b["kind"] != "fill"]
 data = [{"kind": b["kind"], "anchor": b["anchor"], "html": render(b)} for b in blocks]
 CSS = ('section.sec{display:block!important;margin-bottom:28px}nav{display:none!important}.model{display:block!important}'
        '.tbs{border:2px solid #3a7bd5;border-radius:10px;background:#f7faff;padding:10px 16px;margin:14px 0 22px;max-width:860px}'
@@ -39,7 +43,7 @@ CSS = ('section.sec{display:block!important;margin-bottom:28px}nav{display:none!
        '.tl.you{font-weight:400}.tl.you .w{color:#3a7bd5}.tl.st{color:#5f6062}.tl.st .w{color:#c4642a}.tl.ans{background:#eaf6ee;border-left:4px solid #2e9b5a;padding:4px 10px;border-radius:4px;color:#1e5c36;font-weight:500}.tl.ans .w{color:#2e9b5a}'
        '.tl.note{font-size:15px;color:#8a4a10}.tbok{background:#e3f5e9!important;border-color:#2e9b5a!important;color:#1e5c36!important;font-weight:600}'
        '#tbbar{position:sticky;top:0;z-index:50;background:#fff4e0;border-bottom:2px solid #f2b631;padding:8px 16px;font-size:15px}')
-JS = r"""<script id="tbook">(function(){const B=%s;
+JS = r"""<script id="tbook">(function(){const B=%s;const FILL=%s;
 window.save=function(){};window.later=function(){};
 const st=document.createElement('style');st.textContent=%s;document.head.appendChild(st);
 const bar=document.createElement('div');bar.id='tbbar';bar.innerHTML='👩‍🏫 <b>Teacher’s Book</b> · %s · all answers are filled in (green) · the blue boxes are your script';document.body.prepend(bar);
@@ -49,8 +53,10 @@ function fillAll(){if(typeof KEY==='undefined')return;for(const k in KEY){const 
  else if(e[0].tagName==='SELECT'){const o=[...e[0].options].find(o=>a.some(v=>nz(v)===nz(o.value||o.textContent)));if(o)e[0].value=o.value||o.textContent;e[0].classList.add('tbok')}
  else if(e[0].type==='checkbox'){}
  else{e[0].value=a[0];e[0].classList.add('tbok');if(e[0].tagName==='INPUT'){e[0].style.width=Math.max(e[0].offsetWidth,(a[0].length*9+24))+'px'}}}
+ for(const k in FILL){const e=document.querySelector('[data-k="'+k+'"]');if(!e)continue;e.value=FILL[k];e.classList.add('tbok');if(e.tagName==='TEXTAREA'){e.style.height='auto';e.style.height=(e.scrollHeight+6)+'px'}}
+ document.querySelectorAll('details').forEach(d=>d.open=true);
  document.querySelectorAll('.model').forEach(m=>m.classList.add('show'));if(window.afterFill)try{afterFill()}catch(e){}}
-function anchorEl(a){if(!a)return null;if(a[0]==='#')return document.getElementById(a.slice(1));const r=document.getElementById('r_'+a);if(r)return r.closest('.ctl')||r.parentElement;
+function anchorEl(a){if(!a)return null;if(a[0]==='~'){const t=a.slice(1).replace(/_/g,' ');for(const sec of document.querySelectorAll('section.sec'))for(const c of sec.children)if(!c.classList.contains('tbs')&&c.textContent.includes(t))return c;return null}if(a[0]==='#')return document.getElementById(a.slice(1));const r=document.getElementById('r_'+a);if(r)return r.closest('.ctl')||r.parentElement;
  const f=document.querySelector('[data-k="'+a+'"]');if(f){let x=f;const p=f.closest('.chat,.row,.ctl');return p||f}const sec=document.getElementById(a);return sec&&sec.tagName==='SECTION'?sec:null}
 function place(){const secs=[...document.querySelectorAll('section.sec')];B.forEach(b=>{const d=document.createElement('div');d.innerHTML=b.html;const el=d.firstChild;
  if(b.kind==='open'){secs[0].parentNode.insertBefore(el,secs[0])}else if(b.kind==='end'){const l=secs[secs.length-1];l.parentNode.insertBefore(el,l.nextSibling)}
@@ -59,7 +65,7 @@ function place(){const secs=[...document.querySelectorAll('section.sec')];B.forE
   else if(a.tagName==='SECTION')a.appendChild(el);else a.parentNode.insertBefore(el,a.nextSibling)}})}
 function go(){fillAll();place();document.querySelectorAll('section.sec').forEach(x=>x.classList.add('on'))}
 if(document.readyState==='complete')setTimeout(go,400);else addEventListener('load',()=>setTimeout(go,400));
-setTimeout(fillAll,1500);})();</script>""" % (json.dumps(data, ensure_ascii=False), json.dumps(CSS), html.escape(name))
+setTimeout(fillAll,1500);})();</script>""" % (json.dumps(data, ensure_ascii=False), json.dumps(FILL, ensure_ascii=False), json.dumps(CSS), html.escape(name))
 i = s.rfind("</body>")
 s = s[:i] + JS + s[i:] if i >= 0 else s + JS
 open(out, "w", encoding="utf-8").write(s)

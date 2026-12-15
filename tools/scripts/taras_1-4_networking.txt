@@ -1,0 +1,179 @@
+@open | Opening · 0–4 min
+You: Hi Taras! How are you? Is the electricity OK today?
+Taras: (answers)
+You: Good. Yesterday we had only 26 minutes, but your story about your AI agents was great: seven minutes in English. Quick question before we start: how many of your night tasks were done this morning?
+Taras: (Most of them were done. / Three tasks were done, one was stuck.)
+Note: Listen for was / were with plurals: "tasks were done", "sessions were stuck". If he says "tasks was", just repeat with a question: "Tasks... was or were?"
+You: And if you don't know a word in English, how do you ask me?
+Taras: (How can I say...? / How do you say...?)
+Note: Not "How I can say". If he gets it wrong, point at your mouth: "can I".
+You: Perfect. Today is lesson 1.4, Networking. In 1.3 you built rapport with new colleagues. Today it's people you don't know yet, at a tech conference.
+You: Our case for the whole lesson: you go to a big tech conference about AI in software development. You have coffee breaks, a recruiter, a team lead, a company that makes a tool you use. At the end of the lesson you will have three real conversations there, in English, and you'll have your own 30-second intro ready. That's exactly what you need for your tech interviews in 2028. OK? Let's start.
+
+@fill l1a | 1 A friend recommends you – in Ukraine now this works best, people trust people.\n2 LinkedIn – recruiters find you there.\n3 Job sites (DOU, Djinni).\n4 A recruiter writes to you.\n5 Tech meetups and conferences.\n6 Your own open-source projects.\n(Any order is OK if he gives a reason: "I think ... works best because ...")
+@after l1a | 1A · How people in IT find a job · 4–7 min
+You: Look at 1A. Six ways people in IT find a new job or a new project. You are a team lead, you hire people. Put them in order: what works best in Ukraine now?
+Taras: (I think a friend recommends you works best, because... Then LinkedIn...)
+You: How did you find your current job?
+Taras: (I found my current job through... / A friend recommended me.)
+Note: Watch "current" (not "currently job") and the past simple: "I found", "a friend recommended me".
+You: And as a team lead: where do your best people come from?
+Taras: (answers)
+Answers: There is no one right order. Typical answer: 1 a friend recommends you, 2 LinkedIn, 3 job sites (DOU, Djinni). The model order is in the green box above.
+You: Interesting. So people and contacts are number one. That's networking. Now 1B.
+
+@fill l1b | Yes, I've been to a few meetups in Kyiv. I didn't talk to many people – I talked only to my colleagues. The difficult thing is to start: what do I say first? In English it's even more difficult, because I need the right phrases and I don't want to sound strange.
+@after l1b | 1B · Your experience · 7–9 min
+You: Have you ever been to a meetup or a conference? Did you talk to people you didn't know?
+Taras: (Yes, I've been to... / I went to... last year. I talked to... / I didn't talk to...)
+Note: "Have you ever been" → he answers "Yes, I have / I've been to..." Then a finished time = past: "Last year I went to...".
+You: What's difficult about it? In Ukrainian, and in English?
+Taras: (The difficult thing is to start. / I don't know what to say first.)
+You: Exactly. Most people say the start is the hardest part. Today you get ready phrases for the start, the middle and the end. Section 2.
+
+@after t2 | 2A · Do or don't? · 9–12 min
+You: Seven tips about networking at a tech event. Before you read the article, decide: do or don't? Just say it quickly, and one reason.
+Taras: (1 do, because... 2 do... 3 don't...)
+You: (for number 4) Why not? If you talk only about yourself, they remember you, no?
+Taras: (They remember you, but not in a good way. / It's boring for them.)
+Answers: 1 do · 2 do · 3 don't · 4 don't · 5 do · 6 don't · 7 do
+You: Click Check. Now let's see if a recruiter agrees with you.
+
+@fill r2_0 | For the coffee breaks – to meet people.
+@fill r2_1 | Look at the list of speakers and companies, choose three people to meet and prepare a 30-second introduction.
+@fill r2_2 | Your name, what you do and one thing you're working on now.
+@fill r2_3 | Don't sell yourself.
+@fill r2_4 | Write to them the next day – a short message on LinkedIn or Slack.
+@after ~Show_answers | 2B · A recruiter's advice · 12–17 min
+You: Read the recruiter's advice. Read it aloud, please, the first half, up to "how did you get into that".
+Taras: (reads aloud)
+Note: Pronunciation to listen for: "introduction", "conference" (CON-fe-rence), "colleagues". Correct only one or two words, after he finishes.
+You: Thank you. Now read the rest to yourself and answer the five questions. Just say the answers, don't write.
+Taras: (a) For the coffee breaks... b) ...)
+You: (question c) What three things are in a good 30-second intro?
+Taras: (Your name, what you do, and one thing you're working on now.)
+You: (question d) "Don't sell yourself." What does it mean?
+Taras: (Don't advertise yourself. Don't say "I'm the best, hire me".)
+You: (question e) And the most important part?
+Taras: (Write to them the next day.)
+Answers: The answers are filled in the green boxes above: a) the coffee breaks · b) speakers list, three people, a 30-second intro · c) name, what you do, one thing you're working on · d) sell yourself · e) write to them the next day.
+You: So, were you right in 2A?
+Taras: (Yes, I was right about... / I wasn't right about...)
+
+@fill r2c | The most useful tip for me is to prepare a 30-second introduction, because I always start badly. I never write to people the next day – I think I should start doing it.
+@after r2c | 2C · Your tip · 17–19 min
+You: Which tip is the most useful for you? And which one do you never do?
+Taras: (The most useful tip for me is... I never...)
+You: Why not?
+Taras: (answers)
+Note: Watch "I never do it" (present simple for a habit), not "I never did it" if he talks about his habit in general.
+You: OK, let's get the phrases. Section 3.
+
+@after ~Enjoy_the_rest_of_the_conference | 3A · Phrases for a tech event · 19–23 min
+You: Look at 3A. Four groups: starting, asking about them, showing interest, closing. Read them aloud, please, one group at a time.
+Taras: (reads the "Starting" group)
+You: Friendly, not flat. Listen: "Hi, do you MIND if I JOIN you?" Your voice goes up and down. Again, please.
+Taras: (repeats)
+You: (after all four groups) Which of these do you already use, at work or in calls?
+Taras: (I use "I see what you mean"... I never say...)
+You: Now a little game. I say a situation, you give me the phrase. Someone is standing alone with a coffee.
+Taras: (Hi, do you mind if I join you?)
+You: They say: "I'm working on an AI tool for testing."
+Taras: (That sounds really interesting. Could you tell me more about that?)
+You: You want to finish, politely.
+Taras: (It's been nice talking to you. Could we keep in touch? Are you on LinkedIn?)
+Answers: Starting: Hi, do you mind if I join you? · Showing interest: That sounds really interesting. / Could you tell me more about that? · Closing: It's been nice talking to you. Could we keep in touch?
+
+@after g3 | 3B · Complete the phrases · 23–27 min
+You: Now 3B. Fill in the missing word, then say the whole phrase with good intonation.
+Taras: (a) charge – "Who are you in charge of?")
+You: (after each one) Say it again, the whole phrase, like a native speaker.
+Answers: a charge · b sounds · c into · d appreciate · e more · f touch · g been · h ask
+Note: Typical mistakes: "That's sound interesting" (it's "That sounds"), "get in that" (it's "get into"), "It's nice to talk" (here: "It's been nice talking to you", present perfect because the talk is finishing now).
+You: Click Check. Now the most important part of today: your 30-second intro.
+
+@fill p3c | Hi, I'm Taras. I don't think we've met. I'm a team lead at an IT company in Ukraine. At the moment I'm working on how my team can use AI agents: they do routine tasks at night, and I check the results in the morning. What about you? What are you working on?
+@after p3c | 3C · Your 30-second intro · 27–32 min
+You: Your 30-second intro. Four parts: your name, what you do, one thing you're working on now, and a question back. Take one minute and make notes, no full sentences.
+Taras: (makes notes)
+You: OK, tell me. I'm a stranger at the coffee break. I'll time you.
+Taras: (gives his intro, first time)
+Note: Time it. If it's over 40 seconds, it's too long. Listen for: "I'm a team lead" (a!), "at the moment I'm working on" (present continuous), "current" not "currently".
+You: Good. Feedback: (one thing that was good, one thing to fix). Now the second time: faster and shorter. Only the important things.
+Taras: (gives his intro, second time)
+You: Much better. That was ... seconds. Use your AI agents, it's your best story: "I delegate routine tasks to agents and I check the results in the morning." People will remember that.
+Answers: A model intro is in the green box above. Four parts: name · role · one thing now · a question back.
+You: Now you're ready for the conference. Section 4.
+
+@after ~Conversation_3 | 4A · Task: three conversations at the conference · 32–50 min
+You: Here's the situation. It's the AI in software development conference. It's the coffee break. We'll have three conversations, four or five minutes each. In every conversation: start, ask questions, show interest, finish politely and agree to keep in touch. Use at least six phrases from 3A. I'll count them.
+Note: Put a tally on paper for each conversation: phrases from 3A used (goal 6+), follow-up questions asked, was / were and question order mistakes. You need it for 4B.
+You: Conversation 1. I'm Anna, a recruiter from an international product company. I'm standing with a coffee. You're not looking for a job right now, but you're interested. Go.
+Taras: (Hi, do you mind if I join you? ...)
+You (as Anna): Sure! I'm Anna. I'm a recruiter at Northwind, we're a product company from Amsterdam. And you?
+Taras: (gives his 30-second intro)
+You (as Anna): Oh, AI agents at night! That's clever. How long have you been a team lead?
+Taras: (I've been a team lead for... years.)
+Note: Present perfect + for. Not "I am team lead since..."
+You (as Anna): Are you looking for a new job?
+Taras: (Not right now, but I'm interested. What does your company do? / What kind of people do you hire?)
+You (as Anna): We make software for hospitals. We hire backend developers and team leads, and we need people who can work with AI tools. Remote is fine.
+Taras: (That sounds really interesting. Could you tell me more about...?)
+You (as Anna): (answer his questions, then wait for him to close)
+Taras: (It's been nice talking to you. I really appreciate your time. Could we keep in touch? Are you on LinkedIn?)
+You (as Anna): Of course! Here's my card. Enjoy the rest of the conference.
+Note: If he doesn't close after 5 minutes, look at your watch and say "Oh, the next talk starts soon..." so he has to close.
+You: Stop. Quick feedback now, 30 seconds (see 4B). Then Conversation 2.
+You: Conversation 2. We swap roles. Now you're the team lead, and I'm a developer who wants to join your team. You ask about my experience, show interest, finish politely. I'll start.
+You (as developer): Hi, excuse me, are you Taras? I saw your name on the speakers list. I'm Olena, I'm a Python developer.
+Taras: (Hi Olena, nice to meet you. What are you working on at the moment?)
+You (as developer): I'm working on a chatbot for a bank. I've been a developer for four years.
+Taras: (Really? How did you get into that? / What does your team do?)
+Note: Here he asks most of the questions. Check question order: "What are you working on?", "How long have you been...?", "Why do you want to change your job?"
+You (as developer): Do you have any open positions in your team?
+Taras: (We might have one next month. Could we keep in touch? Send me a message on LinkedIn.)
+You: Stop. Feedback, 30 seconds. Conversation 3.
+You: Conversation 3. I work for the company that makes Jira. Your team uses Jira every day. Tell me how your team uses it, and ask what we're building next. You start.
+Taras: (Hi, do you mind if I join you? I saw you're from Atlassian. My team uses Jira every day.)
+You (as Jira person): Oh great! How does your team use it?
+Taras: (We use it for all our tasks. My AI agents create tickets and update them at night...)
+You (as Jira person): Wow, that sounds really interesting. Could you tell me more about that?
+Taras: (answers, then asks: What are you building next?)
+You (as Jira person): We're building AI agents inside Jira. They'll write ticket descriptions and estimate tasks.
+Taras: (I see what you mean. / That sounds great, but...)
+Taras: (closes: Very nice to have met you. Enjoy the rest of the conference.)
+Answers: Phrases he should use: Hi, do you mind if I join you? · I don't think we've met. · What are you working on at the moment? · How did you get into that? · That sounds really interesting. · Could you tell me more about that? · I see what you mean. · It's been nice talking to you. · I really appreciate your time. · Could we keep in touch? Are you on LinkedIn?
+
+@fill t4b | I started well: I used "Do you mind if I join you?". I asked follow-up questions, but in Conversation 1 I talked too much about myself. I finished politely and asked for LinkedIn. Next time I'll ask more questions about them.
+@after t4b | 4B · Feedback after each conversation · 2 min (inside 32–50)
+You: (after each conversation) How did you start? Did you ask follow-up questions? How did you finish?
+Taras: (I started with... I asked... I finished with...)
+You: From my notes: you used ... phrases from 3A. Your best question was ... One thing to fix: ...
+Note: Give him one thing only, and a better version he says again. Most likely: was / were ("the talks were interesting"), question order, "I've been a team lead for...".
+
+@fill t4c | 4
+@after t4c | 4C · Score · 50–51 min
+You: The lesson outcome: you can start, keep going and finish a conversation with new people at a work event, and show interest. From 1 to 5, how well did you do it today?
+Taras: (I think 4, because...)
+You: I agree / I'd give you ... because ... Type your score.
+
+@fill s5a | Hi Anna! Great to meet you at the coffee break yesterday. Thanks for telling me about the AI tools you use at Northwind – sounds really interesting. Would you be up for a quick call next week? I'd love to hear more about your team.
+@fill s5b | Hi everyone 👋 I'm Taras, a team lead from Ukraine. My team builds software and we use AI agents for a lot of routine work. I'm really looking forward to working with you all – feel free to DM me anytime!
+@after ~Kind_regards | 5 · After the conference: Slack · 51–55 min
+You: The last tip from the recruiter: write to them the next day. Look at 5A: a Slack message to Anna. Read the model aloud.
+Taras: (reads it)
+You: Now say your own message to Anna, aloud, not written. Thank her, remind her what you talked about, suggest a next step.
+Taras: (Hi Anna! Great to meet you at... Thanks for telling me about... Would you be up for a quick call next week?)
+Note: Slack style: short, first name, no "Dear", no "Kind regards". "Would you be up for...?" = polite and friendly.
+You: Perfect. 5A and 5B are your homework: write the message to Anna and your intro for a #general channel. And the voice tasks from last time, please.
+Answers: Model answers for 5A and 5B are in the green boxes above.
+
+@end | Final speaking and goodbye · 55–60 min
+You: Before we finish, one last time. The next talk starts in two minutes, you're in the queue for coffee, and I'm a stranger behind you. You have one minute: start, show interest, finish. Go.
+Taras: (Hi, I don't think we've met. I'm Taras... What are you working on at the moment? ... That sounds really interesting... It's been nice talking to you. Could we keep in touch?)
+You: Excellent. That's the outcome of today: you can start a conversation, keep it going and finish it well.
+You: What do you take away from today?
+Taras: (My 30-second intro and phrases to start, show interest and close.)
+You: Exactly. Next time we start unit 2. Thank you, Taras, see you on ... ! Bye!
+Taras: (Bye!)
+Note: Write down for the feedback: number of 3A phrases used, his intro time (1st and 2nd), and the was / were and question-order mistakes.
