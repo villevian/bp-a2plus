@@ -255,7 +255,7 @@ LESSONS = [{
  "date": "2026-12-15", "datehuman": "15 December 2026",
  "title": "Networking: why connections matter in IT",
  "points": ["1.4 Networking: old teammates, conferences", "many people don’t (not doesn’t)", "who / which / that", "I have nobody to go with", "Speaking speed: about 98 words/min"],
- "lead": "A speaking lesson about networking. You talked for about three minutes in a row about why connections matter: news, recommendations, and people you can talk to on the same wavelength. You also used <i>who</i> for people correctly, and you knew that <i>I stay home</i> works without <i>at</i>. New today: who / which / that, and why it’s <i>many people don’t</i>. Our main work is still the verb: <i>should go</i> (not <i>should to go</i>), <i>we’re still thinking</i>.",
+ "lead": "A speaking lesson about networking. You talked for about two minutes in a row about why connections matter: news, recommendations, and people you can talk to on the same wavelength. You also used <i>who</i> for people correctly, and you knew that <i>I stay home</i> works without <i>at</i>. New today: who / which / that, and why it’s <i>many people don’t</i>. Our main work is still the verb: <i>should go</i> (not <i>should to go</i>), <i>we’re still thinking</i>.",
  "level": {"overall": 2.3, "label": "B1",
    "skills": [("Speaking · accuracy", 1.8, "B1−"), ("Speaking · fluency", 2.6, "B1"), ("Listening", 3, "B1+"), ("Vocabulary", 2.6, "B1"), ("Grammar", 1.8, "B1−"), ("Pronunciation", 2, "B1")],
    "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. The grey dots are your previous lessons."},
@@ -264,12 +264,12 @@ LESSONS = [{
  "better": [
    "<b>who for people:</b> <i>someone who has the same… · Maybe someone who looked like me.</i> On 07.12 it was <i>some guys which has</i>.",
    "<b>if + present, no will:</b> <i>Maybe if I have good company, I can go.</i>",
-   "<b>You correct yourself:</b> <i>I should to go → I should go to some conferences · I walked to the mall → I went to the mall</i>.",
+   "<b>You correct yourself:</b> <i>I should to go → I should go to some conferences · I don’t use… → I didn’t use my previous connections</i>.",
    "<b>Correct word order in a question inside a sentence:</b> <i>I don’t remember where I put it.</i> (our rule from 26.11)",
-   "<b>Past negative:</b> <i>I didn’t have company to go to a conference and enjoy it.</i>"],
+   "<b>Past negative:</b> <i>I didn’t have company to go to some conference and enjoy it.</i> (Next step: <i>to <b>a</b> conference</i>, or <i>I had nobody to go with</i>.)"],
  "well": [
-   "<b>A long answer:</b> about three minutes on networking, with your own reasons and examples.",
-   "<b>Good work phrases:</b> <i>share your experience, I still have some connection with these guys, ask for recommendations, I should be more proactive</i>.",
+   "<b>A long answer:</b> about two minutes in a row on why networking matters, with your own reasons and examples, and then more about conferences and your old team.",
+   "<b>Good work phrases:</b> <i>share your experience with other guys · I still have some connection with these guys · my network is very small now · I need some time to do this</i>.",
    "<b>Clear, accurate sentences:</b> <i>I have really good friends from previous work. It’s not what I really need. I want some adventures. I stay at home most of the time.</i>",
    "<b>You know how you learn:</b> <i>When I hear some words, I can build some associations.</i> A good reason to choose listening.",
    "<b>You use humour in English:</b> <i>Maybe someone who looked like me.</i> Humour in a second language is a real skill."],
@@ -302,5 +302,5 @@ LESSONS = [{
    ("7. Home words", "<ul><li><b>I stay at home</b> = <b>I stay home</b>: both correct.</li><li><b>a homebody</b> = a person who likes staying at home. " + U("домосід") + "</li><li><b>I’m the kind of guy who</b> likes the woods.</li></ul>"),
    ("8. Networking words", "<ul><li><b>a network</b> (people you know) · <b>networking</b> (the activity): <i>I have a small network. Networking is important.</i></li><li><b>on the same wavelength</b> = на одній хвилі</li><li><b>stay in touch with</b> old teammates</li><li><b>ask for a recommendation</b></li><li><b>show initiative / be proactive</b></li><li><b>share your experience</b></li><li><b>colleagues who moved abroad</b> (more natural than <i>migrated</i>)</li></ul>"),
    ("9. Pronunciation", "<p><b>colleague</b> /ˈkɒliːɡ/, <b>colleagues</b> /ˈkɒliːɡz/: stress on <b>COL</b>, long /iː/ in the middle.</p>")],
- "next": "<b>Thursday, 17 December, 14:00.</b> Writing at work: messages in Slack and Jira. Before that: the reading about networking from your homework."},
+ "next": "<b>Thursday, 17 December, 14:00.</b> Writing at work: messages in Slack and Jira. <b>Before that</b>, do the <a href=\"../lessons/1-4/all/hw.html\">homework 1.4</a>: read the text about networking, correct your sentences from Tuesday, write a Slack message to an old teammate and send me your 30-second intro as a Telegram voice message."},
 ]

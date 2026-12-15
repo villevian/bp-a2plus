@@ -28,7 +28,8 @@ LESSONS = [{
    "<b>Clear description:</b> <i>It was rainy, windy and snowy.</i>",
    "<b>A real if-sentence:</b> <i>If I go by car, it’s not traveling.</i>",
    "<b>You explain your reasons:</b> <i>It’s because it’s a long distance.</i>",
-   "<b>Slack phrases, correct:</b> <i>Thank you for your business. If anything is unclear, don’t hesitate to message me here.</i> · <i>As agreed at our meeting last week.</i> · <i>Payment terms: 30 days after the invoice date.</i>",
+   "<b>A superlative, correct:</b> <i>my longest trip by car</i>.",
+   "<b>Slack phrases you read and used well:</b> <i>Thank you for your business. If anything is unclear, don’t hesitate to message me here.</i> · <i>As agreed at our meeting last week.</i> · <i>Payment terms: 30 days after the invoice date.</i>",
    "<b>You know the business words:</b> invoice, payment terms, discount, unit price, T&Cs (terms and conditions).",
    "<b>Polite and natural:</b> <i>One second, please. · Yes, sure.</i>"],
  "did": [
@@ -39,12 +40,12 @@ LESSONS = [{
    "<b>Task 3:</b> Tom’s message is too informal for a client. You wrote a new confirmation for Ms Liang from the order form and compared it with the model answer.",
    "<b>Phrases for the call:</b> <i>Is now a good time? Let me read that back to you. …, is that right? Just to double-check… Sorry, I think there may be a small mistake.</i>"],
  "errors": [
-   ("1. a / an / the", "But weather was not good. · it’s long trip · Delivery on 5th of May to warehouse Felton business Park", "But the weather wasn’t good. · it’s a long trip · Delivery on 5 May to your warehouse in Felton Business Park"),
+   ("1. a / an / the", "But weather was not good. · it’s long trip · it was three days trip · Delivery on 5th of May to warehouse Felton business Park", "But the weather wasn’t good. · it’s a long trip · it was a three-day trip " + U("a + число-day, без -s") + " · Delivery on 5 May to your warehouse in Felton Business Park"),
    ("2. he / she / it + -s, plural + are " + U("найважливіше"), "Then Mr Chahal understand what will be and how it cost. · Printers which you ordered … coming soon.", "Then Mr Chahal understands what he will get and how much it costs. · The printers which you ordered are coming soon."),
    ("3. don’t / doesn’t", "Cat not go to the trash.", "The cat doesn’t go near the trash."),
    ("4. to + verb", "We are writing confirm your order. · can to confirm", "We are writing to confirm your order. · can confirm"),
    ("5. Wrong word", "it’s so embarrassed (about the weather) · I need more time for renovation. · Needs approvement · longer than I want and expanded · it’s just informed message", "It was miserable / awful weather. · I need more time to recover. " + U("renovation = ремонт") + " · She needs approval. · longer than I expected · it’s just for information"),
-   ("6. Slack confirmation phrases", "Sent you in attachment. · Our terms and condition · Include the 10% discount · As agreed before at our meeting last week", "Our T&Cs are attached 📎 · Our terms and conditions · including the 10% discount · As agreed at our meeting last week"),
+   ("6. Slack confirmation phrases", "Sent you in attachment. · Our terms and condition · Include the 10% discount · As agreed before at our meeting last week", "Our T&Cs are attached 📎 · Our terms and conditions · including the 10% discount " + U("incl. = including") + " · As agreed at our meeting last week"),
    ("7. then or when", "Then I go to different country by plane, it’s traveling.", "When I go to a different country by plane, it’s travelling. " + U("when = коли, then = потім")),
    ("8. go on vacation, like + -ing", "If I go to vacation, I prefer plane. · I like travel by car.", "When I go on vacation, I prefer to fly. · I like travelling by car.")],
  "checktip": "Before you send a Slack message, check the small words: <i><b>the</b> weather, <b>a</b> long trip, writing <b>to</b> confirm, the printers <b>are</b>, Mr Chahal understand<b>s</b></i>.",
@@ -61,5 +62,9 @@ LESSONS = [{
    ("8. The right word", "<ul><li><b>miserable / awful weather</b> = жахлива погода. <b>embarrassed</b> = ніяково (about people).</li><li><b>recover / rest</b> = відновитися. <b>renovation</b> = ремонт.</li><li><b>approval</b> / <b>approve</b>. There is no <i>approvement</i>.</li><li><b>longer than I expected</b> = довше, ніж я думала.</li><li><b>just for information</b> = просто для інформації.</li></ul>"),
    ("9. Small phrases", "<ul><li><b>terms and conditions</b> (T&Cs), always plural</li><li><b>as agreed at</b> our meeting / <b>on</b> our call last week</li><li><b>including</b> the 10% discount</li><li><b>30 days after the invoice date</b></li><li><b>go on vacation</b> (not go to vacation)</li></ul>"),
    ("10. Phrases for the call (next time)", "<ul><li><i>Thanks for taking the time. Is now a good time?</i></li><li><i>I’d just like to confirm the details of your order.</i></li><li><i>Let me read that back to you. So that’s …, is that right?</i></li><li><i>Just to double-check, …</i></li><li><i>Sorry, I think there may be a small mistake. In my notes it says …</i></li><li><i>So, to sum up, … I’ll send you a quick confirmation in our Slack channel today.</i></li></ul>")],
- "next": "<b>Thursday, 17 December.</b> We continue 4.5 with part 4: the read-back call with Mei, then your Slack confirmation."},
+ "extra": [("This week, before Thursday", "<ol><li><b>Homework 4.5</b> (about 30 minutes): <a href='../lessons/4-5/all/hw.html'>open it here</a>. Read-back phrases, your own sentences from Monday, a professional Slack message.</li>"
+   "<li><b>Voice message</b> in Telegram, 45 seconds: confirm the Baltic Freight order (part 4 of the homework). Don’t read, just talk.</li>"
+   "<li><b>Say the call phrases aloud</b> once a day: <i>Is now a good time? Let me read that back to you. …, is that right? Just to double-check… Sorry, I think there may be a small mistake. In my notes it says…</i></li>"
+   "<li><b>Before you send a Slack message at work</b>, check the small words: <i>the, a, to, are, -s</i>.</li></ol>")],
+ "next": "<b>Thursday, 17 December.</b> We finish 4.5: first Task 3C (your message for Ms Liang next to the model: which phrases did you use?), then part 4: you check the CRM record, practise the read-back, call Mei (I play her), write the Slack confirmation and give your manager a 45-second update."},
 ]
