@@ -66,6 +66,9 @@ if DEMO:  # sample data for design previews only: fictional student, nothing is 
                         "comment": "Your pace is right where it should be. Next step: fewer “emm” — pause silently instead."}],
             "auto": [], "vocab": {"known": 168, "learning": 74, "total": 310, "at": "2026-11-26"}}}
 DATA = {"units": units, "student": {"name": ST["name"], "code": ST.get("code", "")}, "links": LINKS, "plan": getattr(CFG, "PLAN", None),
+        # optional, for courses other than Business Partner (e.g. Outcomes): DIRS = {lesson number: folder} when the folder is not
+        # the number with "." -> "-"; KEYRE = JS regex for saved lesson keys, group 1 = folder, group 2 = page; PAGE_NAMES = extra page labels
+        "dirs": getattr(CFG, "DIRS", {}), "keyre": getattr(CFG, "KEYRE", None), "nm": getattr(CFG, "PAGE_NAMES", {}),
         "progress": PROGRESS, "build": time.strftime("%Y%m%d%H%M"), "demo": DEMO_DATA}
 
 # ---- colours: one accent per level (cfg HOME_ACC, else ACC); light tints and a darker shade for text are derived ----
@@ -293,7 +296,12 @@ const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",
 const rpc=(f,b)=>fetch(SB+"/rest/v1/rpc/"+f,{method:"POST",headers:{apikey:SK,"Content-Type":"application/json"},body:JSON.stringify(b)})
  .then(async r=>{const t=await r.text();if(!r.ok){let m=t;try{m=JSON.parse(t).message||t}catch(e){}throw new Error(m||("HTTP "+r.status))}return t?JSON.parse(t):null});
 const NM={flip:"Before class",miltech:"Lesson A · MilTech",saas:"Lesson B · SaaS",lesson:"Lesson",hw:"Homework",words:"Video words",clean:"Clean your English",extra:"Extra practice",games:"Speaking & games",present:"Presentation kit",speak:"Speaking practice",drill:"Vocabulary drill",review:"Grammar review",urev:"Unit review",fclass:"In class (flipped)",test:"Unit test",finish:"Finish at home"};
-const path=(n,tr,p)=>`lessons/${n.replace(".","-").toLowerCase()}/${tr}/${p}.html?v=${D.build}`;
+Object.assign(NM,D.nm||{});
+const path=(n,tr,p)=>`lessons/${(D.dirs||{})[n]||n.replace(".","-").toLowerCase()}/${tr}/${p}.html?v=${D.build}`;
+const DIRN={}; Object.keys(D.dirs||{}).forEach(n=>DIRN[D.dirs[n]]=n);
+// saved lesson key -> [lesson number, page]: Business Partner keys by default, KEYRE (cfg) for other courses
+const keyOf=k=>{ if(D.keyre){ const m=new RegExp(D.keyre).exec(String(k)); return m?[DIRN[m[1]]||m[1].replace("-",".").toUpperCase(),m[2]]:null; }
+ const m=String(k).match(/(\d+\.\d+|W\d+)/); return m?[m[1],pageOf(k)]:null; };
 const dnum=v=>(String(v).trim()!==""&&Number.isFinite(Number(v)))?Number(v):null;
 function dt(v){ if(!v) return null; const s=String(v); const d=new Date(/^\d{4}-\d{2}-\d{2}$/.test(s)?s+"T12:00":s); return isNaN(d)?null:d; }
 function daysAgo(v){ const d=dt(v); return d?Math.round((Date.now()-d.getTime())/864e5):null; }
@@ -540,6 +548,7 @@ function renderProgress(){
   : `<h3>🗣 Speaking${st.value!=null?" · overall "+st.value+"%":""}</h3>${chart}${bands}`;
 
  const v=D.progress.vocabStats, newW=v?Math.max(0,v.total-v.known-v.learning):0;
+ if(!D.links.some(x=>x[0]==="vocab.html")&&(!v||!v.total)){ $("vocabCard").innerHTML='<h3>📚 My vocabulary</h3><p class="empty">Your word trainer will appear here.</p>'; } else
  $("vocabCard").innerHTML=(!v||!v.total)?'<h3>📚 My vocabulary</h3><p class="empty">Choose your words in the trainer and start learning.</p><div style="margin-top:13px"><a class="btn" href="vocab.html">Open the trainer</a></div>'
   :`<h3>📚 My vocabulary</h3><div class="num" style="font-size:30px">${v.known}<span style="font-size:15px;color:var(--mut);font-weight:600"> of ${v.total} words</span></div>
     <div class="bar"><i style="width:${Math.round(v.known/v.total*100)}%"></i></div>
@@ -675,8 +684,8 @@ if(D.student.code&&!D.demo){
  Promise.all([ rpc("get_my_cabinet",{p_code:D.student.code}), rpc("get_my_progress",{p_code:D.student.code}) ])
  .then(([c,p])=>{
   CAB=(c&&c[0])||{}; PROG={}; HWD={}; SENT={};
-  (p||[]).forEach(r=>{ const m=String(r.lesson).match(/(\d+\.\d+|W\d+)/); if(!m)return; const n=m[1];
-   const pg=pageOf(r.lesson); if(r.submitted)SENT[n+"/"+pg]=1;
+  (p||[]).forEach(r=>{ const kp=keyOf(r.lesson); if(!kp)return; const n=kp[0];
+   const pg=kp[1]; if(r.submitted)SENT[n+"/"+pg]=1;
    if(pg==="hw"&&r.submitted)HWD[n]=1;
    if(pg==="lesson"){
     PROG[n]=r.submitted?"done":(PROG[n]==="done"?"done":"progress"); }
