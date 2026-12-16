@@ -21,13 +21,13 @@ def V(*xs):
     return list(dict.fromkeys(out))
 
 # ---------- 1 Before you read ----------
-DO = [("Research who is going to be there and which companies you want to talk to.", "do", "The recruiter: <i>look at the list of speakers and companies and choose three people</i>."),
+DO = [("Research who is going to be there and which companies you want to talk to.", "do", "The recruiter: <i>go through the list of speakers and sponsors and pick three people</i>."),
       ("Prepare a short introduction: who you are and what you do.", "do", "<i>Prepare a 30-second introduction.</i>"),
-      ("Ask for a job in your first sentence.", "don’t", "<i>Don’t sell yourself.</i> Ask questions first."),
-      ("Talk only about yourself so they remember you.", "don’t", "<i>People remember how you made them feel, not your CV.</i>"),
-      ("Ask questions and listen to the answers.", "do", "<i>Ask questions … Show that you’re listening.</i>"),
-      ("Go only if you have someone to go with.", "don’t", "Part 2: <i>you can go alone and join a group at the coffee break</i>."),
-      ("Ask for their contact and send a short message the next day.", "do", "<i>The most important part: write to them the next day.</i>")]
+      ("Ask for a job in your first sentence.", "don’t", "<i>Resist the urge to sell yourself. Ask open questions instead.</i>"),
+      ("Talk only about yourself so they remember you.", "don’t", "<i>People rarely remember … your CV, but they do remember how you made them feel.</i>"),
+      ("Ask questions and listen to the answers.", "do", "<i>Ask open questions … Show that you’re actually listening.</i>"),
+      ("Go only if you have someone to go with.", "don’t", "Part 2: <i>plenty of people turn up alone and simply join a group at the coffee break</i>."),
+      ("Ask for their contact and send a short message the next day.", "do", "<i>The part that matters most: write to them the next day.</i>")]
 do1 = ""
 for i, (t, a, why) in enumerate(DO):
     k = "do1_%d" % (i + 1); K[k] = [a]; WHY[k] = why
@@ -46,28 +46,29 @@ s1 = (BQ + GUIDE("First guess, then read. It’s OK to be wrong now: you’ll ch
 # ---------- 2 Reading (glossed) ----------
 G = {}
 def g(word, en, ua, tr=""):
-    """a clickable word: tap → short English meaning + Ukrainian"""
+    """a clickable word: tap → short English (learner's-dictionary) meaning. B1+: no translation — guess from context first, then check in English."""
     G[word] = (en, ua)
-    return ('<span class="gw" tabindex="0" role="button">%s<span class="gt">%s%s<br><span class="hint">🇺🇦 %s</span></span></span>'
-            % (word, ("<b>%s</b> " % tr) if tr else "", en, ua))
-P1 = ("“Most people go to a conference for the talks. The smart ones go for the " + g("coffee breaks", "short breaks between talks when people drink coffee and talk", "кава-брейки, перерви") + ". "
-      "Before the event, look at the list of " + g("speakers", "people who give talks at a conference", "доповідачі, спікери") + " and companies and choose three people you want to meet. "
-      "Prepare a 30-second " + g("introduction", "a few sentences about who you are", "представлення себе") + " – your name, what you do, and one thing you’re working on now. "
-      "When you start a conversation, don’t " + g("sell yourself", "talk only about how good you are, like an advert", "«продавати» себе, хвалитися") + ". Ask questions: "
-      "<i>What are you working on at the moment? How did you " + g("get into", "start doing (a job, a hobby)", "прийти в (професію), почати") + " that?</i> "
-      "People remember how you made them feel, not your " + g("CV", "a document about your work experience", "резюме") + ". "
-      "Show that you’re listening – <i>That sounds really interesting, tell me more.</i> "
-      "After five or ten minutes, finish " + g("politely", "in a nice, polite way", "ввічливо") + ": <i>It’s been nice talking to you. Could we " + g("keep in touch", "stay in contact, write to each other", "залишатися на зв’язку") + "?</i> "
-      "And the most important part: write to them the next day. A short message on LinkedIn or Slack is enough.”")
-P2 = ("<p>Your " + g("network", "the people you know (a noun you can count: a network)", "мережа контактів") + " is simply the people you know: old teammates, friends from university, people you met at a meetup. "
-      + g("Networking", "what you do to meet people and keep in contact (an activity)", "нетворкінг, налагодження зв’язків") + " is what you do to " + g("keep it alive", "not let it stop or die", "підтримувати") + " and make it bigger. And you don’t always need a ticket to London or Warsaw for that.</p>"
-      "<p>Start with the people who already know your work. Many developers have " + g("colleagues", "people you work with", "колеги", "/ˈkɒliːɡz/ · COLleagues") + " who moved abroad, and they often " + g("lose touch", "stop writing or talking to each other", "втрачати зв’язок") + ". "
-      "Don’t wait for a reason. A short message is enough: <i>How are things in Warsaw? Are you going to any meetups this year?</i> "
-      "People who worked with you are the best people to ask for a " + g("recommendation", "when someone says you are good for a job", "рекомендація") + " when you’re looking for a new project.</p>"
-      "<p>Then go online. Keep your LinkedIn profile " + g("up to date", "with the newest information", "актуальний") + " and comment on posts – don’t only ‘like’ them. "
-      "Join a Slack " + g("community", "a group of people with the same interest", "спільнота") + " for your technology – .NET, DevOps or QA – and answer a question " + g("from time to time", "sometimes, not often", "час від часу") + ". "
-      "Local " + g("meetups", "small, informal meetings of people from one field", "мітапи, неформальні зустрічі") + " are smaller than conferences, so it’s easier to talk to people. And you don’t need to go with a company: you can go alone and join a group at the coffee break.</p>"
-      "<p>Remember: networking isn’t about selling yourself. It’s about people who are " + g("on the same wavelength", "who think and feel in a similar way", "на одній хвилі") + " helping each other.</p>")
+    return ('<span class="gw" tabindex="0" role="button">%s<span class="gt">%s%s</span></span>'
+            % (word, ("<b>%s</b> " % tr) if tr else "", en))
+P1 = ("“Most people go to a conference for the talks. The smart ones go for the coffee breaks. "
+      "Before the event, go through the list of speakers and sponsors and pick three people you’d genuinely like to meet – not the " + g("keynote", "the main, most important talk at a conference", "") + " star everyone is queuing for, but someone whose work is close to yours. "
+      "Prepare a 30-second introduction: your name, what you do and one thing you’re working on now. Keep it natural – nobody wants to hear a " + g("sales pitch", "a speech that tries to sell something", "") + ". "
+      "When you start a conversation, " + g("resist the urge", "stop yourself from doing something you want to do", "") + " to " + g("sell yourself", "talk about how good you are, like an advert", "") + ". Ask open questions instead: "
+      "<i>What are you working on at the moment? How did you " + g("get into", "start doing (a job, a field)", "") + " that?</i> "
+      "People rarely remember your job title or the details of your CV, but they do remember how you made them feel. "
+      "Show that you’re actually listening – <i>That sounds really interesting, tell me more</i> – and " + g("build on", "use what someone said as a starting point for more", "") + " what they say rather than waiting for your turn to talk. "
+      "After five or ten minutes, " + g("wrap up", "finish (a conversation, a meeting)", "") + " politely: <i>It’s been great talking to you. Could we keep in touch?</i> "
+      "Then comes the part most people skip, and it’s the one that matters most: write to them the next day. A short, personal message on LinkedIn or Slack that mentions something you actually talked about is enough.”")
+P2 = ("<p>Your network is simply the people you know: " + g("former", "earlier, not now (a former teammate = an old teammate)", "") + " teammates, people you studied with, someone you chatted to at a meetup two years ago. "
+      "Networking is the effort you put into keeping it alive and helping it grow – and you don’t always need a plane ticket to London or Warsaw for that.</p>"
+      "<p>Start with the people who already know your work. Many developers have " + g("colleagues", "people you work with", "", "/ˈkɒliːɡz/ · COLleagues") + " who moved abroad over the last few years, and it’s easy to " + g("lose touch", "stop being in contact with someone", "") + ". "
+      "Don’t wait until you need something: a quick message like <i>How are things in Warsaw? Are you going to any meetups this year?</i> keeps the relationship going. "
+      "And when you’re looking for a new project, people who have actually worked with you are the best people to ask for a recommendation – their word " + g("carries far more weight", "is much more important and trusted", "") + " than any profile.</p>"
+      "<p>Then move online. Keep your LinkedIn profile up to date, and instead of just ‘liking’ posts, leave a " + g("thoughtful", "showing that you thought carefully", "") + " comment – that’s what gets you noticed. "
+      "Join a Slack community for your " + g("stack", "the set of technologies you work with", "") + ", whether it’s .NET, DevOps or QA, and answer a question from time to time. "
+      "Offline, local meetups are usually smaller than conferences and far less formal, which makes it much easier to start a conversation. "
+      "You don’t even need to bring a colleague: plenty of people " + g("turn up", "arrive, come to an event", "") + " alone and simply join a group at the coffee break.</p>"
+      "<p>In the end, networking isn’t about promoting yourself. It’s about people " + g("on the same wavelength", "who think in a similar way", "") + " helping each other – and that usually starts with you being helpful first.</p>")
 import re as _re
 _plain = lambda h: _re.sub(r"\s+", " ", _re.sub(r'<span class="gt">.*?</span></span>', "", _re.sub(r'<span class="hint">[^<]*</span>', "", h)))
 ART = _re.sub(r"<[^>]+>", "", (_plain(P1) + " " + _plain(P2)).replace("</p>", " ")).replace("  ", " ").strip().replace("“", "").replace("”", "")
@@ -76,9 +77,9 @@ GCSS = ('<style>.gw{border-bottom:2px dotted #5b5fc7;cursor:pointer;position:rel
         '.gt{display:none;position:absolute;left:0;top:calc(100% + 4px);z-index:20;min-width:200px;max-width:280px;background:#fff;color:#1d2433;'
         'font:400 14px/1.45 "Fira Sans",sans-serif;font-style:normal;padding:9px 12px;border:1px solid #c9d7f5;border-radius:12px;box-shadow:0 8px 22px rgba(40,70,140,.15)}'
         '.gw.on .gt{display:block}@media(max-width:640px){.gt{position:fixed;left:12px;right:12px;top:auto;bottom:18px;min-width:0;max-width:none}}.rd{background:#fff;font-size:17px;line-height:1.75}.rd p{margin:0 0 10px}</style>')
-s2 = (GCSS + GUIDE("Read the text twice. First time: just read (or listen). Second time: tap the <u>dotted words</u> you don’t know.",
+s2 = (GCSS + GUIDE("Read the text twice. First time: read for the main ideas – don’t stop at new words. Second time: guess the meaning of the <u>dotted words</u> from the context, then tap to check your guess in English.",
                    "Прочитай текст двічі. Перший раз — просто читай (або слухай). Другий раз — натискай на <u>підкреслені</u> слова, яких не знаєш.") +
-      '<p class="ins">' + X(2, "A") + '<b>Read.</b> Were your guesses in 1A–1C right? <span class="hint">(%d words · about 3 minutes)</span></p>' % WORDS +
+      '<p class="ins">' + X(2, "A") + '<b>Read.</b> Were your guesses in 1A–1C right? <span class="hint">(%d words · about 4 minutes)</span></p>' % WORDS +
       '<p><button class="btn l" id="artbtn" type="button" onclick="readArt(this)">🔊 Listen to the text</button> <span class="hint">You said listening helps you with pronunciation: listen once, then read aloud with the voice.</span></p>'
       '<div class="card rd"><div style="font-weight:700;font-size:18px;margin-bottom:8px">Part 1 · A recruiter’s advice: networking at a tech event</div><p>' + P1 + '</p></div>'
       '<div class="card rd"><div style="font-weight:700;font-size:18px;margin-bottom:8px">Part 2 · After the event: your network online</div>' + P2 + '</div>'
@@ -87,26 +88,26 @@ s2 = (GCSS + GUIDE("Read the text twice. First time: just read (or listen). Seco
 
 # ---------- 3 Comprehension ----------
 TF = [("The recruiter thinks the talks are the most important part of a conference.", "False", "<i>The smart ones go for the coffee breaks.</i>"),
-      ("Before the event, you should choose three people you want to meet.", "True", "<i>… choose three people you want to meet.</i>"),
-      ("In your first conversation, you should tell people about your CV.", "False", "<i>Don’t sell yourself … not your CV.</i>"),
-      ("A good conversation at a coffee break is about five or ten minutes.", "True", "<i>After five or ten minutes, finish politely.</i>"),
-      ("“Network” and “networking” mean the same thing.", "False", "<b>network</b> = the people you know; <b>networking</b> = what you do."),
+      ("Before the event, you should choose three people you want to meet.", "True", "<i>… pick three people you’d genuinely like to meet.</i>"),
+      ("In your first conversation, you should tell people about your CV.", "False", "<i>Resist the urge to sell yourself … People rarely remember … your CV.</i>"),
+      ("A good conversation at a coffee break is about five or ten minutes.", "True", "<i>After five or ten minutes, wrap up politely.</i>"),
+      ("“Network” and “networking” mean the same thing.", "False", "<b>network</b> = the people you know; <b>networking</b> = the effort you put into keeping it alive."),
       ("Old teammates are good people to ask for a recommendation.", "True", "<i>People who worked with you are the best people to ask for a recommendation.</i>"),
-      ("You need to go to a meetup with friends or a team.", "False", "<i>You don’t need to go with a company: you can go alone.</i>"),
-      ("On LinkedIn, it’s better to comment on posts than only ‘like’ them.", "True", "<i>Comment on posts – don’t only ‘like’ them.</i>")]
+      ("You need to go to a meetup with friends or a team.", "False", "<i>You don’t even need to bring a colleague: plenty of people turn up alone.</i>"),
+      ("On LinkedIn, it’s better to comment on posts than only ‘like’ them.", "True", "<i>Instead of just ‘liking’ posts, leave a thoughtful comment.</i>")]
 TF = list(TF); R.shuffle(TF)
 tf = ""
 for i, (t, a, why) in enumerate(TF):
     k = "tf3_%d" % (i + 1); K[k] = [a]; WHY[k] = why
     tf += '<div class="row">%s) %s %s%s</div>' % (L[i], t, sel(k, ["True", "False"], 100), fb(k))
 SA = [("A good 30-second intro: your name, what you do and one thing you’re ___ now.", V("working on"), "<i>… one thing you’re <b>working on</b> now.</i>"),
-      ("A good question to ask: “Really? How did you ___ that?”", V("get into"), "<b>get into</b> something = прийти в професію."),
-      ("To finish politely: “It’s been nice talking to you. Could we ___?”", V("keep in touch", "stay in touch"), "<b>keep in touch</b> = залишатися на зв’язку."),
-      ("The most important part: write to them ___.", V("the next day", "next day", "the day after"), "<i>write to them <b>the next day</b></i>."),
-      ("Many developers have colleagues who moved abroad, and they often ___.", V("lose touch"), "<b>lose touch</b> ↔ keep in touch."),
-      ("Join a Slack ___ for your technology.", V("community"), "<b>a community</b> = спільнота."),
-      ("Meetups are ___ than conferences, so it’s easier to talk to people.", V("smaller"), "small → <b>smaller</b> than."),
-      ("Networking is about people who are on the same ___ helping each other.", V("wavelength"), "<b>on the same wavelength</b> = на одній хвилі. (Not <i>on the same waves</i>.)")]
+      ("A good question to ask: “Really? How did you ___ that?”", V("get into"), "<b>get into</b> something = start working in a field or job."),
+      ("To wrap up politely: “It’s been great talking to you. Could we ___?”", V("keep in touch", "stay in touch"), "<b>keep in touch</b> = stay in contact."),
+      ("The part that matters most: write to them ___.", V("the next day", "next day", "the day after"), "<i>write to them <b>the next day</b></i>."),
+      ("Many developers have colleagues who moved abroad, and it’s easy to ___.", V("lose touch"), "<b>lose touch</b> ↔ keep in touch."),
+      ("Join a Slack ___ for your stack.", V("community"), "<b>a community</b> = a group of people with the same interest."),
+      ("Local meetups are usually ___ than conferences and far less formal.", V("smaller"), "small → <b>smaller</b> than."),
+      ("Networking is about people on the same ___ helping each other.", V("wavelength"), "<b>on the same wavelength</b> = thinking in a similar way. (Not <i>on the same waves</i>.)")]
 sa = ""
 for i, (t, a, why) in enumerate(SA):
     k = "sa3_%d" % (i + 1); K[k] = a; WHY[k] = why
@@ -246,7 +247,7 @@ s6 = ('<p class="ins">' + X(6, "A") + '<b>Your 30-second intro for a meetup or a
       '<div style="margin-top:20px">%s</div>' % (SELF % "How ready do you feel to network in English now?"))
 
 VOC = [("Networking", ["network", "networking", "a tech conference", "a meetup", "a coffee break", "a speaker", "a 30-second introduction", "sell yourself", "get into something", "keep in touch", "lose touch", "ask for a recommendation", "on the same wavelength", "colleagues /ˈkɒliːɡz/"]),
-       ("Online", [("a community", "спільнота"), ("up to date", "актуальний"), ("from time to time", "час від часу"), ("a DM", "особисте повідомлення"), ("be up for something", "бути не проти"), ("catch up", "наздогнати новини")]),
+       ("Online", ["a community", "up to date", "from time to time", "a DM (a direct message)", "be up for something", "catch up (with someone)"]),
        ("Patterns", ["I have nobody to go with", "I have nobody to talk to", "I’m the kind of guy who…", "colleagues who moved abroad", "I should go / I can go"])]
 XJS = ("window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
        "const ART=" + json.dumps(ART, ensure_ascii=False) + ";"
@@ -262,5 +263,7 @@ html = tagged({"do1": "reading", "tf3": "reading", "sa3": "reading", "c4": "gram
     "After the lesson: read about networking (plus two real articles), fix your mistakes from Tuesday, write a Slack message to an old teammate and record your 30-second intro.",
     "BP B1 1.4 Networking · Homework", CODE,
     [("1 Before you read", s1), ("2 Read", s2), ("3 Understand", s3), ("3+ Real articles", sR), ("4 Mistakes", s4), ("5 Slack", s5), ("6 Voice intro", s6)], K, VOC, extra_js=XJS)
+# B1+: everything in English – drop the Ukrainian halves of the shared hint messages
+html = _re.sub(r' · [^"·]*[а-яіїєґ]{3,}[^"]*"', '"', html)
 open(os.path.join(OUTDIR, "hw.html"), "w").write(html)
 print("ok", OUTDIR, "reading words:", WORDS)
