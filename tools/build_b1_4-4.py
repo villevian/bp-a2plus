@@ -92,8 +92,8 @@ VOC = [("Building consensus", ["build consensus", "reach agreement", "majority",
 VOICES = {"M": [1.0, 0], "J": [1.08, 1], "T": [1.15, 2], "S": [0.95, 3], "D": [1.2, 4]}
 XJS = r"""const AUD=__AUD__,VO=__VO__;let RATE=1,qi=0,cur=null;
 function vlist(){const v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang));return v.length?v:speechSynthesis.getVoices()}
-function stopA(){speechSynthesis.cancel();qi=1e9}
-function play(n){stopA();const L=AUD[n],vs=vlist();qi=0;const next=()=>{if(qi>=L.length)return;const [s,t]=L[qi++];const u=new SpeechSynthesisUtterance(t);const o=VO[s]||[1,0];u.pitch=o[0];u.rate=RATE;if(vs.length)u.voice=vs[o[1]%vs.length];u.lang="en-GB";u.onend=next;speechSynthesis.speak(u)};next()}
+function stopA(){speechSynthesis.cancel();qi=1e9;if(window._A){_A.pause();_A.currentTime=0}}
+function play(n){stopA();const a=window._A||(window._A=new Audio());a.src="../audio/4-"+n.split(".")[1]+".mp3";a.playbackRate=RATE;a.play().catch(()=>{})}
 function say1(t){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}
 if(window.speechSynthesis)speechSynthesis.getVoices();
 const st=document.createElement("style");st.textContent=".aud{background:#fff6ee;border:1px solid #f3c9a6;border-radius:6px;padding:8px 12px;margin:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.aud .an{font-weight:600;color:#c4642a}.aud .model{flex-basis:100%}.o6{display:grid;grid-template-columns:80px 1fr 70px;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #f0f0f2}.w6{font-weight:600}.giv{display:inline-block;width:40px;text-align:center;border:1.5px solid #c4642a;border-radius:4px;color:#c4642a}";document.head.appendChild(st);"""
