@@ -11,7 +11,7 @@ K, WHY = {}, {}
 R = random.Random(1412)
 L = "abcdefghij"
 def X(n, l): return '<b class="x">%s</b><b>%s</b> ' % (n, l)
-def GUIDE(en, ua): return '<div class="card" style="background:#f4f6ff;border-left:4px solid #5b5fc7;margin:6px 0 14px">🧭 %s<br><span class="hint">🇺🇦 %s</span></div>' % (en, ua)
+def GUIDE(en, ua=""): return '<div class="card" style="background:#f4f6ff;border-left:4px solid #5b5fc7;margin:6px 0 14px">🧭 %s</div>' % en
 def V(*xs):
     """accepted variants: as written, without commas, ’ → ' (norm() also lowercases and drops final . ! ?)"""
     out = []
@@ -35,7 +35,7 @@ for i, (t, a, why) in enumerate(DO):
 BQ = ('<div class="card" style="background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:0;margin-bottom:16px">'
       '<div style="font-size:12px;font-weight:700;letter-spacing:.06em;color:#5b6b8c">AFTER OUR LESSON ON 15.12</div>'
       '<div style="font-size:18px;font-weight:700;margin-top:4px">The reading about networking we didn’t have time for in class, your mistakes from Tuesday, a Slack message and your 30-second intro.</div>'
-      '<div class="hint" style="margin-top:6px">🇺🇦 Текст про нетворкінг, який ми не встигли на уроці, твої помилки з вівторка, повідомлення у Slack і твоє 30-секундне представлення.</div></div>')
+      '</div>')
 s1 = (BQ + GUIDE("First guess, then read. It’s OK to be wrong now: you’ll check after the text.", "Спочатку вгадай, потім читай. Помилитися зараз — нормально: перевіриш після тексту.") +
       '<p class="ins">' + X(1, "A") + '<b>Do or don’t?</b> What does a recruiter advise at a tech event? Decide <b>before</b> you read. Press <b>Check</b> after you read section 2.</p>' + do1 + ctl("do1") +
       '<p class="ins" style="margin-top:20px">' + X(1, "B") + 'The text starts like this: <i>“Most people go to a conference for the talks. The smart ones go for the coffee breaks.”</i> <b>Why</b> do you think the smart ones go for the coffee breaks? Write 1–2 sentences.</p>' +
@@ -174,7 +174,7 @@ s4 = (GUIDE("These are <b>your</b> sentences from Tuesday. Write the whole corre
       '<li><b>who</b> = people, <b>which</b> = things. <b>that</b> = both.</li>'
       '<li><b>should / can + verb</b> (no to): <i>I should go. I can go.</i> Now → <b>be + -ing</b>: <i>we’re still thinking</i>.</li></ul></div>' +
       '<p class="ins">' + X(4, "A") + '<b>Clean your English.</b> Correct the sentences.</p>' + c4 + ctl("c4") +
-      '<p class="ins" style="margin-top:20px">' + X(4, "B") + '<b>I have nobody to go with.</b> Complete with the right word(s). <span class="hint">🇺🇦 нема з ким піти = nobody to go <b>with</b> (прийменник у кінці).</span></p>' + nb + ctl("nb4") +
+      '<p class="ins" style="margin-top:20px">' + X(4, "B") + '<b>I have nobody to go with.</b> Complete with the right word(s). <span class="hint">The preposition goes at the end: nobody to go <b>with</b>.</span></p>' + nb + ctl("nb4") +
       '<p class="ins" style="margin-top:20px">' + X(4, "C") + '<b>who or which?</b> Choose.</p>' + ww + ctl("ww4") +
       '<p class="ins" style="margin-top:20px">' + X(4, "D") + '<b>Say it right: colleagues.</b> <button class="btn l" type="button" style="padding:2px 10px" onclick="say(\'colleague. colleagues. My colleagues who moved abroad. I still keep in touch with my colleagues.\')">🔊 Listen</button></p>' +
       pr + ctl("pr4") +
@@ -182,7 +182,7 @@ s4 = (GUIDE("These are <b>your</b> sentences from Tuesday. Write the whole corre
 
 
 # ---------- 3+ Real articles ----------
-sR = ('<div class="card" style="background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:0;margin-bottom:14px">🌍 <b>Real advice from real people.</b> Two short articles in real English, written for people in tech. Open each one, read it (use a translator only for single words), then do the tasks here. <span class="hint">🇺🇦 Справжні статті, не підручник. Читай для суті, не кожне слово.</span></div>' +
+sR = ('<div class="card" style="background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:0;margin-bottom:14px">🌍 <b>Real advice from real people.</b> Two short articles in real English, written for people in tech. Open each one, read it (use a translator only for single words), then do the tasks here.</div>' +
       '<p class="ins">' + X(3, "D") + '<b>Article 1 (about 480 words, 5 min): <a href="https://dev.to/joshghent/networking-at-tech-meetups-1i3g" target="_blank" rel="noopener">Networking at Tech Meetups</a></b> by a developer, on DEV Community.</p>' +
       '<p class="hint" style="margin-top:-4px">A funny line to enjoy: <i>“Developers are like spiders, they are more afraid of you than you are of them.”</i></p>' +
       '<p class="ins">1. Write the <b>safe starter question</b> the author suggests, and two more questions you can ask at a meetup.</p>' + ta("r1", "What do you do day to day at work? …", 40) +
@@ -190,7 +190,7 @@ sR = ('<div class="card" style="background:linear-gradient(135deg,#eef4ff,#fdf3f
       '<p class="ins">3. Which tip is the most useful <b>for you</b>, and why? Use <i>I think … because …</i></p>' + ta("r3", "I think the most useful tip for me is … because …", 40) +
       '<p class="ins" style="margin-top:20px">' + X(3, "E") + '<b>Article 2 (about 700 words, 7 min): <a href="https://www.ted.com/ideas/how-to-find-your-next-job-talk-to-the-people-you-already-know/" target="_blank" rel="noopener">How to find your next job: talk to the people you already know</a></b> (TED Ideas).</p>' +
       '<p class="ins">1. The article says you don’t have to start with strangers. Who can you start with? Write 3 groups of people from the article.</p>' + ta("r4", "neighbours, …", 30) +
-      '<p class="ins">2. Your own network: write 3 people <b>you already know</b> (old teammates, people from university, a friend in another company) and one thing you could ask each of them. <span class="hint">🇺🇦 Імена можна не писати: <i>a former teammate in Warsaw</i>.</span></p>' +
+      '<p class="ins">2. Your own network: write 3 people <b>you already know</b> (old teammates, people from university, a friend in another company) and one thing you could ask each of them. <span class="hint">No names needed: <i>a former teammate in Warsaw</i>.</span></p>' +
       ta("r5", "A former teammate who works in Warsaw: I could ask her about meetups there. …", 60) +
       '<p class="hint">You will write to one of these people in the Slack task (5).</p>')
 
@@ -200,12 +200,12 @@ BANK = [("Start", ["Hey Oksana! 👋", "Long time no talk!", "How are things in 
         ("Networking", ["Are there any good meetups in Warsaw?", "Are you going to any conferences this year?", "I should go to more tech events.", "I know you’re the kind of person who knows everyone 😄"]),
         ("Next step", ["Would you be up for a quick call next week?", "It would be great to catch up.", "Let’s keep in touch!"])]
 s5 = ('<div class="card" style="background:#fbfbfd"><b>Situation.</b> Oksana is a former teammate who now works in your company’s office in Warsaw. You haven’t talked for a long time. '
-      'After reading the text, you decide to <b>reconnect</b>. <span class="hint">🇺🇦 Відновити зв’язок зі старою колегою — коротко, по-дружньому, у Slack.</span></div>' +
+      'After reading the text, you decide to <b>reconnect</b>.</div>' +
       '<div class="card" style="background:#fff"><b>Word bank</b>' +
       "".join('<p style="margin:8px 0 0"><b>%s</b><br>%s</p>' % (h, " · ".join("<i>%s</i>" % x for x in xs)) for h, xs in BANK) + '</div>' +
       '<p class="ins">' + X(5, "A") + '<b>Write a Slack DM</b> (4–6 short lines): say hi, ask how things are, say what you’re working on, ask about meetups or conferences, suggest a next step. '
       'Use: one sentence with <b>who</b>, one with <b>should</b> or <b>can</b>, one with <b>-ing</b> (<i>I’m working on…</i>).</p>' +
-      '<p class="hint">🇺🇦 У Slack — на ім’я, без “Dear” і “Kind regards”. Коротко, але ввічливо: <i>would you…, it would be great…</i></p>' +
+      '<p class="hint">In Slack: first name, no “Dear” or “Kind regards”. Short but polite: <i>would you…, it would be great…</i></p>' +
       ta("c5a", "Hey Oksana! 👋 Long time no talk. How are things in Warsaw? …", 120) +
       '<button class="btn l" style="padding:2px 10px" onclick="model(\'m5a\')">Model answer</button>'
       '<div class="model" id="m5a">Hey Oksana! 👋 Long time no talk. How are things in Warsaw?\nI’m working on a new payment service at the moment, so it’s busy, but it’s going well.\n'
