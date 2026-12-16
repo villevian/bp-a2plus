@@ -174,10 +174,10 @@ s4 = (GUIDE("These are <b>your</b> sentences from Tuesday. Write the whole corre
       '<li>Present simple: only <b>he / she / it</b> + -s. <i>people, teammates</i> = they → <i>Many people <b>don’t</b>. My teammates <b>work</b>.</i></li>'
       '<li><b>who</b> = people, <b>which</b> = things. <b>that</b> = both.</li>'
       '<li><b>should / can + verb</b> (no to): <i>I should go. I can go.</i> Now → <b>be + -ing</b>: <i>we’re still thinking</i>.</li></ul></div>' +
-      '<p class="ins">' + X(5, "A") + '<b>Clean your English.</b> Correct the sentences.</p>' + c4 + ctl("c4") +
-      '<p class="ins" style="margin-top:20px">' + X(5, "B") + '<b>I have nobody to go with.</b> Complete with the right word(s). <span class="hint">The preposition goes at the end: nobody to go <b>with</b>.</span></p>' + nb + ctl("nb4") +
-      '<p class="ins" style="margin-top:20px">' + X(5, "C") + '<b>who or which?</b> Choose.</p>' + ww + ctl("ww4") +
-      '<p class="ins" style="margin-top:20px">' + X(5, "D") + '<b>Say it right: colleagues.</b> <button class="btn l" type="button" style="padding:2px 10px" onclick="say(\'colleague. colleagues. My colleagues who moved abroad. I still keep in touch with my colleagues.\')">🔊 Listen</button></p>' +
+      '<p class="ins">' + X(4, "A") + '<b>Clean your English.</b> Correct the sentences.</p>' + c4 + ctl("c4") +
+      '<p class="ins" style="margin-top:20px">' + X(4, "B") + '<b>I have nobody to go with.</b> Complete with the right word(s). <span class="hint">The preposition goes at the end: nobody to go <b>with</b>.</span></p>' + nb + ctl("nb4") +
+      '<p class="ins" style="margin-top:20px">' + X(4, "C") + '<b>who or which?</b> Choose.</p>' + ww + ctl("ww4") +
+      '<p class="ins" style="margin-top:20px">' + X(4, "D") + '<b>Say it right: colleagues.</b> <button class="btn l" type="button" style="padding:2px 10px" onclick="say(\'colleague. colleagues. My colleagues who moved abroad. I still keep in touch with my colleagues.\')">🔊 Listen</button></p>' +
       pr + ctl("pr4") +
       '<p class="hint" style="margin-top:6px">Now say it 3 times aloud: <i>My <b>colleagues</b> who work in Warsaw · I keep in touch with my old <b>colleagues</b>.</i></p>')
 
@@ -195,31 +195,7 @@ sR = ('<div class="card" style="background:linear-gradient(135deg,#eef4ff,#fdf3f
       ta("r5", "A former teammate who works in Warsaw: I could ask her about meetups there. …", 60) +
       '<p class="hint">You will write to one of these people in the Slack task (5).</p>')
 
-# ---------- 5 Slack ----------
-BANK = [("Start", ["Hey Oksana! 👋", "Long time no talk!", "How are things in Warsaw?", "How’s the new office?"]),
-        ("About you", ["I’m working on … at the moment.", "Things are busy here, but it’s going well.", "I’ve been thinking about our old team."]),
-        ("Networking", ["Are there any good meetups in Warsaw?", "Are you going to any conferences this year?", "I should go to more tech events.", "I know you’re the kind of person who knows everyone 😄"]),
-        ("Next step", ["Would you be up for a quick call next week?", "It would be great to catch up.", "Let’s keep in touch!"])]
-s5 = ('<div class="card" style="background:#fbfbfd"><b>Situation.</b> Oksana is a former teammate who now works in your company’s office in Warsaw. You haven’t talked for a long time. '
-      'After reading the text, you decide to <b>reconnect</b>.</div>' +
-      '<div class="card" style="background:#fff"><b>Word bank</b>' +
-      "".join('<p style="margin:8px 0 0"><b>%s</b><br>%s</p>' % (h, " · ".join("<i>%s</i>" % x for x in xs)) for h, xs in BANK) + '</div>' +
-      '<p class="ins">' + X(5, "A") + '<b>Write a Slack DM</b> (4–6 short lines): say hi, ask how things are, say what you’re working on, ask about meetups or conferences, suggest a next step. '
-      'Use: one sentence with <b>who</b>, one with <b>should</b> or <b>can</b>, one with <b>-ing</b> (<i>I’m working on…</i>).</p>' +
-      '<p class="hint">In Slack: first name, no “Dear” or “Kind regards”. Short but polite: <i>would you…, it would be great…</i></p>' +
-      ta("c5a", "Hey Oksana! 👋 Long time no talk. How are things in Warsaw? …", 120) +
-      '<button class="btn l" style="padding:2px 10px" onclick="model(\'m5a\')">Model answer</button>'
-      '<div class="model" id="m5a">Hey Oksana! 👋 Long time no talk. How are things in Warsaw?\nI’m working on a new payment service at the moment, so it’s busy, but it’s going well.\n'
-      'By the way, are there any good tech meetups in Warsaw? I should go to more tech events this year, and you’re the kind of person who knows everyone 😄\n'
-      'Would you be up for a quick call next week? It would be great to catch up!</div>' +
-      '<p class="ins" style="margin-top:20px">' + X(5, "B") + 'Oksana answers: <i>“Taras! So good to hear from you 😊 Yes, there’s a big meetup on 20 January. Why don’t you come? I can introduce you to some people.”</i> '
-      '<b>Reply</b> in 2–3 lines: thank her, say yes (or ask a question about the meetup), and ask one follow-up question.</p>' +
-      ta("c5b", "Thanks, Oksana! That sounds great. …", 70) +
-      '<button class="btn l" style="padding:2px 10px" onclick="model(\'m5b\')">Model answer</button>'
-      '<div class="model" id="m5b">Thanks, Oksana! That sounds great 🙌 I’d love to come.\nWhat is the meetup about? Are the talks in English or in Polish?\nAnd sure, let’s have a call before that. Is Tuesday OK for you?</div>')
-
-# ---------- 6 Voice + takeaway ----------
-s6 = ('<p class="ins">' + X(6, "A") + '<b>Your 30-second intro for a meetup or a conference.</b> Plan it, say it, record it.</p>' +
+s6 = ('<p class="ins">' + X(5, "A") + '<b>Your 30-second intro for a meetup or a conference.</b> Plan it, say it, record it.</p>' +
       '<div class="card" style="background:#fbfbfd"><b>Plan</b><ol style="margin:6px 0 0;padding-left:22px;line-height:1.8">'
       '<li><b>Start:</b> <i>Hi, I’m … I don’t think we’ve met.</i></li><li><b>What you do:</b> <i>I’m a … developer at …</i></li>'
       '<li><b>One thing you’re working on now:</b> <i>At the moment I’m working on …</i></li><li><b>Why you’re here:</b> <i>so I’m really interested in today’s talk about …</i></li>'
@@ -229,24 +205,23 @@ s6 = ('<p class="ins">' + X(6, "A") + '<b>Your 30-second intro for a meetup or a
       'At the moment I’m working on a new payment service, so I’m really interested in today’s talk about microservices. '
       'And what about you? What are you working on at the moment?\n\n(about 55 words = about 30 seconds)</div>' +
       '<p class="ins" style="margin-top:14px">Write your notes (key words only, not full sentences):</p>' + ta("c6a", "Taras · IT · working on … · interested in … · question back", 50) +
-      '<p class="ins" style="margin-top:14px">' + X(6, "B") + '<b>Record a Telegram voice message</b> and send it to Valentyna. Say it <b>2 times</b>: the second time faster and shorter. Don’t read: use only your notes. '
+      '<p class="ins" style="margin-top:14px">' + X(5, "B") + '<b>Record a Telegram voice message</b> and send it to Valentyna. Say it <b>2 times</b>: the second time faster and shorter. Don’t read: use only your notes. '
       'Check: <i>should go</i> (not should to go), <i>colleagues</i> /ˈkɒliːɡz/, <i>I’m working on…</i></p>' +
       inp("c6b", 320, "Sent? Write “sent” and how many seconds it was.") +
       '<div class="card" style="background:linear-gradient(135deg,#eefaf3,#eef4ff);border:0;margin-top:22px">'
       '<b>✅ What you practised</b><ul style="margin:6px 0 10px;padding-left:20px;line-height:1.7">'
-      '<li>Reading a text about networking: before, during and after an event, and online</li>'
-      '<li>Two real articles from people in tech: how to start a conversation at a meetup and how to use the network you already have</li>'
+      '<li>A real article from a developer: how to start, join and end conversations at a tech meetup, and how to follow up</li>'
+      '<li>12 business phrases from the article: <i>butt in, ease your way into, drill down on, follow up with, check in with, open doors …</i></li>'
       '<li>Your own mistakes from 15.12: <i>many people don’t, a guy who goes, should go, we’re still thinking, a network</i></li>'
       '<li><i>I have nobody to go with / to talk to</i> · who vs which · <i>colleagues</i></li>'
-      '<li>A Slack DM to reconnect with a former teammate · your 30-second intro</li></ul>'
+      '<li>Your 30-second intro</li></ul>'
       '<b>🎒 What you take away</b><ul style="margin:6px 0 0;padding-left:20px;line-height:1.7">'
       '<li>A ready 30-second intro for any meetup, conference or first call</li>'
-      '<li>A Slack message you can really send to an old teammate</li>'
-      '<li>Phrases: <i>keep in touch, lose touch, get into, on the same wavelength, ask for a recommendation</i></li></ul>'
+      '<li>Phrases for meetups: <i>get to know, ease your way into a group, drill down on, keep it professional, follow up with</i></li></ul>'
       '<div class="hint" style="margin-top:8px">Next lesson (Thursday): 1.5 Writing: introducing yourself.</div></div>' +
       '<div style="margin-top:20px">%s</div>' % (SELF % "How ready do you feel to network in English now?"))
 
-VOC = [("From the articles", ["bump into", "be let go", "job boards", "a hiring manager", "a referral", "reciprocate", "butt in", "ease your way into", "follow up with", "stick to", "check in with", "open doors"]), ("Networking", ["network", "networking", "a tech conference", "a meetup", "a coffee break", "a speaker", "a 30-second introduction", "sell yourself", "get into something", "keep in touch", "lose touch", "ask for a recommendation", "on the same wavelength", "colleagues /ˈkɒliːɡz/"]),
+VOC = [("From the article", ["get to know", "in the midst of", "butt in", "ease your way into", "drill down on", "latch onto", "keep it professional", "stick to", "follow up with", "check in with", "social embarrassment", "a critical part of", "open doors"]), ("Networking", ["network", "networking", "a tech conference", "a meetup", "a coffee break", "a speaker", "a 30-second introduction", "sell yourself", "get into something", "keep in touch", "lose touch", "ask for a recommendation", "on the same wavelength", "colleagues /ˈkɒliːɡz/"]),
        ("Online", ["a community", "up to date", "from time to time", "a DM (a direct message)", "be up for something", "catch up (with someone)"]),
        ("Patterns", ["I have nobody to go with", "I have nobody to talk to", "I’m the kind of guy who…", "colleagues who moved abroad", "I should go / I can go"])]
 XJS = ("window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
@@ -274,14 +249,13 @@ HOW = GUIDE("<b>How to read a real article.</b> 1) Look at the title and predict
             "3) Second reading: find the details. 4) Notice useful phrases and use them about your own work.")
 BQ = ('<div class="card" style="background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:0;margin-bottom:16px">'
       '<div style="font-size:12px;font-weight:700;letter-spacing:.06em;color:#5b6b8c">AFTER OUR LESSON ON 15.12</div>'
-      '<div style="font-size:18px;font-weight:700;margin-top:4px">Two real articles about networking, your mistakes from Tuesday, a Slack message and your 30-second intro.</div></div>')
+      '<div style="font-size:18px;font-weight:700;margin-top:4px">A real article about networking at tech meetups, business phrases from it, your mistakes from Tuesday and your 30-second intro.</div></div>')
 s1 = (BQ + HOW +
-      '<p class="ins">' + X(1, "") + '<b>Before you read.</b> Look at the titles of the two articles. What advice do you expect in each one? Write two ideas for each.</p>' +
+      '<p class="ins">' + X(1, "") + '<b>Before you read.</b> Look at the title of the article. What advice do you expect? Write two or three ideas.</p>' +
       EX0("<i>Networking at Tech Meetups</i>", "I think the author says you should talk to people at the coffee break.") +
       '<div class="row"><b>1</b> <i>Networking at Tech Meetups</i> (DEV Community)' + ta("p1_1", "I think the author says …", 50) + '</div>'
-      '<div class="row"><b>2</b> <i>How to find your next job: talk to the people you already know</i> (TED Ideas)' + ta("p1_2", "I expect the article to say …", 50) + '</div>'
       '<p class="hint">You will check your ideas after reading.</p>')
-s2 = ('<p class="ins">' + X(2, "A") + '<b>Article 1: <a href="%s" target="_blank" rel="noopener">Networking at Tech Meetups</a></b> · Josh Ghent, DEV Community · about 550 words, 5 min.</p>' % A1 +
+s2 = ('<p class="ins">' + X(2, "A") + '<b><a href="%s" target="_blank" rel="noopener">Networking at Tech Meetups</a></b> · Josh Ghent, DEV Community · about 550 words, 5 min.</p>' % A1 +
       '<p class="ins">First reading. What is the main idea of the article? One sentence. Were your predictions in 1 right?</p>' + ta("g2", "The main idea is that … My prediction was right / wrong because …", 60) +
       '<p class="ins" style="margin-top:20px">' + X(2, "B") + 'Second reading. Answer the questions in your own words.</p>' +
       EX0("Who usually goes to tech meetups, and why does the author think that’s good news?", "Mostly developers, so for us it’s a familiar crowd – and they are as shy as we are.") +
@@ -295,74 +269,56 @@ s2 = ('<p class="ins">' + X(2, "A") + '<b>Article 1: <a href="%s" target="_blank
                "3 Listen first and ease into the conversation; don’t repeat questions others have asked – or find people who are sitting alone. "
                "4 Say it’s been great talking, suggest continuing the conversation later and ask for their contact details (email, LinkedIn). "
                "5 Send a follow-up message that mentions what you talked about (a template saves time). 6 It gets easier: you see familiar faces and can ask how their projects are going."))
-s3 = ('<p class="ins">' + X(3, "A") + '<b>Article 2: <a href="%s" target="_blank" rel="noopener">How to find your next job: talk to the people you already know</a></b> · Daryl Chen, TED Ideas · about 900 words, 8 min.</p>' % A2 +
-      '<p class="ins">First reading. What is the main idea? One sentence. Were your predictions in 1 right?</p>' + ta("g3", "The main idea is that …", 60) +
-      '<p class="ins" style="margin-top:20px">' + X(3, "B") + 'Second reading. Answer the questions in your own words.</p>' +
-      EX0("Who is Dawn Graham?", "A career coach. The article is based on her ideas.") +
-      QA("d3", ["How did she lose her job in 2002, and how did she find the next interview?",
-                "Why do people keep applying online instead of talking to people?",
-                "What numbers does she give about referrals?",
-                "What do the people you know usually know about you – and what don’t they know?",
-                "What question does she suggest asking first, and why does it work?"]) +
-      MB("m3", "1 She was laid off by phone. Months of online applications gave nothing; then she mentioned her job search to a neighbour in a lift, he passed her CV to a director, and she had an interview within two weeks. "
-               "2 Contacting people we don’t know makes us feel vulnerable, and we believe our skills should be enough. "
-               "3 With a referral you have about a 50% chance of an interview, without one about 3%; up to 80% of jobs are filled before they are posted. "
-               "4 They know your job title, but not your expertise and your goals. "
-               "5 <i>What’s one goal you have for this year?</i> – you help them first, and then they usually ask about your goals too.") +
-      '<p class="ins" style="margin-top:20px">' + X(3, "C") + '<b>Your opinion.</b> You lead a team. Which advice from the two articles will you use, and which won’t you? Why? 5–6 sentences.</p>' +
-      ta("o3", "From Article 1 I will … because … I don’t think … will work for me, because …", 90) +
-      '<p class="ins" style="margin-top:20px">' + X(3, "D") + '<b>Your network.</b> Following Article 2, write 3 people you already know (no names needed) and the question you could ask each of them.</p>' +
-      EX0("a former teammate in Warsaw", "What’s one goal you have for this year?") +
-      ta("r5", "1 … – … 2 … – … 3 … – …", 70))
-
 # ---------- 4 Words from the articles (business vocabulary B1–B1+) ----------
 # Method: notice the phrase in the real text (4A) → use it in a connected story (4B) → use it about yourself (4C).
-WD = [("meet someone by chance", "Article 2", V("bump into", "bumped into", "bump into someone")),
-      ("lose your job (passive)", "Article 2", V("be let go", "let go", "was let go", "been let go")),
-      ("websites with job ads", "Article 2", V("job boards", "job board", "online job boards")),
-      ("the person who decides who gets the job", "Article 2", V("hiring manager", "hiring managers")),
-      ("a recommendation from someone who knows you and your work", "Article 2", V("referral", "a referral", "personal referral", "personal referrals", "referrals")),
-      ("do the same for someone who did something for you", "Article 2", V("reciprocate")),
-      ("interrupt a conversation other people are having", "Article 1", V("butt in", "butting in", "butt in on", "butting in on")),
-      ("join a group slowly and carefully", "Article 1", V("ease your way into", "ease your way in", "ease into")),
-      ("contact someone again after you meet", "Article 1", V("follow up", "follow up with")),
-      ("continue using one thing and not change", "Article 1", V("stick to")),
-      ("contact someone from time to time to see how they are", "Article 1", V("check in with", "check in")),
-      ("create new opportunities for someone", "Article 1", V("open doors", "open many doors", "open doors for you", "open many doors for you"))]
+WD = [("interrupt a conversation other people are having", V("butt in", "butting in", "butt in on", "butting in on")),
+      ("join a group slowly and carefully", V("ease your way into", "ease your way in", "ease into")),
+      ("contact someone again after you meet", V("follow up", "follow up with")),
+      ("continue using one thing and not change", V("stick to")),
+      ("contact someone from time to time to see how they are", V("check in with", "check in")),
+      ("create new opportunities for someone", V("open doors", "open many doors", "open doors for you", "open many doors for you")),
+      ("ask more and more questions about one thing to understand it better", V("drill down on", "drill down")),
+      ("stay close to someone and not want to leave them", V("latch onto", "latch on to", "latch onto you")),
+      ("a very important part of something", V("a critical part of", "critical part of")),
+      ("in the middle of (a crowd, a situation)", V("in the midst of")),
+      ("use formal, work-appropriate ways of contact", V("keep it professional")),
+      ("feeling stupid or uncomfortable in front of other people", V("social embarrassment"))]
 wa = ""
-for i, (d, art, ans) in enumerate(WD):
-    k = "wa4_%d" % (i + 1); K[k] = ans; WHY[k] = "In %s: <b>%s</b>." % (art, ans[0])
-    wa += '<div class="row"><b>%d</b> %s <span class="hint">(%s)</span> → %s%s</div>' % (i + 1, d, art, inp(k, 190, "phrase…"), fb(k))
-ST = [("Two years ago his company cut half the team, and he ___ .", V("was let go", "got let go", "had been let go")),
-      ("He didn’t find his new job on job boards – he got it through a ___ from a friend.", V("referral", "personal referral")),
-      ("The ___ called him the same week.", V("hiring manager")),
-      ("At the meetup I wanted to join a group of architects, but I didn’t want to ___ , so I listened first …", V("butt in")),
-      ("… and slowly ___ the conversation.", V("eased my way into", "eased my way in to")),
-      ("The next day I ___ a short message on LinkedIn.", V("followed up with", "followed up by", "followed up")),
-      ("Since then I ___ him every few months to see how his project is going.", V("check in with")),
-      ("We ___ LinkedIn and email – no voice messages at 11 p.m.", V("stick to")),
-      ("Last week I helped him with a tricky Azure question, and he ___ by introducing me to two people from his team.", V("reciprocated")),
-      ("My manager says this kind of networking can really ___ for you.", V("open doors", "open many doors"))]
+for i, (d, ans) in enumerate(WD):
+    k = "wa4_%d" % (i + 1); K[k] = ans; WHY[k] = "In the article: <b>%s</b>." % ans[0]
+    wa += '<div class="row"><b>%d</b> %s → %s%s</div>' % (i + 1, d, inp(k, 190, "phrase…"), fb(k))
+ST = [("When I arrived, I was standing ___ a crowd of people in GitLab hoodies, and I didn’t know anyone.", V("in the midst of")),
+      ("I wanted to join a group of architects, but I didn’t want to ___ …", V("butt in")),
+      ("… so I listened first and slowly ___ the conversation.", V("eased my way into", "eased my way in to")),
+      ("One of them was talking about a migration to microservices, so I asked questions and ___ the details.", V("drilled down on", "drilled down into")),
+      ("He talked for twenty minutes – people really ___ you when you let them do most of the talking.", V("latch onto", "latch on to")),
+      ("At the end we decided to ___ : no Telegram voice messages at midnight.", V("keep it professional")),
+      ("We ___ LinkedIn and email, because we both use them every day.", V("stick to")),
+      ("The next day I ___ him with a short message about our conversation.", V("followed up with")),
+      ("Now I ___ him every couple of months to see how the migration is going.", V("check in with")),
+      ("I used to avoid meetups for fear of ___ , but now I know everyone says something silly sometimes.", V("social embarrassment")),
+      ("My manager says networking is ___ career growth.", V("a critical part of")),
+      ("One good contact can really ___ for you.", V("open doors", "open many doors"))]
 st = ""
 for i, (t, ans) in enumerate(ST):
     k = "ws4_%d" % (i + 1); K[k] = ans; WHY[k] = "<b>%s</b>" % ans[0]
     st += '<div class="row"><b>%d</b> %s%s</div>' % (i + 1, t.replace("___", inp(k, 170, "…")), fb(k))
-sW = (GUIDE("<b>Business words from the two articles.</b> First find each phrase in the article (A), then use it in a story (B) and about yourself (C).") +
-      '<p class="ins">' + X(4, "A") + '<b>Find the phrase.</b> Look in the article in brackets and write the phrase that means …</p>' +
-      EX0("meet someone and learn more about them (Article 1)", "get to know") + wa + ctl("wa4") +
-      '<p class="ins" style="margin-top:22px">' + X(4, "B") + '<b>A story from a team lead.</b> Complete it with the phrases from 4A in the correct form.</p>' +
-      EX0("Last spring I ___ Oleh, an old teammate, at a .NET meetup in Lviv.", "Last spring I <b>bumped into</b> Oleh …") + st + ctl("ws4") +
-      '<p class="ins" style="margin-top:22px">' + X(4, "C") + '<b>Your turn.</b> Answer in 2–3 sentences. Use at least two phrases from 4A in each answer.</p>' +
-      EX0("Have you ever got a job through a referral?", "Yes – an old colleague gave me a referral, and the hiring manager called me the next day.") +
-      '<div class="row"><b>1</b> Have you ever bumped into someone who later opened doors for you?' + ta("wc4_1", "…", 50) + '</div>'
+sW = (GUIDE("<b>Business words from the article.</b> First find each phrase in the article (A), then use it in a story (B) and about yourself (C).") +
+      '<p class="ins">' + X(3, "A") + '<b>Find the phrase.</b> Find the phrase in the article that means …</p>' +
+      EX0("meet people and learn more about them", "get to know") + wa + ctl("wa4") +
+      '<p class="ins" style="margin-top:22px">' + X(3, "B") + '<b>A story from a team lead.</b> Complete it with the phrases from 4A in the correct form.</p>' +
+      EX0("I went to a .NET meetup in Lviv to ___ other developers.", "I went to a .NET meetup in Lviv to <b>get to know</b> other developers.") + st + ctl("ws4") +
+      '<p class="ins" style="margin-top:22px">' + X(3, "C") + '<b>Your turn.</b> Answer in 2–3 sentences. Use at least two phrases from 4A in each answer.</p>' +
+      EX0("How do you get to know new people in your team?", "I invite them for a coffee and drill down on what they like working on – I try to keep it professional but friendly.") +
+      '<div class="row"><b>1</b> Have you ever been in the midst of a crowd of strangers at an event? How did you start a conversation?' + ta("wc4_1", "…", 50) + '</div>'
       '<div class="row"><b>2</b> How do you follow up after you meet someone new at work?' + ta("wc4_2", "…", 50) + '</div>'
-      '<div class="row"><b>3</b> As a team lead, would you hire someone through a referral? Why / why not?' + ta("wc4_3", "…", 50) + '</div>')
+      '<div class="row"><b>3</b> Why is networking a critical part of a team lead’s job? Has it ever opened doors for you?' + ta("wc4_3", "…", 50) + '</div>')
 
 html = tagged({"wa4": "vocabulary", "ws4": "vocabulary", "c4": "grammar:Review 15.12", "nb4": "grammar:nobody to + verb + preposition", "ww4": "grammar:who / which", "pr4": "pronunciation"})(
     "1.4", "Networking", "HOMEWORK",
-    "After the lesson: read two real articles about networking, learn business phrases from them, fix your mistakes from Tuesday and record your 30-second intro. About 60 minutes.",
+    "After the lesson: read a real article about networking at tech meetups, learn business phrases from it, fix your mistakes from Tuesday and record your 30-second intro.",
     "BP B1 1.4 Networking · Homework", CODE,
-    [("1 Before you read", s1), ("2 Article 1", s2), ("3 Article 2", s3), ("4 Words", sW), ("5 Mistakes", s4), ("6 Voice intro", s6)], K, VOC, extra_js=XJS)
+    [("1 Before you read", s1), ("2 The article", s2), ("3 Words", sW), ("4 Mistakes", s4), ("5 Voice intro", s6)], K, VOC, extra_js=XJS)
 # B1+: everything in English – drop the Ukrainian halves of the shared hint messages
 html = _re.sub(r' · [^"·]*[а-яіїєґ]{3,}[^"]*"', '"', html)
 open(os.path.join(OUTDIR, "hw.html"), "w").write(html)
