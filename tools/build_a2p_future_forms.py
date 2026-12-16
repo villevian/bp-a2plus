@@ -147,7 +147,7 @@ S.append(("4", '<div class="bsec">Future in real conversations</div>'
  + rows + ctl("d4")))
 
 # ---------- ★5 your week ----------
-S.append(("★5", '<div class="bsec">★ Your week</div>'
+S.append(("5", '<div class="bsec">★ Your week</div>'
  '<p class="ins"><b class="x">5</b>Optional. Write about YOUR next week — one sentence for each. '
  '<span class="ua">Необов\'язково. Напишіть про свій наступний тиждень — по одному реченню.</span></p>'
  '<p class="ins"><span class="q">a</span>A plan (going to)</p>' + ta("x5a", "Next week I'm going to …", 44) +
