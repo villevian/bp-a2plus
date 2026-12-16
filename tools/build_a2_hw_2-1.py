@@ -42,8 +42,13 @@ def helpful(items):
     return ('<div class="vg" style="margin:12px 0;padding:10px 14px;background:#fffbea;border:1px solid #f1e3a6;border-radius:10px;max-width:620px">'
             '<b>📌 Helpful words for this audio</b> <span class="hint">(new words — tap a word for the card)</span><div style="margin-top:6px;line-height:2">' +
             "".join('<span style="display:inline-block;margin-right:12px"><a class="vw" data-i="%d">%s</a> <span class="hint">%s</span></span>' % (IDX[e], e, u) for e, u, *_ in items) + '</div></div>')
-def audio(title, f):
-    return '<div style="margin:10px 0"><b>🎧 %s</b><br><audio controls preload="none" style="width:100%%;max-width:560px" src="../audio/%s"></audio></div>' % (title, f)
+def audio(title, f, lines=None):
+    tx = ""
+    if lines:
+        tx = ('<details class="atx"><summary>📄 Аудіо не грає? Прочитай діалог</summary><div style="margin:8px 0 0 6px;line-height:1.7">%s</div></details>'
+              % "".join("<div><b>%s:</b> %s</div>" % l for l in lines))
+    return ('<div style="margin:10px 0"><b>🎧 %s</b><br><audio controls preload="metadata" style="width:100%%;max-width:560px" src="../audio/%s" '
+            'onerror="var d=this.parentNode.querySelector(\'.atx\');if(d)d.open=true"></audio>%s</div>') % (title, f, tx)
 def gap(k, first, w=120): return '<b>%s</b>%s' % (first, inp(k, w, "…"))
 K = {}
 
@@ -94,7 +99,7 @@ D = [("What does Kateryna want?", ["New Year gifts for the team", "a new office"
 for i, (_, _, a) in enumerate(D): K["d_%d" % (i + 1)] = [a]
 s2 = ('<div class="bsec">Listening · The task</div><p class="ins"><b class="x">2</b>Kateryna from HR comes to Maryna, the PM. Listen <b>once</b>, without stopping. Then choose the answers. ' +
       ua("Спершу прочитай питання — так легше слухати. Потім слухай один раз. Не зрозуміла все? Це нормально, слухай ще раз.") + '</p>' +
-      audio("Kateryna and Maryna: gifts for the team", "2-1-hw-1.mp3") + helpful(H1) +
+      audio("Kateryna and Maryna: gifts for the team", "2-1-hw-1.mp3", SCRIPT1) + helpful(H1) +
       "".join('<div class="row">%d. %s %s%s</div>' % (i + 1, q, sel("d_%d" % (i + 1), o, 290), fb("d_%d" % (i + 1))) for i, (q, o, _) in enumerate(D)) + ctl("d"))
 
 # ---------- 3 Listening 2: placing the order ----------
@@ -118,7 +123,7 @@ F = [("I want to ___ an order for New Year gift boxes.", "p", ["place"]), ("The 
 for i, (_, f, a) in enumerate(F): K["f_%d" % (i + 1)] = a + [a[0][1:]]
 s3 = ('<div class="bsec">Listening · Placing the order</div><p class="ins"><b class="x">3A</b>Maryna calls Dmytro from Smart Box. Listen and choose True (T) or False (F). ' +
       ua("Перший раз слухаємо загальне: що є в наявності, що ні, куди доставка.") + '</p>' +
-      audio("Maryna and Dmytro: the order", "2-1-hw-2.mp3") + helpful(H2) +
+      audio("Maryna and Dmytro: the order", "2-1-hw-2.mp3", SCRIPT2) + helpful(H2) +
       "".join('<div class="tf"><span class="q">%d. %s</span>%s%s</div>' % (i + 1, q, radios("e_%d" % (i + 1), [("T", "T"), ("F", "F")]), fb("e_%d" % (i + 1))) for i, (q, _) in enumerate(E)) + ctl("e", "chkRad") +
       '<p class="ins" style="margin-top:22px"><b class="x">3B</b>Listen again. Stop the audio after each line and write <b>one word</b> in each gap. The first letter is there. ' +
       ua("Усі слова — з нашого уроку 2.1. Став аудіо на паузу після кожної репліки. Перша літера — підказка.") + '</p>' +
