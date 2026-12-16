@@ -1,0 +1,250 @@
+@open | ⏱ Timing plan · 60 min
+0–3 min: Opening (small talk, past simple for finished things)
+3–8 min: Homework check – phrases from the networking article (W)
+8–12 min: 1 Lead-in (1A, 1B)
+12–21 min: 2 Daniel's three messages (2A, 2B, 2C)
+21–29 min: 3 More formal or informal (3A, table, 3B)
+29–36 min: 4 Adverbs of degree (4A, 4B, 4C ✂)
+36–50 min: 5 Task: fix the draft, write the #introductions message, say the DM to Priya (5A, 5B, 5C)
+50–58 min: 6 Speaking: the stand-up and the call with Priya – never cut this
+58–60 min: Outcome, homework, goodbye
+Note: Checkpoints: start section 1 by minute 8, section 3 by 21, section 5 by 36, section 6 by 50.
+Note: Running late? Cut the ✂ steps first: W question 2 (1 min), 4C (3 min, goes to homework), 5C written (he only says it aloud), the Jira extra (homework). Never cut section 6: the lesson ends with speaking.
+Note: Why this lesson now (Teacher's Book, unit 1): 1.1 skills → 1.2 careers advice → 1.3 rapport with new colleagues → 1.4 networking with strangers → 1.5 writing: introducing yourself (for us Slack and Jira, not email) → Business workshop 1. The unit goes from "what I can do" to "how I present myself to people". On 15.12 you told him: "we'll then start writing, communication on Slack, Jira".
+Note: Through-line for the unit: his career in international IT. 1.4 – the AI conference, he met Anna, a recruiter from Northwind (Amsterdam, software for hospitals). 1.5 – Anna kept in touch, and today is his first day at Northwind. 1.4 sections 3–4 (phrases, 30-second intro, three conversations) were not done in class on 15.12, so today's Slack intro and the stand-up in section 6 give him that 30-second intro after all.
+Note: His four patterns from 15.12 to listen for all lesson: he / she / it + -s only (people don't, agents do); who for people, which for things; should / can + verb with no "to"; am / is / are + -ing (we're still thinking). Correct one at a time, with a question: "People... doesn't or don't?"
+
+@open | Opening · 0–3 min
+You: Hi Taras! How are you? Did you find your glasses?
+Taras: (Yes, I found them... / No, I'm still looking for them.)
+Note: Past simple for a finished action: "I found them", "they were in the car". If he says "I find it", ask: "Today or on Tuesday?"
+You: And the new bed: did you choose one in the end?
+Taras: (Yes, we chose... / No, we're still thinking about it.)
+Note: Listen for "we're still thinking" – on Tuesday it was "we still thinking". If he gets it right, tell him: "Good, 'we're still thinking', with 'are'!"
+You: Great. Today is lesson 1.5. Last time you said you need Slack and Jira, so today it's writing. But first, your homework.
+
+@after w1 | W · Homework: phrases from the article · 3–8 min
+You: You read the article about networking at tech meetups. Let's check five phrases from it. Read the sentence and say the missing phrase. Number one.
+Taras: (a – The day after the meetup, I followed up with Anna with a short message.)
+You: Good. "Follow up with someone". Past here: followed up. Next.
+Taras: (b – keep it professional · c – check in with · d – get to know · e – open doors)
+Note: Typical slips: "follow with" (it's follow UP with), "check with" (it's check IN with), "open the doors" (no "the": open doors).
+Answers: a followed up with · b keep it professional · c check in with · d get to know · e open doors
+You: Click Check. All five are about the time after you meet someone: you follow up, you check in from time to time. And how do people in IT follow up today?
+Taras: (On LinkedIn. / In Slack. / They write a message.)
+You: Exactly, they write. And that's today's lesson.
+
+@fill w1b | I'll really use "follow up with": I never write to people after we meet, and I think that's why my network is so small now. A short message the next day is easy.
+@after w1b | W · Your advice · ✂ cut if short
+You: Which advice from the article will you really use? Why?
+Taras: (I'll really use... because...)
+You: Will you? Who will you follow up with this week?
+Taras: (answers)
+Note: Future with will: "I'll write to...". Not "I will to write".
+
+@fill l1a | Last time I introduced myself in writing was when I joined my current company. I wrote a short message in our team chat: my name, my role and that I'm happy to join the team. And recruiters sometimes write to me on LinkedIn, so I answer and say a few words about myself.
+@after l1a | 1A · Introducing yourself in writing · 8–10 min
+You: Look at 1A. When did you last introduce yourself in writing? Who to, and where: Slack, Telegram, LinkedIn, Jira?
+Taras: (Last time I introduced myself in writing was when I joined... I wrote...)
+You: What did you write? Do you remember?
+Taras: (I wrote my name, my role... / I don't remember exactly.)
+Note: Past simple all the way: "I joined", "I wrote", "I said". Watch "when I join" (it's joined).
+You: And as a team lead: when a new person joins your team, what do you want to see in their first message?
+Taras: (I want to see... / Who they are, what they did before...)
+You: Good, keep that list in your head. We'll check it with a real example.
+
+@after l1 | 1B · Where does it go? · 10–12 min
+You: Now 1B. Six situations. Where does each message go: a team channel, a DM, or a Jira comment? Quickly, and one reason.
+Taras: (1 a channel, because everyone in the team should see it. 2 a Jira comment...)
+You: (for number 3) Why a DM and not the channel?
+Taras: (Because it's for one person. / Because I don't know her, it's more formal.)
+Answers: 1 a channel · 2 a Jira comment · 3 a DM · 4 a channel · 5 a Jira comment · 6 a DM
+You: Click Check. So: channel for everyone and informal, DM for one person and often more formal, Jira for facts about one task. Section 2.
+
+@after ~NW-187 | 2A · Daniel's three messages · 12–15 min
+You: Here's our case. Remember Anna from Northwind, the recruiter from the conference? You followed up with her, you passed the interviews, and today is your first day at Northwind. Your manager Mark writes to you. Read his message aloud, please.
+Taras: (reads the case card aloud)
+Note: Pronunciation to listen for: "Northwind", "introductions" (in-tro-DUC-tions), "Product Director", "ticket". Correct only one or two words after he finishes.
+You: So you have three jobs: a message in the team channel, a message to Priya, and Jira. Last week a new person, Daniel, did the same. Read his messages to yourself first. A, B and C. One minute.
+Taras: (reads silently)
+You: First impression: does Daniel sound like a nice person to work with?
+Taras: (Yes, he sounds friendly / professional, because...)
+You: Why?
+Taras: (He says he's excited... / He's polite...)
+
+@after m2 | 2B · Which message? · 15–17 min
+You: Now 2B. Eight statements. A, B or C? Just say the letter.
+Taras: (1 A · 2 B · 3 C · 4 A...)
+You: (for number 7) Where does he explain why he's getting in touch?
+Taras: (In B: "Mark suggested I get in touch".)
+Answers: 1 A · 2 B · 3 C · 4 A · 5 B · 6 C · 7 B · 8 A
+You: Click Check.
+
+@fill m2c_1 | Because the readers are different: A is for the whole team, so it's friendly and informal. B is for one senior person he hasn't met, so it's polite and more formal, and he asks for something.
+@fill m2c_2 | 1 his name, his new role and team · 2 his background: five years at a fintech startup, he built test automation · 3 how he feels: really excited, slightly nervous · 4 life outside work: he's a runner, and an invitation to DM him
+@fill m2c_3 | He asks for a 20-minute call about the Q1 priorities. He uses "Mark suggested I get in touch", "Would you have...?", "I'd really appreciate..." and "Thanks in advance".
+@fill m2c_4 | 1 he took over the ticket from Sam, and why (Sam moved to the Data team) · 2 what he thinks the problem is (the date filter) · 3 what he'll do next and when (test cases, update by Thursday)
+@after #m2m | 2C · Questions · 17–21 min
+You: 2C. Four questions. Just answer, don't write. a) Why does Daniel write A and B so differently?
+Taras: (Because A is for all the team and B is for one person, a director.)
+You: Right. And does he know Priya?
+Taras: (No, he hasn't met her.)
+Note: Present perfect for "until now": "he hasn't met her", not "he didn't meet her".
+You: b) What four things does Daniel say about himself in A?
+Taras: (His name and role, where he worked before, how he feels, and his hobby, running.)
+You: Is that like your list from 1A? What do you want to see in a new person's first message?
+Taras: (Yes... / He also says what he did before.)
+You: c) What does he ask Priya for, and how does he make it polite?
+Taras: (A 20-minute call. He says "Would you have...?" and "I'd really appreciate...".)
+You: d) And the Jira comment: what three things does it say?
+Taras: (Who did the task before, what he thinks the problem is, and what he will do and when.)
+Answers: Model answers are in the green boxes above.
+You: Great. Notice the Jira comment: no emoji, no hobbies, just facts, next step, deadline. Your team writes comments like this?
+Taras: (Yes, we... / My AI agents write comments in Jira...)
+You: Nice, your agents write Jira comments too. Now let's collect Daniel's phrases. Section 3.
+
+@after f3 | 3A · More formal or informal? · 21–24 min
+You: Thirteen phrases. For each one: would you write it in the team channel, or in a DM to a senior person you haven't met? Say "channel" or "DM".
+Taras: (Hi everyone – channel. Hi Priya, I hope you're well – DM...)
+You: (for "Just a quick hello from the new guy!") Could you write this to Priya?
+Taras: (No, it's too informal.)
+You: (for "Best regards" and "Cheers") And which one for Priya?
+Taras: (Best regards.)
+Answers: Team channel: Hi everyone 👋 · Just a quick hello from the new guy! · Feel free to DM me! · Ping me anytime. · See you at the stand-up! · Cheers, — DM to a senior person: Hi Priya, I hope you're well. · I'd like to introduce myself. · Mark suggested I get in touch. · I'm responsible for test automation... · Would you have 20 minutes...? · I look forward to working with you. · Best regards,
+You: Click Check. Now look at the table under it. Read the left column aloud, the formal one, from "Greeting" to "Closing".
+Taras: (reads the formal column)
+Note: Intonation on "Would you have 20 minutes for a quick call?": voice goes up at the end. Model it once, he repeats.
+You: Important: even the formal Slack message has no "Dear" and no "I am writing to...". That's email. In Slack it's shorter. And informal doesn't mean "ur" and "lol".
+
+@after f3b | 3B · Complete the phrases · 24–29 min
+You: 3B. Fill in the missing word, then say the whole phrase aloud, like you're writing it to Priya.
+Taras: (... get in touch.)
+You: (after each one) Again, the whole phrase, please.
+Note: The order of the eight sentences on the page is shuffled. The answers are filled in green. Watch: "I look forward to work" (it's to working), "I'd appreciate it your view" (no "it"), "I'm responsible of" (it's FOR), "feel free for" (it's feel free TO + verb).
+Answers: touch · introduce · responsible · have · appreciate · to · free · joined
+You: Click Check. You now have all the phrases for your messages. One more thing makes your messages sound natural: little words like "really", "a bit". Section 4.
+
+@fill g4a | really, slightly, pretty, quite, really, fairly
+@after #m4a | 4A · Find the adverbs · 29–31 min
+You: Look at Daniel's messages again. Find six words that make an adjective or a verb stronger or softer. For example, "really excited". Go.
+Taras: (really excited, slightly nervous, pretty serious, quite closely, really appreciate, fairly sure)
+Answers: A: really excited · slightly nervous · a pretty serious runner — B: quite closely · I'd really appreciate — C: fairly sure
+You: Now look at the box. The line goes from weaker to stronger. Which is stronger: "fairly sure" or "really sure"?
+Taras: (Really sure.)
+You: And why does Daniel say "slightly nervous", not "very nervous"?
+Taras: (Because it's softer. / It's a negative feeling.)
+You: Exactly. "A bit" and "slightly" are for negative things: a bit nervous, slightly late. Can I say "I'm a bit excited"?
+Taras: (No, it sounds strange.)
+You: Right. And "very amazing"?
+Taras: (No... "absolutely amazing".)
+Note: Extreme adjectives (amazing, exhausted, perfect) take "absolutely" or "really", never "very". "quite" in British English often means "fairly": "quite good" = OK.
+
+@after g4 | 4B · Choose the adverb · 31–33 min
+You: 4B. Eight sentences. Choose the adverb, and read the sentence aloud.
+Taras: (a – ... )
+Note: The order is shuffled on the page; the answers are filled in green. The pairs: really / a bit excited → really · a bit / absolutely nervous → a bit · absolutely / very amazing → absolutely · fairly / extremely sure → fairly · slightly / extremely late → slightly · extremely / absolutely hard → extremely · pretty / a bit fast → pretty · absolutely / fairly exhausted → absolutely
+You: (for "exhausted") What does "exhausted" mean?
+Taras: (Very, very tired.)
+You: So it's already extreme. That's why "absolutely".
+Answers: really excited · a bit nervous · absolutely amazing · fairly sure · slightly late · extremely hard · pretty fast · absolutely exhausted
+You: Click Check.
+
+@fill g4c | My team is pretty small – only five people, but they're really good. I'm a bit worried about our deadline this month. AI agents are extremely useful for routine tasks: they work at night and I check the results in the morning.
+@after g4c | 4C · About you · 33–36 min · ✂ cut if short → homework
+You: Now about you. Three sentences about your job with three different adverbs. Say them, don't write.
+Taras: (My team is pretty... I'm a bit worried about... AI agents are extremely...)
+You: Is your team really small? How many people?
+Taras: (answers)
+Note: Word order: adverb before the adjective, "pretty small", "really good". Listen for "my team are" vs "my team is": both are possible, don't correct it. But "people doesn't" or "agents does" – correct.
+
+@fill t5a | Hi everyone 👋 I'm Taras, a team lead who works on the backend. In my team, people don't do routine tasks – AI agents do them at night. I must say I'm really excited to be here! We're still thinking about the release plan, so feel free to ping me with ideas.
+@after #m5a | 5A · Fix the draft · 36–41 min
+You: Section 5, the task. First, a draft. Taras wrote this in a hurry, on his first morning. It has ten problems. Some are style, some are grammar. Find them and say the correct version.
+Taras: (hey all → Hi everyone. I am team lead → I'm a team lead...)
+You: (for "which works") Why not "which"?
+Taras: (Because I'm a person, so "who".)
+You: (for "people doesn't") People... doesn't or don't?
+Taras: (People don't.)
+You: And "AI agents does it"?
+Taras: (AI agents do it. Do them.)
+You: "I should to say."
+Taras: (I should say. / I must say.)
+You: "we still thinking."
+Taras: (We're still thinking.)
+You: Funny, these are all your mistakes from Tuesday! Now you can see them in writing. Click "Show model answer" and compare.
+Answers: hey all!! → Hi everyone 👋 · I am team lead → I'm a team lead · which works → who works · people doesn't → people don't · AI agents does it → AI agents do them · I should to say → I must say / I should say · I very excited → I'm really excited · we still thinking → we're still thinking · ping me if smth → feel free to ping me
+
+@fill t5b | Hi everyone 👋 I'm Taras, I've just joined Northwind as a team lead in the Platform team. Before this I was a team lead at an IT company in Ukraine. At the moment I'm working on how my team can use AI agents: they do routine tasks at night, and I check the results in the morning. I'm really excited to be here! Outside work I love the mountains and the forest. Feel free to DM me anytime!
+@after #chk_t5b | 5B · Your #introductions message · 41–47 min
+You: Now your own message for #introductions. 50 to 80 words. Name and role, background, one thing you're working on, how you feel with an adverb, an invitation. You have five minutes. Watch the counter under the box: it shows the parts of the message.
+Taras: (writes)
+Note: While he writes, don't help with every word. Answer only if he asks "How can I say...?" After 5 minutes, he reads it aloud.
+You: Read it to me, please, like you're posting it.
+Taras: (reads his message)
+You: (feedback) One thing I really like: ... One thing to fix: ...
+Note: Check the four patterns: -s only for he / she / it, who for people, no "to" after should / can, am / is / are + -ing. And one adverb at least. His AI agents story is the best part of his intro: make sure it's in.
+Answers: The model message is in the green box above.
+
+@fill t5c | Hi Priya, I hope you're well. Mark suggested I get in touch, so I'd like to introduce myself. I'm Taras, the new team lead in the Platform team. I'm responsible for the backend of the patient app, so I think we'll be working quite closely on the release plan. Would you have 20 minutes for a quick call this week? I'd really appreciate your view on the Q1 priorities. Thanks in advance – I look forward to working with you. Best regards, Taras
+@after #chk_t5c | 5C · The DM to Priya · 47–50 min · ✂ say it aloud, write it at home
+You: And the DM to Priya. No time to write it all now, so say it to me aloud. I'm Priya, I'm reading. Start with the greeting.
+Taras: (Hi Priya, I hope you're well. Mark suggested I get in touch, so I'd like to introduce myself...)
+You: What do you ask her for?
+Taras: (Would you have 20 minutes for a quick call this week? I'd really appreciate your view on...)
+You: And how do you finish?
+Taras: (Thanks in advance. I look forward to working with you. Best regards, Taras.)
+Note: If he says "I look forward to work", point at 3B. If he starts with "Dear Priya", remind him: Slack, not email.
+You: Perfect. You'll write it at home, 60 to 90 words.
+Answers: The model DM is in the green box above.
+
+@fill t5x | Hi @Olena, I've taken over this ticket from Sam, who is on holiday until 5 January. I've read the logs and I'm fairly sure the job fails because the Monday backup runs at the same time. I'll move the job to 3 am and test it on Monday. I'll update the ticket by Tuesday.
+@after t5x | ★ Extra · Jira comment · homework
+You: The Jira comment is for homework. Three things, like Daniel: you took it over and why, what you think the problem is, what you'll do and by when.
+Note: Only if there's time left before section 6, he says the comment aloud in 30 seconds.
+
+@after ~The_stand-up | 6A · The stand-up · 50–53 min
+You: Now the last and the most important part: speaking. You've written your intro. Now people meet you live. It's 10 o'clock, your first stand-up at Northwind. I'm Mark, and the team is here. Look at your Slack message once, then close it. Ready?
+Taras: (Ready.)
+You (as Mark): Good morning, everyone. We have a new team lead today. Taras, would you like to say a few words about yourself?
+Taras: (Sure. Hi everyone, I'm Taras, I've just joined as a team lead... Before this I... At the moment I'm working on... I'm really excited to be here. What about you, what are you working on this sprint?)
+Note: Time him: goal 60 seconds. Tally: adverbs used, follow-up question at the end, -s / who / should / -ing mistakes.
+You (as a developer): Welcome, Taras! You said AI agents do tasks at night. What kind of tasks?
+Taras: (They write tests, they update tickets... I check the results in the morning.)
+You (as another developer): How long have you been a team lead?
+Taras: (I've been a team lead for ... years.)
+Note: Present perfect + for. Not "I am team lead since...".
+You (as Mark): Great, thanks, Taras. Welcome to the team!
+
+@after ~The_call_with_Priya | 6B · The call with Priya · 53–57 min
+You: Priya answered your DM: "Happy to! Thursday 3 pm your time?" It's Thursday, 3 pm. I'm Priya. You start the call. Four minutes: thank me, say who you are, ask about the Q1 priorities, show interest, agree a next step, finish politely.
+Taras: (Hi Priya, thanks for finding the time. As I said in my message, I'm the new team lead in the Platform team...)
+You (as Priya): Nice to meet you, Taras! Welcome to Northwind. How's your first week going?
+Taras: (It's going really well, thanks. Everyone is very friendly... / It's a bit busy, but...)
+You (as Priya): Good to hear. So, what would you like to know?
+Taras: (What are the main priorities for Q1?)
+You (as Priya): Our biggest priority is the new patient app. Hospitals want it by the end of March, and we're a bit worried about the speed of the backend.
+Taras: (That sounds really important. Could you tell me more about the problems with the speed?)
+You (as Priya): Some pages take five seconds to load. Doctors hate it.
+Taras: (I see. My team can look at it. Shall we meet again next week, when I have some ideas?)
+You (as Priya): That would be great. Send me a message with a time.
+Taras: (Sure, I'll send you a message today. It's been great talking to you. Have a nice day!)
+Note: This uses 1.3 (rapport: "How's your first week going?") and 1.4 (show interest, close politely). If he forgets to close, say: "Oh, I have another meeting in two minutes..." so he has to finish.
+Answers: Phrases he should use: Thanks for finding the time. · As I said in my message, ... · What are the main priorities for Q1? · That sounds really... · Could you tell me more about...? · Shall we...? · It's been great talking to you.
+
+@fill s6c | It went well when I talked about my AI agents – it was easy and the team asked questions. In my DM to Priya I'll change the ending: I'll add "Thanks in advance" and make the request shorter.
+@after s6c | 6C · Feedback · 57–58 min
+You: What went well? And after speaking, what will you change in your Slack messages?
+Taras: (It went well when I... In my DM I'll change...)
+You: From my notes: you spoke for ... seconds at the stand-up, you used ... adverbs. Your best phrase was ... One thing to fix: ...
+Note: Give him one thing only and a better version he says again. Most likely: people don't / agents do, who for people, "I've been a team lead for...".
+
+@end | Outcome, homework and goodbye · 58–60 min
+You: Let's look at the blue box: why we finish with speaking. What did we practise today? Introducing yourself to new colleagues, in Slack, in Jira, and live. Why? Because in a real job the message comes first, and then people meet you on a call.
+You: What do you take away from today?
+Taras: (My intro message for Slack, a DM to a senior person, and my 60-second intro for the stand-up. And the phrases: "Would you have...?", "I'd really appreciate...", "Feel free to DM me".)
+You: Exactly. The outcome: you can introduce yourself in writing and in speaking, and you can choose a more formal or a more informal style. From 0 to 5, how well can you do it now? Click a number.
+Taras: (I think 4, because...)
+You: I agree / I'd say ... because ... Homework: write the DM to Priya, 60 to 90 words, and the Jira comment. And if you didn't finish 4C, three sentences about your job with adverbs.
+You: Thank you, Taras! See you on Monday at two. Bye!
+Taras: (Bye! / See you on Monday.)
+Note: Write down for the feedback: his stand-up time, adverbs used, the four patterns (-s, who / which, should + verb, be + -ing), and his best sentences – the feedback must show where he did well, with his own correct sentences.
