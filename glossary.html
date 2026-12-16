@@ -17,7 +17,10 @@ h2{font-weight:500;font-size:22px;margin:26px 0 4px;color:#4d4d4f;border-bottom:
 .sp{border:0;background:none;cursor:pointer;font-size:15px;padding:0 4px}body.nouk .uk{display:none}body.nofam .fam{display:none}
 .empty{color:#8a8b8d;padding:20px 0}footer{max-width:1060px;margin:0 auto;padding:0 22px 30px;font-size:12px;color:#77787b}
 @media(max-width:700px){.e{grid-template-columns:1fr}}@media print{.bar,.ls,.top,.sp{display:none}.e{break-inside:avoid}}
-</style></head><body>
+</style><script>/*good-voice*/(function(){if(!window.speechSynthesis)return;const S=speechSynthesis,orig=S.speak.bind(S);
+const PREF=[/Google US English/i,/Google UK English Female/i,/Microsoft (Aria|Jenny|Sonia|Libby|Ava|Emma).*(Online|Natural)/i,/(Premium|Enhanced|Natural)/i,/^Samantha/i,/^Daniel/i,/^Karen/i,/^Serena/i,/^Moira/i];
+function best(){const vs=S.getVoices().filter(v=>/^en/i.test(v.lang));for(const r of PREF){const v=vs.find(x=>r.test(x.name));if(v)return v}return null}
+S.speak=function(u){const v=best();if(!v)return;u.voice=v;u.lang=v.lang;if(u.rate>0.95)u.rate=0.95;orig(u)};S.getVoices();})();</script></head><body>
 <header><div class="n">A2+</div><h1>Glossary · updated 2026</h1><div class="c">79 words</div></header>
 <main><div class="top"><a href="index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a></div>
 <div class="bar"><select id="u"></select><input type="search" id="q" placeholder="🔍 search a word or translation">

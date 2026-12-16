@@ -1,3 +1,4 @@
+from good_voice import GV as _GV
 """'My vocabulary' trainer (Quizlet-style): pick words per lesson with checkboxes, train them (Flashcards, Learn, Write, Match).
 Selection + progress sync to Supabase via save_hw (lesson key "BP <LEVEL> Vocabulary").
 Usage: python3 build_vocab.py OUT.html vocab_b2 B2 [STUDENT_CODE] [ACC ACC2 DARK]
@@ -44,7 +45,7 @@ main{max-width:980px;margin:0 auto;padding:10px 20px 50px}.top{display:flex;gap:
 .tile.sel{border-color:ACC;background:ACC2}.tile.gone{visibility:hidden}.tile.no{border-color:#d9534f;background:#fdecec}
 .done{text-align:center;padding:30px;font-size:20px}.dir{display:inline-flex;border:1.5px solid ACC;border-radius:18px;overflow:hidden}.dir button{border:0;background:#fff;color:DARK;padding:4px 12px;font:500 14px "Fira Sans",system-ui,sans-serif;cursor:pointer}.dir button.on{background:ACC;color:#fff}
 .empty{text-align:center;color:#6d6e70;padding:30px}footer{max-width:980px;margin:0 auto;padding:0 20px 30px;font-size:12px;color:#77787b}
-@media(max-width:700px){.w{grid-template-columns:28px 1fr 60px 26px}.w .uk{grid-column:2/3;grid-row:2}.modes,.match{grid-template-columns:1fr 1fr}.opts{grid-template-columns:1fr}}</style></head><body>
+@media(max-width:700px){.w{grid-template-columns:28px 1fr 60px 26px}.w .uk{grid-column:2/3;grid-row:2}.modes,.match{grid-template-columns:1fr 1fr}.opts{grid-template-columns:1fr}}</style>__GV__</head><body>
 <header><div class="n">__BADGE__</div><h1>My vocabulary</h1></header>
 <main><div class="top"><a href="index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><span class="st" id="st"></span></div>
 <div class="tabs"><button class="on" data-t="list">📖 Words</button><button data-t="train">🎯 Train <b id="tc"></b></button></div>
@@ -132,6 +133,7 @@ LESSONS.forEach(l=>$("fl").insertAdjacentHTML("beforeend",`<option value="${l.n}
  if(!a){try{a=JSON.parse(localStorage.getItem("voc:"+KEYL+":"+(CODE||"preview"))||"null")}catch(e){}}
  if(a&&a.sel){S={sel:a.sel,lv:a.lv||{},own:a.own||[],del:a.del||[],chg:a.chg||{}};ownSync();S.sel=S.sel.filter(id=>byId[id])}ready=true;renderList();status(CODE?"Your words save automatically.":"Preview — your words are saved on this device only.",CODE?"ok":"")})();
 </script></body></html>"""
+html = html.replace("__GV__", _GV)
 html = (html.replace("__ITEMS__", json.dumps(items, ensure_ascii=False)).replace("__LESSONS__", json.dumps(lessons, ensure_ascii=False))
         .replace("__TITLE__", "My vocabulary" if CODE else "My vocabulary — Business Partner " + LEVEL).replace("__BADGE__", "📚" if CODE else LEVEL).replace("__LEVEL__", LEVEL).replace("__CODE__", CODE).replace("ACC2", ACC2).replace("ACC", ACC).replace("DARK", DARK))
 open(OUT, "w").write(html)

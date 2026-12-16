@@ -1,3 +1,4 @@
+from good_voice import GV as _GV
 """Shared shell for synced Business Partner pages (lesson / extra / hw) with one-task-per-screen navigation.
 page(...) returns full HTML. Every answer field carries data-k; KEY maps data-k -> list of accepted answers.
 Check helpers in the page: chkSet(prefix) for inputs/selects, chkRad(prefix) for radio groups, model(id) toggles a model answer.
@@ -63,7 +64,7 @@ details.ad{margin:8px 0}details.ad summary{cursor:pointer;color:DARK;font-weight
 .slack{border:1px solid #ddd;border-radius:8px;padding:10px 14px;background:#fff;font-size:15.5px}.slack b{font-weight:600}.slack .t{color:#8a8b8d;font-size:13px;margin-left:6px}
 .hint{font-size:14px;color:#6d6e70}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px 30px}
 footer{max-width:1000px;margin:0 auto;padding:0 20px 30px;font-size:12px;color:#77787b}
-@media(max-width:800px){.art{columns:1}.board,.two{grid-template-columns:1fr}}</style></head><body>
+@media(max-width:800px){.art{columns:1}.board,.two{grid-template-columns:1fr}}</style>__GV__</head><body>
 <div class="dashbar" style="padding:10px 14px;background:#f6f7fb"><a href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;color:#1d2433;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a></div>
 <header><div class="n">__NUM__</div><h1>__TITLE__</h1><div class="tag">__TAG__</div></header>
 <div class="out1"><b>Lesson outcome</b><span>__OUT__</span></div>
@@ -259,3 +260,5 @@ def radios(k, opts): return "".join('<label class="opt"><input type="radio" name
 SELF = ('<div class="selfa"><div class="l">Self-assessment</div><div class="r">%s 0 = I need more practice, 5 = I know this well.'
         '<div class="score" id="score">' + "".join('<button data-v="%d">%d</button>' % (i, i) for i in range(6)) + '</div>'
         '<textarea class="g" data-k="q" style="min-height:60px;margin-top:8px" placeholder="Questions for your teacher (optional)"></textarea></div></div>')
+
+TPL = TPL.replace("__GV__", _GV)
