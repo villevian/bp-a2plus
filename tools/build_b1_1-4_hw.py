@@ -258,12 +258,72 @@ XJS = ("window.WHY=" + json.dumps(WHY, ensure_ascii=False) + ";"
        "const u=new SpeechSynthesisUtterance(ART);_voice(u);u.rate=.92;u.onend=()=>b.textContent='🔊 Listen to the text';speechSynthesis.speak(u);b.textContent='⏹ Stop'}"
        "document.addEventListener('click',e=>{const w=e.target.closest&&e.target.closest('.gw');document.querySelectorAll('.gw.on').forEach(x=>{if(x!==w)x.classList.remove('on')});if(w)w.classList.toggle('on')});"
        "document.addEventListener('keydown',e=>{const w=document.activeElement;if(w&&w.classList&&w.classList.contains('gw')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();w.classList.toggle('on')}});")
-html = tagged({"do1": "reading", "tf3": "reading", "sa3": "reading", "c4": "grammar:Review 15.12", "nb4": "grammar:nobody to + verb + preposition", "ww4": "grammar:who / which", "pr4": "pronunciation"})(
+# ---------- 1–3 Reading: two real articles (no invented text) ----------
+# Method: predict from the title → 1st read for gist → 2nd read for detail (own words, not choosing) → phrases in context → personal response.
+for _k in [k for k in list(K) if k.split("_")[0] in ("do1", "tf3", "sa3")]: K.pop(_k); WHY.pop(_k, None)
+A1 = "https://dev.to/joshghent/networking-at-tech-meetups-1i3g"
+A2 = "https://www.ted.com/ideas/how-to-find-your-next-job-talk-to-the-people-you-already-know/"
+def MB(i, txt): return '<button class="btn l" onclick="model(\'%s\')" style="margin-top:6px">Compare with a model answer</button><div class="model" id="%s">%s</div>' % (i, i, txt)
+def EX0(q, a): return '<div class="row" style="opacity:.85"><b>0</b> %s<br><i style="color:#3a7a4e">✓ %s</i></div>' % (q, a)
+def QA(prefix, items, ph="In your own words …"):
+    h = ""
+    for i, q in enumerate(items):
+        h += '<div class="row"><b>%d</b> %s%s</div>' % (i + 1, q, ta("%s_%d" % (prefix, i + 1), ph, 44))
+    return h
+HOW = GUIDE("<b>How to read a real article.</b> 1) Look at the title and predict. 2) First reading: the main idea only – don’t stop at new words. "
+            "3) Second reading: find the details. 4) Notice useful phrases and use them about your own work.")
+BQ = ('<div class="card" style="background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:0;margin-bottom:16px">'
+      '<div style="font-size:12px;font-weight:700;letter-spacing:.06em;color:#5b6b8c">AFTER OUR LESSON ON 15.12</div>'
+      '<div style="font-size:18px;font-weight:700;margin-top:4px">Two real articles about networking, your mistakes from Tuesday, a Slack message and your 30-second intro.</div></div>')
+s1 = (BQ + HOW +
+      '<p class="ins">' + X(1, "") + '<b>Before you read.</b> Look at the titles of the two articles. What advice do you expect in each one? Write two ideas for each.</p>' +
+      EX0("<i>Networking at Tech Meetups</i>", "I think the author says you should talk to people at the coffee break.") +
+      '<div class="row"><b>1</b> <i>Networking at Tech Meetups</i> (DEV Community)' + ta("p1_1", "I think the author says …", 50) + '</div>'
+      '<div class="row"><b>2</b> <i>How to find your next job: talk to the people you already know</i> (TED Ideas)' + ta("p1_2", "I expect the article to say …", 50) + '</div>'
+      '<p class="hint">You will check your ideas after reading.</p>')
+s2 = ('<p class="ins">' + X(2, "A") + '<b>Article 1: <a href="%s" target="_blank" rel="noopener">Networking at Tech Meetups</a></b> · Josh Ghent, DEV Community · about 550 words, 5 min.</p>' % A1 +
+      '<p class="ins">First reading. What is the main idea of the article? One sentence. Were your predictions in 1 right?</p>' + ta("g2", "The main idea is that … My prediction was right / wrong because …", 60) +
+      '<p class="ins" style="margin-top:20px">' + X(2, "B") + 'Second reading. Answer the questions in your own words.</p>' +
+      EX0("Who usually goes to tech meetups, and why does the author think that’s good news?", "Mostly developers, so for us it’s a familiar crowd – and they are as shy as we are.") +
+      QA("d2", ["What is the author’s ‘safe’ question to start a conversation?",
+                "Why should you avoid questions like <i>“Did you enjoy the talk?”</i> What should you ask instead?",
+                "How can you join a group of people who are already talking?",
+                "How should you end a conversation?",
+                "What should you do the day after the meetup?",
+                "What changes when you become a regular at a meetup?"]) +
+      MB("m2", "1 Ask what they do day to day. 2 They lead to one-word answers; ask open questions, e.g. what they will use from the talk, and share your own experience. "
+               "3 Listen first and ease into the conversation; don’t repeat questions others have asked – or find people who are sitting alone. "
+               "4 Say it’s been great talking, suggest continuing the conversation later and ask for their contact details (email, LinkedIn). "
+               "5 Send a follow-up message that mentions what you talked about (a template saves time). 6 It gets easier: you see familiar faces and can ask how their projects are going."))
+s3 = ('<p class="ins">' + X(3, "A") + '<b>Article 2: <a href="%s" target="_blank" rel="noopener">How to find your next job: talk to the people you already know</a></b> · Daryl Chen, TED Ideas · about 900 words, 8 min.</p>' % A2 +
+      '<p class="ins">First reading. What is the main idea? One sentence. Were your predictions in 1 right?</p>' + ta("g3", "The main idea is that …", 60) +
+      '<p class="ins" style="margin-top:20px">' + X(3, "B") + 'Second reading. Answer the questions in your own words.</p>' +
+      EX0("Who is Dawn Graham?", "A career coach. The article is based on her ideas.") +
+      QA("d3", ["How did she lose her job in 2002, and how did she find the next interview?",
+                "Why do people keep applying online instead of talking to people?",
+                "What numbers does she give about referrals?",
+                "What do the people you know usually know about you – and what don’t they know?",
+                "What question does she suggest asking first, and why does it work?"]) +
+      MB("m3", "1 She was laid off by phone. Months of online applications gave nothing; then she mentioned her job search to a neighbour in a lift, he passed her CV to a director, and she had an interview within two weeks. "
+               "2 Contacting people we don’t know makes us feel vulnerable, and we believe our skills should be enough. "
+               "3 With a referral you have about a 50% chance of an interview, without one about 3%; up to 80% of jobs are filled before they are posted. "
+               "4 They know your job title, but not your expertise and your goals. "
+               "5 <i>What’s one goal you have for this year?</i> – you help them first, and then they usually ask about your goals too.") +
+      '<p class="ins" style="margin-top:20px">' + X(3, "C") + '<b>Phrases from the articles.</b> Find each phrase in the article. Then write a sentence about <b>your</b> work or career with it.</p>' +
+      EX0("<b>day to day</b> (Article 1)", "Day to day, I review pull requests and help the developers in my team.") +
+      QA("v3", ["<b>follow up</b> (Article 1)", "<b>get to know</b> (Article 1)", "<b>let go</b> (Article 2)", "<b>hear back from</b> (Article 2)", "<b>career goals</b> (Article 2)"], "Your sentence …") +
+      '<p class="ins" style="margin-top:20px">' + X(3, "D") + '<b>Your opinion.</b> You lead a team. Which advice from the two articles will you use, and which won’t you? Why? 5–6 sentences.</p>' +
+      ta("o3", "From Article 1 I will … because … I don’t think … will work for me, because …", 90) +
+      '<p class="ins" style="margin-top:20px">' + X(3, "E") + '<b>Your network.</b> Following Article 2, write 3 people you already know (no names needed) and the question you could ask each of them.</p>' +
+      EX0("a former teammate in Warsaw", "What’s one goal you have for this year?") +
+      ta("r5", "1 … – … 2 … – … 3 … – …", 70) + '<p class="hint">You will write to one of these people in task 5 (Slack).</p>')
+
+html = tagged({"c4": "grammar:Review 15.12", "nb4": "grammar:nobody to + verb + preposition", "ww4": "grammar:who / which", "pr4": "pronunciation"})(
     "1.4", "Networking", "HOMEWORK",
-    "After the lesson: read about networking (plus two real articles), fix your mistakes from Tuesday, write a Slack message to an old teammate and record your 30-second intro.",
+    "After the lesson: read two real articles about networking, fix your mistakes from Tuesday, write a Slack message to an old teammate and record your 30-second intro.",
     "BP B1 1.4 Networking · Homework", CODE,
-    [("1 Before you read", s1), ("2 Read", s2), ("3 Understand", s3), ("3+ Real articles", sR), ("4 Mistakes", s4), ("5 Slack", s5), ("6 Voice intro", s6)], K, VOC, extra_js=XJS)
+    [("1 Before you read", s1), ("2 Article 1", s2), ("3 Article 2", s3), ("4 Mistakes", s4), ("5 Slack", s5), ("6 Voice intro", s6)], K, VOC, extra_js=XJS)
 # B1+: everything in English – drop the Ukrainian halves of the shared hint messages
 html = _re.sub(r' · [^"·]*[а-яіїєґ]{3,}[^"]*"', '"', html)
 open(os.path.join(OUTDIR, "hw.html"), "w").write(html)
-print("ok", OUTDIR, "reading words:", WORDS)
+print("ok", OUTDIR)
