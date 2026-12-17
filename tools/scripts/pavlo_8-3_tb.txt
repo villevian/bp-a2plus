@@ -1,0 +1,150 @@
+@open | Before you start · plan for about 45 minutes
+Note: Time plan: 1 Lead-in 3 min · 2A Guess words 5 min · 2B Listening 6 min · 3 Grammar 7 min · 4 Profile 5 min · 5 Have you ever…? 6 min · 6 Write the profile 7 min · 7 Meet the team 6 min.
+Note: If time is short, Step 6 can be finished at home – but always do Step 7 (speaking) before the end.
+Note: Through-line: in 8.2 Pavlo chose candidates for ShopFlow. Today Serhii Lysenko (from the CVs) has joined as Junior C# Developer and writes his profile. Then Pavlo writes his own.
+Note: Pavlo is on "you" formally in Ukrainian ("ви"), so if you switch to Ukrainian, use "ви".
+You: Great, the homework is done. Now let's go to lesson 8.3 – "Professional profiles". Please open the lesson page.
+You: Today you will learn to talk about your work experience and to write a short professional profile, like on LinkedIn. At the end you will introduce yourself to the ShopFlow team.
+
+@after l1 | Step 1 · Lead-in (3 min)
+You: Pavlo, have you got a profile on LinkedIn, DOU or Djinni?
+Pavlo: (Yes, I have. I've got a profile on LinkedIn and DOU. / No, I haven't.)
+You: What do people usually write in a professional profile? Look at the box.
+Pavlo: (A photo, a headline, a summary, experience, skills…)
+You: And what do you read first when you open somebody's profile?
+Pavlo: (I read the headline first / I look at the experience.)
+You: Me too. Remember, last lesson you chose candidates for ShopFlow. Let's say Serhii Lysenko got the C# job. Today is his first week, and HR asks him to write a profile for the team page.
+@fill l1 | I've got a profile on LinkedIn and DOU. People write a headline, a summary, their experience and skills. First I read the headline and the experience.
+
+@after s2 | Step 2A · Guess from context (5 min)
+You: Read about Serhii. Don't translate yet – what do you think each word in bold means? Tell me in English or in simple words.
+You: Number 1 – a profile. What is it?
+Pavlo: (A short text about you and your work.)
+You: Exactly. Number 2 – a headline. Where is it?
+Pavlo: (Under the name. One short line – the job.)
+You: Number 3 – a summary.
+Pavlo: (Some sentences about experience and skills.)
+You: Number 4 – "Serhii joined ShopFlow last Monday." So what does "join" mean here?
+Pavlo: (Start working in the company.)
+You: Number 5 – "he was responsible for customer chats". Whose job was it?
+Pavlo: (His job. It's "відповідати за".)
+You: Number 6 – trained. He showed people how to do the job. So "train" means…?
+Pavlo: (Teach people at work.)
+You: Number 7 – achievement. He built the app alone in three months.
+Pavlo: (Something good you did with a lot of work. Досягнення.)
+You: And 8 – skills.
+Pavlo: (Things you can do well – C#, SQL, English.)
+You: Now open "Check" under each sentence – were you right?
+Note: If he guesses wrong, don't give the answer at once: point to the words around it ("it was his job to answer them", "he showed them how").
+@fill c2_0 | a short text about you and your work
+@fill c2_1 | one line under your name: your job
+@fill c2_2 | a few sentences about your experience and skills
+@fill c2_3 | started working in the company
+@fill c2_4 | it was his job to do it
+@fill c2_5 | taught new people how to do the job
+@fill c2_6 | something good he did with a lot of work
+@fill c2_7 | things he can do well
+
+@after v2 | Step 2B · Listening (6 min)
+You: Now you will hear Karen from HR. She helps Serhii with his profile. Press Play. First just listen – don't write anything.
+Note: Press ▶ Play (the browser reads the dialogue in two voices). After the first listening ask the gist question below.
+You: OK. What does Karen want Serhii to do today?
+Pavlo: (To write his profile for the team page.)
+You: Right. Now listen again and fill the gaps from memory. One word in each gap. There is no word box.
+You: Ready? Let's check together. Number 1?
+Pavlo: (profile)
+Answers: 1 profile · 2 headline · 3 summary · 4 worked · 5 left · 6 done · 7 built · 8 achievement · 9 responsible · 10 trained · 11 never
+You: Look at 4 and 6: "I worked in tech support" and "I've done a C# course". Why different forms? We'll see in a minute.
+Note: Script: K: Welcome to ShopFlow, Serhii! Can you write your profile for our team page today? S: Sure. What do I put in it? K: Start with a short headline – your job and what you do. S: OK. Junior C# Developer at ShopFlow. K: Good. Then write a summary. Tell people about your experience. S: Well, I worked in tech support at an online shop for two years. I left in 2025. K: And what have you done since then? S: Since then I've done a C# course, and I've built a small booking app. K: Great – that's an achievement. Put it in. Were you responsible for anything in support? S: Yes. In support I was responsible for customer chats. And I trained three new colleagues last year. K: Perfect. And your skills? S: C#, .NET, SQL and Git. I've never used Azure, but I want to learn it. K: Fine. Keep it short and friendly. People read it before they meet you.
+Note: If the browser doesn't play the sound, read the script yourself, Karen's lines a bit higher and Serhii's a bit lower.
+
+@after v2c | Step 2C · Time or no time? (1 min)
+You: Which sentences say when – a finished time?
+Pavlo: (I left in 2025. I trained three new colleagues last year.)
+You: And which ones don't say when?
+Pavlo: (I've done a C# course. I've built a small booking app. I've never used Azure.)
+You: Great. That is exactly today's grammar.
+@fill v2c | With a time: I left in 2025. I trained three new colleagues last year. · No time: I've done a C# course. I've built an app. I've never used Azure.
+
+@after g3 | Step 3 · Present Perfect or Past Simple? (7 min)
+You: Look at the blue box. When we say WHEN – in 2023, last year, two years ago – we use the Past Simple: I worked, I left.
+You: When we don't say when, or it's experience up to now – ever, never, so far, since then – we use the Present Perfect: I've done, I've never used.
+You: Quick question: "I ___ a C# course in 2024." Worked or have done – which one?
+Pavlo: (I did a C# course in 2024 – because "in 2024".)
+You: Perfect. And "I ___ a C# course" with no time?
+Pavlo: (I've done a C# course.)
+You: Now do Exercise 3. Choose the correct form, then press Check.
+Answers: 1 worked · 2 joined · 3 Have you ever worked · 4 have never used · 5 launched · 6 trained · 7 have done · 8 have worked · 9 did you join · 10 has built
+You: Number 8 – "I have worked in this team for two months". Why Present Perfect?
+Pavlo: (Because I still work in this team – from two months ago until now.)
+You: And number 9 – "When did you join?" Why not "When have you joined"?
+Pavlo: (Because "when" asks about a finished time – Past Simple.)
+Note: Typical Ukrainian mistake: "I have worked there in 2023". If you hear it, ask: "Do we say when? So…?"
+
+@after g4 | Step 4A · Serhii's profile (4 min)
+You: Here is Serhii's finished profile on the team page. Put the verbs in the correct form. Look for time words – they help you.
+Answers: 1 joined (in December 2026) · 2 worked (before that, finished) · 3 was · 4 trained (in 2025) · 5 have done (since then) · 6 have built · 7 have used · 8 have never worked
+You: Number 7 – "I have used C#, .NET, SQL and Git" – "I use" is OK too. Number 8 – where does "never" go?
+Pavlo: (Between "have" and "worked": I have never worked.)
+
+@after r4b | Step 4B · Find in the profile (1 min)
+You: Now find the parts of the profile. What is his headline?
+Pavlo: (Junior C# Developer at ShopFlow.)
+You: His achievement?
+Pavlo: (A small booking app.)
+You: Two skills? And what was he responsible for?
+Pavlo: (C# and SQL. Customer chats.)
+@fill r4b | Headline: Junior C# Developer at ShopFlow · Achievement: a small booking app · Skills: C#, SQL (.NET, Git) · Responsible for: customer chats
+
+@after s5 | Step 5 · Have you ever…? (6 min)
+You: Now let's talk about your real experience. I ask "Have you ever…?" If you say yes, I ask one more question with "When…?" or "Where…?" – and you answer in the Past Simple. Then you ask me.
+You: Pavlo, have you ever worked in a team of more than ten people?
+Pavlo: (Yes, I have. / No, I haven't. I've always worked in small teams.)
+You: When was that? Where did you work?
+Pavlo: (In 2023, I worked at… There were about fifteen people.)
+You: Have you ever trained a new colleague?
+Pavlo: (Yes, I have. Last year I helped a junior developer.)
+You: What did you teach him or her?
+Pavlo: (I showed our code and how we use Git.)
+You: Have you ever fixed a really bad bug on a Friday?
+Pavlo: (Yes, I have! Two months ago… / No, never.)
+You: Now you ask me. Choose two questions from the list.
+Pavlo: (Have you ever worked in another country? – When did you go there?)
+You: (Answer briefly about yourself, e.g.: Yes, I have. I lived and worked in Italy for some years.)
+Note: Correct gently: if he says "I have trained him last year", repeat the right form: "Ah, you trained him last year – good!" and let him say it again.
+Note: Write 2 of his good sentences in the field (he can copy later): one Present Perfect, one Past Simple.
+@fill s5 | I've trained a new colleague. · I worked in a team of fifteen people in 2023.
+
+@after w6 | Step 6 · Write your ShopFlow profile (7 min)
+You: Now it's your turn. Imagine you have joined ShopFlow too. Write your profile for the team page: a headline and 5–6 sentences. Use the plan on the left and the phrases on the right.
+You: Remember – Past Simple when you say when, Present Perfect when you don't.
+Note: While he writes, don't interrupt. After 5–6 minutes ask him to read it aloud. Praise 2 good sentences first (quote them), then fix only 1–2 grammar points (time words + tense).
+Note: If time is short – he writes the headline and 2–3 sentences now and finishes at home.
+You: Ready? Please read it to me.
+Pavlo: (Hi! I'm Pavlo. I joined ShopFlow in December 2026 as a C# Developer…)
+You: I really like "Since then I've…" – very natural. One small thing: …
+@fill w6h | C# Developer at ShopFlow · Kyiv
+@fill w6 | Hi! I'm Pavlo. I joined ShopFlow in December 2026 as a C# Developer. Before that, I worked as a developer at … for … years. I was responsible for the backend of an online shop. Since then I've learned more about .NET and SQL, and I've built … – my biggest achievement. I've never worked with Azure, but I'd like to learn it here.
+
+@end | Step 7 · Meet the team – final speaking (6 min) and goodbye
+You: Last task. It's Monday stand-up at ShopFlow. I'm Tom, your team lead. Introduce yourself to the team – about one minute. Use your profile, but please don't read it. Just look at your key words.
+Pavlo: (Hi everyone, I'm Pavlo. I joined ShopFlow on Monday as a C# Developer. Before that, I worked at … I was responsible for … Since then I've … I've never used Azure, so I'd like to learn it here.)
+You: Thank you, Pavlo, welcome to the team! I have some questions. When did you start working in IT?
+Pavlo: (I started in 20…)
+You: Have you ever worked in e-commerce?
+Pavlo: (Yes, I have. / No, I haven't, but…)
+You: What was your biggest achievement in your last job?
+Pavlo: (I built… / I improved…)
+You: What have you learned this year?
+Pavlo: (This year I've learned…)
+You: And what do you want to learn at ShopFlow?
+Pavlo: (I want to learn Azure / more about…)
+Note: Feedback first: name 1–2 things he did well (quote his good sentences, e.g. "Since then I've…"), then 1 thing to remember (tense with time words).
+You: Great job. Let's sum up. Today we practised talking about your experience: the Past Simple when we say when, and the Present Perfect when we don't.
+You: Why? Because in a profile, at a stand-up or in a job interview, people ask exactly these questions.
+You: What you take away: your own ShopFlow profile and a one-minute introduction you can use in real life. It's also your answer to the first interview question, "Tell me about yourself".
+You: Please do the self-assessment at the bottom – from 0 to 5, how well can you do this now?
+Pavlo: (Four, I think.)
+You: Next lesson, 8.4 and 8.5, is your job interview at ShopFlow. I'll send you the homework today. Thank you, Pavlo, see you next time. Goodbye!
+Pavlo: (Thank you, goodbye!)
+@fill s7 | joined Monday – C# Developer · before: worked at … · responsible for … · since then I've … · never Azure – want to learn
