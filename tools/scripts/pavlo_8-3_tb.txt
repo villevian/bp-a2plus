@@ -66,13 +66,23 @@ Pavlo: (I've done a C# course. I've built a small booking app. I've never used A
 You: Great. That is exactly today's grammar.
 @fill v2c | With a time: I left in 2025. I trained three new colleagues last year. · No time: I've done a C# course. I've built an app. I've never used Azure.
 
-@after g3 | Step 3 · Present Perfect or Past Simple? (7 min)
+@after vid | Step 3 · Grammar box and video (8 min)
 You: Look at the blue box. When we say WHEN – in 2023, last year, two years ago – we use the Past Simple: I worked, I left.
 You: When we don't say when, or it's experience up to now – ever, never, so far, since then – we use the Present Perfect: I've done, I've never used.
 You: Quick question: "I ___ a C# course in 2024." Worked or have done – which one?
 Pavlo: (I did a C# course in 2024 – because "in 2024".)
 You: Perfect. And "I ___ a C# course" with no time?
 Pavlo: (I've done a C# course.)
+You: Now let's watch a short video. Teacher Rebecca from engVid explains the same rule. We'll watch only the beginning, about five minutes. Listen for the time words.
+Note: Play the video under the blue box and stop at about 5:00. If it doesn't play, use the "Open it on YouTube" link. The rest of the video (about 20 minutes in total) is good for homework.
+You: So, which word tells us to use the Past Simple?
+Pavlo: (A finished time – yesterday, last year, in 2023, ago. / "when")
+You: And which words go with the Present Perfect?
+Pavlo: (ever, never, already, yet, so far, since, for)
+You: Great. Now one sentence about your work with each tense. Write them in the box.
+Pavlo: (I worked in tech support in 2024. · I've built two apps.)
+
+@after g3 | Step 3 · Exercise 3 (4 min)
 You: Now do Exercise 3. Choose the correct form, then press Check.
 Answers: 1 worked · 2 joined · 3 Have you ever worked · 4 have never used · 5 launched · 6 trained · 7 have done · 8 have worked · 9 did you join · 10 has built
 You: Number 8 – "I have worked in this team for two months". Why Present Perfect?
@@ -94,6 +104,8 @@ You: His achievement?
 Pavlo: (A small booking app.)
 You: Two skills? And what was he responsible for?
 Pavlo: (C# and SQL. Customer chats.)
+@fill vid | 1 A finished time: yesterday, last year, in 2023, two years ago (the question "when?") · 2 ever, never, already, yet, so far, since, for · 3 I worked in tech support in 2024. · I've built two apps.
+
 @fill r4b | Headline: Junior C# Developer at ShopFlow · Achievement: a small booking app · Skills: C#, SQL (.NET, Git) · Responsible for: customer chats
 
 @after s5 | Step 5 · Have you ever…? (6 min)
