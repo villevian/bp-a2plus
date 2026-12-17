@@ -102,11 +102,6 @@ S.append(('3', '<div class="bsec">Grammar · Present Perfect or Past Simple?</di
  '<p><b>Present Perfect</b> – we <b>don’t</b> say when; experience up to now: <i>ever · never · so far · since then · for two months (and still)</i><br>I’<b>ve done</b> a C# course. · I’<b>ve never used</b> Azure. · <b>Have</b> you ever <b>worked</b> in a team?</p>'
  '<p>💬 A typical chat: <b>Have you ever</b> trained people? – Yes, I have. – <b>When did</b> you do that? – I <b>trained</b> three colleagues last year.</p></div>'
  '<p class="hint">🇺🇦 Є конкретний час у минулому — Past Simple. Часу немає або «досі / за весь час» — Present Perfect. У профілі потрібні обидва.</p>'
- '<p class="ins"><b class="x">▶</b><b>Video</b> Watch the beginning of the video (about 5 minutes). Teacher Rebecca explains the same rule. Then answer the questions.</p>'
- '<div style="max-width:720px;margin:8px 0"><iframe src="https://www.youtube-nocookie.com/embed/UmdGwttUfKU?rel=0" title="Learn English Tenses: PRESENT PERFECT or PAST SIMPLE? (engVid)" style="width:100%;aspect-ratio:16/9;border:0;border-radius:10px" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>'
- '<p class="hint">Video doesn’t play? <a href="https://www.youtube.com/watch?v=UmdGwttUfKU" target="_blank" rel="noopener">Open it on YouTube</a> · engVid, Rebecca</p></div>'
- '<p>1 Which word tells us to use the Past Simple? 2 Which words go with the Present Perfect? 3 Write one sentence about your work with each tense.</p>'
- '<textarea class="g" data-k="vid" placeholder="1 … 2 … 3 Past Simple: I … in … · Present Perfect: I’ve …" style="min-height:60px"></textarea>'
  '<p class="ins"><b class="x">3</b>Choose the correct form.</p>' + rows + check("g3")))
 # 4 profile gap-fill (reading + grammar)
 P = [("Hi! I’m Serhii. I ", "g4_1", ["joined"], " (join) ShopFlow in December 2026. Before that, I "),
