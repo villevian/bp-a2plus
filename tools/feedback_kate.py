@@ -67,4 +67,53 @@ LESSONS = [{
    "<li><b>Say the call phrases aloud</b> once a day: <i>Is now a good time? Let me read that back to you. …, is that right? Just to double-check… Sorry, I think there may be a small mistake. In my notes it says…</i></li>"
    "<li><b>Before you send a Slack message at work</b>, check the small words: <i>the, a, to, are, -s</i>.</li></ol>")],
  "next": "<b>Thursday, 17 December.</b> We finish 4.5: first Task 3C (your message for Ms Liang next to the model: which phrases did you use?), then part 4: you check the CRM record, practise the read-back, call Mei (I play her), write the Slack confirmation and give your manager a 45-second update."},
+{
+ "date": "2026-12-17", "datehuman": "17 December 2026",
+ "title": "Free talk: a day off, a sleepy cashier and Christmas plans",
+ "points": ["Free conversation, no textbook today", "A story in the past: the gas station", "Have something done: I’ve had my hair dyed", "Holidays in Bulgaria and a trip to Bucharest", "New words: day off, dye, canteen, decorate, fair", "Speaking speed: about 85 words/min"],
+ "lead": "A conversation lesson. You talked for most of the English part: your day off, your hair, a funny story about a sleepy cashier at a gas station, why so many places close for the holidays in Bulgaria, and your plan to go to Bucharest. Your story was easy to follow: you kept it in the past, gave the time (<i>5 or 6 AM, really early</i>), the people’s words and the ending. You spoke faster and more freely than on Tuesday. The things to work on are the same small ones: past forms of irregular verbs (<i>told, fell asleep, got</i>), <i>in the morning</i>, <i>go on vacation</i>.",
+ "level": {"overall": 2.0, "label": "B1",
+   "skills": [("Speaking · accuracy", 1.8, "B1−"), ("Speaking · fluency", 2.3, "B1"), ("Listening", 2.5, "B1"), ("Vocabulary", 2.2, "B1"), ("Grammar", 1.8, "B1−"), ("Pronunciation", 2.0, "B1")],
+   "note": "AI estimate from the English part of the lesson (about 19 minutes), checked by your teacher. Free talk shows your real speaking better than reading, and it looks like a solid B1."},
+ "speed": {"wpm": 85, "fillers": 15, "fillgoal": 8, "real": 71, "share": 44, "kind": "free talk",
+   "note": "Faster than on Tuesday (78), because today was free talk, not building a written message. You spoke for almost half of the English part.",
+   "tip": "<b>Good flow in your story.</b> The <i>uh</i> mostly comes before a verb in the past: <i>she, uh, took… she said, uh…</i>. Learn the past forms you need most as a set (<i>told, fell asleep, got, paid, waited</i>), and the story will run without stops."},
+ "better": [
+   "You took Vale’s correction at once: <i>I have had my hair colored.</i> → <i>Dyed.</i>",
+   "You fixed yourself in the middle of a sentence: <i>it’s wrote in, it’s written in…</i>",
+   "You picked up new words and repeated them: <i>Day off. · Canteen. · Decorate it. · Fair.</i>",
+   "You told a whole story in English from start to finish, not in Russian."],
+ "well": [
+   "<b>A story in the past, well built:</b> <i>It was maybe 5 or 6 AM, really early. … This girl opened her eyes… She waited maybe 10 minutes. After that, she said, “Give me my coffee, please. I paid for it.”</i>",
+   "<b>Have something done:</b> <i>I have had my hair colored.</i> (very natural: <i>I’ve had my hair dyed.</i>)",
+   "<b>Linking words:</b> <i>firstly, we need to… after that, we could…</i> · <i>because a lot of people stay at home or go … to different countries</i>.",
+   "<b>Future plans with hope:</b> <i>I hope we will go to Bucharest for 3 days. We will visit a spa.</i>",
+   "<b>Superlatives, correct:</b> <i>It’s the biggest spa in Romania.</i> · <i>the biggest Christmas market</i>.",
+   "<b>A nice expression:</b> <i>In Bulgaria, it’s a different vibe.</i>",
+   "<b>Natural short answers:</b> <i>Yes, sure, because it’s Christmas holidays. A lot of people will be there.</i>",
+   "<b>A possibility with could:</b> <i>If they have enough time, they could go to…</i>"],
+ "did": [
+   "<b>Small talk:</b> your day off yesterday and your new hair colour. New: <i>a day off</i>, <i>dye my hair</i>, <i>have my roots done</i>.",
+   "<b>Your story:</b> your friend at a gas station early in the morning, a cashier who fell asleep, and the coffee that came 10 minutes later. We compared it with service in Italy and Bulgaria.",
+   "<b>Holidays in Bulgaria:</b> why cafés and canteens close from 25 December to the middle of January. New: <i>canteen</i>, <i>vacation</i>.",
+   "<b>Christmas plans:</b> the tree (<i>decorate</i>), a trip to Bucharest, a big spa, Christmas fairs in Romania. New: <i>fair</i> (ярмарка) vs <i>it’s not fair</i> (нечесно), <i>I wish I went there</i>."],
+ "errors": [
+   ("1. Past forms " + U("найважливіше"), "my friend tell me a story · she closed her eyes and sleeped · She telling coffee my friend took only after 5 or 10 minutes", "my friend told me a story · she closed her eyes and fell asleep " + U("fall asleep = заснути, past: fell asleep") + " · My friend got her coffee only 5 or 10 minutes later."),
+   ("2. Have something done", "my roots renovate, and hair a little cut it", "I had my roots done and my hair cut a little. " + U("have + річ + 3-тя форма = мені зробили")),
+   ("3. Passive", "it’s wrote in (on the box)", "it’s written on the box"),
+   ("4. Prepositions", "at the morning · go to vacation · visited gas station", "in the morning · go on vacation · went to a gas station"),
+   ("5. a / an / the", "Girl opened the eyes · near the Bucharest", "The girl opened her eyes · near Bucharest " + U("місто без the")),
+   ("6. Dates and verbs", "Почивен started 25th of December and end 10 or 15 of January · they will open our doors after 15 days", "The holiday starts on 25 December and ends on 10 or 15 January. · They will open their doors after 15 days."),
+   ("7. our or their", "they will open our doors", "they will open their doors " + U("they → their"))],
+ "checktip": "When you tell a story, check the verbs: <i>she <b>told</b> me, she <b>fell</b> asleep, she <b>got</b> her coffee, she <b>paid</b> for it</i>.",
+ "rules": [
+   ("1. Irregular past forms for stories", "<div class='tbl'><table><tr><th>Now</th><th>Past</th><th>Example</th></tr>"
+      + "".join("<tr><td>%s</td><td><b>%s</b></td><td><i>%s</i></td></tr>" % r for r in [("tell", "told", "My friend told me a funny story."), ("fall asleep", "fell asleep", "She closed her eyes and fell asleep."), ("get", "got", "She got her coffee 10 minutes later."), ("pay", "paid", "I paid for it."), ("go", "went", "She went to a gas station."), ("take", "took", "I took a day off.")])
+      + "</table></div>"),
+   ("2. Have something done", "<ul><li>Someone else does it for you: <b>have + thing + 3rd form</b>.</li><li><i>I’ve had my hair dyed. I had my roots done. I had my hair cut a little.</i></li><li>Compare: <i>I dyed my hair</i> = I did it myself.</li></ul>"),
+   ("3. Small prepositions", "<ul><li><b>in</b> the morning / <b>at</b> 6 AM / <b>on</b> 25 December</li><li><b>go on</b> vacation / <b>go to</b> Bucharest</li><li><b>go to</b> a gas station (not visit)</li><li>near Bucharest (cities have no <i>the</i>)</li></ul>"),
+   ("4. Words from today", "<ul><li><b>a day off</b> = вихідний: <i>I took a day off yesterday.</i></li><li><b>dye</b> my hair = фарбувати волосся</li><li><b>a canteen</b> = їдальня</li><li><b>decorate</b> the tree = прикрасити ялинку</li><li><b>a fair</b> = ярмарок: <i>a Christmas fair</i>. Also fine: <i>a Christmas market</i>. <b>It’s not fair</b> = це нечесно.</li><li><b>a different vibe</b> = інша атмосфера</li></ul>"),
+   ("5. I wish", "<ul><li><b>I wish I went there.</b> = Шкода, що я туди не їду / як би я хотіла туди поїхати.</li><li><i>I wish I had more time. I wish I lived near the sea.</i></li><li>After <b>I wish</b>, the verb goes one step back: <i>go → went, have → had</i>.</li></ul>")],
+ "extra": [],
+ "next": "<b>Next lesson.</b> We go back to 4.5: Task 3C (your message for Ms Liang next to the model), then part 4: the CRM record, the read-back, a call with Mei (I play her), the Slack confirmation and a 45-second update for your manager."},
 ]

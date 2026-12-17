@@ -23,6 +23,6 @@ VARIANTS = {}
 ASSIGNED = {"8.0": {"track": "all", "pages": ["lesson"]}, "8A": {"track": "all", "pages": ["lesson", "extra"]},
             "8B": {"track": "all", "pages": ["lesson", "extra"]}, "8C": {"track": "all", "pages": ["lesson"]},
             "9.0": {"track": "all", "pages": ["lesson"]}, "9A": {"track": "all", "pages": ["lesson", "hw", "places"]},
-            "9B": {"track": "all", "pages": ["lesson"]}}
+            "9B": {"track": "all", "pages": ["lesson", "hw"]}}
 TEACHER = False
 SHOW_ALL = True
