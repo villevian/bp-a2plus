@@ -66,20 +66,26 @@ Pavlo: (I've done a C# course. I've built a small booking app. I've never used A
 You: Great. That is exactly today's grammar.
 @fill v2c | With a time: I left in 2025. I trained three new colleagues last year. · No time: I've done a C# course. I've built an app. I've never used Azure.
 
-@after g3 | Step 3 · Present Perfect or Past Simple? (7 min)
-You: Look at the blue box. When we say WHEN – in 2023, last year, two years ago – we use the Past Simple: I worked, I left.
-You: When we don't say when, or it's experience up to now – ever, never, so far, since then – we use the Present Perfect: I've done, I've never used.
-You: Quick question: "I ___ a C# course in 2024." Worked or have done – which one?
-Pavlo: (I did a C# course in 2024 – because "in 2024".)
-You: Perfect. And "I ___ a C# course" with no time?
-Pavlo: (I've done a C# course.)
-You: Now do Exercise 3. Choose the correct form, then press Check.
-Answers: 1 worked · 2 joined · 3 Have you ever worked · 4 have never used · 5 launched · 6 trained · 7 have done · 8 have worked · 9 did you join · 10 has built
-You: Number 8 – "I have worked in this team for two months". Why Present Perfect?
-Pavlo: (Because I still work in this team – from two months ago until now.)
-You: And number 9 – "When did you join?" Why not "When have you joined"?
-Pavlo: (Because "when" asks about a finished time – Past Simple.)
-Note: Typical Ukrainian mistake: "I have worked there in 2023". If you hear it, ask: "Do we say when? So…?"
+@after g3 | Step 3 · Karen's profile (7 min)
+You: Now a real text. This is Karen's profile on the ShopFlow team page – Karen is the team lead who hired Serhii. Read it first, without writing. What was her first job?
+Pavlo: (She was a shop assistant.)
+You: And what is her biggest achievement?
+Pavlo: (The mobile app – it got 50,000 downloads in its first month.)
+You: Good. Now put the verbs in brackets in the Past Simple or the Present Perfect. Not every gap has a time word, so think about the story: is it finished, or is it up to now?
+Answers: 1 worked · 2 was · 3 trained · 4 left · 5 joined · 6 moved · 7 have built · 8 have launched · 9 got · 10 have never worked · 11 have visited · 12 joined
+You: Gaps 1 to 5 have no years. Why are they Past Simple?
+Pavlo: (Because it's her old story – it's finished, she isn't a shop assistant now.)
+You: Exactly. And gap 6 – "Two years later I moved…" – is that finished too?
+Pavlo: (Yes, it happened at one time in the past.)
+You: Gaps 7 and 8 – why "have built" and "have launched"?
+Pavlo: (Because of "since then" – from that time until now, and she still works there.)
+You: Gap 9 – the app is hers now. Why "got", not "has got"?
+Pavlo: (Because "in its first month" is a finished time.)
+You: And gap 11 – "I have visited our partners twice". Why Present Perfect?
+Pavlo: (It's her experience up to now – we don't say when.)
+You: Last one, gap 12 – "Serhii joined the team on Monday".
+Pavlo: ("On Monday" is a finished time – Past Simple.)
+Note: Typical mistakes: "I have worked as a shop assistant after university" (finished story → worked) and "it has got 50,000 downloads in its first month" (finished time → got). Don't give the rule – ask: "Is it finished? Do we say when?"
 
 @after g4 | Step 4A · Serhii's profile (4 min)
 You: Here is Serhii's finished profile on the team page. Put the verbs in the correct form. Look for time words – they help you.

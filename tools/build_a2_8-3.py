@@ -85,24 +85,30 @@ S.append(('2B', '<div class="bsec">Listening</div><p class="ins"><b class="x">2<
  '<p class="ins"><b class="x">2</b><b>C</b> Which sentences say <b>when</b> (a finished time)? Which sentences don’t say when?</p>'
  '<textarea class="g" data-k="v2c" placeholder="Sentences with a time: … · Sentences with no time: …" style="min-height:50px"></textarea>'))
 # 3 grammar box + choose
-GR = [("1 I ", ["worked", "have worked"], "worked", " in tech support from 2023 to 2025."),
-      ("2 Serhii ", ["joined", "has joined"], "joined", " ShopFlow last Monday."),
-      ("3 ", ["Did you ever work", "Have you ever worked"], "Have you ever worked", " with Azure?"),
-      ("4 No, I ", ["never used", "have never used"], "have never used", " it."),
-      ("5 We ", ["launched", "have launched"], "launched", " the new ShopFlow app in May."),
-      ("6 She ", ["trained", "has trained"], "trained", " three new colleagues last year."),
-      ("7 I ", ["did", "have done"], "have done", " two online C# courses so far."),
-      ("8 I ", ["worked", "have worked"], "have worked", " in this team for two months, and I like it."),
-      ("9 When ", ["did you join", "have you joined"], "did you join", " ShopFlow?"),
-      ("10 He ", ["built", "has built"], "has built", " three apps – and he wants to build more.")]
-rows = "".join('<div class="row">%s%s%s</div>' % (a, sel("g3_%d" % (i + 1), o, k, 230), b) for i, (a, o, k, b) in enumerate(GR))
+def PPF(x):
+    h, _, rest = x.partition(" ")
+    return [x, "’ve " + rest, "'ve " + rest] if h == "have" else [x]
+T3 = [("My first job wasn’t in IT at all. After university I ", "worked", "work", " as a shop assistant, and I "),
+      ("", "was", "be", " responsible for the customer desk. My manager "),
+      ("", "trained", "train", " me to use the shop’s online system – and I loved it! So I "),
+      ("", "left", "leave", " the shop and "),
+      ("", "joined", "join", " a small IT company as a tester. Two years later I "),
+      ("", "moved", "move", " to ShopFlow. Since then I "),
+      ("", "have built", "build", " a team of twelve people, and we "),
+      ("", "have launched", "launch", " three apps together. My biggest achievement is our mobile app: it "),
+      ("", "got", "get", " 50,000 downloads in its first month! I "),
+      ("", "have never worked", "never / work", " abroad, but I "),
+      ("", "have visited", "visit", " our partners in Poland twice. And our new developer, Serhii, "),
+      ("", "joined", "join", " the team on Monday – so please say hello to him!")]
+txt3 = "".join('%s<b>%d</b> %s (%s)%s' % (a, i + 1, gap("g3_%d" % (i + 1), PPF(k), 165), v, b) for i, (a, k, v, b) in enumerate(T3))
 S.append(('3', '<div class="bsec">Grammar · Present Perfect or Past Simple?</div>'
  '<div class="gbox"><div class="gh">Present Perfect or Past Simple</div>'
  '<p><b>Past Simple</b> – we say <b>when</b> (a finished time): <i>in 2023 · last year · two years ago · from 2023 to 2025 · when I was at university</i><br>I <b>worked</b> in tech support from 2023 to 2025. · I <b>left</b> in 2025. · When <b>did</b> you <b>join</b> ShopFlow?</p>'
  '<p><b>Present Perfect</b> – we <b>don’t</b> say when; experience up to now: <i>ever · never · so far · since then · for two months (and still)</i><br>I’<b>ve done</b> a C# course. · I’<b>ve never used</b> Azure. · <b>Have</b> you ever <b>worked</b> in a team?</p>'
  '<p>💬 A typical chat: <b>Have you ever</b> trained people? – Yes, I have. – <b>When did</b> you do that? – I <b>trained</b> three colleagues last year.</p></div>'
  '<p class="hint">🇺🇦 Є конкретний час у минулому — Past Simple. Часу немає або «досі / за весь час» — Present Perfect. У профілі потрібні обидва.</p>'
- '<p class="ins"><b class="x">3</b>Choose the correct form.</p>' + rows + check("g3")))
+ '<p class="ins"><b class="x">3</b>Read Karen’s profile on the ShopFlow team page. Put the verbs in brackets in the <b>Past Simple</b> or the <b>Present Perfect</b>. Think: is it a finished story, or is it experience up to now?</p>'
+ '<div class="card" style="font-size:17px;line-height:2.2"><b style="font-size:20px">Karen Davis</b><br><i>Team Lead at ShopFlow · Kyiv</i><br>' + txt3 + '</div>' + check("g3")))
 # 4 profile gap-fill (reading + grammar)
 P = [("Hi! I’m Serhii. I ", "g4_1", ["joined"], " (join) ShopFlow in December 2026. Before that, I "),
      ("", "g4_2", ["worked"], " (work) in tech support at an online shop for two years. I "),
