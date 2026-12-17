@@ -1,141 +1,203 @@
-@open | ⏱ Timing plan · 60 min
-Note: 0–3 Hello and aims · 3–8 Ex 1 listen and say · 8–13 Ex 2 her own city · 13–20 Ex 3 vocabulary · 20–24 Ex 4 true for me ✂ · 24–31 Ex 5 Istanbul listening · 31–34 Ex 6 answers ✂ · 34–36 Ex 7 discuss ✂ · 36–44 Grammar + Ex 8 · 44–47 Ex 9 places ✂ · 47–51 Recommending, Ex 10–11 · 51–58 Ex 12 roleplay · 58–60 outcomes and goodbye.
-Note: Checkpoints: start Ex 3 by minute 13, the listening by 24, the grammar by 36, the roleplay by 51 at the latest. The roleplay is the main speaking task, never cut it.
-Note: ✂ = cut if short. First cut Ex 6 (homework), then Ex 7, then Ex 4 (do only 3 sentences), then Ex 9 (she uses her places straight in Ex 12).
-Note: Maria is A1/A2. Speak slowly, short sentences, wait 3–5 seconds after each question. The green text in the fields is a model or an example, her own answers will be different.
-@open | Hello and aims · 0–3 min
-You: Hi Maria! How are you today?
-Maria: (I'm fine, thanks. And you?)
-You: I'm good, thank you. Tell me, did you go anywhere at the weekend?
-Maria: (answers. Help with past simple: I went to … / I stayed at home.)
-You: Nice. Today our topic is travel and visiting places. Look at the box at the top: "In this lesson, you…". Can you read the first line?
-Maria: (roleplay a conversation with a tourist about their visit)
-You: Yes. At the end of the lesson you are a tourist and I am a local person, and then we change. To do this, we learn words for visiting places and one new question: "Have you been to …?" Let's start.
-@after s1 | Ex 1 · Listen and say · 3–8 min
-You: Look at Exercise 1. A local person talks to a tourist. Who is a local person? A person who lives in the city. Let's listen. Just listen, don't read yet.
-Note: Play 9a-ex01.mp3 once.
-You: Is it the tourist's first visit?
-Maria: (No. Once, a few years ago.)
-You: Right. Which places has the tourist been to?
-Maria: (The centre of the city, the market square, the old bridge.)
-You: Good. And the main museum?
-Maria: (No, he hasn't. / No, I haven't.)
-You: What does the local person say? Oh, you …?
-Maria: (Oh, you should! It's free to go in.)
-You: "It's free to go in" means you don't pay. Now let's read it. I'm A, the local person, you're B, the tourist.
-Note: Read it with her. Then change roles and read again. Fix only the stress: "Have you BEEN here before?", "Oh, you SHOULD!"
-Answers: Once = one time. Welcome back = we say it when someone comes again. Maybe I'll go there tomorrow = a plan, not sure.
-@after s2 | Ex 2 · Her own city · 8–13 min
-You: Now let's make the conversation about your city. Change the purple words. Which three places in your city do tourists usually see?
-Maria: (says three places)
-You: Great, write them in the first line. Now, a big museum or famous place in your city?
-Maria: (says one place)
-You: And why should a tourist go there? Something simple: it's free, it's beautiful, the view is amazing.
-Maria: (It's very beautiful. / The view is amazing.)
-Note: The green text is an example for Kyiv. She writes her own places. Then she presses "Show my conversation".
-You: Press "Show my conversation". Now I'm the tourist and you're the local person. You start: Have you been here before?
+@open | ⏱ 9A · Experiences — continuation · 60 min
+Note: Teacher’s Book 3rd edition, Unit 9A, printed pp. 121–125 (PDF 123–127); Student’s Book pp. 88–89. Today is the continuation of 9A, not a fresh lesson. Open the 9A homework page separately; the green boxes here are teacher models, not the student's saved answers. The lesson is based on lexical chunks → retrieval → noticing → rehearsal → real conversation → delayed feedback → new attempt.
+Note: Route A (homework submitted / most closed tasks correct): 0–4 opening · 4–8 Ex 1–2 model from memory · 8–13 Ex 3 recall · 13–18 Ex 4 reasons · 18–29 Ex 5–6 listening/detail repair · 29–32 Ex 7 · 32–39 grammar + Ex 8 retrieval · 39–44 Ex 9 · 44–49 Ex 10–11 advice · 49–57 Ex 12, feedback, retry · 57–60 exit/HW.
+Note: Route B (not submitted or cannot explain answers): use the same sequence Ex 1 → 12. At 8–13 do Ex 3 together (first model one, then remaining individually); 13–18 do Ex 4 orally; 18–29 first listen for order then listen for answers; 32–39 complete Ex 8. If 60 minutes is insufficient, stop after the last genuinely completed step, schedule the remainder for the next session. Keep at least one mini-roleplay and feedback (49–57); don't claim all 12 completed if they are not. On Route A do not re-fill correct gaps: check real retrieval.
+Note: Main target: by the end Maria can find out where a visitor has been, ask one past-simple follow-up, recommend or warn about a place with a reason, and react to the reply. Five active chunks: Have you been to …? / Have you ever tried …? / I've been there once or twice. / Oh, you should! / Don't! It's … . Recycle there is/are, be + adjective, can/should + base verb. Don't introduce a new tense today.
+Note: Use warm, supportive, direct speech; English first, 3–5 seconds thinking time. If she freezes, give two options, a first word or a short Ukrainian/Russian clarification (use familiar «ти/ты»), then let her reconstruct the full English sentence. Do not finish it for her. During fluency, don't interrupt unless communication stops. During accuracy, prompt one change, then repeat the whole phrase. All Maria: lines below are possible answers / scaffolds, not quotations of what she said today.
+Note: Checkpoints: listening by minute 18; grammar by 32; recommendations by 44; protected roleplay by 49. Short of time? Cut extra Ex 7 follow-up, second Ex 4 match, and Ex 9 extra questions first. Do not cut Ex 6 repair, Ex 12 speaking, feedback and retry. A 3-minute cushion is embedded in the listening and grammar blocks (one extra replay OR one extra guided example).
+@open | Opening and homework check · 0–4 min
+You: Hi, Maria! Good to see you. How's your day going? Has your day just started, or have you already done a lot?
+Maria: (My day has just started. / I've already done a lot. / answers naturally.)
+You: Nice. Tell me one thing you've already done today.
+Maria: (I've had breakfast. / I've been to the gym. / another true answer.)
+Note: Wait. If she says “My day just start”, point to the two slots: “My day HAS just …?” Then let her produce the sentence. Don't turn this into a tense lecture.
+You: Last time we started talking about experiences and places. Today we're going to finish that lesson. First, let's check the homework. Did you do it? How did it go? What was easy? What was difficult?
+Maria: (answers; allow a short clarification in her preferred language.)
+You: I can see that you have worked on the homework. Nice job. The green ticks are useful, but I want to hear what you can say without looking. Let's work on the things you need, not do the same exercises again.
+Note: Check the real students' homework results before choosing Route A/B. A correct online gap does not prove that she can say the chunk. Ask whether any second assignment or voice message was done outside the portal; do not assume it was not.
+You: By the end you'll be my local guide. I'll be a tourist, and you'll find out where I've been and tell me where to go and why. Ready? Let's start with Exercise 1.
+@after s1 | Ex 1 · Rebuild the model · 4–6 min
+You: Can you remember the conversation from last time? Imagine I've just arrived in your city. What can you ask me?
 Maria: (Have you been here before?)
-Note: Do it once each way. If she says "Did you be here", give the model again: Have you BEEN here before?
-@after e3 | Ex 3 · Vocabulary: visiting places · 13–20 min
-You: Look at the words in the box. Which words do you know?
-Maria: (says some words)
-You: Let's check the difficult ones. A guidebook is a small book about a city for tourists. Crowds means a lot of people in one place. A view is what you see from a high place. To lie by the pool, like this. (show lying down)
-You: Now read sentence 1 and choose a word. Think: a noun or a verb?
-Maria: (history)
-You: Yes. Places with a lot of history and culture. Go on, number 2.
-Note: Let her do 2–8 alone (about 3 minutes), then press Check together. If she is stuck, give a clue, not the answer.
-Note: Clues: 3 "how do you plan, quickly or …?" (carefully). 5 "on the beach you can … in the sun" (lie). 7 "you go inside" (go in). 8 "from the top of a tall building you see the …" (view).
-Answers: 1 history · 2 guidebook · 3 carefully · 4 crowds · 5 lie · 6 adventures · 7 go in · 8 view
-You: Say "crowds" after me. Crowds. And "guidebook". GUIDEbook.
-@after s4 | Ex 4 · True for me? · 20–24 min ✂ cut if short (do only sentences 1, 4 and 5)
-You: Now let's talk about you. Read sentence 1 again. Is it true for you?
-Maria: (Yes, it's true for me. I like old cities.)
-You: Why? Say "because …".
-Maria: (because I love history.)
-You: For me, it's true too. So we have one match. Number 4: do you like crowds?
-Maria: (answers)
-Note: Say your own answer each time, short, so it is a real conversation. Count the matches: "We have five matches! We're good travel partners."
-Note: Useful frames for her: Number … is true for me because … / Number … isn't true for me. I …
-Answers: There are no right answers here. Correct only the form: "It's true for me", "It isn't true for me".
-@after e5 | Ex 5 · Istanbul listening · 24–31 min
-You: Do you know Istanbul? What is there?
-Maria: (answers. Maybe: mosques, the sea, the Bosphorus.)
-You: Now we listen to two tourists in Istanbul and a man who lives there. Read the questions a to h first. Don't listen for every word. Listen only for the questions and number them 1 to 8. The first one is "Have you been to Istanbul before?", so e is 1.
-Note: Play 9a-ex05-06.mp3 once. If she has fewer than five, play it again. Then press Check.
-Answers: 1 e Have you been to Istanbul before? · 2 h When did you arrive? · 3 g Where have you been? · 4 d Did you go up the Galata Tower? · 5 b Have you been to Topkapı Palace? · 6 a How long did you spend there? · 7 c What are you doing later? · 8 f Have you tried the fish here?
-You: Look at questions e and h. "Have you been…" and "When did you arrive?" Why is one "have been" and one "did"?
-Maria: (When = a time, so past simple.)
-You: Exactly. With "when" and a time we use did. For experience in life, no time, we use have you been. We'll see this again in the grammar.
-@after s6 | Ex 6 · What did they answer? · 31–34 min ✂ cut if short (→ homework)
-You: Do you remember the answers? Try first without listening. Have they been to Istanbul before?
-Maria: (No, never.)
-You: Good. Did they go up the Galata Tower?
-Maria: (No, there was a long queue.)
-You: A queue is a line of people. Now listen again and write short notes.
-Note: Play the audio again, then open "Show the answers" and compare.
-Answers: 1 No, never (Harry came for work two or three years ago) · 2 Last Friday, it was late · 3 The Grand Bazaar this morning, then Galata · 4 No, there was a long queue · 5 Yes, at the weekend, it's amazing and so big · 6 All day · 7 Go out for dinner, not sure where · 8 No, we haven't
-@after s7 | Ex 7 · Discuss · 34–36 min ✂ cut if short
-You: Would you like to visit Istanbul? Why or why not?
-Maria: (Yes, I would. I'd like to see … / No, I wouldn't, because …)
-You: And when you visit a new city, what do you like to do?
-Maria: (I like to walk around the old town and try local food.)
-Note: Two minutes only. Ask one follow-up question, then go on.
-@after ~Present_perfect_questions | Grammar · present perfect questions · 36–39 min
-You: Look at the grammar box. We ask about experience in your life, not when. Have you been to Istanbul? Have you tried the fish? What comes after "have you"?
-Maria: (been / tried)
-You: Yes, been and tried. And the short answers?
+You: Yes, once, a few years ago. What can you ask next?
+Maria: (What places have you been to? / Have you been to …?)
+You: I've been to the city centre, but I haven't been to the museum. What can you tell me?
+Maria: (Oh, you should! It's free to go in.)
+You: Great. “Free to go in” — do I need to pay?
+Maria: (No.)
+Note: Route A: reveal the model only after recall; play the short audio once if the learner needs the sound. Route B: first listen once without reading, ask whether it's the first visit and which places, then read in two roles and exchange. Mark stress on BEEN, SHOULD.
+@after s2 | Ex 2 · Change the context · 6–8 min
+You: Now, same conversation, different city. Think of a familiar place, a park and a café, or three places you know. You choose. I'll be the visitor.
+Maria: (names places)
+You: What should I see first?
+Maria: (You should go to … It's beautiful / quiet / free to go in.)
+You: Good. And what if I want a nice view?
+Maria: (You should go to … because the view is …)
+Note: Let her choose a familiar city or a fictional one. If stuck: “Have you been to …?” → “No, I haven't.” → “Oh, you should! It's …” Then swap one place without reading the generated dialogue. Route B: use the page's input fields and Show my conversation if needed.
+@after e3 | Ex 3 · Vocabulary from memory · 8–13 min
+You: Close the word list for a moment. I will describe something and you give me the whole phrase, not just one word. Ready?
+You: You don't travel without a plan. You plan your trip …?
+Maria: (carefully / plan my trip carefully)
+You: Exactly. Say a sentence about you: “I like to plan my trip carefully because …”
+Maria: (… because I don't want to waste time.)
+You: A lot of people in one place. You don't like places with …?
+Maria: (crowds)
+You: Good. Which is natural: “There are crowds” or “It's crowded”?
+Maria: (Both, in different sentences.)
+You: Now tell me about a place in the summer. Use “there are” or “it's”.
+Maria: (It's crowded. / There are a lot of people.)
+You: You go to the top of a tall building because you want to see …?
+Maria: (the view)
+You: Great. “Get a great view from the top.” Where can you get a great view?
+Maria: (You can get a great view from …)
+You: A book with information for tourists?
+Maria: (a guidebook)
+You: And if a museum costs nothing, how do we say it?
+Maria: (It's free to go in.)
+Note: Complete the remaining quick recall from prompts: old buildings/culture → history; relax by a swimming pool → lie by the pool; unusual experiences → have adventures; go inside a museum → go in. If already active, move quickly. If she misses, invite a clue (first sound, picture, phrase ending), then show the exercise. Route B: model one, let her complete the eight gaps individually and check. No printing of private submissions.
+Answers: Ex 3: 1 history · 2 guidebook · 3 carefully · 4 crowds · 5 lie · 6 adventures · 7 go in · 8 view.
+Note: Meaning–form–pronunciation: crowds /kraʊdz/ (final /dz/); crowded /ˈkraʊdɪd/; guidebook /ˈɡaɪdbʊk/; view /vjuː/. Say in chunks: “plan my TRIP CAREfully”, “get a great VIEW”, “it's FREE to go IN”. A short model and one independent repetition, not a pronunciation lecture.
+@after s4 | Ex 4 · Are you a good travel partner? · 13–18 min
+You: Look at the statements. This time don't just say true or false. Let's find out if we would be good travel partners. Choose one thing you agree with and one thing you don't agree with. Tell me why.
+Maria: (Number 3 is true for me because … / Number 5 isn't true for me because …)
+You: Do you like making a plan or doing things spontaneously?
+Maria: (I like to plan my trip carefully because …)
+You: I sometimes like to make a plan, too. But what about places with lots of people? What do you prefer?
+Maria: (I prefer somewhere quieter. I don't like crowds.)
+You: Why? Give me one reason.
+Maria: (Because it's too noisy / there are too many people.)
+You: And lying by the pool — is that true for you?
+Maria: (Yes / no, because …)
+You: OK. We agree about …, but we have different ideas about …. Do you think we could travel together?
+Maria: (Yes, because … / Maybe, but …)
+Note: In Route A, ask for reasons on three or four selected existing choices, not all eight clicks. In Route B, go through all eight quickly as true/false, then ask reasons for two or three. If she says “it very noisy”, “It …?” → “It's very noisy.” If plural “the streets is…”, “One street or many?” → “The streets are…”. Don't teach that every sentence needs be: “I like crowds” already has a verb.
+@after e5 | Ex 5 · Istanbul: order of the questions · 18–21 min
+You: Open Exercise 5. The questions are already there. Before we listen, what is the difference between “Have you been to Istanbul before?” and “When did you arrive?”
+Maria: (One is about experience; one asks when.)
+You: Exactly. Let's listen for the questions, not every word. Which question comes first?
+Maria: (Have you been to Istanbul before?)
+Note: Route A: ask her to recall first, second and last question and identify the purpose of each, then one replay with Ex 6 as the new listening purpose. Route B: play the authentic audio from the lesson page, number a–h, check and replay if needed. Use headphones as available; don't display the answers before the attempt.
+Answers: Ex 5 order: e, h, g, d, b, a, c, f. In letter order: a6 b5 c7 d4 e1 f8 g3 h2.
+@after s6 | Ex 6 · Repair the answers, not the order · 21–29 min
+You: You can recognise the questions. Now let's check the answers. Don't write every word. Listen for a place, a time, or a yes/no plus a reason. Can you remember any answers without listening?
+Maria: (answers in short notes)
+You: When did they arrive?
+Maria: (Last Friday.)
+You: Good. Did they go up the Galata Tower? What stopped them?
+Maria: (No. There was a long queue.)
+You: Exactly. Why did I ask “what stopped them?” I need the reason, not just “no”.
+You: Now listen again. Three details to catch: where they went before Galata, what they wanted to do later, and whether they'd tried the fish.
+Note: Play 9a-ex05-06.mp3 from the lesson. Pause only after the relevant answer when needed; give a second full/targeted listen without transcript first. Media duration plus pauses are inside the 11-minute Ex 5–6 budget; if late, recap only the unconfirmed details orally. After the attempt use Show the answers or the teacher's key, never a model as if it were the student's work.
+You: Where did they go that morning?
+Maria: (They went round the Grand Bazaar and then to Galata.)
+You: Great. Did they visit Topkapı Palace? When?
+Maria: (Yes, they went there at the weekend.)
+You: How long did they spend there?
+Maria: (All day.)
+You: Were they tired after the visit?
+Maria: (Yes, they were tired.)
+You: What were they planning to do later?
+Maria: (They wanted to go out for dinner.)
+You: And have they tried the fish?
+Maria: (No, they haven't. / In the recording: No, we haven't.)
+Note: In the tourist's own voice elicit “No, we haven't.” In a report about their experience “No, they haven't” is fine. Don't turn the comprehension task into a new past-perfect grammar task; focus on the present perfect question and the short answer. Let her answer with notes first, then say a complete sentence as a new accuracy task.
+Answers: By question in order: e — first time for one tourist; Harry previously came for work. h — last Friday, late. g — Grand Bazaar this morning, then Galata. d — no, a long queue. b — yes, at the weekend. a — all day. c — they want to go out for dinner. f — no, they haven't.
+Note: Useful repair contrasts, not claims about what the learner wrote: “I am tired” (now) / “They were tired” (then); “It's amazing and so big” (not so bigger without a comparison); “a long queue”; “go out for dinner”. If a learner gives notes rather than full sentences, don't mark the comprehension as wrong for spelling or grammar; record detail accuracy separately.
+@after s7 | Ex 7 · From their trip to yours · 29–32 min
+You: Have you ever been to Istanbul?
 Maria: (Yes, I have. / No, I haven't.)
-You: Good. Ask me: have I been to Istanbul?
-Maria: (Have you been to Istanbul?)
-You: No, I haven't. Now I ask you. Have you ever tried Turkish coffee?
-Maria: (Yes, I have. / No, never.)
-Note: Typical A2 mistakes: "Have you went", "Did you ever been", "Have you be". Model the right form and ask her to repeat.
-@after ~Listen_to_the_full_conversation | Ex 8 · Complete the conversation · 39–44 min
-You: Exercise 8. Two people talk about Bangkok. Use the words in the box, each word once. Do it alone, then we check.
-Note: About 3 minutes. Then press Check and play the full conversation. Then read it in roles.
-Answers: 1 Have · 2 never · 3 has · 4 once · 5 tried · 6 times · 7 been · 8 haven't
-You: Why "has" in number 3?
-Maria: (because it's she: has she ever been)
-You: Right. And "lots of times" means many times. Let's read it: you are B, I'm A.
-@after s9 | Ex 9 · Places in your country · 44–47 min ✂ cut if short (she uses her places straight in Ex 12)
-You: Write eight places in your country or city. Quickly, just names.
-Maria: (writes)
-You: Now ask me about your places: "Have you been to …?"
-Maria: (Have you been to …?)
-You: Yes, once. It was great. / No, never. Is it nice?
-Note: Ask her about two of her places too, and one follow-up: Did you like it? When did you go?
-@after s11 | Recommending · Ex 10–11 · 47–51 min
-You: When someone hasn't been somewhere, we say "You should!" if it's good, and "Don't!" if it's bad. And we say why. Listen: Have you tried the fish here? No, we haven't. Oh, you should! It's very fresh.
-You: Think of one place that is good in your city and one place that is bad. Why?
-Maria: (says one good place and one bad place with a reason)
-You: Great. Now ask me about them.
+You: If yes: when did you go? If no: would you like to go? Why?
+Maria: (I went there many years ago. / I'd like to visit … because …)
+You: When you visit a new city, what do you like doing?
+Maria: (I like walking around the city centre, exploring small streets and visiting coffee shops.)
+You: Nice. And do you prefer to go sightseeing or lie by the pool?
+Maria: (I prefer … because …)
+Note: Notice “go sightseeing”, “walk around the city centre”, “visit coffee shops” or “go to coffee shops”. “I was in Istanbul many years ago” is valid; the question about life experience allows “I've been to Istanbul”; the dated follow-up takes past simple. Do not call her actual knowledge wrong for a possible alternative.
+@after ~Present_perfect_questions | Grammar · Get the chunk right · 32–35 min
+You: Let's look at just two questions. “Have you been to Miami?” and “When did you go to Miami?” Which one is about experience? Which one asks for a finished time?
+Maria: (Have you been …? = experience. When did you go? = time.)
+You: Yes. Imagine two boxes: LIFE EXPERIENCE — “Have you been to …?” and WHEN — “When did you go?” We don't need the exact date in the first question.
+You: Have you EVER been to a famous museum?
+Maria: (Yes, I have. / No, I haven't. / No, never.)
+You: If yes: when did you go? If no: would you like to go?
+Maria: (answers)
+You: Ask me about Turkish coffee.
+Maria: (Have you ever tried Turkish coffee?)
+You: Yes, I have. And ask me about my friend — she, not you.
+Maria: (Has she ever tried Turkish coffee?)
+You: Exactly. HAVE you / HAS she. BEEN to a place, TRIED food. Now, without looking, ask me about a place you've always wanted to see.
+Note: Two CCQs: Did it happen before now? (yes, if experience is positive). Does the question say when? (no). Try one reorder if needed: ever / you / been / there / have. “Have you went” → “Which form comes after have?”; “Have you been in Miami?” → for visiting a city, “Have you been TO Miami?” (“been in” can be appropriate for being/staying in a place). “I have been there last year” → “Last year = finished time: I went there last year.” Keep a distinction, not a blanket ban.
+@after ~Listen_to_the_full_conversation | Ex 8 · Bangkok — check transfer · 35–39 min
+You: Open Exercise 8. You know the dialogue. This time hide the answers. What is the first question?
+Maria: (Have you been to Bangkok before?)
+You: And she? Has she …?
+Maria: (Has she ever been?)
+You: Right. Change Thai food to a different kind of food. Ask the new question.
+Maria: (Have you ever tried …?)
+You: Imagine I say “No”. What can you tell me?
+Maria: (Oh, you should! It's really good.)
+Note: Route A: randomly check gaps 3, 5, 7 and a new pair of questions, not the eight gaps again. Route B: let her complete all eight independently, press Check, clarify the three key forms, then practise two new utterances. If helpful, replay the model.
+Answers: Ex 8: 1 Have · 2 never · 3 has · 4 once · 5 tried · 6 times · 7 been · 8 haven't.
+@after s9 | Ex 9 · Ask about local places · 39–44 min
+You: Last time we started a list of places. Open your list. Which ones are good places for a first visit? Choose three different types: an old place, a place to eat and a place outdoors.
+Maria: (names three places)
+You: Now you are interviewing me. Ask me three questions using “Have you been to …?” or “Have you tried …?”. Don't read a whole dialogue. Just look at the names.
+Maria: (asks three questions)
+You: (give varied answers) Yes, once. / No, never. / Yes, a few times. I went there last year.
+You: Good. When I say “yes”, can you ask me one more question?
+Maria: (When did you go? / Did you like it? / What did you see?)
+You: Nice. Find out which one I haven't been to. Remember it — you'll recommend it in a moment.
+Note: If second homework list is ready, use it. If not, recover just the place names already chosen or brainstorm eight quickly; use three in the spoken turn. Don't require writing all 8 reasons in class if time is short. Need all e9 fields? leave explicitly for the unfinished homework, not “completed”.
+@after s10 | Ex 10 · Reasons, advice and rules · 44–47 min
+You: Let's look at your places, not my answers. Choose one good place and one bad time or bad idea. A bad place isn't always bad; maybe it's just crowded at a particular time. Tell me why.
+Maria: (You should go to … because it's beautiful. / Don't go on Saturday because it's crowded.)
+You: Good. Now “You should go” — advice or a rule?
+Maria: (Advice.)
+You: Exactly. “You must have a ticket” — a rule or advice?
+Maria: (A rule.)
+You: And “You mustn't swim when swimming isn't allowed” — allowed or not allowed?
+Maria: (Not allowed.)
+You: Right. “You must try the coffee!” is a strong recommendation here, not a law. “You shouldn't go there on Saturday” is advice; “you mustn't” means something is prohibited. What comes after should, must or can?
+Maria: (a verb, without to)
+You: Say it with your own place. “You should … because …”
+Maria: (answers)
+Note: If she gives no verb: point to “It IS beautiful / The views ARE beautiful / There ARE nice cafés”. If “should to go/should going”, ask “should + go?” and let her reformulate. Avoid requiring mustn't when only a preference is meant. In places homework task A, Q1 and Q5 can take should or enthusiastic must in context; accept a justified difference, not a false binary.
+@after s11 | Ex 11 · Controlled dialogue: then change the roles · 47–49 min
+You: I'm going to answer “No” on purpose so you can practise. Ask me about a place you like.
 Maria: (Have you been to …?)
 You: No, I haven't.
-Maria: (Oh, you should! It's …)
-Note: Ex 10 can be oral, she doesn't need to fill all eight lines in class. In Ex 11 she writes two short mini-conversations. Check "Don't! It's very expensive", not "Don't go! It's very expensive" (both are OK, but the book uses "Don't!").
-@after ~Show_&_listen_to_my_roleplay | Ex 12 · Roleplay: local person and tourist · 51–58 min
-You: Now the final task. I'm a local person in your city, and you're a tourist. Answer my questions. Use your notes, but try to look at me, not the screen.
-You: Hi! Have you been here before?
-Maria: (Yes, once, two years ago. / No, never.)
-You: When did you arrive?
-Maria: (Yesterday. / Last Friday.)
-You: Where have you been?
-Maria: (I've been to the old town and the market.)
-You: Did you like it?
-Maria: (Yes, it was great, but there were a lot of crowds.)
-You: Have you tried the local food?
-Maria: (No, I haven't.)
-You: Oh, you should! It's really good. What are your plans for this evening?
-Maria: (I'm going to go out for dinner.)
-You: Now we change. You're the local person, you ask me the six questions. Don't forget "You should!" or "Don't!".
-Note: Do not correct during the roleplay. Write down two or three mistakes and give them after. Then she can press "Show & listen to my roleplay".
-@end | Outcomes and goodbye · 58–60 min
-You: Look at "My outcomes". From 0 to 5, how well can you do this now: talk to a tourist about their visit?
-Maria: (4)
-You: Great. Tell me one new word from today and one question with "Have you been…?"
-Maria: (a queue. Have you been to Istanbul?)
-You: Perfect. Your homework is Exercise 6 (if we didn't do it) and your list of places in Exercise 9. Thank you, Maria, see you next time. Bye!
-Maria: (Bye!)
+Maria: (Oh, you should! It's … / You should go there because …)
+You: Now ask about a place or time you wouldn't recommend.
+Maria: (Have you been to …?)
+You: No, but I'd like to go.
+Maria: (Don't! It's … / You shouldn't go at … because …)
+You: Great. Listen to the strength of “SHOULD” and “DON'T”. Say one again, but change the reason.
+Note: This is a controlled drill, exactly the point of Exercise 11. Try without script on the second version. A reason and correct modal are the success condition. The model answers visible here are suggestions only.
+@after ~Show_&_listen_to_my_roleplay | Ex 12 · Real visitor + feedback + retry · 49–57 min
+You: Now the real conversation. Close the model. I'm a visitor in a city you know. I've got only three hours. I like pretty streets and coffee, but I don't like crowds. Find out what I've already done, and help me choose where to go next. You can see your list of names, but not the sentences. Take 30 seconds to think.
+Note: Teacher card (do not display beforehand): visitor has already been to a city-centre park once; hasn't visited the old town or tried the local coffee; arrived yesterday; has three hours; wants two things that fit their preferences. No need to claim actual travel history: this is a fictional role.
+Maria: (asks her own questions, tries Have you been to …? / Have you tried …?, follows up and checks the preferences)
+You: (answer only what she asks) Yes, once. / No, I haven't. / I arrived yesterday. / I don't like crowded places. / I've only got three hours.
+Maria: (suggests somewhere and gives a reason; possibly warns against another option.)
+You: That sounds good. So where should I go first, and what should I do after that?
+Maria: (First … because … . Then … . Don't … because … .)
+You: Great, I've got a plan. Thank you!
+Note: First round 3–4 min. Not a script-reading task. Let her discover the information from questions. If silence lasts: “Ask me about my experience” → “Have you …?” → model one question only, then return the turn. If she asks for a word, give the chunk (e.g. “walk around the old town”), ask her to finish the sentence.
+You: That was a real conversation. One thing you did well: [name a real example]. Let's look at two sentences you actually said. Can you fix them?
+Maria: (self-corrects if possible)
+You: Good. Say the whole sentence once again. Now one small change: it’s Saturday afternoon and there are lots of people in the city centre. I have only one hour. Where should I go instead? Ask me one question first.
+Maria: (asks and gives a new recommendation/reason.)
+Note: 2 minutes feedback + 1–2 min new mini-turn. Record actual before/after, no invented error or score. Criteria: asks ≥2 experience questions, one time/detail follow-up, gives one recommendation with reason and responds to changed constraint. Code independent / prompted / read. For fluency, do not demand every target chunk. If time short, run just one 60-second visitor task with changed condition and feedback; preserve the speaking.
+@end | My outcomes + homework · 57–60 min
+You: Maria, good job. Before we finish: can you ask me one experience question, and recommend one place without looking?
+Maria: (asks one Have you been/tried question and gives one advice + reason.)
+You: Perfect. Which part was easy today? Which part needs more practice?
+Maria: (answers)
+You: For homework, finish anything we haven't completed on the “My places” page. Four good places, two places or situations you'd avoid, with a reason. If you've already finished those, don't redo them. Send me a short voice message — about 40 seconds — as if I were visiting your city. You can use keywords, but don't read a full text. I'll listen next time.
+You: Before you send it, check: “It IS …”, “There ARE …”, “You should GO …”. If you don't know a phrase, use a dictionary or ask ChatGPT to give you one option and then try it yourself. Thank you, see you next time!
+Note: Actual homework budget: 3 min retrieve 3 chunks without list; 5–7 min finish missing places/reasons or, if complete, create two new examples; 4 min plan and record 40-second voice message; 2 min listen once and redo one sentence = 14–16 min. If many fields are still blank, break remaining work into two 8-minute rounds instead of assigning a full redo. Optional AI rehearsal within the 4 min: “Be a visitor in my city. Ask me two A2 questions, one at a time. Wait for my answer. Give one correction at the end.” No real personal details. Next lesson: 60-second new visitor dialogue to check recall; verify any Telegram voice message separately. Save actual completion status, don't infer from the script.
+Note: Planned speaking estimate (Route A): 26–30 min student speech from 60 (43–50% whole lesson). Target about 70–75% student share of spoken exchange in Ex 4, 9, 11, 12 (estimate, not measured). Audio/replay, notes and reading time do not count as speaking. Measure from actual recording if available.
+
 @fill e2_1 | Khreshchatyk, Andriyivskyy Descent, Saint Sophia Cathedral
 @fill e2_2 | the Pechersk Lavra
 @fill e2_3 | The view of the river is amazing.
@@ -182,6 +244,6 @@ Maria: (Bye!)
 @fill e12_1 | Yes, once, two years ago.
 @fill e12_2 | Last Friday.
 @fill e12_3 | The old town and the market square.
-@fill e12_4 | Yes, it was great, but there were a lot of crowds.
+@fill e12_4 | Yes, it was great, but there were a lot of people.
 @fill e12_5 | No, I haven't tried the local food yet.
 @fill e12_6 | I'm going to go out for dinner.
