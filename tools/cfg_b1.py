@@ -1,9 +1,9 @@
 LEVEL = "B1"
 ACC, ACC2 = "#e8894a", "#fbeadb"
 HOME_ACC = "#ff6b3d"   # student home page accent for B1 (brighter orange than the lesson pages)
-VARIANTS = {"1.1": ["all"], "1.2": ["all"], "1.3": ["all"], "1.4": ["all"], "2.1": ["all"], "4.2": ["all"], "4.3": ["all"], "4.4": ["all"], "4.5": ["all"]}
+VARIANTS = {"1.1": ["all"], "1.2": ["all"], "1.3": ["all"], "1.4": ["all"], "1.5": ["all"], "2.1": ["all"], "4.2": ["all"], "4.3": ["all"], "4.4": ["all"], "4.5": ["all"]}
 GRAD = ("#c4642a", "#f2a66e")
-PAGES = {"1.1": ["flip", "lesson", "speak", "hw", "words", "clean", "extra"], "1.2": ["flip", "lesson"], "1.3": ["flip", "lesson", "hw"], "1.4": ["lesson", "hw"], "2.1": ["miltech", "saas"], "4.2": ["lesson", "extra"], "4.3": ["lesson"], "4.4": ["lesson"], "4.5": ["lesson"]}
+PAGES = {"1.1": ["flip", "lesson", "speak", "hw", "words", "clean", "extra"], "1.2": ["flip", "lesson"], "1.3": ["flip", "lesson", "hw"], "1.4": ["lesson", "hw", "hw-17"], "1.5": ["lesson"], "2.1": ["miltech", "saas"], "4.2": ["lesson", "extra"], "4.3": ["lesson"], "4.4": ["lesson"], "4.5": ["lesson"]}
 TEACHER = True
 VOCAB = True
 GLOSSARY = True
@@ -14,7 +14,7 @@ U = [
   ("1.2", "Careers advice", "Tech Careers Live: a recruiter’s advice · Advice and suggestions · Improving a LinkedIn profile · Two job offers", "updated", "ready"),
   ("1.3", "Building rapport", "Beata’s first day · Questions to build rapport · Present perfect · Role-plays: first call, meetup, new junior", "kept", "ready"),
   ("1.4", "Networking", "Networking at meetups, online events and on LinkedIn", "kept", "ready"),
-  ("1.5", "Writing: Introducing yourself", "LinkedIn / Slack intro message · Adverbs of degree", "both", "soon", "Email introducing yourself · Formal and informal language · Adverbs of degree"),
+  ("1.5", "Writing: Introducing yourself", "LinkedIn / Slack intro message · Adverbs of degree", "both", "ready", "Email introducing yourself · Formal and informal language · Adverbs of degree"),
   ("W1", "Business workshop: Remote hiring", "Online job interviews · Discuss candidates", "updated", "soon")]),
  ("2", "Business sectors", [
   ("2.1", "Growing sectors: MilTech or SaaSpocalypse", "Two versions, one vocabulary: A · Ukraine’s defence tech boom · B · AI agents vs software · Sectors and industries · Research a company", "updated", "ready"),
