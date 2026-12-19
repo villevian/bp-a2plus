@@ -137,8 +137,16 @@ S.append(("13", '<div class="bsec">Conversation practice</div>'
  + ta("r13", "My problem: … Symptoms: … Doctor? … Taking anything? …", 70)
  + '<div style="margin-top:20px">%s</div>' % (SELF % "Я можу розпитати, що в людини болить, і дати пораду: should, ought to, why don't you.")))
 
+BK = {"1": "1", "2": "2-3", "3": "2-3", "4": "4", "5": "5", "6": "6", "7": "7", "8": "8", "9": "9", "10": "10", "11": "11-12", "13": "13-14"}
+S2 = []
+for key, body in S:
+    if key in BK:
+        i = body.index('<div class="bsec">'); j = body.index('</div>', i) + 6
+        body = body[:j] + '<div class="bkw"><img class="bk" src="%sex_%s.jpg" alt="Outcomes p.80-81, exercise %s"></div><p class="ans">✏️ Your answers ↓</p>' % (IMG, BK[key], key) + body[j:]
+    S2.append((key, body))
+S = S2
 JS = r"""document.head.insertAdjacentHTML("beforeend",`<style>
-.hero{width:100%;border-radius:10px;margin:0 0 10px}.box{border:1.5px solid #c8c9cb;border-radius:6px;padding:8px 12px;margin:8px 0;font-size:15.5px}.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:640px){.pics{grid-template-columns:repeat(2,1fr)}}.pic{background:#fff;border:1px solid #e3e8e8;border-radius:8px;padding:6px;text-align:center}.pic img{width:100%;max-height:150px;object-fit:contain}.pic select{width:100%!important}.card{background:#effafa;border:1.5px dashed #3fa9ad;border-radius:8px;padding:10px 14px;margin:12px 0}
+.bkw{background:#fff;border:1px solid #e6e6e6;border-radius:8px;padding:6px;margin:6px 0 4px;box-shadow:0 1px 4px rgba(0,0,0,.06)}.bk{width:100%;display:block}.ans{font-weight:600;color:#2b8185;margin:10px 0 4px}.hero{width:100%;border-radius:10px;margin:0 0 10px}.box{border:1.5px solid #c8c9cb;border-radius:6px;padding:8px 12px;margin:8px 0;font-size:15.5px}.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:640px){.pics{grid-template-columns:repeat(2,1fr)}}.pic{background:#fff;border:1px solid #e3e8e8;border-radius:8px;padding:6px;text-align:center}.pic img{width:100%;max-height:150px;object-fit:contain}.pic select{width:100%!important}.card{background:#effafa;border:1.5px dashed #3fa9ad;border-radius:8px;padding:10px 14px;margin:12px 0}
 table.t6{width:100%;border-collapse:collapse;margin:8px 0}table.t6 td,table.t6 th{border:1px solid #dfe8e8;padding:6px;vertical-align:top;font-size:15px}table.t6 th{background:#e6f4f4}
 textarea.g{overflow:hidden;resize:vertical;width:100%}
 </style>`);
