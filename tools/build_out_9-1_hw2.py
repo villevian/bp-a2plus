@@ -5,6 +5,7 @@
 Usage: python3 build_out_9-1_hw2.py OUT_FILE [STUDENT_CODE]"""
 import sys, json, html as H
 from bp_page import page, fb, sel, inp, ta, ctl, SELF
+from accent_switch import ACC_JS
 OUT = sys.argv[1]; CODE = sys.argv[2] if len(sys.argv) > 2 else ""
 K, HINT, WHY = {}, {}, {}
 e = lambda s: H.escape(s, quote=True)
@@ -83,15 +84,15 @@ S.append(("4", '<div class="bsec">What should they do?</div>'
  '<p class="ins"><b class="x">4</b>Write one verb from the box. <span class="ua">Напишіть одне дієслово з рамки.</span></p>'
  '<div class="box">' + " · ".join(B4) + ' · book</div>' + rows + ctl("s4")))
 # 5 connected text
-T5 = [("Last Saturday Maria went Christmas shopping with her daughter. They wanted to buy presents for all the family ", "members", ["members"], "Члени родини: family …", "family members"),
-      (". The shops were full and Maria spent a ", "fortune", ["fortune"], "Витратити цілий статок: spend a …", "spend a fortune"),
+T5 = [("Last Saturday Linda went Christmas shopping with her daughter. They wanted to buy presents for all the family ", "members", ["members"], "Члени родини: family …", "family members"),
+      (". The shops were full and Linda spent a ", "fortune", ["fortune"], "Витратити цілий статок: spend a …", "spend a fortune"),
       (". When they got home, it was raining and they were ", "soaking", ["soaking"], "Дуже мокрі: … wet.", "soaking wet"),
       (" wet. They were tired too — no, they were ", "exhausted", ["exhausted"], "Дуже втомлені.", "exhausted"),
       ("! And very hungry — they were ", "starving", ["starving"], "Дуже голодні.", "starving"),
       (". In the evening they started to ", "wrap", ["wrap"], "Загортати подарунки в папір.", "wrap (up) presents"),
-      (" up the presents. The next morning Maria felt chilly and had a headache. Her daughter said: \"You might have ", "caught", ["caught"], "catch – caught – … (3-тя форма)", "might have caught"),
+      (" up the presents. The next morning Linda felt chilly and had a headache. Her daughter said: \"You might have ", "caught", ["caught"], "catch – caught – … (3-тя форма)", "might have caught"),
       (" a cold in the rain. You should ", "stay", ["stay"], "should + дієслово без to: залишитися.", "should stay"),
-      (" at home today.\" But Maria had a lot of ", "work", ["work"], "Обсяг роботи — work чи job?", "a lot of work"),
+      (" at home today.\" But Linda had a lot of ", "work", ["work"], "Обсяг роботи — work чи job?", "a lot of work"),
       (" to do. \"Hold your ", "horses", ["horses"], "Не гони коней: Hold your …!", "Hold your horses!"),
       ("!\" said her daughter. \"I want you ", "to", ["to"], "I want you … rest.", "I want you to rest"),
       (" rest. The work can wait.\"", None, None, None, None)]
@@ -105,7 +106,7 @@ story = "".join(p + (a or "") for p, a, *_ in T5)
 S.append(("5", '<div class="bsec">A Christmas story</div>'
  '<p class="ins"><b class="x">5</b>Read the story and write one word in each gap. Then press ▶ and listen to the full story. '
  '<span class="ua">Прочитайте історію і впишіть по одному слову. Потім натисніть ▶ і послухайте всю історію — перевірте себе на слух.</span></p>'
- '<div class="row ex0"><span class="z">0</span> Maria went <b>shopping</b> with her daughter. <span class="done">✓ example</span></div>'
+ '<div class="row ex0"><span class="z">0</span> Linda went <b>shopping</b> with her daughter. <span class="done">✓ example</span></div>'
  '<div class="story">' + txt + '</div><p>' + say(story, "▶ Listen to the story") + ' ' + say(story, "🐢 Slow", "0.7") + '</p>' + ctl("t5")))
 # 6 picture stories
 PICS = [("👧🍦❄️", "A girl ate ice cream outside. It was minus 20."), ("👨‍💼💻🌙", "A man worked at his computer all night."),
@@ -130,6 +131,7 @@ document.head.insertAdjacentHTML("beforeend",`<style>.ex0{background:#f4fbfb;bor
 .pcs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(max-width:640px){.pcs{grid-template-columns:1fr}}.pc{background:#fff;border:1px solid #e3e8e8;border-radius:10px;padding:10px}.em{font-size:44px;text-align:center}
 .box{border:1.5px solid #c8c9cb;border-radius:6px;padding:8px 12px;margin:8px 0}</style>`);"""
 SK = {"d1": "pronunciation", "w2": "vocabulary", "m3": "grammar", "s4": "vocabulary", "t5": "grammar"}
+JS += ACC_JS
 html = page("9.1", "Why are they ill?", "HOMEWORK", "Я можу сказати, що в людини болить, припустити чому (might have…) і дати пораду (should…).",
             "Outcomes Pre-int 9.1 · Homework 2 (19.12)", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=JS, skills=SK)
 open(OUT, "w").write(html); print("ok", OUT)
