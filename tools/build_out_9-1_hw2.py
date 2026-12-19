@@ -8,6 +8,7 @@ This homework: one storyline (Ann's husband Mark is ill), Bloom ascending, scaff
 Usage: python3 build_out_9-1_hw2.py OUT_FILE [STUDENT_CODE]"""
 import sys, json, html as H
 from bp_page import page, fb, sel, inp, ta, ctl, SELF
+from accent_switch import ACC_JS
 OUT = sys.argv[1]; CODE = sys.argv[2] if len(sys.argv) > 2 else ""
 K, HINT, WHY = {}, {}, {}
 e = lambda s: H.escape(s, quote=True)
@@ -152,6 +153,7 @@ document.head.insertAdjacentHTML("beforeend",`<style>.ex0{background:#f4fbfb;bor
 .msg{background:#fff;border:1px solid #cfe3e3;border-radius:14px;padding:10px 14px;margin:8px 0;font-weight:600}.txt,.model{margin:6px 0}.txt summary,.model summary{cursor:pointer;color:#1450c8;min-height:36px;padding:6px 0}
 .rule{background:#effafa;border-left:4px solid #3fa9ad;border-radius:6px;padding:10px 14px;margin:14px 0}.bub{display:inline-block;background:#e9f1ff;border-radius:14px 14px 14px 4px;padding:6px 12px;margin:2px 0}
 .wrong{color:#b23a48}.pcs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(max-width:640px){.pcs{grid-template-columns:1fr}}.pc{background:#fff;border:1px solid #e3e8e8;border-radius:10px;padding:10px}.em{font-size:44px;text-align:center}.pc .cue{text-align:center;margin:2px 0 6px}</style>`);"""
+JS += ACC_JS
 SK = {"d1": "pronunciation", "g2": "listening", "n2": "grammar", "m3": "grammar", "e5": "grammar", "a6": "vocabulary"}
 html = page("9.1", "Why is he ill? What should he do?", "HOMEWORK", "Я можу сказати, що в людини болить, припустити чому (might have…) і дати пораду (should…).",
             "Outcomes Pre-int 9.1 · Homework 2 (19.12)", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=JS, skills=SK)
