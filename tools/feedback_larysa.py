@@ -414,3 +414,121 @@ LESSONS.append({
  "next": "<b>Цього тижня:</b><ol><li>Виконайте <a href='../lessons/health/all/hw.html'>домашнє завдання Health</a>: складні слова на слух, ache чи pain, <i>has to do with</i>, <i>a / an / the</i>, дев'ять текстів і чат у Slack з колегою.</li><li>Прочитайте дев'ять текстів уголос двічі: спершу повільно, стежачи за <i>throat, breath, cough, temperature</i>, потім у звичайному темпі.</li><li>Запишіть <b>голосове на 30 секунд у Telegram</b>: колега захворів — скажіть, що вам шкода, побажайте одужати й запропонуйте допомогу (план — у кроці 7 домашнього завдання).</li><li>Перед кожним словом про здоров'я додавайте маленьке слово: <i>a headache, an upset stomach, the flu</i>.</li></ol><b>Наступний урок:</b> день підтвердить вчитель."
  }
 })
+
+FOCUS_I = [
+ ("1. might / may have + 3rd form (new)", "Why is she ill? <i>She <b>might have eaten</b> ice cream outside.</i> · <i>She <b>may have worked</b> a lot.</i> Always <b>have</b> (never <i>has</i>) after <i>might / may</i>."),
+ ("2. Advice with should", "<i>She <b>should</b> take a painkiller.</i> · <i>He <b>should</b> make an appointment.</i> After <i>should</i> — verb without <i>to</i>."),
+ ("3. a / an with health problems", "<i>a headache, an earache, a sore throat, a high fever, a rash, an upset stomach</i> — but <i><b>the</b> flu</i>.")]
+FOCUS_I_UA = [
+ ("1. might / may have + 3-тя форма (нове)", "Чому вона захворіла? <i>She <b>might have eaten</b> ice cream outside.</i> · <i>She <b>may have worked</b> a lot.</i> Після <i>might / may</i> завжди <b>have</b> (ніколи <i>has</i>)."),
+ ("2. Порада з should", "<i>She <b>should</b> take a painkiller.</i> · <i>He <b>should</b> make an appointment.</i> Після <i>should</i> — дієслово без <i>to</i>."),
+ ("3. a / an з проблемами здоров'я", "<i>a headache, an earache, a sore throat, a high fever, a rash, an upset stomach</i> — але <i><b>the</b> flu</i>.")]
+_ERR19 = [
+ ("1. work or job", "in ending of year, we have a lot of job", "<b>At the end of the year</b> we have a lot of <b>work</b>.<br><small>EN_WORK</small>"),
+ ("2. might / may have + 3rd form", "Maybe she ate bad food. · she may has… · Maybe she might…", "She <b>might have eaten</b> something bad. · She <b>may have worked</b> a lot.<br><small>EN_MIGHT</small>"),
+ ("3. want + person + to", "I want that my children will be people of the world.", "I want <b>them to be</b> people of the world.<br><small>EN_WANT</small>"),
+ ("4. a / an", "Peter has a earache. · Lucy has fever. · She has throat ache.", "Peter has <b>an</b> earache. · Lucy has <b>a (high)</b> fever. · She has <b>a sore throat</b>.<br><small>EN_ART</small>"),
+ ("5. -s with he / she", "she need take a pill · whenever he touch it", "she <b>needs to</b> take a pill · whenever he <b>touches</b> /ˈtʌtʃɪz/ it<br><small>EN_S</small>"),
+ ("6. Word choice", "for family's members · we plan to packet presents · herb tea · take an appointment · a good songer · I can't teach my children myself very good", "for <b>family members</b> · we're <b>planning to wrap (up)</b> presents · <b>herbal</b> tea · <b>make</b> an appointment · a good <b>singer</b> · very <b>well</b><br><small>EN_WORD</small>")]
+def _err(lang):
+    t = {"en": {"EN_WORK": "<i>work</i> is uncountable — the amount of work; <i>a job</i> is a position or one task: <i>I have a job. You did a great job!</i>",
+                "EN_MIGHT": "a guess about the past: <i>might / may + have + 3rd form</i>; don't add <i>maybe</i>.",
+                "EN_WANT": "<i>want / expect someone <b>to do</b></i> — not <i>want that…</i>",
+                "EN_ART": "<i>an</i> before a vowel sound: <i>an earache, an upset stomach</i>; <i>fever</i> is countable: <i>a high fever</i>.",
+                "EN_S": "he / she / it + verb<b>-s</b>; after <i>sh, ch, s</i> it's <i>-es</i> /ɪz/: <i>touches, washes</i>.",
+                "EN_WORD": "<i>pack</i> = suitcases; <i>wrap</i> = presents in paper. <i>sing → singer</i>."},
+         "ua": {"EN_WORK": "<i>work</i> незлічуване — обсяг роботи; <i>a job</i> — посада або одне завдання: <i>I have a job. You did a great job!</i>",
+                "EN_MIGHT": "припущення про минуле: <i>might / may + have + 3-тя форма</i>; <i>maybe</i> не додаємо.",
+                "EN_WANT": "<i>want / expect someone <b>to do</b></i> — а не <i>want that…</i>",
+                "EN_ART": "<i>an</i> перед голосним звуком: <i>an earache, an upset stomach</i>; <i>fever</i> злічуване: <i>a high fever</i>.",
+                "EN_S": "he / she / it + дієслово<b>-s</b>; після <i>sh, ch, s</i> — <i>-es</i> /ɪz/: <i>touches, washes</i>.",
+                "EN_WORD": "<i>pack</i> — валізи; <i>wrap</i> — подарунки в папір. <i>sing → singer</i>."}}[lang]
+    out = []
+    for a, b, c in _ERR19:
+        for k, v in t.items(): c = c.replace(k, v)
+        out.append((a if lang == "en" else a.replace("work or job", "work чи job").replace("Word choice", "Вибір слова").replace("want + person + to", "want + людина + to").replace("3rd form", "3-тя форма").replace("-s with he / she", "-s з he / she"), b, c))
+    return out
+_RULES19 = {
+ "en": [
+  ("1. Guessing why: might / may have + 3rd form", "<ul><li><b>Now / future:</b> <i>She <b>might have</b> a cold. We <b>might have</b> coffee after the lesson.</i></li><li><b>Past:</b> <i>She <b>might have eaten</b> something bad. He <b>may have walked</b> outside without a hat.</i></li><li>Order: <b>she + might + have + 3rd form</b>. <i>have</i> never changes to <i>has</i>.</li><li>Then advice: <i>Now she <b>should</b> take a painkiller / see a dentist / stay in bed.</i></li></ul>"),
+  ("2. More health words", "<ul><li><b>a toothache</b> /ˈtuːθeɪk/ · <b>an earache</b> /ˈɪəreɪk/ · <b>a rash</b> · <b>a high fever</b> · <b>a runny / dripping nose</b></li><li><b>feel chilly</b> — <i>it's a bit cold, I'm shivering</i> · <b>shiver</b> — shake from cold, fear or fever</li><li><b>skin turns / gets red</b> · <b>a painkiller</b> · <b>drops</b> · <b>a special spray</b> · <b>tissues</b> /ˈtɪʃuːz/ · <b>herbal tea</b></li><li><b>drip</b> → <i>The tap is dripping. You're dripping wet.</i></li></ul>"),
+  ("3. Appointments", "<ul><li><b>make / book / schedule</b> an appointment · <b>reschedule</b> — move it · <b>miss</b> an appointment</li><li><i>She should make an appointment with a dentist.</i></li><li><b>a rehearsal</b> /rɪˈhɜːsl/ — a practice before a show · <b>an audition</b> — a test for a role</li></ul>"),
+  ("4. Extreme adjectives", "<ul><li>very big → <b>huge</b> · very small → <b>tiny</b> · very angry → <b>furious</b> · very tired → <b>exhausted</b></li><li>very hungry → <b>starving</b> · very cold → <b>freezing</b> · very wet → <b>soaking wet</b></li><li>No <i>very</i> and no <i>more</i> with them: <i>It's freezing in here!</i> · <i>I'm starving!</i></li></ul>"),
+  ("5. work or job · want someone to", "<ul><li><b>work</b> (uncountable): <i>I have a lot of work to do.</i> · <b>a job</b> (countable): <i>I'm looking for a job. You did a great job!</i></li><li><i>I want <b>you to</b> dress quickly.</i> · <i>I expect <b>them to</b> be people of the world.</i></li><li><b>memorize</b> numbers, pictures · <b>teach</b> my children <b>myself</b></li></ul>"),
+  ("6. Christmas and money", "<ul><li><b>wrap (up)</b> presents · <b>wrapping paper</b> · presents for <b>every</b> person / for all the <b>family members</b></li><li><b>spend / make / cost a fortune</b> — a very big amount of money · <b>inherit</b> a fortune</li><li><b>wealth</b> — everything a person owns; <b>a wealthy person</b>; <b>build wealth</b> · <b>fortunate</b> — lucky</li><li><b>Hold your horses!</b> / <b>Don't rush things.</b> — «не гони коней» · <b>Easy, tiger!</b> — calm down (joking)</li></ul>"),
+  ("7. Same spelling, different sound", "<ul><li><b>wind</b> /wɪnd/ — <i>Gone with the Wind</i> · <b>wind</b> /waɪnd/ — <i>wind a clock</i></li><li><b>domestic violence</b> — домашнє насильство</li></ul>")],
+ "ua": [
+  ("1. Припущення «чому»: might / may have + 3-тя форма", "<ul><li><b>Зараз / в майбутньому:</b> <i>She <b>might have</b> a cold. We <b>might have</b> coffee after the lesson.</i></li><li><b>Про минуле:</b> <i>She <b>might have eaten</b> something bad.</i> (можливо, з'їла щось погане) · <i>He <b>may have walked</b> outside without a hat.</i></li><li>Порядок: <b>she + might + have + 3-тя форма</b>. <i>have</i> ніколи не стає <i>has</i>.</li><li>Потім порада: <i>Now she <b>should</b> take a painkiller / see a dentist / stay in bed.</i></li></ul>"),
+  ("2. Ще слова про здоров'я", "<ul><li><b>a toothache</b> /ˈtuːθeɪk/ — <i>зубний біль</i> · <b>an earache</b> /ˈɪəreɪk/ — <i>біль у вусі</i> · <b>a rash</b> — <i>висип</i> · <b>a high fever</b> — <i>висока температура</i> · <b>a runny / dripping nose</b> — <i>нежить</i></li><li><b>feel chilly</b> — <i>морозить, холоднувато</i> · <b>shiver</b> — <i>тремтіти</i> від холоду, страху чи гарячки</li><li><b>skin turns / gets red</b> — <i>шкіра червоніє</i> · <b>a painkiller</b> — <i>знеболювальне</i> · <b>drops</b> — <i>краплі</i> · <b>herbal tea</b> — <i>трав'яний чай</i></li><li><b>drip</b> — <i>капати</i>: <i>The tap is dripping. You're dripping wet.</i> (мокрий до нитки)</li></ul>"),
+  ("3. Запис на прийом", "<ul><li><b>make / book / schedule</b> an appointment — <i>записатися на прийом</i> · <b>reschedule</b> — <i>перенести</i> · <b>miss</b> — <i>пропустити</i></li><li><i>She should make an appointment with a dentist.</i></li><li><b>a rehearsal</b> /rɪˈhɜːsl/ — <i>репетиція</i> · <b>an audition</b> — <i>прослуховування</i></li></ul>"),
+  ("4. Екстремальні прикметники", "<ul><li>very big → <b>huge</b> · very small → <b>tiny</b> · very angry → <b>furious</b> (лютий) · very tired → <b>exhausted</b> (виснажений)</li><li>very hungry → <b>starving</b> · very cold → <b>freezing</b> · very wet → <b>soaking wet</b></li><li>Без <i>very</i> і без <i>more</i>: <i>It's freezing in here!</i> · <i>I'm starving!</i></li></ul>"),
+  ("5. work чи job · want someone to", "<ul><li><b>work</b> (незлічуване, обсяг роботи): <i>I have a lot of work to do.</i> · <b>a job</b> (посада, завдання): <i>I'm looking for a job. You did a great job!</i></li><li><i>I want <b>you to</b> dress quickly.</i> (хочу, щоб ти…) · <i>I expect <b>them to</b> be people of the world.</i></li><li><b>memorize</b> — <i>запам'ятовувати</i> · <b>teach</b> my children <b>myself</b> — <i>сама вчити дітей</i></li></ul>"),
+  ("6. Різдво і гроші", "<ul><li><b>wrap (up)</b> presents — <i>загортати подарунки</i> · <b>wrapping paper</b> · presents for <b>every</b> person / for all the <b>family members</b></li><li><b>spend / make / cost a fortune</b> — <i>витратити / заробити / коштувати цілий статок</i> · <b>inherit</b> — <i>успадкувати</i></li><li><b>wealth</b> — <i>статки, багатство</i>; <b>a wealthy person</b> — <i>заможна людина</i> · <b>fortunate</b> — <i>щасливий, везучий</i></li><li><b>Hold your horses!</b> / <b>Don't rush things.</b> — <i>«не гони коней»</i> · <b>Easy, tiger!</b> — <i>спокійніше</i> (жартома)</li></ul>"),
+  ("7. Однаково пишуться, по-різному звучать", "<ul><li><b>wind</b> /wɪnd/ — <i>вітер</i> (Gone with the Wind) · <b>wind</b> /waɪnd/ — <i>заводити (годинник)</i></li><li><b>domestic violence</b> — <i>домашнє насильство</i></li></ul>")]}
+_HW19 = "../lessons/outcomes-9-1/all/hw2.html"
+LESSONS.append({
+ "date": "2026-12-19", "datehuman": "19 December 2026",
+ "title": "Health review · might have done · should",
+ "points": ["Symptoms without help: toothache, earache, a rash, a sore throat", "Why are they ill? might / may have + 3rd form", "Advice: should, make an appointment", "Extreme adjectives: huge, freezing, starving", "work or job · want them to be · wrap up presents"],
+ "lead": "A review lesson: you named symptoms from memory, without any word lists, and then learned a new B2 structure for guessing why someone is ill: <i>She might have eaten ice cream outside.</i> By the end you used it on your own and added advice with <i>should</i>. We also talked a lot: your daughter's memory classes, Christmas shopping and wrapping presents.",
+ "focus": FOCUS_I,
+ "level": {"overall": 1.3, "label": "A2+",
+   "skills": [("Speaking with people", 1.4, "A2+"), ("Vocabulary", 2, "B1"), ("Grammar accuracy", 0.9, "A2"), ("Fluency", 1.3, "A2+"), ("Listening (native speed)", 1.1, "A2+")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. More free talk today (family, Christmas plans), and you tried a B2 structure."},
+ "speed": {"wpm": 70, "fillers": "many", "fillgoal": 8, "real": 70, "share": 35,
+   "note": "Approximate. In free talk you often stopped to find a word (<i>uh… uh…</i>), mostly before nouns: <i>presents, family members, memorize</i>.",
+   "tip": "<b>Don't stop for one word.</b> If a word doesn't come, say it another way: <i>the paper for presents</i> instead of waiting for <i>wrapping paper</i>."},
+ "better": [
+   "<b>A new structure on your own:</b> <i>She might have eaten ice cream outside.</i> · <i>He might have walked outside without a hat.</i>",
+   "<b>Symptoms from memory:</b> <i>toothache, an upset stomach, an allergy, the flu, a rash, tissues</i> — with no list on the screen.",
+   "<b>You asked about articles yourself:</b> <i>He has an upset stomach — do I need an?</i> Great attention to grammar.",
+   "<b>You corrected yourself:</b> <i>they help him… them, them.</i> · <i>very good… very well.</i>"],
+ "well": [
+   "<b>You tell long stories:</b> your daughter can <i>memorize 70 or 80 pictures from 100</i>.",
+   "<b>You talk about plans:</b> <i>I'm going to go shopping with my little girl. We're going to buy presents for all members of our family.</i>",
+   "<b>You give advice:</b> <i>She should use a special spray and drink tea with honey. And should see a dentist.</i>",
+   "<b>You ask about new words in context:</b> <i>dripping, chilly, shivering, wet</i>."],
+ "did": [
+   "<b>Warm-up:</b> planning meetings for next week; <i>work</i> or <i>job</i>; <i>How's your sore throat? — It's got better. For sure.</i>",
+   "<b>Family and dreams:</b> memory classes, <i>memorize, numbers</i>; <i>I want them to be people of the world</i>; <i>I expect you to…</i>",
+   "<b>Christmas:</b> <i>wrap up presents, wrapping paper, family members, every person</i>; <i>spend / make a fortune, wealth, wealthy</i>; <i>Hold your horses! Easy, tiger!</i>",
+   "<b>Health review without help:</b> <i>toothache, a runny / dripping nose, an allergy, an upset stomach, a high fever, a headache, an earache, a sore throat, feel chilly, shiver, a rash, skin turns red</i>; extreme adjectives <i>huge, furious, exhausted, starving, freezing, tiny, soaking wet</i>.",
+   "<b>Why are they ill? What should they do?</b> Pictures: <i>She might have eaten…</i> + <i>She should take a painkiller / make an appointment / use drops</i>; <i>book, schedule, reschedule, miss an appointment; rehearsal</i>; <i>wind / wind</i>."],
+ "errors": _err("en"),
+ "checktip": "Guessing about the past? <i>She <b>might have</b> + 3rd form</i>: <i>might have eaten, may have worked</i>.",
+ "rules": _RULES19["en"],
+ "extra": [("Homework", "<ul><li>🩺 <a href='" + _HW19 + "'>Health: why are they ill? (might have + should)</a> — about 30 minutes</li><li>📖 <a href='../lessons/outcomes-9-1/all/practice.html'>Trainer: Outcomes 9.1, page 80</a></li><li>🇵🇹 <a href='../lessons/words/all/en-pt.html'>English – Portuguese – Ukrainian: word patterns</a></li></ul>")],
+ "next": "<b>By Monday:</b><ol><li>Do the <a href='" + _HW19 + "'>homework</a>: words by ear, symptoms, <i>might have + 3rd form</i>, advice with <i>should</i>, your own picture stories.</li><li>Do the <a href='../lessons/outcomes-9-1/all/practice.html'>page 80 trainer</a> and say the sentences aloud.</li><li>Look through the <a href='../lessons/words/all/en-pt.html'>English – Portuguese word patterns</a> and find 5 words you can guess.</li></ol><b>Next lesson:</b> Monday at 18:00.",
+ "ua": {
+ "datehuman": "19 грудня 2026",
+ "lead": "Урок-повторення: ви називали симптоми з пам'яті, без жодних списків слів, а потім вивчили нову конструкцію рівня B2, щоб припускати, чому людина захворіла: <i>She might have eaten ice cream outside.</i> Під кінець ви вже вживали її самостійно і додавали пораду з <i>should</i>. А ще ми багато говорили: про заняття вашої доньки з тренування пам'яті, різдвяні покупки й пакування подарунків.",
+ "focus": FOCUS_I_UA,
+ "level": {"overall": 1.3, "label": "A2+",
+   "skills": [("Розмова з людьми", 1.4, "A2+"), ("Словниковий запас", 2, "B1"), ("Граматика", 0.9, "A2"), ("Плавність", 1.3, "A2+"), ("Аудіювання (носії)", 1.1, "A2+")],
+   "note": "Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителем. Сьогодні було більше вільної розмови (сім'я, плани на Різдво), і ви спробували конструкцію рівня B2."},
+ "speed": {"wpm": 70, "fillers": "багато", "fillgoal": 8, "real": 70, "share": 35,
+   "note": "Приблизно. У вільній розмові ви часто зупинялися, щоб знайти слово (<i>uh… uh…</i>), здебільшого перед іменниками: <i>presents, family members, memorize</i>.",
+   "tip": "<b>Не зупиняйтеся через одне слово.</b> Якщо слово не приходить, скажіть інакше: <i>the paper for presents</i> замість того, щоб чекати на <i>wrapping paper</i>."},
+ "better": [
+   "<b>Нова конструкція — самостійно:</b> <i>She might have eaten ice cream outside.</i> · <i>He might have walked outside without a hat.</i>",
+   "<b>Симптоми з пам'яті:</b> <i>toothache, an upset stomach, an allergy, the flu, a rash, tissues</i> — без списку на екрані.",
+   "<b>Ви самі запитали про артикль:</b> <i>He has an upset stomach — чи потрібен an?</i> Чудова увага до граматики.",
+   "<b>Ви виправили себе:</b> <i>they help him… them, them.</i> · <i>very good… very well.</i>"],
+ "well": [
+   "<b>Ви розповідаєте довгі історії:</b> ваша донька може <i>memorize 70 or 80 pictures from 100</i>.",
+   "<b>Ви розповідаєте про плани:</b> <i>I'm going to go shopping with my little girl. We're going to buy presents for all members of our family.</i>",
+   "<b>Ви даєте поради:</b> <i>She should use a special spray and drink tea with honey. And should see a dentist.</i>",
+   "<b>Ви питаєте про нові слова в контексті:</b> <i>dripping, chilly, shivering, wet</i>."],
+ "did": [
+   "<b>Розминка:</b> планування зустрічей на наступний тиждень; <i>work</i> чи <i>job</i>; <i>How's your sore throat? — It's got better. For sure.</i>",
+   "<b>Сім'я і мрії:</b> заняття з тренування пам'яті, <i>memorize, numbers</i>; <i>I want them to be people of the world</i>; <i>I expect you to…</i>",
+   "<b>Різдво:</b> <i>wrap up presents, wrapping paper, family members, every person</i>; <i>spend / make a fortune, wealth, wealthy</i>; <i>Hold your horses! Easy, tiger!</i>",
+   "<b>Повторення без підказок:</b> <i>toothache, a runny / dripping nose, an allergy, an upset stomach, a high fever, a headache, an earache, a sore throat, feel chilly, shiver, a rash, skin turns red</i>; екстремальні прикметники <i>huge, furious, exhausted, starving, freezing, tiny, soaking wet</i>.",
+   "<b>Чому вони захворіли? Що їм робити?</b> Картинки: <i>She might have eaten…</i> + <i>She should take a painkiller / make an appointment / use drops</i>; <i>book, schedule, reschedule, miss an appointment; rehearsal</i>; <i>wind / wind</i>."],
+ "errors": _err("ua"),
+ "checktip": "Припускаєте про минуле? <i>She <b>might have</b> + 3-тя форма</i>: <i>might have eaten, may have worked</i>.",
+ "rules": _RULES19["ua"],
+ "extra": [("Домашнє завдання", "<ul><li>🩺 <a href='" + _HW19 + "'>Health: чому вони захворіли? (might have + should)</a> — приблизно 30 хвилин</li><li>📖 <a href='../lessons/outcomes-9-1/all/practice.html'>Тренажер: Outcomes 9.1, сторінка 80</a></li><li>🇵🇹 <a href='../lessons/words/all/en-pt.html'>Англійська – португальська – українська: закономірності в словах</a></li></ul>")],
+ "next": "<b>До понеділка:</b><ol><li>Виконайте <a href='" + _HW19 + "'>домашнє завдання</a>: слова на слух, симптоми, <i>might have + 3-тя форма</i>, порада з <i>should</i>, ваші історії за картинками.</li><li>Пройдіть <a href='../lessons/outcomes-9-1/all/practice.html'>тренажер за сторінкою 80</a> і промовте речення вголос.</li><li>Перегляньте <a href='../lessons/words/all/en-pt.html'>англо-португальські закономірності</a> і знайдіть 5 слів, які можна вгадати.</li></ol><b>Наступний урок:</b> понеділок о 18:00."
+ }
+})
