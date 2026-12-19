@@ -9,7 +9,9 @@ K, HINT, WHY = {}, {}, {}
 e = lambda s: H.escape(s, quote=True)
 HW = "hw.html"
 
-VOC = [("Feeling ill", ["You poor thing!", "I feel weak and tired.", "My muscles ache.", "Take it easy.", "Get well soon!", "Bless you!"]),
+VOC = [("Health problems", ["an allergy /ˈælədʒi/", "asthma /ˈæsmə/", "the flu /fluː/", "hay fever /ˈheɪ ˌfiːvə/", "a headache /ˈhedeɪk/", "a nosebleed /ˈnəʊzbliːd/", "a sore throat /ˌsɔː ˈθrəʊt/", "a temperature /ˈtemprətʃə/", "an upset stomach /ˌʌpset ˈstʌmək/"]),
+       ("Symptoms", ["sneeze /sniːz/", "a rash /ræʃ/", "get out of breath /breθ/", "cough /kɒf/", "my whole body aches /eɪks/", "lose my appetite /ˈæpɪtaɪt/", "swallow /ˈswɒləʊ/", "lose my voice", "sweat /swet/"]),
+       ("Feeling ill", ["You poor thing!", "I feel weak and tired.", "My muscles ache.", "Take it easy.", "Get well soon!", "Bless you!"]),
        ("Giving advice", ["You should + verb", "You ought to + verb", "Why don't you + verb?", "Maybe you should…", "That's not a bad idea.", "It might work for you."]),
        ("Questions", ["Are you OK?", "Have you been to the doctor's?", "Are you taking anything for it?"])]
 
@@ -22,31 +24,51 @@ def gaps(prefix, items, w=150):
     return rows
 
 S = []
-S.append(("1", '<div class="bsec">Warm-up</div>'
- '<p class="ins"><b class="x">1</b>How are you feeling today? Talk to your teacher. <span class="ua">Як ви сьогодні почуваєтеся? Розкажіть учительці.</span></p>'
- '<div class="card">💬 <i>I\'m feeling much better, thanks. · I\'ve still got a bit of a cough. · I still feel a bit under the weather. · I\'ve got a sore throat / a blocked nose.</i></div>'
- + ta("w1", "Today I…", 60)))
-S.append(("2", '<div class="bsec">Read and listen · Sounds</div>'
- '<p class="ins"><b class="x">2</b>We do Steps 1 and 2 of your homework together. Listen first, then read aloud with the voice. '
- '<span class="ua">Робимо разом кроки 1 і 2 домашки: спочатку слухаємо, потім читаємо вголос разом із голосом.</span></p>'
- '<p class="ins">👉 <a href="%s" target="_blank"><b>Open Homework 9.1 — Steps 1 and 2</b></a></p>' % HW
- + '<div class="card">💡 <b>ch</b> = [k]: <i>stomach, ache</i> · <b>-ture</b> = /tʃə/: <i>temperature</i> · <b>th</b> = /θ/: <i>throat, breath</i></div>'))
-A3 = [("I've got a terrible head___.", "ache", "Голова — з ache.", "headache."),
-      ("I've got a ___ in my kidney.", "pain", "kidney ache не кажуть.", "a pain in my kidney."),
-      ("Ouch! I've got a sharp ___ in my knee.", "pain", "sharp — характер болю.", "a sharp pain."),
-      ("My whole body ___s. I think it's the flu.", "ache", "Тут дієслово.", "my body aches.")]
+IMG = "img/"
+PICS = [("a", "an inhaler"), ("b", "a cat"), ("c", "flowers"), ("d", "a thermometer"), ("e", "some aspirin"), ("f", "honey & lemon"), ("g", "oysters"), ("h", "a bed"), ("i", "tissues")]
+BOX = ["an allergy", "asthma", "the flu", "hay fever", "a headache", "a nosebleed", "a sore throat", "a temperature", "an upset stomach"]
+ANS1 = {"a": ["asthma"], "b": ["an allergy", "asthma"], "c": ["hay fever", "an allergy"], "d": ["a temperature"], "e": ["a headache"], "f": ["a sore throat"], "g": ["an upset stomach"], "h": ["the flu"], "i": ["a nosebleed", "hay fever", "the flu"]}
+WHY1 = {"a": "an inhaler helps you breathe → asthma", "b": "cats often cause allergies", "c": "flowers / pollen cause hay fever", "d": "a thermometer measures temperature", "e": "aspirin helps with the pain", "f": "honey and lemon help a sore throat", "g": "oysters can cause an upset stomach", "h": "you stay in bed when you have the flu", "i": "tissues help you clean the blood from a nosebleed"}
+grid = ""
+for l, name in PICS:
+    k = "v1_" + l; K[k] = ANS1[l]; HINT[k] = "З чим пов'язаний цей предмет? Що лікує або що викликає?"; WHY[k] = WHY1[l]
+    grid += '<div class="pic"><img src="%spic_%s.jpg" alt="%s">%s%s</div>' % (IMG, l, e(name), sel(k, BOX, 170), fb(k))
+S.append(("1", '<img class="hero" src="%shero.jpg" alt="Under the weather">' % IMG +
+ '<div class="bsec">Vocabulary · Illnesses and health problems</div>'
+ '<p class="ins"><b class="x">1</b>Match the health problems in the box to the pictures (a–i) they relate to.</p>'
+ '<div class="box">' + " · ".join(BOX) + '</div><div class="pics">' + grid + '</div>' + ctl("v1")))
+S.append(("2", '<div class="bsec">Explain your choices</div>'
+ '<p class="ins"><b class="x">2</b>Work in pairs. Compare your answers and explain your choices. <span class="ua">Поясніть свій вибір учительці.</span></p>'
+ '<div class="card">💬 <i>The inhaler <b>has to do with</b> asthma, because… · Flowers <b>relate to</b> hay fever, because…</i></div>' + ta("x2", "a — asthma, because…", 60)))
+S.append(("3", '<div class="bsec">Discuss</div>'
+ '<p class="ins"><b class="x">3</b>Work in groups. Discuss the questions.</p>'
+ '<p class="ins">• Which of the health problems in Exercise 1 do you think is the most / least serious? Why?</p>' + ta("x3a", "", 44) +
+ '<p class="ins">• Do you know anyone who suffers from hay fever, asthma or an allergy? How does it affect them?</p>' + ta("x3b", "", 44) +
+ '<p class="ins">• Can you remember the last time you had any of the other health problems in the box?</p>' + ta("x3c", "", 44)))
+SYM = [("It happens every spring. It's horrible. <b>My eyes get red and sore</b> and I <b>sneeze</b> all the time.", "hay fever"),
+       ("I think it's because of something I ate. <b>I was sick</b> three times last night – and I still feel awful today.", "an upset stomach"),
+       ("If I eat any kind of chocolate, I <b>get a horrible red rash</b> all over my body.", "an allergy"),
+       ("I <b>get out of breath</b> very easily and I <b>cough</b> a lot at night.", "asthma"),
+       ("I've had it all morning. I <b>can't concentrate on</b> anything. I took some aspirin earlier, but they <b>didn't work</b>.", "a headache"),
+       ("I feel awful. I've got a temperature, my <b>whole body aches</b>, I've got a horrible cough and I've <b>lost my appetite</b>.", "the flu"),
+       ("It hurts when I <b>swallow</b> – and I'm <b>losing my voice</b> as well.", "a sore throat"),
+       ("I sometimes just suddenly get them. I don't know why. On bad days, they can <b>last</b> for up to 20 minutes!", "a nosebleed"),
+       ("It was 38 degrees the last time I checked. I feel hot and cold and I'm <b>sweating</b> a lot as well.", "a temperature")]
 rows = ""
-for n, (t, a, h, w) in enumerate(A3, 1):
-    k = "a3_%d" % n; K[k] = [a]; HINT[k] = h; WHY[k] = w
-    p = t.split("___"); rows += '<div class="row">%d. %s%s%s%s</div>' % (n, e(p[0]), sel(k, ["ache", "pain"], 100), e(p[1]), fb(k))
-S.append(("3", '<div class="bsec">Quick check · ache or pain?</div><p class="ins"><b class="x">3</b>Choose <b>ache</b> or <b>pain</b>.</p>' + rows + ctl("a3")))
-
+for n, (t, a) in enumerate(SYM, 1):
+    k = "v4_%d" % n; K[k] = [a]; HINT[k] = "Знайдіть ключові слова, виділені жирним."; WHY[k] = a
+    rows += '<div class="row">%d %s<br>%s%s</div>' % (n, t, sel(k, BOX, 190), fb(k))
+S.append(("4", '<div class="bsec">Symptoms</div>'
+ '<p class="ins"><b class="x">4</b>Check you understand the words and phrases in bold. Then match the symptoms to a health problem in Exercise 1.</p>' + rows + ctl("v4")))
+S.append(("5", '<div class="bsec">Explain, act or draw</div>'
+ '<p class="ins"><b class="x">5</b>Work in pairs. <b>Student A:</b> close your book. <b>Student B:</b> explain, act or draw five of the words / phrases in bold from Exercise 4. <b>Student A:</b> guess the word or phrase. Then change roles.</p>'
+ '<div class="card">B: <i>This means you don\'t want to eat, you don\'t feel hungry.</i><br>A: <i>I\'ve lost my appetite.</i><br>B: <i>Right.</i></div>'))
 # Ex 6
 qs = ["What problems do they have?", "What extra information do you hear about the problems?", "What advice are they given?", "Do they take the advice?"]
 rows = '<table class="t6"><tr><th></th><th>Conversation 1</th><th>Conversation 2</th></tr>' + "".join(
     '<tr><td>%d %s</td><td>%s</td><td>%s</td></tr>' % (i, e(q), ta("l6_%da" % i, "", 40), ta("l6_%db" % i, "", 40)) for i, q in enumerate(qs, 1)) + '</table>'
-S.append(("4", '<div class="bsec">Listening</div>'
- '<p class="ins"><b class="x">4</b>🎧 Listen to two conversations where people talk about how they are feeling. Answer the questions for each conversation. Short notes are OK. '
+S.append(("6", '<div class="bsec">Listening</div>'
+ '<p class="ins"><b class="x">6</b>🎧 Listen to two conversations where people talk about how they are feeling. Answer the questions for each conversation. Short notes are OK. '
  '<span class="ua">Послухайте два діалоги (аудіо вмикає вчителька). Коротко дайте відповідь для кожного діалогу.</span></p>' + rows))
 # Ex 7
 L7 = [("Oh no! ___. Are you sure it's not just a cold?", ["you poor thing"], "Співчуття: «бідненька!» — три слова, перше you.", "You poor thing! — Бідненька!"),
@@ -60,14 +82,14 @@ L7 = [("Oh no! ___. Are you sure it's not just a cold?", ["you poor thing"], "С
 rows = "".join('<p class="sub">%s</p>' % s + gaps("l7", L7[i:i + 4], 200).replace('class="row"', 'class="row"') if False else "" for i, s in [])
 K7 = {}
 r1 = gaps("l7", L7, 200)
-S.append(("5", '<div class="bsec">Listen again</div>'
- '<p class="ins"><b class="x">5</b>🎧 Listen again and complete the sentences with <b>three words</b> in each space. Contractions like <i>don\'t</i> count as one word. '
+S.append(("7", '<div class="bsec">Listen again</div>'
+ '<p class="ins"><b class="x">7</b>🎧 Listen again and complete the sentences with <b>three words</b> in each space. Contractions like <i>don\'t</i> count as one word. '
  '<span class="ua">Послухайте ще раз і допишіть по три слова. Речення 1–4 — діалог 1, 5–8 — діалог 2.</span></p>' + r1 + ctl("l7")))
 # Ex 8
-S.append(("6", '<div class="bsec">Grammar · Giving advice</div>'
+S.append(("8", '<div class="bsec">Grammar · Giving advice</div>'
  '<div class="card"><b>Giving advice</b><br>We use three main structures to give advice — to say what we think is the best thing to do. They all mean basically the same thing.<br><br>'
  '🔹 <b>You should</b> + verb · 🔹 <b>You ought to</b> + verb · 🔹 <b>Why don\'t you</b> + verb?<br><span class="ua">should — без to · ought — з to · Maybe… робить пораду м\'якшою</span></div>'
- '<p class="ins"><b class="x">6</b>Complete the sentences from the conversations with one word in each space. The first letters are given.</p>'
+ '<p class="ins"><b class="x">8</b>Complete the sentences from the conversations with one word in each space. The first letters are given.</p>'
  + gaps("g8", [("1 Maybe you s___ go home and get some rest.", ["should", "hould"], "Пізніше в боксі: you s… + verb.", "should + verb, без to."),
                ("2 W___ get some sunglasses to protect your eyes a bit?", ["why don't you", "hy don't you", "why do not you"], "Три слова: W… d… y…?", "Why don't you…? — м'яка порада."),
                ("3 Maybe you o___ try it.", ["ought to", "ught to"], "Два слова: o… t…", "ought to + verb.")], 170) + ctl("g8")))
@@ -84,13 +106,13 @@ N9 = [("1 That leg looks really bad! I think you ___ see a doctor about that.", 
       ("8a A: It's not right, the way he talks to you. You ___ to complain about it.", ["ought"], "Далі стоїть to.", "ought to complain."),
       ("8b B: I know I ___, but I'm worried everything will just take longer if I do.", ["should"], "«Я знаю, що мені слід».", "I know I should."),
       ("8c A: Well, if you feel like that, why don't ___ just change your doctor?", ["you"], "Why don't … ?", "why don't you…?")]
-S.append(("7", '<div class="bsec">Practice · advice</div>'
- '<p class="ins"><b class="x">7</b>Complete the sentences with one word in each space. <span class="ua">Підказка: дивіться, що стоїть праворуч від пропуску. «__ to» → ought; «__ + дієслово» → should; «__ you…?» → why don\'t.</span></p>'
+S.append(("9", '<div class="bsec">Practice · advice</div>'
+ '<p class="ins"><b class="x">9</b>Complete the sentences with one word in each space. <span class="ua">Підказка: дивіться, що стоїть праворуч від пропуску. «__ to» → ought; «__ + дієслово» → should; «__ you…?» → why don\'t.</span></p>'
  + gaps("g9", N9, 110) + ctl("g9")))
 # Ex 10
 P10 = ["I'm really unfit.", "I'm really tired. I'm not sleeping well at the moment.", "I feel quite depressed for some reason.", "My knee really hurts.", "I'm really worried about my exams.", "My parents don't give me enough money."]
-S.append(("8", '<div class="bsec">You are the doctor</div>'
- '<p class="ins"><b class="x">8</b>Decide what advice to give in each situation. Use a different structure each time. <span class="ua">Дайте пораду в кожній ситуації — щоразу іншою конструкцією.</span></p>'
+S.append(("10", '<div class="bsec">You are the doctor</div>'
+ '<p class="ins"><b class="x">10</b>Decide what advice to give in each situation. Use a different structure each time. <span class="ua">Дайте пораду в кожній ситуації — щоразу іншою конструкцією.</span></p>'
  + "".join('<p class="ins"><span class="q">%d</span>%s</p>%s' % (i, e(p), ta("a10_%d" % i, "You should… / Why don't you…?", 44)) for i, p in enumerate(P10, 1))))
 # Ex 11–12
 AN = {"a": "Yes. The doctor gave me some tablets the other day.", "b": "No, not really. I've got a terrible headache.", "c": "No, not yet, but I've got an appointment this afternoon.",
@@ -101,22 +123,22 @@ rows = ""
 for letter, q in M11:
     k = "m11_" + letter; K[k] = [q]; HINT[k] = "Подумайте: це відповідь про самопочуття, про лікаря чи про ліки?"; WHY[k] = "✓ " + q
     rows += '<div class="row"><b>%s</b> %s<br>%s%s</div>' % (letter, e(AN[letter]), sel(k, Q11, 300), fb(k))
-S.append(("9", '<div class="bsec">Developing conversations · Common questions about illness</div>'
+S.append(("11", '<div class="bsec">Developing conversations · Common questions about illness</div>'
  '<div class="card">When someone isn\'t very well, we often ask them common fixed questions. Usually the answers people give are also quite fixed.</div>'
- '<p class="ins"><b class="x">9</b><b>A</b> Match each question (1–3) with two possible answers (a–f). <span class="ua">До кожного питання — дві відповіді.</span></p>'
+ '<p class="ins"><b class="x">11</b>Match each question (1–3) with two possible answers (a–f). <span class="ua">До кожного питання — дві відповіді.</span></p>'
  + rows + ctl("m11") +
- '<p class="ins"><b>B</b> Think of one more possible answer to each question. <span class="ua">Придумайте ще одну відповідь до кожного питання — про себе.</span></p>'
+ '<p class="ins"><b class="x">12</b>Work in pairs. Think of two more possible answers to each question. — Think of one more possible answer to each question. <span class="ua">Придумайте ще одну відповідь до кожного питання — про себе.</span></p>'
  + "".join('<p class="ins">%s</p>%s' % (e(q), ta("b12_%d" % i, "", 40)) for i, q in enumerate(Q11, 1))))
 # Ex 13–14
-S.append(("10", '<div class="bsec">Conversation practice</div>'
- '<p class="ins"><b class="x">10</b>Imagine you have a health problem. Decide how serious it is, what the symptoms are, if you\'ve been to the doctor\'s or taken anything for it. Then role-play with your teacher. Start with: <i>Are you OK?</i> Then change roles. '
+S.append(("13", '<div class="bsec">Conversation practice</div>'
+ '<p class="ins"><b class="x">13–14</b>Imagine you have a health problem. Decide how serious it is, what the symptoms are, if you\'ve been to the doctor\'s or taken anything for it. Then role-play with your teacher. Start with: <i>Are you OK?</i> Then change roles. '
  '<span class="ua">Уявіть, що у вас проблема зі здоров\'ям. Подумайте: наскільки серйозно, які симптоми, чи були в лікаря, чи щось приймаєте. Потім рольова гра з учителькою, а далі міняємося ролями.</span></p>'
  '<div class="card"><b>Plan</b><br>A: <i>Are you OK?</i> → B: problem + symptoms<br>A: <i>Have you been to the doctor\'s? Are you taking anything for it?</i><br>A: advice — <i>should / ought to / why don\'t you</i> → B: <i>That\'s not a bad idea… / Maybe you\'re right.</i><br>A: <i>Take it easy. Get well soon!</i></div>'
  + ta("r13", "My problem: … Symptoms: … Doctor? … Taking anything? …", 70)
  + '<div style="margin-top:20px">%s</div>' % (SELF % "Я можу розпитати, що в людини болить, і дати пораду: should, ought to, why don't you.")))
 
 JS = r"""document.head.insertAdjacentHTML("beforeend",`<style>
-.card{background:#effafa;border:1.5px dashed #3fa9ad;border-radius:8px;padding:10px 14px;margin:12px 0}
+.hero{width:100%;border-radius:10px;margin:0 0 10px}.box{border:1.5px solid #c8c9cb;border-radius:6px;padding:8px 12px;margin:8px 0;font-size:15.5px}.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:640px){.pics{grid-template-columns:repeat(2,1fr)}}.pic{background:#fff;border:1px solid #e3e8e8;border-radius:8px;padding:6px;text-align:center}.pic img{width:100%;max-height:150px;object-fit:contain}.pic select{width:100%!important}.card{background:#effafa;border:1.5px dashed #3fa9ad;border-radius:8px;padding:10px 14px;margin:12px 0}
 table.t6{width:100%;border-collapse:collapse;margin:8px 0}table.t6 td,table.t6 th{border:1px solid #dfe8e8;padding:6px;vertical-align:top;font-size:15px}table.t6 th{background:#e6f4f4}
 textarea.g{overflow:hidden;resize:vertical;width:100%}
 </style>`);
@@ -127,8 +149,8 @@ function grow(t){t.style.height="auto";t.style.height=Math.max(t.scrollHeight+2,
 document.addEventListener("input",e=>{if(e.target.tagName==="TEXTAREA")grow(e.target)});
 window.afterFill=()=>{document.querySelectorAll("textarea.g").forEach(grow)};
 """.replace("__HINT__", json.dumps(HINT, ensure_ascii=False)).replace("__WHY__", json.dumps(WHY, ensure_ascii=False))
-SK = {"a3": "vocabulary", "l7": "listening", "g8": "grammar:Giving advice", "g9": "grammar:Giving advice", "m11": "speaking"}
-html = page("9.1", "Under the weather", "LESSON", "Я можу розпитати, як людина почувається, і дати пораду.",
+SK = {"v1": "vocabulary", "v4": "vocabulary", "l7": "listening", "g8": "grammar:Giving advice", "g9": "grammar:Giving advice", "m11": "speaking"}
+html = page("9.1", "Under the weather", "LESSON", "Я можу описати проблеми зі здоров'ям, розпитати, як людина почувається, і дати пораду.",
             "Outcomes Pre-int 9.1 Under the weather · Lesson 19.12", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=JS, skills=SK)
 UA = [(">Check<", ">Перевірити<"), ("Next step", "Наступний крок"), ("Send to my teacher", "Надіслати вчительці"), ("Well done", "Чудово"),
       ("Vocabulary of this lesson", "Слова цього уроку"), ("click to hide / show", "натисніть, щоб сховати / показати"), ("Try again", "Спробуйте ще раз"),
