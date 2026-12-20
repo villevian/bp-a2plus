@@ -93,16 +93,16 @@ P.append(sec("s6", "CAN / CAN’T", "4 min",
 
 P.append(sec("s7", "5 · Roleplay 1: Maryna orders boxes (she = customer)", "8 min",
   '<p><b>Your information — Student B, book p. 116 (you are Eco Boxes):</b></p><ul>'
-  '<li>SUB01 small salad and sushi box: two colours — <b>white and yellow</b>, price <b>€5</b> (25 units) · €20 per 100</li>'
-  '<li>SUB02 big salad and sushi box: two colours — <b>white and yellow</b>, price <b>€7</b> (20 units) · €30 per 100</li>'
-  '<li>Tell her: you only have <b>yellow</b> boxes in stock · delivery <b>€5</b> for orders under €50, <b>free</b> over €50 · delivery time <b>three working days</b> (so: not tomorrow).</li>'
+  '<li>SUB01 small salad and sushi box: two colours — <b>white and yellow</b>, price <b>£5</b> (25 units) · £20 per 100</li>'
+  '<li>SUB02 big salad and sushi box: two colours — <b>white and yellow</b>, price <b>£7</b> (20 units) · £30 per 100</li>'
+  '<li>Tell her: you only have <b>yellow</b> boxes in stock · delivery <b>£5</b> for orders under £50, <b>free</b> over £50 · delivery time <b>three working days</b> (so: not tomorrow).</li>'
   '<li>Ask: her name and company name; quantities and colours.</li>'
-  '<li>Her order (yellow instead of white): 100 small = €20 · 200 big = €60 → <b>total €80, delivery free</b>.</li></ul>',
+  '<li>Her order (yellow instead of white): 100 small = £20 · 200 big = £60 → <b>total £80, delivery free</b>.</li></ul>',
   T("Now it’s real. You are Maryna from BrightCode. You need food boxes for the New Year party. Phone Eco Boxes — I am Eco Boxes. Ring ring!") +
   T("Eco Boxes. Valentyna speaking. How can I help you?") + S("Hello, this is Maryna from BrightCode. I’d like to order some salad and sushi boxes.") +
   T("Of course. Do you have the product reference numbers?") + S("Yes, SUB01 and SUB02. How much are…?") +
   N("Let her lead. Give the information only when she asks. Make her ask about colours, price, delivery, total. Then say: <i>I’m very sorry, we only have yellow boxes in stock.</i> and <i>I’m very sorry, we can’t deliver tomorrow. Delivery time is three working days.</i>") +
-  T("So that’s 100 small yellow boxes and 200 big yellow boxes. That’s €80 in total, and delivery is free of charge. Certainly, I’ll put your order on the system.") +
+  T("So that’s 100 small yellow boxes and 200 big yellow boxes. That’s £80 in total, and delivery is free of charge. Certainly, I’ll put your order on the system.") +
   N("After: she reads her notes. Praise 2 good phrases, correct 1–2 mistakes only.")))
 
 P.append(sec("s8", "5 · Roleplay 2: Maryna works for Eco Boxes (she = salesperson)", "7 min",
