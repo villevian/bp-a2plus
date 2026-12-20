@@ -31,16 +31,16 @@ P.append(sec("s0", "0 · Hello + warm-up: your homework", "6 min",
   T("Today we continue with BrightCode and the party. Today you call a company and order boxes on the phone. A phone call in English is difficult — so we learn the phrases first.")))
 
 P.append(sec("s1", "1 · Lead-in: an order form", "6 min",
-  '<table class="f"><tr><td>ORDER NUMBER</td><td>' + A("¹ DG-4471") + '</td></tr><tr><td>CUSTOMER NAME</td><td>Donaldson Group</td></tr>'
-  '<tr><td>COMPANY ADDRESS</td><td>' + A("³ 25 Park Street, Manchester M1 4BT") + '</td></tr><tr><td>CUSTOMER REFERENCE NUMBER</td><td>CR88510765V</td></tr>'
-  '<tr><td>PRODUCT</td><td>Green one-litre bottles</td></tr><tr><td>PRODUCT CODE NUMBER</td><td>' + A("⁵ GB-1000-G") + '</td></tr><tr><td>QUANTITY</td><td>250</td></tr></table>'
-  '<p class="hint">You are Student B. The book’s page 118 is not in our files — use these values (spell them letter by letter).</p>',
+  '<table class="f"><tr><td>ORDER NUMBER</td><td>' + A("¹ S342091BE") + '</td></tr><tr><td>CUSTOMER NAME</td><td>Donaldson Group</td></tr>'
+  '<tr><td>COMPANY ADDRESS</td><td>' + A("³ 187 High Street, Burham") + '</td></tr><tr><td>CUSTOMER REFERENCE NUMBER</td><td>CR88510765V</td></tr>'
+  '<tr><td>PRODUCT</td><td>Green one-litre bottles</td></tr><tr><td>PRODUCT CODE NUMBER</td><td>' + A("⁵ GB100463Y") + '</td></tr><tr><td>QUANTITY</td><td>250</td></tr></table>'
+  '<p class="hint">You are Student B (book p. 118). Your form also has gaps 2, 4, 6 — ask her: <i>What’s the customer name? What’s the customer reference number? How many do you need?</i> → Donaldson Group · CR88510765V · 250.</p>',
   T("Look at the order form. Some information is missing — 1, 3 and 5. I have the information. Ask me questions.") +
   N("If she is stuck, point at the speech bubbles: <i>What’s the order number?</i>") + S("What’s the order number?") +
-  T("It’s D-G, four-four-seven-one.") + S("Can you repeat, please?") +
-  T("Sure. D — G — four, four, seven, one.") +
-  N("Spell the address slowly: <i>twenty-five Park Street, P-A-R-K, Manchester, M-one, four-B-T.</i> Encourage <b>Can you spell that, please?</b> — she needs it in the listening.") +
-  T("Good! Do you fill in forms like this at BrightCode? Who places orders in your company?")))
+  T("It’s S-3-4-2-0-9-1-B-E.") + S("Can you repeat, please?") +
+  T("Sure. S — three, four, two, oh, nine, one — B — E.") +
+  N("Spell the address slowly: <i>one-eight-seven High Street, Burham — B-U-R-H-A-M.</i> Code: <i>G-B-one-zero-zero-four-six-three-Y</i>. Encourage <b>Can you spell that, please?</b> — she needs it in the listening.") +
+  T("Now I ask you: What’s the customer name? What’s the customer reference number? How many do you need?") + S("Donaldson Group… CR88510765V… 250.") + T("Good! Do you fill in forms like this at BrightCode? Who places orders in your company?")))
 
 P.append(sec("s2", "2A · Listening: an order by phone (2.01)", "8 min",
   '<p>Eco Boxes catalogue: Small box TGB01 · Medium box TGB02 · Big box TGB03 — two colours.</p><ol>'
@@ -92,26 +92,28 @@ P.append(sec("s6", "CAN / CAN’T", "4 min",
   N("Watch for <i>*She cans</i>, <i>*can to deliver</i> — can + verb, no -s, no to.")))
 
 P.append(sec("s7", "5 · Roleplay 1: Maryna orders boxes (she = customer)", "8 min",
-  '<p><b>Your information (Eco Boxes) — page 116 is not in our files, use this:</b></p><ul>'
-  '<li>SUB01 small salad and sushi box: colours <b>black and clear</b>, price <b>£5</b> (25 units) · £20 per 100</li>'
-  '<li>SUB02 big salad and sushi box: colours <b>black and clear</b>, price <b>£6</b> (20 units) · £30 per 100</li>'
-  '<li>No white boxes. Delivery £6 under £40, free over £40. Delivery tomorrow — <b>no</b>, Wednesday is possible.</li>'
-  '<li>Her order (black instead of white): 100 small = 4 × £5 = £20 · 200 big = 10 × £6 = £60 → <b>total £80, delivery free</b>.</li></ul>',
+  '<p><b>Your information — Student B, book p. 116 (you are Eco Boxes):</b></p><ul>'
+  '<li>SUB01 small salad and sushi box: two colours — <b>white and yellow</b>, price <b>€5</b> (25 units) · €20 per 100</li>'
+  '<li>SUB02 big salad and sushi box: two colours — <b>white and yellow</b>, price <b>€7</b> (20 units) · €30 per 100</li>'
+  '<li>Tell her: you only have <b>yellow</b> boxes in stock · delivery <b>€5</b> for orders under €50, <b>free</b> over €50 · delivery time <b>three working days</b> (so: not tomorrow).</li>'
+  '<li>Ask: her name and company name; quantities and colours.</li>'
+  '<li>Her order (yellow instead of white): 100 small = €20 · 200 big = €60 → <b>total €80, delivery free</b>.</li></ul>',
   T("Now it’s real. You are Maryna from BrightCode. You need food boxes for the New Year party. Phone Eco Boxes — I am Eco Boxes. Ring ring!") +
   T("Eco Boxes. Valentyna speaking. How can I help you?") + S("Hello, this is Maryna from BrightCode. I’d like to order some salad and sushi boxes.") +
   T("Of course. Do you have the product reference numbers?") + S("Yes, SUB01 and SUB02. How much are…?") +
-  N("Let her lead. Give the information only when she asks. Make her ask about colours, price, delivery, total. Then say: <i>I’m very sorry, we can’t deliver tomorrow. We can deliver on Wednesday.</i>") +
-  T("So that’s 100 small black boxes and 200 big black boxes. Certainly, I’ll put your order on the system.") +
+  N("Let her lead. Give the information only when she asks. Make her ask about colours, price, delivery, total. Then say: <i>I’m very sorry, we only have yellow boxes in stock.</i> and <i>I’m very sorry, we can’t deliver tomorrow. Delivery time is three working days.</i>") +
+  T("So that’s 100 small yellow boxes and 200 big yellow boxes. That’s €80 in total, and delivery is free of charge. Certainly, I’ll put your order on the system.") +
   N("After: she reads her notes. Praise 2 good phrases, correct 1–2 mistakes only.")))
 
 P.append(sec("s8", "5 · Roleplay 2: Maryna works for Eco Boxes (she = salesperson)", "7 min",
-  '<p><b>You are the customer:</b> Oksana, Kyiv Coffee Lab. You want <b>200 white sandwich boxes (SAB01)</b> and <b>100 white burger boxes (BBB03)</b>, delivery <b>tomorrow</b>.</p>'
-  '<p>She must tell you: only <b>blue</b> in stock · delivery £6 under £40, free over £40 · two working days.</p>'
-  '<p>Sample total: 200 sandwich = 10 × £4 = £40 · 100 burger = 5 × £6 = £30 → £70, delivery free.</p>',
+  '<p><b>You are the customer (book p. 116):</b> invent a name and company, e.g. <b>Oksana, Kyiv Coffee Lab</b>. You would like <b>500 white sandwich boxes</b> and <b>1,000 white burger boxes</b>.</p>'
+  '<p>You want to know: the prices, colours and delivery cost · the total cost · if you can have the delivery <b>in two days</b>.</p>'
+  '<p>She must tell you: only <b>blue</b> boxes in stock · delivery £6 under £40, free over £40 · delivery time two working days (→ yes, in two days).</p>'
+  '<p>Total (price per 100): 500 sandwich = 5 × £17.50 = £87.50 · 1,000 burger = 10 × £22.50 = £225 → <b>£312.50, delivery free</b>.</p>',
   T("Now we change. You work for Eco Boxes. I am the customer. Answer the phone!") + S("Eco Boxes. Maryna speaking. How can I help you?") +
-  T("Hello! I’d like to order some sandwich boxes and burger boxes. White, please.") +
+  T("Hello! I’d like to order 500 sandwich boxes and 1,000 burger boxes. White, please. Can I have the delivery in two days?") +
   N("She needs to ask your name and company (make her spell: <i>Can you spell that, please?</i>), quantities and colours — and say <b>Sorry, we only have blue boxes in stock</b> and <b>We can’t deliver tomorrow, delivery is two working days.</b>") +
-  T("How much is that in total?") + S("It’s £70. Delivery is free of charge.") + T("Great, thank you. Goodbye!")))
+  T("How much is that in total?") + S("It’s £312.50. Delivery is free of charge.") + T("Great, thank you. Goodbye!")))
 
 P.append(sec("s9", "Wrap-up + homework", "2 min",
   '<p>Self-assessment: I can place a simple order on the phone. 🙂 / ☹️</p>',
@@ -134,7 +136,7 @@ footer{text-align:center;color:#77787b;font-size:12px;padding:20px}</style></hea
 <nav>__NAV__</nav><main><div class="ov"><b>Aim:</b> by the end Maryna can <b>place a simple order on the phone</b>: say what she wants, ask about prices, colours, delivery and the total, and react to “Sorry, we can’t”.
 Grammar: <b>can / can’t</b>; recycling How much / How many. Soft skill: <b>check details on the phone</b> (spell names, repeat numbers).<br>
 <b>Plan:</b> warm-up homework 6 · 1 Lead-in 6 · 2A 8 · 2B 7 · 3 8 · 4 4 · can 4 · Roleplay 1 8 · Roleplay 2 7 · wrap-up 2 = 60 min.<br>
-<b>Audio:</b> original book tracks 2.01 and 2.02 (Drive players on her page). <b>Not in our files:</b> book pages 116 and 118 (Student B) — the values below are ours.</div>
+<b>Audio:</b> original book tracks 2.01 and 2.02 (Drive players on her page). Student B information: book pp. 116 and 118 (in the steps below).</div>
 __BODY__</main><footer>Valentyna Hordiienko · Middle Learning Architect</footer></body></html>"""
 open(os.path.join(OUT, "2-2.html"), "w").write(HTML.replace("__URL__", URL).replace("__NAV__", nav).replace("__BODY__", "".join(P)))
 ip = os.path.join(OUT, "index.html")
