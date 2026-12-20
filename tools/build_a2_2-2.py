@@ -5,7 +5,7 @@ Answers follow the book audioscript (Igor Mazur, Polka Café). UA hints for Mary
 Usage: python3 build_a2_2-2.py LESSON_DIR [STUDENT_CODE] -> LESSON_DIR/all/lesson.html
 """
 import sys, os
-from bp_page import page, fb, sel, inp, ta, ctl, SELF
+from bp_page import page, fb, sel, inp, ta, ctl, radios, SELF
 from vocab_a2 import lesson
 import vcard
 ROOT = sys.argv[1]; CODE = sys.argv[2] if len(sys.argv) > 2 else ""
@@ -46,7 +46,7 @@ for i, (_, a) in enumerate(I2): K["l2a_%d" % (i + 1)] = [a]
 s2 = ('<div class="bsec">Listening <span class="sub">An order by phone</span></div><p class="ins"><b class="x">2</b><b>A</b> Look at the catalogue for Eco Boxes and listen to a phone call. '
       'What information does the customer need from Eco Boxes? ' + ua("Подивись каталог і послухай дзвінок. Що клієнт хоче дізнатися в Eco Boxes? Yes — питає, No — не питає.") + '</p>'
       + ECO + aud(A201, "2.01", "An order by phone") +
-      "".join('<div class="row">%d %s %s%s</div>' % (i + 1, t, sel("l2a_%d" % (i + 1), ["Yes", "No"], 80), fb("l2a_%d" % (i + 1))) for i, (t, _) in enumerate(I2)) + ctl("l2a"))
+      "".join('<div class="row">%d %s %s%s</div>' % (i + 1, t, radios("l2a_%d" % (i + 1), [("Yes", "Yes"), ("No", "No")]), fb("l2a_%d" % (i + 1))) for i, (t, _) in enumerate(I2)) + ctl("l2a", "chkRad"))
 
 # 2B Listen again — choose the correct option
 P2 = [("Small Box", "TGB01", ["£2.50", "£2.60"], "£2.50"), ("Medium Box", "TGB02", ["£2.00", "£3.00"], "£3.00"), ("Big Box", "TGB03", ["£2.00", "£3.00"], "£2.00"),
@@ -55,11 +55,11 @@ P2 = [("Small Box", "TGB01", ["£2.50", "£2.60"], "£2.50"), ("Medium Box", "TG
 rows = ""
 for i, (a, b, o, ans) in enumerate(P2):
     K["l2b_%d" % (i + 1)] = [ans]
-    rows += '<tr><td><i>%s</i></td><td><i>%s</i> <sup>%d</sup> %s%s</td></tr>' % (a, b, i + 1, sel("l2b_%d" % (i + 1), o, 170), fb("l2b_%d" % (i + 1)))
+    rows += '<tr><td><i>%s</i></td><td><i>%s</i> <sup>%d</sup> %s%s</td></tr>' % (a, b, i + 1, radios("l2b_%d" % (i + 1), [(x, x) for x in o]), fb("l2b_%d" % (i + 1)))
 rows += '<tr><td><i>Delivery</i></td><td><i>free of charge</i></td></tr>'
 s3 = ('<div class="bsec">Listening</div><p class="ins"><b class="x">2</b><b>B</b> Listen again. Choose the correct option (1–8) below. '
       + ua("Послухай ще раз і обери правильний варіант: ціна, кольори, кількість, дата, сума.") + '</p>' + aud(A201, "2.01", "An order by phone") +
-      '<table class="price"><tr><th colspan="2">PRODUCT PRICES</th></tr>' + rows + '</table>' + ctl("l2b"))
+      '<table class="price"><tr><th colspan="2">PRODUCT PRICES</th></tr>' + rows + '</table>' + ctl("l2b", "chkRad"))
 
 # 3 Vocabulary — complete the phrases (audio 2.02)
 Q3 = [("Eco Boxes. Laura ___ . How can I help you?", ["speaking"]), ("I’d like to ___ some of your new takeaway boxes.", ["order"]),
@@ -81,7 +81,7 @@ PH4 = ["Eco Boxes. Laura speaking. How can I help you?", "I’d like to order so
 for i, a in enumerate(A4): K["c4_%d" % (i + 1)] = [a]
 s5 = ('<div class="bsec">Vocabulary</div><p class="ins"><b class="x">4</b>Categorise the phrases in Exercise 3. Write <i>customer</i> (C) or <i>salesperson</i> (S). '
       + ua("Хто це каже: клієнт (C) чи продавець (S)?") + '</p>' +
-      "".join('<div class="row">%d %s %s%s</div>' % (i + 1, sel("c4_%d" % (i + 1), ["C", "S"], 60), p, fb("c4_%d" % (i + 1))) for i, p in enumerate(PH4)) + ctl("c4") +
+      "".join('<div class="row">%d %s %s%s</div>' % (i + 1, radios("c4_%d" % (i + 1), [("C", "C"), ("S", "S")]), p, fb("c4_%d" % (i + 1))) for i, p in enumerate(PH4)) + ctl("c4", "chkRad") +
       '<p class="hint" style="margin-top:10px">🔤 Pronunciation bank, page 96: /iː/, /ɪ/ and /aɪ/ — <i>need · deliver · price</i></p>')
 
 # CAN / CAN'T box (book page 21)
