@@ -237,6 +237,21 @@ VOCAB = [
    ("employable", "затребуваний на ринку праці", "having the skills that employers want", "English makes you more employable.", ["employability"]),
   ]),
  ]),
+("2.2", "Placing orders on the phone", [
+  ("An order by phone", [
+   ("Eco Boxes. Laura speaking.", "Eco Boxes. Лора слухає.", "how you answer the phone at work", "Eco Boxes. Laura speaking. How can I help you?", ["How can I help you?"]),
+   ("I’d like to order …", "Я хотіла б замовити …", "a polite way to say what you want", "I’d like to order some takeaway boxes.", ["I’d like to …"]),
+   ("a product reference number", "артикул, номер товару", "the number of a product in a catalogue", "Do you have the product reference numbers?", ["a catalogue"]),
+   ("How much is / are …?", "Скільки коштує / коштують …?", "a question about price", "How much are the three boxes?", ["How much does delivery cost?"]),
+   ("free of charge", "безкоштовно", "you don’t pay for it", "Delivery is free of charge for orders over £100.", ["a delivery charge"]),
+   ("I’m very sorry, we can’t.", "Мені дуже шкода, ми не можемо.", "a polite ‘no’", "I’m very sorry, we can’t. We don’t have any in stock.", ["Sorry, we can’t."]),
+   ("put the order on the system", "внести замовлення в систему", "save the order in the company computer", "Certainly, I’ll put your order on the system.", ["Certainly."]),
+   ("How much is that in total?", "Скільки це разом?", "a question about the full price", "How much is that in total? — £250.", ["the total cost"]),
+  ]),
+  ("can / can’t", [
+   ("can / can’t", "можу, можемо / не можу, не можемо", "something is possible / not possible", "We can deliver on Monday. We can’t deliver today.", ["Can you …? — Yes, we can. / Sorry, we can’t."]),
+  ]),
+ ]),
 ]
 
 def lesson(num):
