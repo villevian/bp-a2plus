@@ -123,7 +123,9 @@ XJS = r"""document.head.insertAdjacentHTML("beforeend",`<style>.ua{display:block
 .eco{margin:10px 0;overflow-x:auto}.eh{font-weight:700;font-size:17px;margin-bottom:4px}.eh span{color:#e6a817}
 .cat{border-collapse:collapse;font-size:14.5px;background:#fbfbe9}.cat th{background:#e9ecc8;font-size:12px;text-transform:uppercase;padding:5px 8px;border:1px solid #888}.cat td{padding:5px 8px;border:1px solid #888}
 .price{border-collapse:collapse;margin:10px 0;border:2px solid #4f9be8}.price th{text-align:left;color:#2a5fb0;padding:6px 12px}.price td{padding:5px 12px;border-top:1px solid #dde5f0}</style>`);"""
-secs = [("1", s1), ("2A", s2), ("2B", s3), ("3", s4), ("4", s5), ("can", s6), ("5·1", s7), ("5·2", s8)]
+XJS = XJS + r"""(function(){function go(){var h=(location.hash||"").slice(1);if(!h)return;var b=document.querySelector('[data-s="'+h+'"]');if(b&&typeof goStep==="function")goStep(b);else if(b)b.click();}
+if(document.readyState!=="loading")setTimeout(go,300);else document.addEventListener("DOMContentLoaded",function(){setTimeout(go,300)});window.addEventListener("hashchange",go);})();"""
+secs =[("1", s1), ("2A", s2), ("2B", s3), ("3", s4), ("4", s5), ("can", s6), ("5·1", s7), ("5·2", s8)]
 SK = {"l2a": "listening", "l2b": "listening", "v3": "vocabulary", "c4": "vocabulary"}
 h_ = page("2.2", "Placing orders on the phone", "LESSON", "Learners can place a simple order on the phone.", "BP A2 2.2 Placing orders on the phone · Lesson", CODE, secs, K, VOC,
           acc=ACC, acc2=ACC2, dark=DARK, grad2=GR2, footer="Business Partner A2, Unit 2 (pp. 20–21) · audio 2.01, 2.02 © Pearson 2020. ", extra_js=VJS + XJS, skills=SK)

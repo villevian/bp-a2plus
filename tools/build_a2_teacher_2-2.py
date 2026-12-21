@@ -12,8 +12,16 @@ def T(s): return '<div class="t"><b>T:</b> %s</div>' % s
 def S(s): return '<div class="s"><b>M:</b> <i>%s</i></div>' % s
 def N(s): return '<div class="n">👉 %s</div>' % s
 def A(s): return '<span class="a">%s</span>' % s
+BASE = "https://villevian.github.io/bp-maryna/"
+def L(path, label): return '<a class="go" href="%s%s" target="_blank">▶ %s</a>' % (BASE, path, label)
+LS = {"s0": L("feedback/2026-12-17.html", "Feedback 17.12 (focus)") + L("lessons/2-1/all/hw-17.html", "Her homework 17.12 (Slack, task 5)"),
+      "s1": L("lessons/2-2/all/lesson.html#s1", "Lesson 2.2 · step 1"), "s2": L("lessons/2-2/all/lesson.html#s2", "Lesson · 2A"),
+      "s3": L("lessons/2-2/all/lesson.html#s3", "Lesson · 2B"), "s4": L("lessons/2-2/all/lesson.html#s4", "Lesson · 3"),
+      "s5": L("lessons/2-2/all/lesson.html#s5", "Lesson · 4"), "s6": L("lessons/2-2/all/lesson.html#s6", "Lesson · can / can’t"),
+      "s7": L("lessons/2-2/all/lesson.html#s7", "Lesson · Roleplay 1"), "s8": L("lessons/2-2/all/lesson.html#s8", "Lesson · Roleplay 2"),
+      "s9": L("lessons/2-2/all/hw.html", "Homework 2.2 (send after the lesson)")}
 def sec(sid, title, mins, student, script):
-    return ('<section id="%s"><h2>%s <span class="tm">⏱ %s</span></h2><div class="sv"><div class="lab">Student’s page — answers filled in</div>%s</div>'
+    return ('<section id="%s"><h2>%s <span class="tm">⏱ %s</span></h2>' + '<div class="links">' + LS.get(sid, "") + '</div>' + '<div class="sv"><div class="lab">Student’s page — answers filled in</div>%s</div>'
             '<div class="sc"><div class="lab">Script</div>%s</div></section>') % (sid, title, mins, student, script)
 
 P = []
@@ -141,7 +149,7 @@ main{max-width:980px;margin:0 auto;padding:16px}section{background:#fff;border:1
 h2{margin:0 0 10px;font-size:20px;color:#2a5fb0}.tm{font-size:14px;color:#6d6e70;font-weight:400}.lab{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:#6d6e70;margin-bottom:6px}
 .sv{background:#f4f8fd;border-left:4px solid #3b7dd8;padding:10px 14px;border-radius:6px}.sc{margin-top:12px}.a{background:#d9f2e1;color:#14532d;font-weight:600;padding:0 5px;border-radius:4px}
 .t{margin:6px 0}.s{margin:4px 0 4px 18px;color:#2a5fb0}.n{margin:8px 0;padding:6px 10px;background:#fff8e1;border-radius:6px;font-size:14.5px}
-.f{border-collapse:collapse}.f td{padding:4px 10px;border-bottom:1px solid #dde5f0}.hint{color:#6d6e70;font-size:14px}.r{margin:8px 0;padding:6px 10px;background:#eaf7ee;border-radius:6px;font-size:14.5px}.ov{background:#fff;border:1px solid #dde3ec;border-radius:12px;padding:12px 18px}
+.f{border-collapse:collapse}.f td{padding:4px 10px;border-bottom:1px solid #dde5f0}.hint{color:#6d6e70;font-size:14px}.links{margin:0 0 10px}.go{display:inline-block;margin:0 8px 6px 0;padding:6px 12px;border-radius:16px;background:#2a5fb0;color:#fff;text-decoration:none;font-size:14px}.go:hover{background:#3b7dd8}.r{margin:8px 0;padding:6px 10px;background:#eaf7ee;border-radius:6px;font-size:14.5px}.ov{background:#fff;border:1px solid #dde3ec;border-radius:12px;padding:12px 18px}
 footer{text-align:center;color:#77787b;font-size:12px;padding:20px}</style></head><body>
 <header><h1>2.2 Placing orders on the phone · Teacher’s Book</h1><p>Business Partner A2 · 60 minutes · <a style="color:#fff" href="__URL__" target="_blank">open the student’s lesson ↗</a></p></header>
 <nav>__NAV__</nav><main><div class="ov"><b>Aim:</b> by the end Maryna can <b>place a simple order on the phone</b>: say what she wants, ask about prices, colours, delivery and the total, and react to “Sorry, we can’t”.
