@@ -16,8 +16,10 @@ def ua(t): return '<span class="ua">🇺🇦 %s</span>' % t
 K = {}
 A201 = "1YmJxbYX_oUF6QHLwZjYbGEZYVbJwY2BO"; A202 = "1IiegazNlAXi0P007hT3sQKRzwINybOnH"
 def aud(fid, n, title):
-    return ('<div class="aud"><b>🔊 %s</b> %s<br><iframe src="https://drive.google.com/file/d/%s/preview" allow="autoplay" '
-            'style="width:100%%;max-width:520px;height:64px;border:0;border-radius:6px;background:#f1f3f7"></iframe></div>') % (n, title, fid)
+    loc = "../audio/%s.mp3" % n.replace(".", "-")
+    ifr = ('<iframe src="https://drive.google.com/file/d/%s/preview" allow="autoplay" style="width:100%%;max-width:520px;height:96px;border:0;border-radius:8px"></iframe>' % fid).replace('"', "&quot;")
+    return ('<div class="aud"><b>🔊 %s</b> %s<br><audio controls preload="metadata" src="%s" style="width:100%%;max-width:520px;margin-top:6px" '
+            'onerror="this.outerHTML=this.dataset.f" data-f="%s"></audio></div>') % (n, title, loc, ifr)
 
 # 1 Lead-in — order form (Student A); teacher = Student B (info in Teacher's Book)
 FORM = [("ORDER NUMBER", None), ("CUSTOMER NAME", "Donaldson Group"), ("COMPANY ADDRESS", None), ("CUSTOMER REFERENCE NUMBER", "CR88510765V"),
@@ -115,6 +117,7 @@ s8 = ('<div class="bsec">Speaking</div><p class="ins"><b class="x">5</b>Roleplay
 
 XJS = r"""document.head.insertAdjacentHTML("beforeend",`<style>.ua{display:block;font-size:14px;color:#6d6e70;font-weight:400;margin-top:2px}
 .card{border:1px solid #d6dbe4;border-radius:10px;padding:10px 14px;background:#fff;margin:10px 0}.row .fb{display:inline!important;margin:0 4px}
+.row .opt,.price .opt{display:inline-flex;align-items:center;gap:4px;margin:0 14px 0 6px}.row .opt input,.price .opt input{margin:0}
 .role{border-radius:8px;padding:10px 14px;margin:8px 0}.role ul{margin:6px 0 0 18px;padding:0}.r1{background:#e3eefb}.r2{background:#eaf7ee}.aud{margin:10px 0}
 .form{border-collapse:collapse;margin:10px 0;background:#f4f8fd;border-top:3px solid #3b7dd8;min-width:min(560px,100%)}.form td{padding:6px 12px;border-bottom:1px solid #dde5f0}.form .fl{color:#3b7dd8;font-size:13px;letter-spacing:.3px}
 .eco{margin:10px 0;overflow-x:auto}.eh{font-weight:700;font-size:17px;margin-bottom:4px}.eh span{color:#e6a817}

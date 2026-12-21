@@ -47,8 +47,8 @@ s2 = ('<div class="bsec">Vocabulary</div><p class="ins"><b class="x">2</b>Match 
 
 # 3 Listening — 2.01 again, new task: details you check on the phone (spelling, numbers, the problem)
 A201 = "1YmJxbYX_oUF6QHLwZjYbGEZYVbJwY2BO"
-AUD = ('<div class="aud"><b>🔊 2.01</b> An order by phone (from our lesson)<br><iframe src="https://drive.google.com/file/d/%s/preview" allow="autoplay" '
-       'style="width:100%%;max-width:520px;height:64px;border:0;border-radius:6px;background:#f1f3f7"></iframe></div>') % A201
+AUD = ('<div class="aud"><b>🔊 2.01</b> An order by phone (from our lesson)<br><audio controls preload="metadata" src="../audio/2-01.mp3" style="width:100%%;max-width:520px;margin-top:6px" '
+       'onerror="this.outerHTML=this.dataset.f" data-f="%s"></audio></div>') % ('<iframe src="https://drive.google.com/file/d/%s/preview" allow="autoplay" style="width:100%%;max-width:520px;height:96px;border:0;border-radius:8px"></iframe>' % A201).replace('"', "&quot;")
 L3 = [("The customer’s surname: ", ["Mazur"], 120), ("The name of the café: ", ["Polka", "Polka Café", "Polka Cafe"], 120),
       ("His customer reference number (CRN): ", ["19-00-01-36-78", "1900013678", "19 00 01 36 78", "19-00-01-36-78."], 170), ("The total cost: £", ["115", "115.00"], 70)]
 for i, (_, a, _) in enumerate(L3): K["l_%d" % (i + 1)] = a
@@ -134,6 +134,7 @@ XJS = VJS + ("window.HINTS=%s;" % json.dumps(H, ensure_ascii=False)) + r"""docum
 .call{border:1px solid #d6dbe4;border-radius:12px;padding:10px 16px;background:#fff;line-height:2.2}.ln .la{color:#2a5fb0}.ln .ma{color:#1e7a46}
 .sys{border:1px solid #c8d3e3;border-radius:10px;overflow:hidden;margin:10px 0;max-width:640px}.sh{background:#2a5fb0;color:#fff;padding:6px 12px;font-weight:600;font-size:14px}
 .sys table{border-collapse:collapse;width:100%}.sys td{padding:6px 12px;border-top:1px solid #e3e8f0;font-size:15px}.sys td:first-child{color:#6d6e70;width:110px}.nt{color:#b45309;font-size:13px}
+.row .opt{display:inline-flex;align-items:center;gap:4px;margin:0 14px 0 6px}.row .opt input{margin:0}
 .match2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:760px){.match2{grid-template-columns:1fr}}.mh{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:#6d6e70;margin:4px 0}.mq,.ma{padding:7px 10px;margin:6px 0;border-radius:8px;background:#fff;border:1px solid #d6dbe4}.ma{background:#f4f8fd}.mq input{text-align:center;text-transform:uppercase;font-weight:700}
 .fbl{display:block;margin:0 0 14px;padding:10px 14px;border-radius:10px;background:#fff7e6;border:1.5px solid #f0c36d;color:#7a4b00;text-decoration:none}.fbl:hover{background:#ffefcc}
 .slack{border-left:4px solid #4a154b;background:#faf7fb;padding:8px 12px;border-radius:6px;margin:8px 0}</style>`);"""
