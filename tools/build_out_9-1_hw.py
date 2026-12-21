@@ -123,9 +123,10 @@ D7 = [[('A', 'Hi, how are you?'), ('B', 'Not very well, actually. I think I have
 def dlg_html(n, lines):
     return '<div class="dlg7"><button class="tts2" type="button" data-d="%d">▶ Conversation %d</button></div>' % (n, n)
 script7 = "".join('<p style="margin:2px 0"><b>%s:</b> %s</p>' % (w, e(t)) for w, t in D7[0]) + '<hr>' + "".join('<p style="margin:2px 0"><b>%s:</b> %s</p>' % (w, e(t)) for w, t in D7[1])
-AUD7 = ('<div class="card">' + dlg_html(1, D7[0]) + dlg_html(2, D7[1]) +
-        '<button class="tts" type="button" onclick="speechSynthesis.cancel()" style="margin-left:6px">■ Stop</button>'
-        ' <label style="font-size:14px;margin-left:8px">speed <select id="r7" style="font:inherit;font-size:14px"><option value="0.8">slow</option><option value="0.9" selected>normal</option><option value="1">fast</option></select></label></div>')
+AUD7 = ('<div class="card">'
+        '<p style="margin:4px 0"><b>Conversation 1</b></p><audio controls preload="none" src="../audio/track53-1.mp3" style="width:100%"></audio>'
+        '<p style="margin:10px 0 4px"><b>Conversation 2</b></p><audio controls preload="none" src="../audio/track53-2.mp3" style="width:100%"></audio>'
+        '<label style="font-size:14px;display:block;margin-top:8px">speed <select id="r7" onchange="document.querySelectorAll(\'audio\').forEach(x=>x.playbackRate=+this.value)" style="font:inherit;font-size:14px"><option value="0.85">slow</option><option value="1" selected>normal</option></select></label></div>')
 ANS7 = ("<b>Conversation 1:</b> flu (maybe a cold) · has had it for a few days, feels weak and tired, muscles ache · advice: go home and get some rest · yes, she’ll go home.<br>"
         "<b>Conversation 2:</b> hay fever (an allergy) · every year when the sun comes out, keeps sneezing, eyes are sore · takes pills from the chemist’s; advice: wear sunglasses · maybe — only if things get really bad.")
 # ---------- 7 before class ----------
@@ -133,7 +134,7 @@ L7 = ["What problems do they have?", "What extra information do you hear about t
 rows = "".join('<p class="ins"><span class="q">%d</span>%s</p>%s' % (i, e(q), ta("l7_%d" % i, "Conversation 1: …  Conversation 2: …", 52)) for i, q in enumerate(L7, 1))
 S.append(("7", '<div class="bsec">Before our next lesson</div>'
  '<p class="ins"><b class="x">7</b>Listen to two conversations where people talk about how they are feeling (Outcomes, track 53). Answer the questions for each conversation. Short notes are OK. '
- '<span class="ua">Послухайте два діалоги про самопочуття (Outcomes, трек 53). Натисніть ▶ — діалог читають два голоси. Слухайте двічі; текст відкривайте лише після відповідей. Дайте короткі відповіді для кожного діалогу. З цього почнемо наступний урок: listening і як давати поради.</span></p>'
+ '<span class="ua">Послухайте два діалоги про самопочуття (Outcomes, трек 53). Натисніть ▶. Слухайте двічі; текст відкривайте лише після відповідей. Дайте короткі відповіді для кожного діалогу. З цього почнемо наступний урок: listening і як давати поради.</span></p>'
  + AUD7 + rows + '<button class="btn l" onclick="model(\'m7s\')" style="margin-top:8px">📄 Open the text (after listening)</button><div class="model" id="m7s">' + script7 + '</div>'
  + ' <button class="btn l" onclick="model(\'m7a\')" style="margin-top:8px">Show answers</button><div class="model" id="m7a">' + ANS7 + '</div>'
  + '<div style="margin-top:20px">%s</div>' % (SELF % "Я можу розказати, що в мене болить, і правильно вимовляю слова headache, throat, temperature, stomach. Наскільки впевнено?")))
