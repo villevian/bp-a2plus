@@ -45,25 +45,6 @@ s2 = ('<div class="bsec">Vocabulary</div><p class="ins"><b class="x">2</b>Match 
       + ua("Знайди відповідь до кожного питання і впиши її літеру: 1 → …") + '</p>'
       '<div class="match2"><div><div class="mh">Questions</div>' + LEFT + '</div><div><div class="mh">Answers</div>' + RIGHT + '</div></div>' + ctl("b"))
 
-# 3 Listening — 2.01 again, new task: details you check on the phone (spelling, numbers, the problem)
-A201 = "1YmJxbYX_oUF6QHLwZjYbGEZYVbJwY2BO"
-AUD = ('<div class="aud"><b>🔊 2.01</b> An order by phone (from our lesson)<br><audio controls preload="metadata" src="../audio/2-01.mp3" style="width:100%%;max-width:520px;margin-top:6px" '
-       'onerror="this.outerHTML=this.dataset.f" data-f="%s"></audio></div>') % ('<iframe src="https://drive.google.com/file/d/%s/preview" allow="autoplay" style="width:100%%;max-width:520px;height:96px;border:0;border-radius:8px"></iframe>' % A201).replace('"', "&quot;")
-L3 = [("The customer’s surname: ", ["Mazur"], 120), ("The name of the café: ", ["Polka", "Polka Café", "Polka Cafe"], 120),
-      ("His customer reference number (CRN): ", ["19-00-01-36-78", "1900013678", "19 00 01 36 78", "19-00-01-36-78."], 170), ("The total cost: £", ["115", "115.00"], 70)]
-for i, (_, a, _) in enumerate(L3): K["l_%d" % (i + 1)] = a
-H["l"] = "Laura просить <b>spell</b> — слухай літери. Номер — це 5 пар цифр. Сума — у кінці дзвінка."
-LR = [("Why does Laura ask him to spell his name?", [("a", "Because she can’t hear him."), ("b", "Because she wants to write it correctly."), ("c", "Because he is new.")], "b"),
-      ("What is the problem with the order?", [("a", "The boxes are expensive."), ("b", "They don’t have any white boxes in stock."), ("c", "They can’t deliver to cafés.")], "b"),
-      ("What does Igor order in the end?", [("a", "only the natural boxes"), ("b", "only the white boxes"), ("c", "all three boxes")], "a")]
-for i, (_, _, a) in enumerate(LR): K["lr_%d" % (i + 1)] = [a]
-H["lr"] = "Послухай другу половину дзвінка: що Laura каже після <i>I’m very sorry, we can’t</i>?"
-s3l = ('<div class="bsec">Listening <span class="sub">Check the details</span></div><p class="ins"><b class="x">3</b>Listen to the call from our lesson again. '
-       'On the phone we check details: names, numbers, problems. Write the details (A) and choose the correct answer (B). '
-       + ua("Послухай дзвінок з уроку ще раз. A — впиши ім’я, назву, номер і суму. B — обери відповідь.") + '</p>' + AUD +
-       '<p class="ins"><b>A</b></p>' + "".join('<div class="row">%d %s%s%s</div>' % (i + 1, t, inp("l_%d" % (i + 1), w), fb("l_%d" % (i + 1))) for i, (t, _, w) in enumerate(L3)) + ctl("l") +
-       '<p class="ins" style="margin-top:14px"><b>B</b></p>' + "".join('<div class="row"><b>%d %s</b><br>%s%s</div>' % (i + 1, q, radios("lr_%d" % (i + 1), o), fb("lr_%d" % (i + 1))) for i, (q, o, _) in enumerate(LR)) + ctl("lr", "chkRad"))
-
 # 3 A new call (apply) — first letters
 CALL = [("Laura", "Eco Boxes. Laura s", "peaking", ". How can I help you?", ["peaking", "speaking"]),
         ("Maryna", "Hi, this is Maryna from BrightCode. I’d like to o", "rder", " some salad and sushi boxes for our New Year party.", ["rder", "order"]),
@@ -81,7 +62,7 @@ for i, (who, a, _, b, k) in enumerate(CALL):
     K["c_%d" % (i + 1)] = k
     rows += '<div class="ln"><b class="%s">%s:</b> %s%s%s%s</div>' % ("la" if who == "Laura" else "ma", who, a, inp("c_%d" % (i + 1), 90), b, fb("c_%d" % (i + 1)))
 H["c"] = "Перша літера вже є — допиши слово. Це фрази з вправи 3 уроку."
-s3 = ('<div class="bsec">Reading <span class="sub">Maryna calls Eco Boxes</span></div><p class="ins"><b class="x">4</b>🎄 BrightCode needs salad boxes for the New Year party. '
+s3 = ('<div class="bsec">Reading <span class="sub">Maryna calls Eco Boxes</span></div><p class="ins"><b class="x">3</b>🎄 BrightCode needs salad boxes for the New Year party. '
       'Maryna calls Eco Boxes. Complete the call — the first letter is there. ' + ua("Допиши слова в дзвінку. Потім прочитай дзвінок уголос двічі — один раз за Марину, один раз за Лору.") + '</p>'
       '<div class="call">' + rows + '</div>' + ctl("c"))
 
@@ -98,7 +79,7 @@ for i, it in enumerate(Q4):
         n += 1; k = "d_%d" % n; K[k] = a; t = t.replace("___", inp(k, 70) + fb(k), 1)
     rows += '<div class="row">%d %s</div>' % (i + 1, t)
 H["d"] = "Подивись на картку: ✅ = can, ❌ = can’t. У питанні <b>Can</b> стоїть на початку."
-s4 = ('<div class="bsec">Communicative grammar <span class="sub">can / can’t</span></div><p class="ins"><b class="x">5</b>Look at the Eco Boxes information. Complete with <i>can</i> or <i>can’t</i>. '
+s4 = ('<div class="bsec">Communicative grammar <span class="sub">can / can’t</span></div><p class="ins"><b class="x">4</b>Look at the Eco Boxes information. Complete with <i>can</i> or <i>can’t</i>. '
       + ua("✅ — можна, ❌ — не можна. can + дієслово без to і без -s.") + '</p>' + CARD + rows + ctl("d"))
 
 # 5 The order on the system (analyse) — true / false
@@ -111,17 +92,17 @@ Q5 = [("Maryna orders 300 boxes.", "T"), ("The boxes are white.", "F"), ("100 bi
       ("Maryna pays for delivery.", "F"), ("The boxes arrive on 24 December.", "T")]
 for i, (_, a) in enumerate(Q5): K["e_%d" % (i + 1)] = [a]
 H["e"] = "Порахуй: 100 + 200. Подивись рядки <b>Colour</b>, <b>Price</b>, <b>Delivery</b>."
-s5 = ('<div class="bsec">Reading</div><p class="ins"><b class="x">6</b>Read the order on the Eco Boxes system. True (T) or false (F)? '
+s5 = ('<div class="bsec">Reading</div><p class="ins"><b class="x">5</b>Read the order on the Eco Boxes system. True (T) or false (F)? '
       + ua("Прочитай замовлення в системі. Правда (T) чи ні (F)?") + '</p>' + SYS +
       "".join('<div class="row">%d %s &nbsp; %s%s</div>' % (i + 1, q, radios("e_%d" % (i + 1), [("T", "T"), ("F", "F")]), fb("e_%d" % (i + 1))) for i, (q, _) in enumerate(Q5)) + ctl("e", "chkRad"))
 
 # 6 Slack (create)
-s6 = ('<div class="bsec">Writing <span class="sub">Slack</span></div><p class="ins"><b class="x">7</b>You are Maryna. Write to Kateryna in <b>#office-party</b>: you called Eco Boxes and ordered the boxes. Write 4–5 sentences. '
-      + ua("Напиши Катерині: 1) що ти подзвонила в Eco Boxes; 2) що замовила і скільки; 3) що вони <b>can’t</b> (колір / доставка завтра); 4) коли доставка і скільки разом. Дані — у вправах 4 і 6.") + '</p>'
+s6 = ('<div class="bsec">Writing <span class="sub">Slack</span></div><p class="ins"><b class="x">6</b>You are Maryna. Write to Kateryna in <b>#office-party</b>: you called Eco Boxes and ordered the boxes. Write 4–5 sentences. '
+      + ua("Напиши Катерині: 1) що ти подзвонила в Eco Boxes; 2) що замовила і скільки; 3) що вони <b>can’t</b> (колір / доставка завтра); 4) коли доставка і скільки разом. Дані — у вправах 3 і 5.") + '</p>'
       '<div class="slack"><b>#office-party</b> · Kateryna: <i>Hi Maryna! Any news about the food boxes for the party? 🎄</i></div>' + ta("f6", "Hi Kateryna! I called Eco Boxes today …", 120) + AI)
 
 # 7 Voice message (create)
-s7 = ('<div class="bsec">Speaking <span class="sub">Voice message</span></div><p class="ins"><b class="x">8</b>Record a voice message (about 1 minute) and send it to your teacher in Telegram: '
+s7 = ('<div class="bsec">Speaking <span class="sub">Voice message</span></div><p class="ins"><b class="x">7</b>Record a voice message (about 1 minute) and send it to your teacher in Telegram: '
       'you are calling a shop to order something for the New Year (gifts, food, decorations…). Say what you would like, how many, and ask about the price, the delivery and the total. '
       + ua("Не читай з листка — говори своїми словами. Використай мінімум 4 фрази з уроку: I’d like to order… · How much…? · How many…? · Can you deliver by…? · How much is that in total?") + '</p>'
       '<div class="card">📌 Checklist: ☐ I’d like to order … ☐ How much …? ☐ Can you deliver by …? ☐ How much is that in total? ☐ Thank you. Goodbye!</div>' +
@@ -138,8 +119,8 @@ XJS = VJS + ("window.HINTS=%s;" % json.dumps(H, ensure_ascii=False)) + r"""docum
 .match2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:760px){.match2{grid-template-columns:1fr}}.mh{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:#6d6e70;margin:4px 0}.mq,.ma{padding:7px 10px;margin:6px 0;border-radius:8px;background:#fff;border:1px solid #d6dbe4}.ma{background:#f4f8fd}.mq input{text-align:center;text-transform:uppercase;font-weight:700}
 .fbl{display:block;margin:0 0 14px;padding:10px 14px;border-radius:10px;background:#fff7e6;border:1.5px solid #f0c36d;color:#7a4b00;text-decoration:none}.fbl:hover{background:#ffefcc}
 .slack{border-left:4px solid #4a154b;background:#faf7fb;padding:8px 12px;border-radius:6px;margin:8px 0}</style>`);"""
-secs = [("1", s1), ("2", s2), ("3", s3l), ("4", s3), ("5", s4), ("6", s5), ("7", s6), ("8", s7)]
-SK = {"a": "vocabulary", "b": "vocabulary", "l": "listening", "lr": "listening", "c": "vocabulary", "d": "grammar:can / can’t", "e": "reading"}
+secs = [("1", s1), ("2", s2), ("3", s3), ("4", s4), ("5", s5), ("6", s6), ("7", s7)]
+SK = {"a": "vocabulary", "b": "vocabulary", "c": "vocabulary", "d": "grammar:can / can’t", "e": "reading"}
 h = page("2.2", "Placing orders on the phone", "HOMEWORK", "Place an order on the phone and tell your team about it (Slack + voice message).",
          "BP A2 2.2 Placing orders on the phone · Homework", CODE, secs, K, VOC, acc=ACC, acc2=ACC2, dark=DARK, grad2=GR2, extra_js=XJS, skills=SK)
 os.makedirs(os.path.dirname(os.path.abspath(OUT)), exist_ok=True); open(OUT, "w").write(h); print("ok hw", len(h))
