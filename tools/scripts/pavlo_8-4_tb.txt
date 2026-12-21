@@ -1,0 +1,208 @@
+@open | Before you start · plan for 60 minutes
+Note: Time plan: Homework 8.3 check 5 min · 1 Lead-in 3 · 2A Guess words 5 · 2B Listening (gist) 4 · 2C Listening (gaps) 5 · 3 Questions and answers 6 · 4 Online call 6 · 5 Good answers 6 · 6 Prepare 7 · 7 Interview role-play 10 · Wrap-up 3.
+Note: Through-line: 8.2 ShopFlow chose candidates; 8.3 Serhii joined ShopFlow and wrote his profile. Today ShopFlow interviews Emily online for the QA engineer job, and at the end Pavlo has his own online interview with Tom for one more Junior C# Developer job. In 8.5 he changes sides and is the interviewer.
+Note: This lesson is very real for Pavlo: he is looking for a junior C# role. Use his "About myself" text from the 8.3 homework in Steps 6 and 7 – the homework said "On Monday we'll work on it part by part".
+Note: If time is short, shorten Step 4B or Step 5B, but always do Step 7 (the interview) before the end.
+Note: Pavlo is on "ви" in Ukrainian. If you switch to Ukrainian, use "ви".
+Note: Audio: Step 2B/2C plays lessons/8-4/audio/8-4-2b.mp3 (AI Studio, Tom + Emily). If there is no player on the page, read the dialogue yourself – the full script is under Step 2B.
+You: Hello Pavlo! How are you today? How was your weekend?
+Pavlo: (Hello! I'm fine, thank you. My weekend was good / quiet / busy…)
+You: Great. Before the new lesson, let's look at your homework for 8.3. Did you practise "About myself" with ChatGPT?
+Pavlo: (Yes, I did. / Yes, I have. It asked me eight questions.)
+You: Which mistakes did ChatGPT find? Tell me one or two.
+Pavlo: (It said I used Present Perfect with "in 2022" – I should say "I worked in 2022". / I forgot "the" in "the job market".)
+You: Very good – that's exactly the rule: a finished time, Past Simple. And your Slack message to your former teammate – what did you ask them?
+Pavlo: (I asked them to write a recommendation on my LinkedIn profile.)
+Note: Keep the homework check short (about 5 minutes). Praise one good sentence from his voice message or Slack DM, then move on.
+You: Thank you. Now let's open lesson 8.4 – "Work skills: A job interview". Today you will learn to answer typical interview questions with good examples and to deal with problems on a video call. At the end you will have an online interview with me at ShopFlow.
+
+@after l1 | Step 1 · Lead-in (3 min)
+You: Pavlo, have you ever had a job interview online – on Zoom, Google Meet or Teams?
+Pavlo: (Yes, I have. I've had two or three online interviews this year. / No, not yet.)
+You: What was easy and what was difficult?
+Pavlo: (It was easy to talk from home. It was difficult to understand the interviewer when the connection was bad.)
+You: Look at the questions in the box. Which one is the most difficult for you? Why?
+Pavlo: ("What is your weakness?" – because I don't know what to say. / "Tell me about yourself" – it's long.)
+You: That's normal – most people find these difficult. Today we'll make a good answer for each of them. First, ShopFlow is hiring again: they need a QA engineer, and the interview is online.
+@fill l1 | I've had two online interviews this year. It was easy to talk from home, but it was difficult when the connection was bad. The most difficult question for me is "What is your weakness?" because I don't know what to say.
+
+@after s2 | Step 2A · Guess from context (5 min)
+You: Read about the interview at ShopFlow. Don't translate yet – what do you think each word in bold means? Tell me in English or in simple words.
+You: Number 1 – "Emily applied for the QA engineer job. She sent her CV." So "apply for" means…?
+Pavlo: (Send your CV because you want the job.)
+You: Exactly. Number 2 – the interviewer. Who is it?
+Pavlo: (The person who asks the questions – Tom.)
+You: Number 3 – strength. She always finds small bugs. Is it good or bad?
+Pavlo: (Good. Something she does very well.)
+You: And number 4 – weakness?
+Pavlo: (Something she doesn't do well. A bad side.)
+You: Number 5 – challenge and deadline. "200 bugs and only one week before the deadline."
+Pavlo: (A challenge is a difficult situation. A deadline is the last day to finish the work.)
+You: Number 6 – "She dealt with it: she made a list…" What did she do with the problem?
+Pavlo: (She solved it. "Deal with" – вирішити, справитися.)
+You: Number 7 – "I think you're on mute." What's the problem?
+Pavlo: (Her microphone is off. Tom can't hear her.)
+You: Number 8 – breaking up, connection.
+Pavlo: (The sound stops and starts. The internet is bad.)
+You: And 9 – "Karen will get back to you on Friday."
+Pavlo: (She will call or write to her on Friday with an answer. The next step – what happens after.)
+You: Now open "Check" under each sentence – were you right?
+Note: If he guesses wrong, don't give the answer at once: point to the words around it ("she sent her CV", "he asks the questions", "Tom can't hear her").
+@fill c2_0 | send my CV because I want the job
+@fill c2_1 | the person who asks the questions
+@fill c2_2 | something you do very well
+@fill c2_3 | something you don't do very well
+@fill c2_4 | a difficult situation · the last day to finish the work
+@fill c2_5 | solved the problem
+@fill c2_6 | the microphone is off
+@fill c2_7 | the sound stops and starts · the internet
+@fill c2_8 | call or write later with an answer · what happens after
+
+@after v2a | Step 2B · Listening once (4 min)
+You: Now you will hear an online interview. Tom, the team lead at ShopFlow, talks to Emily on a video call. First read the five questions. … Ready? Listen once, without stopping, and choose the answers.
+Note: Press ▶ on the player once. If there is no player, read the script below: Tom's lines in your normal voice, Emily's a bit higher, and make a short silence before "Emily? Sorry, I can't hear you."
+You: Let's check. What job is the interview for?
+Pavlo: (A QA engineer.)
+You: What was the problem at the start of the call?
+Pavlo: (Tom's voice was breaking up. He moved closer to the router.)
+You: Good. What is Emily's biggest strength?
+Pavlo: (Attention to detail. She found a bug on the payment page.)
+You: Did her team release on time?
+Pavlo: (Yes, they did.)
+You: And what is the next step?
+Pavlo: (Karen from HR will get back to her on Friday. Then a test task.)
+Answers: 1 a QA engineer · 2 Tom's voice is breaking up. · 3 attention to detail · 4 Yes, they released on time. · 5 Karen will get back to her on Friday.
+Note: Script: Tom: Hi Emily, it's Tom from ShopFlow. Can you hear me? Emily: Hi Tom! Sorry, can you say that again? Your voice is breaking up. Tom: Is that better? I've moved closer to the router. Emily: Yes, much better. I can hear you well now. Tom: Great. Thanks for joining the call. I'm the team lead here. So, let's start. Tell me about yourself. Emily: Sure. I'm a QA engineer. I've worked in testing for four years. Right now I work for a travel app in Austin, and I'm responsible for testing the mobile app. Tom: Why did you apply for this job? Emily: Because I want to work in e-commerce, and I like your apps. I've used ShopFlow many times. And I want to learn automated testing. Tom: OK. What are your strengths? Emily: I think my biggest strength is attention to detail. For example, last month I found a bug on the payment page before the release. So our customers didn't lose any money. Tom: Nice. And what is your weakness? Emily: Well, sometimes I spend too much time on small things. So now I plan my day, and I check the deadline first. Tom: Good. Tell me about a challenge. How did you deal with it? … Tom: Emily? Sorry, I can't hear you. I think you're on mute. Emily: Oh, sorry! Can you hear me now? Tom: Yes, now I can. Emily: OK. Last year we had a big release, and we found two hundred bugs one week before the deadline. I made a list, I talked to the developers every morning, and we fixed the most important bugs first. And we released on time. Tom: That's a great example. Do you have any questions for us? Emily: Yes. What does a typical day look like for a QA engineer at ShopFlow? Tom: Good question. You test new features with the developers, and we have a short stand-up every morning. Emily: Sounds great. Thank you. And what's the next step? Tom: Karen from HR will get back to you on Friday. Then you'll do a short test task. Emily: Perfect. Thank you for your time, Tom. Tom: Thank you, Emily. Have a nice day!
+
+@after v2 | Step 2C · Listening for exact words (5 min)
+You: Now listen again. This time you can pause. Complete the sentences from memory – there is no word box. One word in each gap.
+Note: Pause after each answer Emily gives, so he has time to write. Then check together with the Check button.
+You: Let's check. Number 1?
+Pavlo: (breaking – "Your voice is breaking up.")
+You: Number 3 – "I've … in testing for four years." Why "I've worked" and not "I worked"?
+Pavlo: (Because she still works in testing – up to now, Present Perfect.)
+You: Exactly. And look at the challenge story: "we had", "I made a list", "we fixed" – which tense?
+Pavlo: (Past Simple – it's a story with a time: last year.)
+Answers: 1 breaking · 2 joining · 3 worked · 4 responsible · 5 apply · 6 strength · 7 spend · 8 deal · 9 first · 10 mute · 11 step · 12 back
+You: Very good. Emily answered every question with an example. Let's see how her answers are built.
+
+@after s5 | Step 3 · Questions and answers (6 min)
+You: Here are the six typical interview questions. Match each question with the best way to start the answer.
+You: Number 1 – "Tell me about yourself."
+Pavlo: (I'm a … I've worked in … for … years.)
+You: Number 2 – "Why did you apply for this job?"
+Pavlo: (Because I want to … and I like your …)
+You: Number 3 – "What are your strengths?"
+Pavlo: (My biggest strength is … For example, last year I …)
+You: Number 4 – "What is your weakness?"
+Pavlo: (Sometimes I … , so now I …)
+You: Number 5 – "Tell me about a challenge."
+Pavlo: (Last year we had a problem with … I … and we …)
+You: And 6 – "Do you have any questions for us?"
+Pavlo: (Yes. What does a typical day look like? And what's the next step?)
+Answers: 1 I'm a … I've worked in … for … years. · 2 Because I want to … and I like your … · 3 My biggest strength is … For example, last year I … · 4 Sometimes I … , so now I … · 5 Last year we had a problem with … I … and we … · 6 Yes. What does a typical day look like? And what's the next step?
+You: Now look at the grey box. In an interview you use four tenses. Pavlo, "I've built two apps" – which tense, and why?
+Pavlo: (Present Perfect – experience up to now, no time.)
+You: And "Last year I found a bug in the payment page"?
+Pavlo: (Past Simple – there is a time, last year.)
+You: Perfect. That's the same rule as in 8.3.
+
+@after o4 | Step 4A · Problems on a video call (3 min)
+You: In Emily's interview, something went wrong twice. What happened?
+Pavlo: (Tom's voice was breaking up. Then Emily was on mute.)
+You: Right. Complete these phrases with the words in the box. They're very useful in any online meeting.
+Answers: 1 hear · 2 breaking · 3 mute · 4 repeat · 5 connection · 6 share · 7 camera
+You: Let's practise. I'll say a problem, you say the phrase. "You can't hear me – my microphone is off."
+Pavlo: (Sorry, I can't hear you. I think you're on mute.)
+You: "The sound stops and starts."
+Pavlo: (Sorry, you're breaking up. Can you say that again?)
+You: "You didn't understand my question."
+Pavlo: (Sorry, could you repeat the question, please?)
+You: "You want to show your project."
+Pavlo: (I'll share my screen and show you my project.)
+
+@after d4 | Step 4B · Online interview tips (3 min)
+You: Now some tips for an online interview. Do or Don't? Read each one and tell me why.
+You: Number 1 – test your camera and microphone 15 minutes before.
+Pavlo: (Do – then you don't lose time on technical problems.)
+You: Number 2 – sit with a bright window behind you.
+Pavlo: (Don't – they see only a dark shape.)
+You: Number 3 – look at the camera, not at your own face.
+Pavlo: (Do – it looks like eye contact.)
+Answers: 1 Do · 2 Don't · 3 Do · 4 Don't · 5 Do · 6 Don't · 7 Do
+You: Which tip is the most useful for you? Have you ever made one of these mistakes?
+Pavlo: (Number 6 – once my Telegram made a sound during an interview. / I look at my own face, not at the camera.)
+Note: Press Check after he answers – the green feedback shows a short reason in Ukrainian and English.
+
+@after a5 | Step 5A · A good answer (3 min)
+You: Now read two answers to each question. Which answer is better, A or B? Why?
+You: Number 1 – "What are your strengths?"
+Pavlo: (B – because there is an example: he learned SQL in two months and used it in his app.)
+You: Number 2 – "Tell me about a challenge."
+Pavlo: (A – it's a real story: the app crashed, he found the problem and fixed it. B is very general.)
+You: And number 3 – the weakness.
+Pavlo: (B – it's honest, and he says what he does about it now. "I don't have any weaknesses" sounds bad.)
+Answers: 1 B · 2 A · 3 B
+You: Exactly. Look at the box: a good answer has three parts – the answer, an example in the Past Simple, and the result. Answer, example, result.
+
+@after w5 | Step 5B · Make a weak answer better (3 min)
+You: This answer is weak: "Why did you apply for this job?" – "Because I need a job." Please make it better: answer, example, result. You can say it first, then write it.
+Pavlo: (Because I want to grow as a C# developer in e-commerce. I've looked at your apps, and I like them. For example, I've built a finance web app, so I know how important a good payment page is.)
+Note: Help him with the structure, not the grammar: "What do you want? What have you done? What is the result for the company?"
+@fill w5 | Because I want to grow as a C# developer, and I like e-commerce. I've used your apps and I've built my own finance web app, so I know how important a simple and safe payment page is. I can learn fast and help the team.
+
+@after s8 | Step 6 · Prepare your answers (7 min)
+You: Now it's your turn. ShopFlow needs one more Junior C# Developer, and you are the candidate. Please open your "About myself" text from the homework.
+You: Let's do "Tell me about yourself" part by part, like we planned. Part 1 – who are you and what are you looking for?
+Pavlo: (I'm looking for a junior C# developer role. I have experience in technical support and in building apps.)
+You: Part 2 – your most recent job.
+Pavlo: (In my most recent role, I helped users with problems in our software. I wrote code to reproduce the problems they reported.)
+You: Part 3 – before that.
+Pavlo: (Before that, I worked at a manufacturing company where I developed apps to help employees replace paper forms with digital ones.)
+You: Part 4 – since then.
+Pavlo: (Since then, I've completed a C# course and I've built a finance web app and a Telegram bot.)
+You: And part 5 – what do you want now?
+Pavlo: (Now I want to focus on C# and .NET and use my experience in support and in teams.)
+Note: These are only examples of what he may say – use HIS real facts from his text. Correct only the tenses (Past Simple for finished jobs, Present Perfect for "since then") and articles.
+You: Great. Now write only key words for three more things: your strength with an example, a challenge, and one question for the interviewer. Not full sentences – key words.
+Pavlo: (Strength: learn fast – SQL in two months – used it in finance app. Challenge: bug users reported – reproduced it – fixed it – wrote a test. Question: What does a typical day look like for a junior developer?)
+@fill p6a | junior C# role · tech support: helped users, reproduced problems in code · before: manufacturing company, apps for employees · since then: C# course, finance web app, Telegram bot · now: C# and .NET, use my team experience
+@fill p6b | I learn fast – learned SQL in 2 months – used it in my finance app
+@fill p6c | users reported a bug – I wrote code to reproduce it – found the cause – fixed it – wrote a test
+@fill p6d | What does a typical day look like for a junior developer at ShopFlow?
+
+@after s7 | Step 7 · The online interview (10 min)
+You: OK, Pavlo, now I'm Tom, the team lead at ShopFlow, and we're on a video call. Don't read – look at your key words. Remember: answer, example, result. Ready? … Hi Pavlo, it's Tom from ShopFlow. Can you hear me OK?
+Pavlo: (Hi Tom, yes, I can hear you well. Thank you for inviting me.)
+You: Great. Thanks for joining the call. So, let's start. Tell me about yourself.
+Pavlo: (His "About myself" – 4–5 sentences: I'm looking for a junior C# developer role… In my most recent role, I… Before that, I worked at… Since then, I've completed… and I've built… Now I want to…)
+You: Thank you. Why did you apply for this job?
+Pavlo: (Because I want to grow as a C# developer in e-commerce, and I like ShopFlow's apps…)
+You: What are your strengths?
+Pavlo: (My biggest strength is… For example, last year I…)
+You: Sorry, Pavlo, you're breaking up. Can you say that again?
+Pavlo: (Sorry. Can you hear me now? I said: my biggest strength is…)
+Note: The "breaking up" line is on purpose – check that he reacts with a call phrase from Step 4A.
+You: Yes, now I can. And what is your weakness?
+Pavlo: (Sometimes I'm too quiet in meetings / I spend too much time on small details, so now I…)
+You: Tell me about a challenge in your last job. How did you deal with it?
+Pavlo: (Last year users reported a bug… I wrote code to reproduce it, I found… and I fixed it. So…)
+You: Have you ever worked in a team?
+Pavlo: (Yes, I have. When I worked as a construction design engineer, my team consisted of 12 people. / In support I worked closely with developers.)
+You: Good. Do you have any questions for us?
+Pavlo: (Yes. What does a typical day look like for a junior developer at ShopFlow? And what's the next step?)
+You: Good question. You work with Serhii and the other developers, and we have a short stand-up every morning. Karen from HR will get back to you on Friday.
+Pavlo: (Great, thank you for your time. Have a nice day!)
+You: Thank you, Pavlo. Bye! … OK, that's the end of the interview. How do you feel? Which answer was the best, and which one do you want to make better?
+Pavlo: (I think "Tell me about yourself" was good. I want to make the weakness answer better.)
+Note: During the role-play don't correct him – make notes. After it, praise 2 good sentences (quote them) and give 2–3 corrections, mainly Past Simple vs Present Perfect.
+@fill s7 | Good: my "About myself" and the challenge story. Better: my weakness answer – I need an example of what I do now.
+
+@end | Wrap-up (3 min)
+You: Let's look at the box "Why we do this". Today you practised answering the six typical interview questions with an answer, an example and a result, and phrases for problems on a video call.
+You: Why? Because you are looking for a junior C# role, and most first interviews in IT are online and in English.
+You: What you take away: your own answers to "Tell me about yourself", strengths, weakness and a challenge, and the call phrases. You can use them in a real interview this week.
+You: Please give yourself a score from 0 to 5 at the bottom of the page. … Thank you.
+You: Next lesson, 8.5, you change sides: you will be the interviewer and choose the best candidate. And after unit 8 we have the big A2 test. Thank you, Pavlo, great work today. Have a nice day! Bye!
+Pavlo: (Thank you! Bye!)
+Note: Homework idea for 8.4: record the interview answers as a 2-minute voice message, practise the interview again with the ChatGPT prompt from 8.3, and write a short Slack message to Karen after the interview ("Thank you for the call…") – no email.
