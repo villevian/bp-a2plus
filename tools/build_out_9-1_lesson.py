@@ -8,6 +8,8 @@ OUT = sys.argv[1]; CODE = sys.argv[2] if len(sys.argv) > 2 else ""
 K, HINT, WHY = {}, {}, {}
 e = lambda s: H.escape(s, quote=True)
 HW = "hw.html"
+AUD = ('<div class="card" style="margin:10px 0"><p style="margin:4px 0"><b>Conversation 1</b></p><audio controls preload="none" src="../audio/track53-1.mp3" style="width:100%"></audio>'
+       '<p style="margin:10px 0 4px"><b>Conversation 2</b></p><audio controls preload="none" src="../audio/track53-2.mp3" style="width:100%"></audio></div>')
 
 VOC = [("Health problems", ["an allergy /ˈælədʒi/", "asthma /ˈæsmə/", "the flu /fluː/", "hay fever /ˈheɪ ˌfiːvə/", "a headache /ˈhedeɪk/", "a nosebleed /ˈnəʊzbliːd/", "a sore throat /ˌsɔː ˈθrəʊt/", "a temperature /ˈtemprətʃə/", "an upset stomach /ˌʌpset ˈstʌmək/"]),
        ("Symptoms", ["sneeze /sniːz/", "a rash /ræʃ/", "get out of breath /breθ/", "cough /kɒf/", "my whole body aches /eɪks/", "lose my appetite /ˈæpɪtaɪt/", "swallow /ˈswɒləʊ/", "lose my voice", "sweat /swet/"]),
@@ -69,7 +71,7 @@ rows = '<table class="t6"><tr><th></th><th>Conversation 1</th><th>Conversation 2
     '<tr><td>%d %s</td><td>%s</td><td>%s</td></tr>' % (i, e(q), ta("l6_%da" % i, "", 40), ta("l6_%db" % i, "", 40)) for i, q in enumerate(qs, 1)) + '</table>'
 S.append(("6", '<div class="bsec">Listening</div>'
  '<p class="ins"><b class="x">6</b>🎧 Listen to two conversations where people talk about how they are feeling. Answer the questions for each conversation. Short notes are OK. '
- '<span class="ua">Послухайте два діалоги (аудіо вмикає вчителька). Коротко дайте відповідь для кожного діалогу.</span></p>' + rows))
+ '<span class="ua">Послухайте два діалоги. Коротко дайте відповідь для кожного діалогу.</span></p>' + AUD + rows))
 # Ex 7
 L7 = [("Oh no! ___. Are you sure it's not just a cold?", ["you poor thing"], "Співчуття: «бідненька!» — три слова, перше you.", "You poor thing! — Бідненька!"),
       ("I just feel really ___ all the time.", ["weak and tired"], "Два прикметники через and: слабка і…", "weak and tired."),
@@ -84,7 +86,7 @@ K7 = {}
 r1 = gaps("l7", L7, 200)
 S.append(("7", '<div class="bsec">Listen again</div>'
  '<p class="ins"><b class="x">7</b>🎧 Listen again and complete the sentences with <b>three words</b> in each space. Contractions like <i>don\'t</i> count as one word. '
- '<span class="ua">Послухайте ще раз і допишіть по три слова. Речення 1–4 — діалог 1, 5–8 — діалог 2.</span></p>' + r1 + ctl("l7")))
+ '<span class="ua">Послухайте ще раз і допишіть по три слова. Речення 1–4 — діалог 1, 5–8 — діалог 2.</span></p>' + AUD + r1 + ctl("l7")))
 # Ex 8
 S.append(("8", '<div class="bsec">Grammar · Giving advice</div>'
  '<div class="card"><b>Giving advice</b><br>We use three main structures to give advice — to say what we think is the best thing to do. They all mean basically the same thing.<br><br>'
