@@ -118,13 +118,25 @@ S.append(("6", '<div class="bsec">★ Speaking</div>'
  '<p class="ua">Необов\'язково. Запишіть одне голосове в Telegram (≈1 хвилина). Почніть з «I\'m feeling a bit under the weather…». Що болить, як давно й що робите, щоб одужати. Використайте 5 слів з уроку. Помилки можна!</p>'
  + ta("x6", "My 5 words: …", 44)))
 
+
+D7 = [[('A', 'Hi, how are you?'), ('B', 'Not very well, actually. I think I have the flu.'), ('A', "Oh no! You poor thing! Are you sure it's not just a cold?"), ('B', "It might be, I suppose, but it doesn't feel like it. I've had it for a few days now. I just feel really weak and tired all the time and my muscles ache a lot."), ('A', 'That sounds horrible. Maybe you should go home and get some rest.'), ('B', "Yes, maybe you're right."), ('A', 'No-one will thank you if you stay and spread it!'), ('B', "That's true. Could you tell Mr Einhoff I'm sick?"), ('A', 'Yes, of course.'), ('B', 'Oh, and could you give him my homework?'), ('A', 'Yeah, of course.'), ('B', 'Thanks.'), ('A', 'No problem. Well, you take it easy and get well soon.'), ('B', "I'll try! Bye."), ('A', 'Bye. See you.')], [('D', 'Atchoo!'), ('C', 'Bless you!'), ('D', "Oh! I am sorry! That's the fifth time in as many minutes!"), ('C', "That's OK."), ('D', "I always get like this at this time of year! It's awful, because I hate winter, but then as soon as the sun comes out, I can't stop sneezing! And my eyes get really sore as well. I really want to rub them, but that just makes them worse!"), ('C', 'Oh, that sounds horrible. Are you taking anything for it?'), ('D', "Yes, I went to the chemist's last year and they recommended these pills so I take four of these every day, and they help, but they don't stop it completely."), ('C', "Well, why don't you get some sunglasses to protect your eyes a bit?"), ('D', "That's not a bad idea, actually … but I think I might feel a bit funny walking round in sunglasses all day!"), ('C', 'Yeah, I know what you mean, but maybe you ought to try it. You never know. It might work for you.'), ('D', 'Well, maybe if things get really bad.')]]
+def dlg_html(n, lines):
+    return '<div class="dlg7"><button class="tts2" type="button" data-d="%d">▶ Conversation %d</button></div>' % (n, n)
+script7 = "".join('<p style="margin:2px 0"><b>%s:</b> %s</p>' % (w, e(t)) for w, t in D7[0]) + '<hr>' + "".join('<p style="margin:2px 0"><b>%s:</b> %s</p>' % (w, e(t)) for w, t in D7[1])
+AUD7 = ('<div class="card">' + dlg_html(1, D7[0]) + dlg_html(2, D7[1]) +
+        '<button class="tts" type="button" onclick="speechSynthesis.cancel()" style="margin-left:6px">■ Stop</button>'
+        ' <label style="font-size:14px;margin-left:8px">speed <select id="r7" style="font:inherit;font-size:14px"><option value="0.8">slow</option><option value="0.9" selected>normal</option><option value="1">fast</option></select></label></div>')
+ANS7 = ("<b>Conversation 1:</b> flu (maybe a cold) · has had it for a few days, feels weak and tired, muscles ache · advice: go home and get some rest · yes, she’ll go home.<br>"
+        "<b>Conversation 2:</b> hay fever (an allergy) · every year when the sun comes out, keeps sneezing, eyes are sore · takes pills from the chemist’s; advice: wear sunglasses · maybe — only if things get really bad.")
 # ---------- 7 before class ----------
 L7 = ["What problems do they have?", "What extra information do you hear about the problems?", "What advice are they given?", "Do they take the advice?"]
 rows = "".join('<p class="ins"><span class="q">%d</span>%s</p>%s' % (i, e(q), ta("l7_%d" % i, "Conversation 1: …  Conversation 2: …", 52)) for i, q in enumerate(L7, 1))
 S.append(("7", '<div class="bsec">Before our next lesson</div>'
- '<p class="ins"><b class="x">7</b>Listen to two conversations where people talk about how they are feeling (Outcomes, track 53 — the audio link is in Telegram). Answer the questions for each conversation. Short notes are OK. '
- '<span class="ua">Послухайте два діалоги про самопочуття (Outcomes, трек 53 — посилання на аудіо в Telegram). Дайте короткі відповіді для кожного діалогу. З цього почнемо наступний урок: listening і як давати поради.</span></p>'
- + rows + '<div style="margin-top:20px">%s</div>' % (SELF % "Я можу розказати, що в мене болить, і правильно вимовляю слова headache, throat, temperature, stomach. Наскільки впевнено?")))
+ '<p class="ins"><b class="x">7</b>Listen to two conversations where people talk about how they are feeling (Outcomes, track 53). Answer the questions for each conversation. Short notes are OK. '
+ '<span class="ua">Послухайте два діалоги про самопочуття (Outcomes, трек 53). Натисніть ▶ — діалог читають два голоси. Слухайте двічі; текст відкривайте лише після відповідей. Дайте короткі відповіді для кожного діалогу. З цього почнемо наступний урок: listening і як давати поради.</span></p>'
+ + AUD7 + rows + '<button class="btn l" onclick="model(\'m7s\')" style="margin-top:8px">📄 Open the text (after listening)</button><div class="model" id="m7s">' + script7 + '</div>'
+ + ' <button class="btn l" onclick="model(\'m7a\')" style="margin-top:8px">Show answers</button><div class="model" id="m7a">' + ANS7 + '</div>'
+ + '<div style="margin-top:20px">%s</div>' % (SELF % "Я можу розказати, що в мене болить, і правильно вимовляю слова headache, throat, temperature, stomach. Наскільки впевнено?")))
 
 JS = r"""document.head.insertAdjacentHTML("beforeend",`<style>
 .sit{display:block}.row .opt{display:block;margin:6px 0;padding:10px 12px;min-height:44px}
@@ -133,7 +145,12 @@ JS = r"""document.head.insertAdjacentHTML("beforeend",`<style>
 .tts.on{background:#3fa9ad;color:#fff}.rp{margin:10px 0;line-height:1.7}.w{font-size:18px;margin:0 6px}
 textarea.g{overflow:hidden;resize:vertical}
 </style>`);
-const HINT=__HINT__;const WHY=__WHY__;
+const HINT=__HINT__;const D7=__D7__;let V7=[];function pick7(){const v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang));const gb=v.filter(x=>/en-GB/i.test(x.lang));const pool=gb.length>1?gb:v;V7=[pool[0]||null,pool[1]||pool[0]||null]}
+try{pick7();speechSynthesis.addEventListener("voiceschanged",pick7)}catch(e){}
+document.addEventListener("click",ev=>{const b=ev.target.closest(".tts2");if(!b)return;try{speechSynthesis.cancel();if(!V7.length)pick7();const L=D7[+b.dataset.d-1];const who=[...new Set(L.map(x=>x[0]))];const r=parseFloat((document.getElementById("r7")||{}).value||"0.9");let i=0;b.classList.add("on");
+ const next=()=>{if(i>=L.length){b.classList.remove("on");return}const [w,t]=L[i++];const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";const vv=V7[who.indexOf(w)%2];if(vv)u.voice=vv;u.pitch=who.indexOf(w)?0.85:1.1;u.rate=r;u.onend=next;u.onerror=()=>b.classList.remove("on");speechSynthesis.speak(u)};next()}catch(e){alert("Audio is not supported in this browser")}});
+document.head.insertAdjacentHTML("beforeend","<style>.dlg7{display:inline-block;margin:4px 6px 4px 0}.tts2{border:1.5px solid #3fa9ad;background:#fff;color:#2b8185;border-radius:999px;padding:8px 16px;font:600 15px inherit;font-family:inherit;cursor:pointer}.tts2.on{background:#3fa9ad;color:#fff}</style>");
+const WHY=__WHY__;
 function fbk(k,ok,txt){const f=$("fb_"+k);if(!f)return;f.className="fb show "+(ok?"ok":"no");f.querySelector(".h").innerHTML=ok?"✓ "+(WHY[k]||""):"✗ "+(HINT[k]||"Спробуйте ще раз.")}
 let VOICE=null;function pickVoice(){const v=speechSynthesis.getVoices();VOICE=v.find(x=>/en-GB/i.test(x.lang)&&/female|Libby|Sonia|Serena|Kate|Martha/i.test(x.name))||v.find(x=>/en-GB/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null}
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
@@ -143,7 +160,7 @@ document.querySelectorAll("main .row").forEach(r=>{const L=[...r.querySelectorAl
 function grow(t){t.style.height="auto";t.style.height=Math.max(t.scrollHeight+2,44)+"px"}
 document.addEventListener("input",e=>{if(e.target.tagName==="TEXTAREA")grow(e.target)});
 window.afterFill=()=>{document.querySelectorAll("textarea.g").forEach(grow)};
-""".replace("__HINT__", json.dumps(HINT, ensure_ascii=False)).replace("__WHY__", json.dumps(WHY, ensure_ascii=False))
+""".replace("__HINT__", json.dumps(HINT, ensure_ascii=False)).replace("__WHY__", json.dumps(WHY, ensure_ascii=False)).replace("__D7__", json.dumps(D7, ensure_ascii=False))
 
 SK = {"r1": "listening", "s2": "pronunciation", "a3": "vocabulary", "t4": "vocabulary", "c5": "vocabulary"}
 html = page("9.1", "Under the weather", "HOMEWORK", "Я можу розказати, що в мене болить, і правильно вимовляю слова про здоров'я.",
