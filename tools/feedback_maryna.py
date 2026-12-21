@@ -196,3 +196,109 @@ LESSONS.append({
  "next": "<b>Наступний урок: продовжуємо 2.1</b> — <i>How many…? How much…? a lot of, some, any</i>. До нього зроби <b>домашку 2.1</b> і надішли мені <b>голосове</b> в Telegram."
  }
 })
+
+# 17.12 — its page was built in another session (feedback/2026-12-17.html, kept as is). Entry here for the calendar, the level marks and the speed history only.
+FOCUS17 = [
+ ("1. How many…? / How much…?", "<i>How <b>many</b> apples? (you can count) · How <b>much</b> milk / bread / time? (you can’t count)</i>"),
+ ("2. a few / a little = some, enough", "<i><b>a few</b> minutes · <b>a little</b> sugar.</i> Without <i>a</i> = not enough: <i>little time, few people</i>."),
+ ("3. there is + milk / cheese / fish", "<i>There <b>is</b> milk. There <b>is</b> a lot of cheese. · There <b>are</b> six eggs.</i>")]
+_L17 = dict(LESSONS[1]); _L17.update({"date": "2026-12-17", "datehuman": "17 December 2026", "focus": FOCUS17, "title": "How many? How much? Food, fridges and little words on / off",
+ "points": ["How many…? / How much…?", "a few / a little vs few / little", "there is milk · there are eggs", "rest · a day off · on / off"],
+ "level": {"overall": 1.5, "label": "A1+ → A2", "skills": [("Understanding (listening, reading)", 2, "A2"), ("Vocabulary", 1.5, "A1+ → A2"), ("Grammar: many / much / a few / a little", 2, "A2"), ("Speaking (own ideas)", 1, "A1+"), ("Fluency", 1, "A1+")], "note": ""},
+ "speed": {"wpm": 45, "fillers": "6", "fillgoal": 8, "real": 42, "share": 39, "note": "", "tip": ""}})
+_L17["ua"] = dict(LESSONS[1]["ua"]); _L17["ua"].update({"datehuman": "17 грудня 2026", "focus": FOCUS17, "level": _L17["level"], "speed": _L17["speed"]})
+LESSONS.append(_L17)
+
+FOCUS21 = [
+ ("1. the + one thing we know", "<i><b>The</b> order number is S342091BE. · I need <b>the</b> product code number. · I drove my son to <b>the</b> swimming pool.</i>"),
+ ("2. A polite “no” on the phone", "<i>I’m very <b>sorry</b>, we <b>can’t</b>. We don’t have any in stock. We <b>can</b> deliver on Thursday.</i>"),
+ ("3. Dates and letters on the phone", "<i>Monday <b>the twenty-sixth</b> · H-<b>I</b>-G-H · G /dʒiː/ · E /iː/ · I /aɪ/</i>")]
+FOCUS21_UA = [
+ ("1. the + конкретна річ", "<i><b>The</b> order number is S342091BE. · I need <b>the</b> product code number. · I drove my son to <b>the</b> swimming pool.</i>"),
+ ("2. Ввічливе «ні» по телефону", "<i>I’m very <b>sorry</b>, we <b>can’t</b>. We don’t have any in stock. We <b>can</b> deliver on Thursday.</i>"),
+ ("3. Дати й літери по телефону", "<i>Monday <b>the twenty-sixth</b> · H-<b>I</b>-G-H · G /dʒiː/ · E /iː/ · I /aɪ/</i>")]
+DR = "<li>🎯 <a href='../lessons/2-2/all/drill.html'>Drill: your mistakes from 21.12</a> — the / a, past simple, a polite “no”, dates and letters (10 min)</li>"
+LESSONS.append({
+ "date": "2026-12-21", "datehuman": "21 December 2026", "focus": FOCUS21,
+ "title": "2.2 Placing orders on the phone",
+ "points": ["Order form: ask and spell", "Eco Boxes call (2.01): prices, colours, total", "Phrases for an order (2.02)", "in stock · out of stock · back in stock", "can / can’t · Could you…?"],
+ "lead": "A strong phone lesson. You asked for the missing information yourself — <i>What’s the order number? What’s the company address? Can you spell that, please?</i> — and gave it back in full sentences: <i>The order number is S342091BE.</i> In the listening you heard all the numbers easily — prices, quantities and the total, £115. That was hard for you before.",
+ "level": {"overall": 1.6, "label": "A1+ → A2",
+   "skills": [("Understanding (listening, reading)", 2.2, "A2"), ("Vocabulary", 1.7, "A1+ → A2"), ("Grammar accuracy", 1.3, "A1+"), ("Speaking (own ideas)", 1.2, "A1+"), ("Fluency", 1.2, "A1+")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Listening is up: numbers and details on the phone are now A2. Grammar accuracy moves slowly — the small words (the, a) are the next step."},
+ "speed": {"wpm": 65, "fillers": "4", "fillgoal": 8, "real": 62, "share": 29,
+   "note": "A rough number: only your longer own sentences (the weekend story), not reading or spelling. Short answers on the phone were quick and clear. You spoke about 29% of the lesson — today I explained more (new phrases and can / could).",
+   "tip": "<b>Your own sentences are faster now.</b> Next step: the full phone answer in one go, without a stop in the middle — <i>I’m very sorry, we can’t. We don’t have any in stock.</i> Say it three times before our next lesson."},
+ "better": [
+   "You corrected yourself in the past tense: <i>I dried… I <b>drove</b> with my son to the swimming pool.</i>",
+   "Listening for numbers: you found the prices, the quantities and the total (£115) without help.",
+   "You asked for help in English on the phone: <i>Can you repeat, please? · Can you spell that, please?</i>",
+   "Our 17.12 focus in use: <i>There are three types. · How many boxes do you need? · How much is it in total?</i>"],
+ "well": [
+   "<b>Correct and natural:</b> <i>Yesterday we relaxed and we went for a walk.</i>",
+   "<b>You led the form exercise:</b> <i>What’s the order number? What’s the company address? And what’s the product code number?</i>",
+   "<b>Full answers:</b> <i>The order number is S342091BE.</i> — exactly how we answer on the phone.",
+   "<b>You understood the call:</b> <i>The man needs takeaway boxes.</i> — Igor from Polka Café, natural boxes, free delivery."],
+ "did": [
+   "<b>Small talk:</b> your Sunday — relax, go for a walk <i>on foot</i>, a bike, the swimming pool with your son.",
+   "<b>1 Lead-in:</b> an order form — ask, spell and check: S342091BE · 187 High Street, Burham · GB100463Y.",
+   "<b>2A–B Listening 2.01:</b> Igor Mazur orders takeaway boxes from Eco Boxes — prices, colours, quantity, delivery, total.",
+   "<b>3–4 Phrases 2.02:</b> customer or salesperson; <i>in stock · out of stock · back in stock</i>; <i>Can you…? / Could you deliver…?</i>"],
+ "errors": [
+   ("1. the <br>" + U("найважливіше"), "Company address is 187 High Street. · Code is GB100463Y. · I need product code number. · to swimming pool", "<b>The</b> company address is 187 High Street. · <b>The</b> product code is GB100463Y. · I need <b>the</b> product code number. · to <b>the</b> swimming pool"),
+   ("2. A polite “no”", "I’m very, uh, we don’t have any in stock.", "I’m very <b>sorry</b>, we <b>can’t</b>. We don’t have any in stock."),
+   ("3. Dates", "delivery by Monday 26", "delivery by Monday <b>the twenty-sixth</b>"),
+   ("4. Letters on the phone", "H-G-H · 99191B?", "<b>H-I-G-H</b> · <b>S-3-4-2-0-9-1-B-E</b> (G /dʒiː/ · I /aɪ/ · E /iː/)"),
+   ("5. Words", "I want to sleep yet. · a basin · I’d like someone to take away.", "I <b>still</b> want to sleep. · <b>a swimming pool</b> · I’d like to order some <b>takeaway boxes</b>."),
+   ("6. Pronunciation", "on food · Echo boxes", "on <b>foot</b> /fʊt/ · <b>Eco</b> /ˈiːkəʊ/ boxes")],
+ "checktip": "Answering a question about a number, an address or a code? Start with <b>The</b>: <i>The order number is… · The address is…</i>",
+ "rules": [
+   ("1. An order by phone", "<ul><li><b>Eco Boxes. Laura speaking.</b> How can I help you?</li><li><b>I’d like to order</b> some takeaway boxes.</li><li><b>How much</b> are the boxes? · <b>How many</b> boxes do you need? · <b>How much</b> does delivery cost?</li><li><b>Can you deliver by</b> Monday the twenty-sixth?</li><li><b>Certainly, I’ll put your order on the system.</b> · <b>How much is that in total?</b></li></ul>"),
+   ("2. in stock", "<ul><li><b>in stock</b> — the supplier has it · <b>out of stock</b> — they don’t have it now · <b>back in stock</b> — they have it again</li><li><i>We don’t have any white boxes in stock.</i></li></ul>"),
+   ("3. can / can’t · could", "<ul><li>We <b>can</b> deliver on Monday. · They <b>can’t</b> deliver today. · <b>Can</b> you…? — Yes, we <b>can</b>. / Sorry, we <b>can’t</b>.</li><li><b>Could</b> you deliver by Monday? — more polite.</li><li>can + verb: <i>she can deliver</i> (not <s>cans</s>, not <s>can to</s>)</li></ul>"),
+   ("4. On the phone", "<ul><li><b>Can you spell that, please?</b> · <b>Can you repeat that, please?</b></li><li>Dates: <i>Monday <b>the</b> twenty-<b>sixth</b></i> · <i>the 21<b>st</b>, 22<b>nd</b>, 23<b>rd</b>, 24<b>th</b></i></li><li>Hard letters: <b>G</b> /dʒiː/ · <b>J</b> /dʒeɪ/ · <b>E</b> /iː/ · <b>I</b> /aɪ/ · <b>H</b> /eɪtʃ/</li></ul>")],
+ "extra": [
+   ("Materials", "<ul>" + DR + "<li>📞 <a href='../lessons/2-2/all/lesson.html'>2.2 Placing orders on the phone</a> — the lesson (Roleplays 1 and 2 are for Thursday)</li><li>🏠 <a href='../lessons/2-2/all/hw.html'>2.2 Homework</a> — phrases, the call, can / can’t, Slack and a voice message</li><li>📚 <a href='../vocab.html'>My vocabulary</a></li></ul>")],
+ "next": "<b>Thursday — we finish 2.2:</b> Roleplay 1 (you order boxes for the BrightCode party) and Roleplay 2 (you work for Eco Boxes). Before it: the <b>drill</b> (10 min) and the <b>2.2 homework</b>, and send me your <b>voice message</b> in Telegram.",
+ "ua": {
+ "datehuman": "21 грудня 2026", "focus": FOCUS21_UA,
+ "lead": "Сильний «телефонний» урок. Ти сама питала відсутню інформацію — <i>What’s the order number? What’s the company address? Can you spell that, please?</i> — і відповідала повними реченнями: <i>The order number is S342091BE.</i> В аудіюванні ти легко почула всі числа — ціни, кількість і суму £115. Раніше це було складно.",
+ "level": {"overall": 1.6, "label": "A1+ → A2",
+   "skills": [("Розуміння (аудіювання, читання)", 2.2, "A2"), ("Словник", 1.7, "A1+ → A2"), ("Граматика", 1.3, "A1+"), ("Говоріння (свої думки)", 1.2, "A1+"), ("Плавність", 1.2, "A1+")],
+   "note": "Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителькою. Аудіювання виросло: числа й деталі по телефону — вже A2. Граматика рухається повільніше — наступний крок це маленькі слова (the, a)."},
+ "speed": {"wpm": 65, "fillers": "4", "fillgoal": 8, "real": 62, "share": 29,
+   "note": "Число приблизне: тільки твої довші власні речення (розповідь про неділю), без читання і спелінгу. Короткі відповіді по телефону — швидкі й чіткі. Ти говорила близько 29% уроку — сьогодні я більше пояснювала (нові фрази і can / could).",
+   "tip": "<b>Свої речення ти вже кажеш швидше.</b> Наступний крок — повна відповідь по телефону за один раз, без зупинки посередині: <i>I’m very sorry, we can’t. We don’t have any in stock.</i> Скажи її тричі до наступного уроку."},
+ "better": [
+   "Сама виправила себе в минулому часі: <i>I dried… I <b>drove</b> with my son to the swimming pool.</i>",
+   "Аудіювання чисел: знайшла ціни, кількість і суму (£115) без допомоги.",
+   "Просила допомоги англійською по телефону: <i>Can you repeat, please? · Can you spell that, please?</i>",
+   "Наш фокус 17.12 у дії: <i>There are three types. · How many boxes do you need? · How much is it in total?</i>"],
+ "well": [
+   "<b>Правильно і природно:</b> <i>Yesterday we relaxed and we went for a walk.</i>",
+   "<b>Ти вела вправу з бланком:</b> <i>What’s the order number? What’s the company address? And what’s the product code number?</i>",
+   "<b>Повні відповіді:</b> <i>The order number is S342091BE.</i> — саме так відповідають по телефону.",
+   "<b>Зрозуміла дзвінок:</b> <i>The man needs takeaway boxes.</i> — Ігор з Polka Café, натуральні коробки, безкоштовна доставка."],
+ "did": [
+   "<b>Small talk:</b> твоя неділя — relax, go for a walk <i>on foot</i>, велосипед, басейн із сином.",
+   "<b>1 Вступ:</b> бланк замовлення — питаємо, диктуємо по літерах і перевіряємо: S342091BE · 187 High Street, Burham · GB100463Y.",
+   "<b>2A–B Аудіо 2.01:</b> Igor Mazur замовляє коробки в Eco Boxes — ціни, кольори, кількість, доставка, сума.",
+   "<b>3–4 Фрази 2.02:</b> клієнт чи продавець; <i>in stock · out of stock · back in stock</i>; <i>Can you…? / Could you deliver…?</i>"],
+ "errors": [
+   ("1. the <br>" + U("найважливіше"), "Company address is 187 High Street. · Code is GB100463Y. · I need product code number. · to swimming pool", "<b>The</b> company address is 187 High Street. · <b>The</b> product code is GB100463Y. · I need <b>the</b> product code number. · to <b>the</b> swimming pool"),
+   ("2. Ввічливе «ні»", "I’m very, uh, we don’t have any in stock.", "I’m very <b>sorry</b>, we <b>can’t</b>. We don’t have any in stock."),
+   ("3. Дати", "delivery by Monday 26", "delivery by Monday <b>the twenty-sixth</b>"),
+   ("4. Літери по телефону", "H-G-H · 99191B?", "<b>H-I-G-H</b> · <b>S-3-4-2-0-9-1-B-E</b> (G /dʒiː/ · I /aɪ/ · E /iː/)"),
+   ("5. Слова", "I want to sleep yet. · a basin · I’d like someone to take away.", "I <b>still</b> want to sleep. · <b>a swimming pool</b> · I’d like to order some <b>takeaway boxes</b>."),
+   ("6. Вимова", "on food · Echo boxes", "on <b>foot</b> /fʊt/ (пішки) · <b>Eco</b> /ˈiːkəʊ/ boxes")],
+ "checktip": "Відповідаєш про номер, адресу чи код? Починай з <b>The</b>: <i>The order number is… · The address is…</i>",
+ "rules": [
+   ("1. Замовлення по телефону", "<ul><li><b>Eco Boxes. Laura speaking.</b> How can I help you? — <i>так відповідають на дзвінок</i></li><li><b>I’d like to order</b> … — <i>я хотіла б замовити</i></li><li><b>How much</b> are the boxes? · <b>How many</b> boxes do you need? · <b>How much</b> does delivery cost?</li><li><b>Can you deliver by</b> Monday the twenty-sixth?</li><li><b>Certainly, I’ll put your order on the system.</b> — <i>внесу замовлення в систему</i> · <b>How much is that in total?</b> — <i>скільки разом?</i></li></ul>"),
+   ("2. in stock", "<ul><li><b>in stock</b> — <i>є в наявності</i> · <b>out of stock</b> — <i>немає зараз</i> · <b>back in stock</b> — <i>знову в наявності</i></li><li><i>We don’t have any white boxes in stock.</i></li></ul>"),
+   ("3. can / can’t · could", "<ul><li>We <b>can</b> deliver on Monday. · They <b>can’t</b> deliver today. · <b>Can</b> you…? — Yes, we <b>can</b>. / Sorry, we <b>can’t</b>.</li><li><b>Could</b> you deliver by Monday? — <i>ввічливіше</i></li><li>can + дієслово: <i>she can deliver</i> (не <s>cans</s>, не <s>can to</s>)</li></ul>"),
+   ("4. По телефону", "<ul><li><b>Can you spell that, please?</b> — <i>продиктуйте по літерах</i> · <b>Can you repeat that, please?</b></li><li>Дати: <i>Monday <b>the</b> twenty-<b>sixth</b></i> · <i>the 21<b>st</b>, 22<b>nd</b>, 23<b>rd</b>, 24<b>th</b></i></li><li>Складні літери: <b>G</b> /dʒiː/ · <b>J</b> /dʒeɪ/ · <b>E</b> /iː/ · <b>I</b> /aɪ/ · <b>H</b> /eɪtʃ/</li></ul>")],
+ "extra": [
+   ("Матеріали", "<ul><li>🎯 <a href='../lessons/2-2/all/drill.html'>Дріл: твої помилки з 21.12</a> — the / a, минулий час, ввічливе «ні», дати й літери (10 хв)</li><li>📞 <a href='../lessons/2-2/all/lesson.html'>2.2 Placing orders on the phone</a> — урок (рольові ігри 1 і 2 — у четвер)</li><li>🏠 <a href='../lessons/2-2/all/hw.html'>Домашка 2.2</a> — фрази, дзвінок, can / can’t, Slack і голосове</li><li>📚 <a href='../vocab.html'>Мої слова</a></li></ul>")],
+ "next": "<b>Четвер — завершуємо 2.2:</b> рольова гра 1 (ти замовляєш коробки для вечірки BrightCode) і рольова гра 2 (ти працюєш в Eco Boxes). До уроку: <b>дріл</b> (10 хв) і <b>домашка 2.2</b>, і надішли мені <b>голосове</b> в Telegram."
+ }
+})
