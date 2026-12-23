@@ -304,3 +304,58 @@ LESSONS = [{
    ("9. Pronunciation", "<p><b>colleague</b> /ˈkɒliːɡ/, <b>colleagues</b> /ˈkɒliːɡz/: stress on <b>COL</b>, long /iː/ in the middle.</p>")],
  "next": "<b>Thursday, 17 December, 14:00.</b> Writing at work: messages in Slack and Jira. <b>Before that</b>, do the <a href=\"../lessons/1-4/all/hw.html\">homework 1.4</a>: read the text about networking, correct your sentences from Tuesday, write a Slack message to an old teammate and send me your 30-second intro as a Telegram voice message."},
 ]
+
+
+# history stubs (pages already published; only for meters and index)
+_S14 = {"date": "2026-12-14", "datehuman": "14 December 2026", "title": "Your company of AI agents: a 7-minute story in English", "points": ["Layoffs: made redundant, a wave of layoffs", "Answering 'Thank God': Tell me about it", "Your AI agents workflow, 7 minutes", "Lesson stopped: power outage", "1.4 Networking moves to 15.12"], "level": {"overall": 2.3, "label": "B1"}, "speed": {"wpm": 96}}
+_S17 = {"date": "2026-12-17", "datehuman": "17 December 2026", "title": "Networking phrases: ease in or dive straight in?", "points": ["follow up · check in · touch base · get back to","ease into · get the hang of · dive straight in","drill down on · stick to · keep it brief","few / a few · little / a little","Speaking speed: about 110 words/min"], "level": {"overall": 2.4, "label": "B1"}, "speed": {"wpm": 110}}
+LESSONS.insert(len(LESSONS) - 1, _S14)
+LESSONS.append(_S17)
+LESSONS.append({
+ "date": "2026-12-21", "datehuman": "21 December 2026",
+ "title": "Slack shorthand: FYI, EOD, PTAL, TL;DR and ETA",
+ "points": ["Holiday traditions: Saint Nicholas, Christmas, New Year presents", "used to · be used to · get used to · getting hungry, got shy", "have guests over · come over · clean vs clean up", "Slack abbreviations: FYI, EOD, OOO, PTAL, WIP, TL;DR, +1, nit, LGTM, ETA", "ETA vs deadline"],
+ "lead": "A lesson that started with a long story and ended with Slack shorthand. You told me about your family and your Christmas tree for about ten minutes: <i>I want to cry when I look at this dead tree… so we decided to buy a tree which we can plant.</i> That was real <b>conflict resolution</b> in English. Then you guessed most of the Slack abbreviations from context, and you already use <i>FYI, OOO, WIP, +1, LGTM</i>. Our main work now: the past for finished things (<i>I <b>bought</b> it 20 years ago</i>) and <i>he / she</i> for your wife.",
+ "level": {"overall": 2.4, "label": "B1",
+   "skills": [("Speaking · accuracy", 1.8, "B1−"), ("Speaking · fluency", 2.7, "B1"), ("Listening", 3, "B1+"), ("Vocabulary", 2.9, "B1 → B1+"), ("Grammar", 1.8, "B1−"), ("Pronunciation", 2, "B1")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. The recording gave both of us the same name, so the speed is approximate. Fluency up: a long story with your own words."},
+ "speed": {"wpm": 100, "fillers": 15, "fillgoal": 8, "real": 85, "share": 45, "note": "Approximate: the recording mixed up our voices.",
+   "tip": "<b>You spoke for a long time without stopping, and that is the main thing.</b> The <i>uh</i>s come before nouns and verbs: <i>we, uh, decide buy · some, uh, festive table</i>. Choose the verb first, then go: <i>We decided to buy… We’re having guests over…</i>"},
+ "better": [
+   "<b>A long story with a clear end:</b> two families, two kinds of trees, and your solution: <i>a tree which we can plant</i>.",
+   "<b>You used the corrections at once:</b> <i>we not be alone</i> → <i>We’re not going to be alone.</i> · <i>I see it before</i> → <i>I’ve seen it before a couple of times.</i>",
+   "<b>You ask the right questions:</b> <i>One question about consumption, I use this word correct?</i> · <i>Please write it to me.</i>",
+   "<b>Guessing from context first, then checking the options</b>, as we agreed: <i>I not open the options. I just try to grasp what it is.</i>"],
+ "well": [
+   "<b>Slack shorthand you already use:</b> <i>FYI, OOO, WIP, +1, LGTM, nit</i>, and you explained them in English: <i>It’s like okay, I noted · It’s like I agree · a small, not important comment</i>.",
+   "<b>Good phrases:</b> <i>conflict resolution · Sorry for interrupting · Can you recommend this TV show? · Please take a look.</i>",
+   "<b>Your own opinion with a reason:</b> <i>It’s very bad, awful for me… we all love nature.</i>",
+   "<b>You know the difference:</b> ETA is an estimate, a deadline is a promise.",
+   "<b>Honest and clear:</b> <i>Of course, not ready. That’s my fault.</i> (and a good reason: internet and a day with your kid)."],
+ "did": [
+   "<b>Small talk:</b> Christmas trees, presents, Saint Nicholas on 6 December, Christmas on 24–25 December, Santa at 7 pm on 31 December.",
+   "<b>Your story:</b> two families, two traditions, a plantable tree, a festive table and guests for New Year.",
+   "<b>used to / be used to / get used to</b>, and <b>get</b> for a change of state: <i>I’m getting hungry · I got a little shy</i>.",
+   "<b>Words:</b> <i>have guests over, come over, festive table, concern vs doubts vs assumption (not consumption), clean vs clean up</i>.",
+   "<b>Slack shorthand (task 0A–0B):</b> FYI, EOD, ACK, OOO, PTAL, WIP, EOW, TL;DR, +1, nit, LGTM, ETA, and ETA vs deadline.",
+   "<b>TV shows:</b> Yellowstone and Slow Horses."],
+ "errors": [
+   ("1. Finished past = past simple " + U("найважливіше"), "In previous life I have very big family. · 20 years ago I buy Christmas tree. · we decide buy · I think I have time, but I go outside", "In my previous life I <b>had</b> a very big family. · I <b>bought</b> a Christmas tree 20 years ago. · We <b>decided to buy</b>… · I <b>thought</b> I <b>had</b> time, but I <b>went</b> outside."),
+   ("2. Your wife = she / her", "my wife have… he, uh, she has · my wife talked with his mother", "My wife <b>has</b>… <b>She</b> has… · My wife talked to <b>her</b> mother."),
+   ("3. used to for old habits", "When I was a child, I went to this tree and found some presents.", "When I was a child, I <b>used to</b> go to the tree and find presents. " + U("раніше, регулярно")),
+   ("4. Future plans: be going to / present continuous", "we not be alone · her sister coming to us · we have some ghosting", "We’re not going to be alone. · Her sister <b>is coming over</b>. · We’re <b>having guests over</b>."),
+   ("5. Right word", "consumption · diet tree · celebrating table · bazaar", "<b>concern</b> (I have one concern) · a <b>dead</b> tree · a <b>festive table</b> · a <b>market</b> (bazaar is fine for an open market)"),
+   ("6. Present negatives and questions", "I not open the options. · If I don’t use it, I don’t know what is it. · I’m agree.", "I <b>don’t open</b> the options. · …I don’t know <b>what it is</b>. · I agree."),
+   ("7. Experience = present perfect", "I am not used it. · I see it before.", "I <b>haven’t used</b> it. · I’<b>ve seen</b> it before a couple of times."),
+   ("8. got shy, not I’m shy", "I’m a little bit shy. (you meant ‘застіснявся’)", "I <b>got</b> a little shy. · I’m blushing. " + U("get = зміна стану")),
+   ("9. Adverbs", "I can hear you very good. · quite a bit simple", "I can hear you very <b>well</b>. · It’s quite simple.")],
+ "checktip": "Is it finished? Then past: <i>I <b>bought</b> it, we <b>decided</b>, I <b>thought</b></i>. Is it your wife? Then <b>she / her</b>.",
+ "rules": [
+   ("1. used to · be used to · get used to", "<ul><li><b>used to + verb</b> = раніше (зараз ні): <i>I used to play the saxophone. My grandma used to cook kutya.</i></li><li><b>be used to + -ing</b> = вже звик: <i>I’m used to drinking coffee every morning.</i></li><li><b>get used to + -ing</b> = звикаю: <i>I’m getting used to working from home.</i> · <i>I’m still not used to living with air-raid alerts.</i></li><li>Also: <b>back in the day</b> = колись.</li></ul>"),
+   ("2. get = a change", "<ul><li>a state: <i>I’m getting hungry. I’m getting tired. I got a little shy.</i></li><li>a place: <i>It takes me two minutes to get to work.</i></li><li>buy for someone: <i>My mom will get my son a guitar. · She’ll get a guitar for my son.</i></li></ul>"),
+   ("3. have guests over · come over", "<ul><li><b>have someone over</b> = приймати вдома: <i>We’re having guests over for New Year.</i></li><li><b>come over</b> = прийти до когось додому: <i>Her sister is coming over.</i></li><li>Not <i>coming to us</i>: <b>over</b> already means ‘to my place’.</li></ul>"),
+   ("4. concern · doubt · assumption", "<ul><li><b>a concern</b> = занепокоєння: <i>I have one concern. I’m concerned about…</i></li><li><b>a doubt</b> /daʊt/ (no b sound) = сумнів</li><li><b>an assumption</b> = припущення</li><li><b>consumption</b> = споживання (from <i>consume</i>, <i>a consumer</i>)</li></ul>"),
+   ("5. clean vs clean up", "<ul><li><b>clean</b> = вимити до чистоти: <i>I clean the kitchen every Saturday.</i></li><li><b>clean up</b> = прибрати безлад: <i>Please clean up after yourself.</i></li></ul>"),
+   ("6. Slack shorthand", "<div class='tbl'><table><tr><th>Short</th><th>Means</th><th>Example</th></tr><tr><td>FYI</td><td>for your information</td><td><i>FYI, the release moved to Friday.</i></td></tr><tr><td>EOD / EOW</td><td>end of (working) day / week</td><td><i>I’ll send it by EOD.</i></td></tr><tr><td>ACK</td><td>acknowledged, noted</td><td><i>ack, thanks</i></td></tr><tr><td>OOO</td><td>out of office</td><td><i>I’m OOO till Monday.</i></td></tr><tr><td>PTAL</td><td>please take a look</td><td><i>PR is ready, PTAL.</i></td></tr><tr><td>WIP</td><td>work in progress</td><td><i>Don’t merge it yet, it’s WIP.</i></td></tr><tr><td>TL;DR</td><td>too long; didn’t read = the short version</td><td><i>TL;DR: the meeting has been postponed.</i></td></tr><tr><td>+1</td><td>I agree</td><td><i>Move the retro to Tuesday? +1</i></td></tr><tr><td>nit</td><td>a small, not important comment</td><td><i>nit: I’d rename this label.</i></td></tr><tr><td>LGTM</td><td>looks good to me</td><td><i>LGTM, you can merge.</i></td></tr><tr><td>ETA</td><td>estimated time</td><td><i>Any ETA on this? — No ETA yet.</i></td></tr></table></div><p><b>ETA</b> is an estimate, not a promise. A <b>deadline</b> is fixed.</p>")],
+ "next": "<b>Thursday, 24 December, 11:00</b> (one hour earlier). We go back to Slack shorthand and use it in real messages. <b>Before that</b>, finish the <a href=\"../lessons/1-4/all/hw-17.html\">homework from 17.12</a> and write three Slack messages with <i>FYI, PTAL</i> and <i>ETA</i>."},
+)

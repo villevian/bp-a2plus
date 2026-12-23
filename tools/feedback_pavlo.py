@@ -399,3 +399,104 @@ for _L in LESSONS:
     if _L["date"] in _K:
         _L["speed"]["kind"] = _K[_L["date"]][0]
         if "ua" in _L and "speed" in _L["ua"]: _L["ua"]["speed"]["kind"] = _K[_L["date"]][1]
+
+
+U = lambda t: '<span class="ua">%s</span>' % t
+_S14 = {"date": "2026-12-14", "datehuman": "14 December 2026", "title": "8.2 The best person for the job: job words, explained in English", "points": ["Warm-up", "1A", "Words in context", "Present Perfect"], "level": {"overall": 0.95, "label": "A2+ → B1"}, "speed": {"wpm": 60, "kind": "lesson"}, "ua": {"speed": {"wpm": 60, "kind": "урок"}}}
+_S17 = {"date": "2026-12-17", "datehuman": "17 December 2026", "title": "8.3 A professional profile: Past Simple or Present Perfect?", "points": ["Small talk", "Lead-in", "Words from Serhii’s profile", "Grammar"], "level": {"overall": 1.0, "label": "A2+ → B1"}, "speed": {"wpm": 50, "kind": "lesson"}, "ua": {"speed": {"wpm": 50, "kind": "урок"}}}
+LESSONS += [_S14, _S17]
+_LV = {"overall": 1.0, "label": "A2+ → B1", "skills": [["Prepared speaking (About myself)", 1.3, "A2+"], ["Spontaneous answers", 0.8, "A2+"], ["Vocabulary (work and IT)", 1.5, "B1−"], ["Grammar accuracy", 0.8, "A2+"], ["Pronunciation", 1.0, "A2+"]]}
+LESSONS.append({
+ "date": "2026-12-21", "datehuman": "21 December 2026",
+ "title": "8.4 Job interview: tell me about yourself",
+ "points": ["Small talk: Christmas", "Your feedback on the platform", "About myself: DVART, step by step", "Soft skills: collaboration, problem solving", "Homework: plan in Ukrainian + practice with GPT"],
+ "lead": "A job interview lesson. You told me about your work at DVART, and the best part was the clear steps: <i>In this role, I helped users with their technical issues. I wrote code to reproduce the issues. When I confirmed the bug, I provided the details to the developers.</i> We saw that the long sentences from your text are hard to remember, so we cut them into short ones. Our main work now: the past for your old job (<i>I <b>worked</b>, I <b>asked</b>, I <b>provided</b></i>) and learning <b>collocations</b>, not the whole text by heart.",
+ "level": dict(_LV, note="AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Prepared speaking is stronger than answers without a text, and that is normal now."),
+ "speed": {"wpm": 48, "fillers": 12, "fillgoal": 4, "real": 42, "share": 40, "kind": "interview",
+   "note": "Approximate: an interview practice with many pauses to remember the text.",
+   "tip": "<b>The pauses come when you try to remember the exact sentence.</b> Remember the <b>chunk</b>, not the sentence: <i>reproduce the issue → check if it’s a bug → confirm the bug → send the details to the developers</i>. Then say it in your own short sentences."},
+ "better": [
+   "<b>Your work in clear steps:</b> <i>I wrote code to reproduce the issues… When I confirmed the bug, I provided the details to the developers.</i>",
+   "<b>You simplified a sentence yourself:</b> <i>on Delphi and C#</i> → <i>on Delphi or C#</i>.",
+   "<b>You took corrections at once:</b> <i>users in user</i> → <i>in using</i> · <i>checked whether</i> → <i>checked if</i> · <i>collaborate</i> → <i>collaborating</i>.",
+   "<b>Useful feedback in Ukrainian about the platform</b>: 8.2 and 8.3 were missing from your dashboard (fixed the same day), and you liked the 8.1 listening."],
+ "well": [
+   "<b>A strong start:</b> <i>Most recently I worked at DVART company as a technical support engineer.</i>",
+   "<b>Past simple, correct:</b> <i>In this role, I helped users with their technical issues.</i>",
+   "<b>Your career story:</b> <i>Before working as a technical support engineer, I also worked as a software engineer at a manufacturing company.</i>",
+   "<b>A good result sentence:</b> <i>This experience helped me to improve my skills in debugging and problem solving.</i>",
+   "<b>A soft skill with an example:</b> <i>My strongest soft skills, I think, collaborating with development teams… If I couldn’t reproduce the issue, I asked the developers for help.</i>",
+   "<b>You know what you need:</b> to say your own ideas freely, not only for an interview."],
+ "did": [
+   "<b>Small talk:</b> the weekend and Christmas plans.",
+   "<b>The platform:</b> 8.2 and 8.3 on your dashboard, vocabulary drills and <i>My vocabulary</i>.",
+   "<b>8.4 Job interview:</b> <i>Tell me about yourself</i>: DVART, your tasks, your first developer role.",
+   "<b>Making it easier:</b> short sentences, <i>both … and</i> → <i>or</i>, <i>whether</i> = <i>if</i>, <i>provide / give / send</i>.",
+   "<b>Soft skills:</b> collaboration, problem solving, a can-do attitude.",
+   "<b>AI in IT:</b> do juniors need to orchestrate AI? AI as a mentor, Evals."],
+ "errors": [
+   ("1. Your old job = past simple " + U("найважливіше"), "My last job is technical support engineer. · I ask to help the developer teams. · I provide the details of my investigation.", "My last job <b>was</b> technical support engineer. · I <b>asked</b> the developers <b>for help</b>. · I <b>provided</b> the details of my investigation."),
+   ("2. apply for", "I am working for a software development role.", "I’m <b>applying for</b> a software development role."),
+   ("3. have experience", "I feel experience in programming and technical support.", "I <b>have experience</b> in programming and technical support."),
+   ("4. One list, one form", "I worked with databases, SQL queries, logs. Analyzed problems, behavior systems. And collaborating with the development team.", "I worked with databases, SQL queries and logs, <b>analysed</b> the system’s behaviour and <b>collaborated</b> with the development team."),
+   ("5. Whose: ’s / of", "behavior users", "users’ behaviour · the behaviour <b>of</b> the users"),
+   ("6. at + company", "It’s DVART company.", "I worked <b>at</b> DVART."),
+   ("7. My strongest …", "I have strongest skills…", "<b>My strongest</b> soft skills are collaboration and problem solving."),
+   ("8. any / no", "I don’t have no tradition. · I haven’t found tradition.", "I don’t have <b>any</b> traditions. · I have no special traditions."),
+   ("9. be going to + verb", "I’m going, uh, celebrate a little bit.", "I’m going <b>to</b> celebrate a little.")],
+ "checktip": "Talking about your old job? Every verb in the past: <i>I <b>worked</b>, I <b>helped</b>, I <b>wrote</b>, I <b>checked</b>, I <b>asked</b>, I <b>provided</b>.</i>",
+ "rules": [
+   ("1. Tell me about yourself: the plan", "<ol><li><b>Now:</b> <i>I’m applying for a software development role.</i></li><li><b>Last job:</b> <i>Most recently I worked at DVART as a technical support engineer.</i></li><li><b>Tasks:</b> <i>I helped users with their technical issues. I wrote code to reproduce the issues and checked if they were product bugs.</i></li><li><b>Result:</b> <i>When I confirmed a bug, I sent the details to the developers.</i></li><li><b>Before that:</b> <i>I worked as a software engineer at a manufacturing company.</i></li><li><b>Skills:</b> <i>This experience helped me improve my skills in debugging and problem solving.</i></li></ol>"),
+   ("2. Collocations to learn as chunks", "<ul><li><b>provide technical support</b> to users</li><li><b>reproduce</b> an issue · <b>confirm</b> a bug · <b>check if</b> it’s a bug</li><li><b>work with</b> databases, SQL queries and logs</li><li><b>analyse</b> the system’s behaviour</li><li><b>collaborate with</b> the development team</li><li><b>ask</b> someone <b>for help</b></li><li><b>a can-do attitude</b></li></ul>"),
+   ("3. both … and · whether = if", "<ul><li><i>both on Delphi <b>and</b> C#</i> = і на Delphi, і на C#. Easier: <i>on Delphi <b>or</b> C#</i>.</li><li><i>I checked <b>whether</b> / <b>if</b> they were bugs.</i> Both are correct.</li></ul>"),
+   ("4. provide · give · send", "<p><i>I <b>provided</b> / <b>gave</b> / <b>sent</b> the details to the developers.</i> Choose the one you remember: the meaning is the same here.</p>"),
+   ("5. Soft skills", "<ul><li><i>I’d say my strongest soft skills are…</i></li><li><b>collaboration</b> · <b>problem solving</b> · <b>a can-do attitude</b></li><li>Always add an example: <i>For example, at DVART I…</i></li></ul>")],
+ "next": "<b>Homework before Wednesday (13:00):</b><ol><li>Read <i>About myself</i> again and highlight the collocations you need.</li><li>Write a short plan in Ukrainian and tell the story from the plan, not from the text.</li><li>Prepare 2–3 soft skills, each with an example.</li><li>Practise with your GPT interview project: <i>You are my job interviewer. Ask me questions.</i></li></ol>",
+ "ua": {
+  "title": "8.4 Співбесіда: розкажіть про себе",
+  "lead": "Урок про співбесіду. Ви розповіли про роботу в DVART, і найкраще вийшли чіткі кроки: <i>In this role, I helped users with their technical issues. I wrote code to reproduce the issues. When I confirmed the bug, I provided the details to the developers.</i> Ми побачили, що довгі речення з тексту важко запам’ятати, тому розбили їх на короткі. Над чим працюємо зараз: минулий час для попередньої роботи (<i>I <b>worked</b>, I <b>asked</b>, I <b>provided</b></i>) і <b>колокації</b> замість тексту напам’ять.",
+  "level": dict(_LV, note="Оцінка AI за записом уроку (дескриптори CEFR), перевірена викладачкою. Підготовлене мовлення сильніше, ніж відповіді без тексту, і зараз це нормально."),
+  "speed": {"wpm": 48, "fillers": 12, "fillgoal": 4, "real": 42, "share": 40, "kind": "співбесіда",
+    "note": "Приблизно: тренування співбесіди з багатьма паузами, щоб згадати текст.",
+    "tip": "<b>Паузи з’являються, коли ви згадуєте точне речення.</b> Запам’ятовуйте <b>блок</b>, а не речення: <i>reproduce the issue → check if it’s a bug → confirm the bug → send the details to the developers</i>. А потім кажіть своїми короткими реченнями."},
+  "better": [
+    "<b>Робота чіткими кроками:</b> <i>I wrote code to reproduce the issues… When I confirmed the bug, I provided the details to the developers.</i>",
+    "<b>Ви самі спростили речення:</b> <i>on Delphi and C#</i> → <i>on Delphi or C#</i>.",
+    "<b>Одразу брали виправлення:</b> <i>users in user</i> → <i>in using</i> · <i>checked whether</i> → <i>checked if</i> · <i>collaborate</i> → <i>collaborating</i>.",
+    "<b>Корисний відгук про платформу:</b> 8.2 і 8.3 не було на дашборді (виправлено того ж дня), а аудіювання 8.1 вам сподобалося."],
+  "well": [
+    "<b>Сильний початок:</b> <i>Most recently I worked at DVART company as a technical support engineer.</i>",
+    "<b>Past Simple без помилок:</b> <i>In this role, I helped users with their technical issues.</i>",
+    "<b>Ваша кар’єрна історія:</b> <i>Before working as a technical support engineer, I also worked as a software engineer at a manufacturing company.</i>",
+    "<b>Гарне речення про результат:</b> <i>This experience helped me to improve my skills in debugging and problem solving.</i>",
+    "<b>Soft skill з прикладом:</b> <i>If I couldn’t reproduce the issue, I asked the developers for help.</i>",
+    "<b>Ви знаєте, що вам треба:</b> вільно висловлювати свою думку, не лише на співбесіді."],
+  "did": [
+    "<b>Small talk:</b> вихідні й плани на Різдво.",
+    "<b>Платформа:</b> 8.2 і 8.3 на дашборді, vocabulary drills і <i>My vocabulary</i>.",
+    "<b>8.4 Співбесіда:</b> <i>Tell me about yourself</i>: DVART, ваші задачі, перша робота розробником.",
+    "<b>Як спростити:</b> короткі речення, <i>both … and</i> → <i>or</i>, <i>whether</i> = <i>if</i>, <i>provide / give / send</i>.",
+    "<b>Soft skills:</b> співпраця, problem solving, can-do attitude.",
+    "<b>AI в IT:</b> чи мають джуни оркеструвати AI? AI як ментор, Evals."],
+  "errors": [
+    ("1. Попередня робота = Past Simple " + U("найважливіше"), "My last job is technical support engineer. · I ask to help the developer teams. · I provide the details of my investigation.", "My last job <b>was</b> technical support engineer. · I <b>asked</b> the developers <b>for help</b>. · I <b>provided</b> the details of my investigation."),
+    ("2. apply for = подаватися на", "I am working for a software development role.", "I’m <b>applying for</b> a software development role."),
+    ("3. have experience = мати досвід", "I feel experience in programming and technical support.", "I <b>have experience</b> in programming and technical support."),
+    ("4. Один перелік, одна форма", "I worked with databases, SQL queries, logs. Analyzed problems, behavior systems. And collaborating with the development team.", "I worked with databases, SQL queries and logs, <b>analysed</b> the system’s behaviour and <b>collaborated</b> with the development team."),
+    ("5. Чий: ’s / of", "behavior users", "users’ behaviour · the behaviour <b>of</b> the users"),
+    ("6. at + компанія", "It’s DVART company.", "I worked <b>at</b> DVART."),
+    ("7. My strongest …", "I have strongest skills…", "<b>My strongest</b> soft skills are collaboration and problem solving."),
+    ("8. any / no", "I don’t have no tradition. · I haven’t found tradition.", "I don’t have <b>any</b> traditions. · I have no special traditions."),
+    ("9. be going to + дієслово", "I’m going, uh, celebrate a little bit.", "I’m going <b>to</b> celebrate a little.")],
+  "checktip": "Говорите про попередню роботу? Усі дієслова в минулому: <i>I <b>worked</b>, I <b>helped</b>, I <b>wrote</b>, I <b>checked</b>, I <b>asked</b>, I <b>provided</b>.</i>",
+  "rules": [
+   ("1. Tell me about yourself: план", "<ol><li><b>Зараз:</b> <i>I’m applying for a software development role.</i></li><li><b>Остання робота:</b> <i>Most recently I worked at DVART as a technical support engineer.</i></li><li><b>Задачі:</b> <i>I helped users with their technical issues. I wrote code to reproduce the issues and checked if they were product bugs.</i></li><li><b>Результат:</b> <i>When I confirmed a bug, I sent the details to the developers.</i></li><li><b>До того:</b> <i>I worked as a software engineer at a manufacturing company.</i></li><li><b>Навички:</b> <i>This experience helped me improve my skills in debugging and problem solving.</i></li></ol>"),
+   ("2. Колокації: вчимо блоками", "<ul><li><b>provide technical support</b> to users = надавати техпідтримку</li><li><b>reproduce</b> an issue = відтворити проблему · <b>confirm</b> a bug · <b>check if</b> it’s a bug</li><li><b>work with</b> databases, SQL queries and logs</li><li><b>analyse</b> the system’s behaviour</li><li><b>collaborate with</b> the development team</li><li><b>ask</b> someone <b>for help</b> = просити допомоги</li><li><b>a can-do attitude</b> = підхід «я можу»</li></ul>"),
+   ("3. both … and · whether = if", "<ul><li><i>both on Delphi <b>and</b> C#</i> = і на Delphi, і на C#. Простіше: <i>on Delphi <b>or</b> C#</i>.</li><li><i>I checked <b>whether</b> / <b>if</b> they were bugs.</i> Обидва правильні.</li></ul>"),
+   ("4. provide · give · send", "<p><i>I <b>provided</b> / <b>gave</b> / <b>sent</b> the details to the developers.</i> Беріть те, що пам’ятаєте: тут значення однакове.</p>"),
+   ("5. Soft skills", "<ul><li><i>I’d say my strongest soft skills are…</i></li><li><b>collaboration</b> · <b>problem solving</b> · <b>a can-do attitude</b></li><li>Завжди додавайте приклад: <i>For example, at DVART I…</i></li></ul>")],
+  "next": "<b>Домашнє до середи (13:00):</b><ol><li>Перечитайте <i>About myself</i> і виділіть потрібні колокації.</li><li>Напишіть короткий план українською і розкажіть історію за планом, а не за текстом.</li><li>Підготуйте 2–3 soft skills, кожен з прикладом.</li><li>Потренуйтеся з вашим GPT-проєктом для співбесіди: <i>You are my job interviewer. Ask me questions.</i></li></ol>"},
+})
+
+# 23 Dec: page published from the saved copy (feedback/2026-12-23.html); stub for the calendar and meters
+LESSONS.append({"date": "2026-12-23", "datehuman": "23 December 2026", "title": "8.4 Interview game: Devart, your course, your first app", "points": ["Interview game (8.4)", "Your projects: from a Telegram bot to a stock management system", "New words: inventory, superset, statically typed", "Grammar: ask somebody for, -ing after start, used to"], "level": {"overall": 1.0, "label": "A2+ → B1"}, "speed": {"wpm": 50, "kind": "interview game"}, "ua": {"speed": {"wpm": 50, "kind": "гра-інтерв'ю"}}})
