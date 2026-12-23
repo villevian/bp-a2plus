@@ -74,7 +74,8 @@ def _page(L, hist, goal, raw=False):
     bars = ""; mx = max(h["speed"]["wpm"] for h in hist)
     for h in hist:
         bars += '<div class="%s" style="height:%d%%"><em>%d</em><span>%s</span></div>' % ("cur" if h is L else "", h["speed"]["wpm"] / max(mx, 140) * 100, h["speed"]["wpm"], h["date"][8:10] + "." + h["date"][5:7] + (("<br>" + h["speed"]["kind"]) if h["speed"].get("kind") else ""))
-    rows = "".join('<tr><td class="p">%s</td><td class="bad">%s</td><td class="good">%s</td></tr>' % r for r in L["errors"])
+    why4 = any(len(r) > 3 for r in L["errors"])  # optional 4th column: why (EN + UA)
+    rows = "".join(('<tr><td class="p">%s</td><td class="bad">%s</td><td class="good">%s</td>' % tuple(r[:3])) + (('<td>%s</td>' % (r[3] if len(r) > 3 else "")) if why4 else "") + '</tr>' for r in L["errors"])
     rules = "".join('<details><summary>%s</summary>%s</details>' % r for r in L["rules"])
     body = """
 <nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · {datehuman}</div><h1>{title}</h1><p class="lead">{lead}</p></header>{focus}
@@ -93,13 +94,13 @@ def _page(L, hist, goal, raw=False):
 <div><div class="muted">Your speaking speed progress</div><div class="hist">{bars}</div><div style="height:34px"></div><p class="muted" style="margin:0;font-size:13px">{speednote}</p></div></div>
 <div class="tip">{speedtip}</div></div>
 
-<div class="grid"><div class="card"><h2>Better since last time{hu_better}</h2><ul class="ok">{better}</ul></div>
+<div class="grid"><div class="card"><h2>{better_title}{hu_better}</h2><ul class="ok">{better}</ul></div>
 <div class="card"><h2>What you do well{hu_well}</h2><ul class="ok">{well}</ul></div></div>
 
 <div class="card"><h2>What we did{hu_did}</h2><ol>{did}</ol></div>
 
 <div class="card"><h2>What to work on{hu_work}</h2><p class="muted">{worknote}</p>
-<div class="tbl"><table><tr><th>{th1}</th><th>{th2}</th><th>{th3}</th></tr>{rows}</table></div>
+<div class="tbl"><table><tr><th>{th1}</th><th>{th2}</th><th>{th3}</th>{th4}</tr>{rows}</table></div>
 <div class="tip">{checktip}</div></div>
 
 <div class="card"><h2>Rules card{hu_rules}</h2><p class="muted">{rulesnote}</p>{rules}</div>
@@ -111,7 +112,7 @@ def _page(L, hist, goal, raw=False):
            levnote=cur["note"], wpm=sp["wpm"], wpmpct=min(sp["wpm"], zmax) / zmax * 100, realpct=min(sp["real"], zmax) / zmax * 100, fill=sp["fillers"], fillgoal=sp["fillgoal"],
            real=sp["real"], share=sp["share"], bars=bars, speednote=sp["note"], speedtip=sp["tip"],
            better="".join("<li>%s</li>" % x for x in L["better"]), well="".join("<li>%s</li>" % x for x in L["well"]),
-           did="".join("<li>%s</li>" % x for x in L["did"]), rows=rows, checktip=L["checktip"], rules=rules, next=L["next"], extra="".join('<div class="card"><h2>%s</h2>%s</div>' % c for c in L.get("extra", [])), worknote=HUA.get("worknote", "Patterns that came up several times, not single slips."), rulesnote=HUA.get("rulesnote", "Open a rule when you do homework."), th1=HUA.get("th1", "Pattern"), th2=HUA.get("th2", "You said"), th3=HUA.get("th3", "Better"), **{"hu_" + k: hu(k) for k in ["now", "skill", "speed", "better", "well", "did", "work", "rules", "next"]})
+           did="".join("<li>%s</li>" % x for x in L["did"]), rows=rows, checktip=L["checktip"], rules=rules, next=L["next"], extra="".join('<div class="card"><h2>%s</h2>%s</div>' % c for c in L.get("extra", [])), worknote=HUA.get("worknote", "Patterns that came up several times, not single slips."), rulesnote=HUA.get("rulesnote", "Open a rule when you do homework."), th1=HUA.get("th1", "Pattern"), th2=HUA.get("th2", "You said"), th3=HUA.get("th3", "Better"), th4=('<th>%s</th>' % HUA.get("th4", "Why")) if why4 else "", better_title=L.get("better_title", "Better since last time"), **{"hu_" + k: hu(k) for k in ["now", "skill", "speed", "better", "well", "did", "work", "rules", "next"]})
     js = """<script>function cpy(b){const t=b.parentElement.querySelector('pre').innerText;navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy prompt',1500)})}requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script>"""
     if raw: return body, js
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
