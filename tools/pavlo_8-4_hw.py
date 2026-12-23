@@ -200,7 +200,7 @@ defs = sorted(d for _, d in WORDS)
 w_html = "".join('<div class="row"><b>%s</b> — %s</div>' % (w, drop("v%d" % i, defs, d)) for i, (w, d) in enumerate(WORDS))
 PROJ = [
  ("I’m working on a custom full-stack project for ", "boosting", " my skills."),
- ("It’s a stock ", "management", " system: it helps a small shop manage its "),
+ (" It’s a stock ", "management", " system: it helps a small shop manage its "),
  ("", "inventory", "."),
  (" I’ve ", "just", " started it, so it’s at the beginning."),
  (" The back end is C# and .NET, and the front end is TypeScript and ", "React", "."),
