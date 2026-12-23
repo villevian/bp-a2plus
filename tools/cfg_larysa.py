@@ -7,3 +7,4 @@ ASSIGNED = {"1.1": {"track": "all", "pages": ["lesson", "hw", "extra"]}, "1.2": 
 SHOW_ALL = True
 VOCAB = True
 GLOSSARY = True
+EXTRA_LINKS = [("feedback/2026-12-22.html", "🆕", "Feedback · 22 Dec"), ("lessons/future/all/hw.html", "✏️", "Homework · the future"), ("materials/future-forms.pdf", "📄", "PDF · future forms")]

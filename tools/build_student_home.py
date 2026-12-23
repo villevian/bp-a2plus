@@ -28,6 +28,7 @@ LINKS = []
 if getattr(CFG, "VOCAB", False) or os.path.exists(os.path.join(_d, "vocab.html")): LINKS.append(("vocab.html", "📚", "My vocabulary"))
 if getattr(CFG, "GLOSSARY", False) or os.path.exists(os.path.join(_d, "glossary.html")): LINKS.append(("glossary.html", "📖", "Glossary"))
 LINKS.append(("feedback/index.html", "📝", "Lesson feedback"))
+LINKS.extend(getattr(CFG, "EXTRA_LINKS", []))  # cfg: [(url, icon, label)] e.g. the latest feedback, a PDF, current homework
 LINKS.append(("https://villevian.github.io/bp-a2plus/grammar/", "📐", "Grammar"))  # shared grammar hub: the same for every student
 
 # ---- My progress: what is shown and how speaking is assessed (grades themselves come from Supabase) ----
