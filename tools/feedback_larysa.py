@@ -532,3 +532,118 @@ LESSONS.append({
  "next": "<b>До понеділка:</b><ol><li>Виконайте <a href='" + _HW19 + "'>домашнє завдання</a>: голосове від Анни, <i>might have + 3-тя форма</i> і <i>should</i> крок за кроком — від побудови речень до власних історій і голосової відповіді Анні.</li><li>Пройдіть <a href='../lessons/outcomes-9-1/all/practice.html'>тренажер за сторінкою 80</a> і промовте речення вголос.</li><li>Перегляньте <a href='../lessons/words/all/en-pt.html'>англо-португальські закономірності</a> і знайдіть 5 слів, які можна вгадати.</li></ol><b>Наступний урок:</b> понеділок о 18:00."
  }
 })
+
+# ---------------- 22.12.2026 · Chatterbox: future forms (Fireflies 01MAF7Y6FHN3895BEMCM55EQTS, English part only)
+FOCUS_F = [
+ ("1. Arrangement → present continuous", "Time, place, other people, it's in the calendar: <i>I'm <b>meeting</b> Sara for lunch on Sunday.</i> · <i>I'm <b>picking up</b> my sister from the airport.</i>"),
+ ("2. going to or will?", "Decided before / I see evidence → <i><b>going to</b></i>: <i>I'm going to buy presents. It's going to rain.</i> Decided right now, a promise, an opinion → <i><b>will</b></i>: <i>I'll book the tickets. I think it will be AI.</i>"),
+ ("3. Timetable and after when → present simple", "<i>Her flight <b>arrives</b> at 7 pm.</i> · <i>I'll call you when I <b>arrive</b>.</i> (not <i>will arrive</i>)")]
+FOCUS_F_UA = [
+ ("1. Домовленість → present continuous", "Є час, місце, інші люди, стоїть у календарі: <i>I'm <b>meeting</b> Sara for lunch on Sunday.</i> · <i>I'm <b>picking up</b> my sister from the airport.</i>"),
+ ("2. going to чи will?", "Вирішила раніше / бачу ознаки → <i><b>going to</b></i>: <i>I'm going to buy presents. It's going to rain.</i> Вирішую зараз, обіцянка, думка → <i><b>will</b></i>: <i>I'll book the tickets. I think it will be AI.</i>"),
+ ("3. Розклад і після when → present simple", "<i>Her flight <b>arrives</b> at 7 pm.</i> · <i>I'll call you when I <b>arrive</b>.</i> (а не <i>will arrive</i>)")]
+_ERR22 = [
+ ("1. Arrangement: present continuous", "I am going to go to school at 11 AM. <small>(the school party, time and people are fixed)</small>", "I<b>'m going</b> to the school party at 11.", "a fixed arrangement (time, place, people) sounds most natural in the present continuous.", "домовленість (час, місце, люди) найприродніше звучить у present continuous."),
+ ("2. going to + verb", "I'm going to jogging next week. · I am going to shopping with my family.", "I'm going to <b>go</b> jogging next week. · I'm <b>going shopping</b> with my family.", "after <i>going to</i> we need a verb: <i>going to go jogging</i>; or just <i>I'm going shopping</i>.", "після <i>going to</i> потрібне дієслово: <i>going to go jogging</i>; або просто <i>I'm going shopping</i>."),
+ ("3. Timetable: present simple", "Her flight is arriving at seven.", "Her flight <b>arrives</b> at 7 pm.", "a flight is a timetable, so present simple.", "рейс — це розклад, тому present simple."),
+ ("4. A past promise: would", "I promised her will do it.", "I promised her <b>I would</b> do it. · Now: <i>I promise <b>I'll</b> do it.</i>", "<i>promised</i> is in the past, so <i>will</i> becomes <i>would</i>.", "<i>promised</i> — минуле, тому <i>will</i> стає <i>would</i>."),
+ ("5. Verbs: agree, teach", "I'm agree. · Her oldest sister studied her.", "I <b>agree</b>. · Her older sister <b>taught</b> her.", "<i>agree</i> is a verb, no <i>am</i>. <i>study</i> = learn yourself; <i>teach – taught</i> = help someone learn.", "<i>agree</i> — дієслово, <i>am</i> не потрібне. <i>study</i> — вчитися самій; <i>teach – taught</i> — вчити когось."),
+ ("6. Word choice", "alone at the kitchen · plans at the weekends · Are you schedule appointment? · gen engineering · in the Ukraine", "<b>in</b> the kitchen <b>by herself</b> · plans <b>for the weekend</b> · <b>Have you booked</b> an appointment? · <b>genetic</b> engineering · in Ukraine", "<i>in the kitchen</i>; <i>for the weekend</i>; a result now → <i>have you booked</i>; no <i>the</i> before <i>Ukraine</i>.", "<i>in the kitchen</i>; <i>for the weekend</i>; результат зараз → <i>have you booked</i>; перед <i>Ukraine</i> без <i>the</i>.")]
+def _err22(lang):
+    tr = {"Arrangement: present continuous": "Домовленість: present continuous", "going to + verb": "going to + дієслово", "Timetable: present simple": "Розклад: present simple",
+          "A past promise: would": "Обіцянка в минулому: would", "Verbs: agree, teach": "Дієслова agree, teach", "Word choice": "Вибір слова"}
+    out = []
+    for a, b, c, en, ua in _ERR22:
+        if lang == "ua":
+            for x, y in tr.items(): a = a.replace(x, y)
+            b = b.replace("(the school party, time and people are fixed)", "(шкільне свято: час і люди вже відомі)")
+        out.append((a, b, c + "<br><small>" + (en if lang == "en" else ua) + "</small>"))
+    return out
+_RULES22 = {
+ "en": [
+  ("1. Four ways to talk about the future", "<ul><li><b>Two colours first:</b> 🟢 plans, decisions, arrangements (what <i>we</i> decide) · ❤️ events and predictions (what will happen).</li><li><b>present continuous</b> — an arrangement: time, place, other people, it's in the calendar: <i>I'm meeting Sara for lunch on Sunday.</i></li><li><b>going to</b> — an intention, decided before: <i>I'm going to buy presents.</i> You can still change it.</li><li><b>will</b> — a decision right now, an offer, a promise: <i>I'll book the tickets online.</i> · <i>Since you're not feeling well, I'll cook dinner tonight.</i></li><li><b>present simple</b> — a timetable or routine: <i>Her flight arrives at 7 pm. Next Monday we work at 6.</i></li></ul>"),
+  ("2. Predictions: going to or will?", "<ul><li><b>going to</b> — I see evidence now: <i>Look at those dark clouds! It's going to rain any minute now.</i> · a mum to a running child: <i>You're gonna fall!</i></li><li>The evidence must be clear to the person who speaks: <i>It's gonna be AI.</i> — I'm sure, I see the signs.</li><li><b>will</b> — my opinion, no evidence: <i>I think / I believe / I hope / I'm sure</i> + will: <i>I believe electric cars will become more mainstream.</i></li><li>In speech <i>going to</i> often sounds like <b>gonna</b>: <i>I'm gonna call you.</i> Don't write it in emails.</li></ul>"),
+  ("3. After when, before, as soon as — present simple", "<ul><li><i>Before you <b>come</b>, I'll do my hair.</i> (not <i>will come</i>)</li><li><i>I'll text you as soon as I <b>know</b>.</i> · <i>I'll call you when I <b>arrive</b>.</i></li><li><i>will</i> stays in the other part of the sentence.</li></ul>"),
+  ("4. herself or by herself?", "<ul><li><b>herself</b> — she did it personally, not someone else: <i>She painted the room herself</i> (she didn't call a painter). Also «собі»: <i>She bought herself a present.</i></li><li><b>by herself</b> — without help or company: <i>She made the gingerbread by herself. She lives by herself.</i> «Я все сама» = <i>I do everything by myself.</i></li><li>The word changes with the person: <i>myself, yourself, himself, herself, ourselves, themselves</i>.</li><li><b>alone</b> — with nobody: <i>She lives alone.</i> · <b>single</b> — not in a relationship: <i>She's single.</i> Not <i>she lives single</i>.</li></ul>"),
+  ("5. I promise I'll… / I promised I would…", "<ul><li><b>Now:</b> <i>I promise I'll do it.</i> = <i>I promise to do it.</i></li><li><b>In the past:</b> <i>Last summer I promised I <b>would</b> buy him roller skates.</i> — <i>will</i> becomes <i>would</i>.</li><li>The same with <i>said, told</i>: <i>I told you that I would go.</i> (sequence of tenses — a separate topic later)</li></ul>"),
+  ("6. Words from the lesson", "<ul><li><b>gingerbread</b>, <b>candy canes</b>, <b>a snowman</b>, <b>angels</b>, <b>bells</b> · <b>fry</b> syrniki (not <i>grill</i>) · <b>make an omelette</b> · <b>a second batch</b> of cookies</li><li><b>teach – taught – taught</b>: <i>Her sister taught her.</i> · <b>She's a very independent young woman.</b></li><li><b>government bodies / agencies</b> — державні органи, установи</li><li><b>I'm thinking of going…</b> — подумую піти · <b>an amusement park</b> /əˈmjuːzmənt/ · <b>a car exhibition</b> /ˌeksɪˈbɪʃn/ · <b>wait in line</b></li><li><b>find out</b> — дізнатися: <i>Let me know what you find out.</i> · <b>mainstream</b> · <b>a movie night</b> · <b>sci-fi</b> /ˈsaɪ faɪ/</li><li><b>pick up</b> my sister <b>from the airport</b> · <b>Have a safe trip!</b> · <b>Have you booked an appointment?</b></li><li><b>roller skates</b> · <b>a decade</b> /ˈdekeɪd/ · <b>a technological invention</b> · <b>genetic engineering</b></li></ul>")],
+ "ua": [
+  ("1. Чотири способи говорити про майбутнє", "<ul><li><b>Спершу два кольори:</b> 🟢 плани, рішення, домовленості (те, що вирішуємо <i>ми</i>) · ❤️ події та прогнози (те, що станеться).</li><li><b>present continuous</b> — домовленість: є час, місце, інші люди, стоїть у календарі: <i>I'm meeting Sara for lunch on Sunday.</i></li><li><b>going to</b> — намір, вирішено раніше: <i>I'm going to buy presents.</i> Його ще можна змінити.</li><li><b>will</b> — рішення просто зараз, пропозиція, обіцянка: <i>I'll book the tickets online.</i> · <i>Since you're not feeling well, I'll cook dinner tonight.</i></li><li><b>present simple</b> — розклад або рутина: <i>Her flight arrives at 7 pm. Next Monday we work at 6.</i></li></ul>"),
+  ("2. Прогнози: going to чи will?", "<ul><li><b>going to</b> — бачу ознаки зараз: <i>Look at those dark clouds! It's going to rain any minute now.</i> · мама дитині, що бігає: <i>You're gonna fall!</i> (ти зараз впадеш)</li><li>Ознаки мають бути очевидні тому, хто говорить: <i>It's gonna be AI.</i> — я впевнена, бачу ознаки.</li><li><b>will</b> — моя думка, доказів немає: <i>I think / I believe / I hope / I'm sure</i> + will: <i>I believe electric cars will become more mainstream.</i></li><li>У розмовній мові <i>going to</i> часто звучить як <b>gonna</b>: <i>I'm gonna call you.</i> У листах так не пишемо.</li></ul>"),
+  ("3. Після when, before, as soon as — present simple", "<ul><li><i>Before you <b>come</b>, I'll do my hair.</i> (до того як ти прийдеш, я зроблю зачіску; не <i>will come</i>)</li><li><i>I'll text you as soon as I <b>know</b>.</i> · <i>I'll call you when I <b>arrive</b>.</i></li><li><i>will</i> залишається в іншій частині речення.</li></ul>"),
+  ("4. herself чи by herself?", "<ul><li><b>herself</b> — сама особисто, а не хтось інший: <i>She painted the room herself</i> (не наймала маляра). Також «собі»: <i>She bought herself a present.</i></li><li><b>by herself</b> — самостійно, без допомоги чи компанії: <i>She made the gingerbread by herself. She lives by herself.</i> «Я все сама» = <i>I do everything by myself.</i></li><li>В українській «сама» не змінюється, а в англійській слово залежить від особи: <i>myself, yourself, himself, herself, ourselves, themselves</i>.</li><li><b>alone</b> — без нікого: <i>She lives alone.</i> · <b>single</b> — не в стосунках: <i>She's single.</i> Не <i>she lives single</i>.</li></ul>"),
+  ("5. I promise I'll… / I promised I would…", "<ul><li><b>Зараз:</b> <i>I promise I'll do it.</i> = <i>I promise to do it.</i></li><li><b>У минулому:</b> <i>Last summer I promised I <b>would</b> buy him roller skates.</i> — <i>will</i> стає <i>would</i> (як «will у минулому»).</li><li>Так само з <i>said, told</i>: <i>I told you that I would go.</i> (узгодження часів — окрема тема, розберемо пізніше)</li></ul>"),
+  ("6. Слова з уроку", "<ul><li><b>gingerbread</b> — пряник · <b>candy canes</b> — льодяники-палички · <b>a snowman</b>, <b>angels</b>, <b>bells</b> · <b>fry</b> syrniki — смажити (не <i>grill</i>) · <b>make an omelette</b> · <b>a second batch</b> — друга партія печива</li><li><b>teach – taught – taught</b> — навчити: <i>Her sister taught her.</i> · <b>She's a very independent young woman.</b></li><li><b>government bodies / agencies</b> — державні органи, установи</li><li><b>I'm thinking of going…</b> — подумую піти · <b>an amusement park</b> /əˈmjuːzmənt/ — парк атракціонів · <b>a car exhibition</b> /ˌeksɪˈbɪʃn/ — виставка машин · <b>wait in line</b> — стояти в черзі</li><li><b>find out</b> — дізнатися, з'ясувати: <i>Let me know what you find out.</i> · <b>mainstream</b> — звичний для всіх · <b>a movie night</b> · <b>sci-fi</b> /ˈsaɪ faɪ/ — наукова фантастика</li><li><b>pick up</b> my sister <b>from the airport</b> — забрати з аеропорту · <b>Have a safe trip!</b> — щасливої дороги · <b>Have you booked an appointment?</b> — ти вже записався?</li><li><b>roller skates</b> — ролики · <b>a decade</b> /ˈdekeɪd/ — десятиліття · <b>a technological invention</b> — технологічний винахід · <b>genetic engineering</b> — генна інженерія</li></ul>")]}
+_HW22 = "../lessons/future/all/hw.html"
+_PDF22 = "../materials/future-forms.pdf"
+_GR22 = "https://villevian.github.io/bp-a2plus/grammar/future.html"
+LESSONS.append({
+ "date": "2026-12-22", "datehuman": "22 December 2026",
+ "title": "Future forms: plans, arrangements, decisions, predictions",
+ "points": ["herself or by herself?", "4 future forms in two colours", "Dialogue: amusement park, exhibition, find out", "I promise I'll… / I promised I would…", "Your plans and the invention of the decade"],
+ "lead": "A lesson about the future. You remembered on your own that <i>going to</i> is an intention, and in the dialogue you chose the right form again and again, and explained why: <i>I am meeting Sara for lunch on Sunday</i> (time and a person), <i>It's going to rain</i> (dark clouds), <i>I will buy it on my way home</i> (a decision right now). We started with your daughter's gingerbread and the difference between <i>herself</i> and <i>by herself</i>.",
+ "focus": FOCUS_F,
+ "level": {"overall": 1.4, "label": "A2+",
+   "skills": [("Speaking with people", 1.4, "A2+"), ("Vocabulary", 2, "B1"), ("Grammar accuracy", 1.2, "A2+"), ("Fluency", 1.3, "A2+"), ("Listening (native speed)", 1.2, "A2+")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Your grammar thinking is growing: you choose the future form by its meaning and explain the choice."},
+ "speed": {"wpm": 66, "fillers": "many", "fillgoal": 8, "real": 66, "share": 30,
+   "note": "Approximate. Today we talked a lot about the rules, often in Ukrainian, so there was less free English speaking than last time.",
+   "tip": "<b>Say the whole sentence in English first, then check the form.</b> In the dialogue you did it well: <i>I will… I will buy it on my way home.</i> Next step: answer questions about your plans without stopping, even with a small mistake."},
+ "better": [
+   "<b>You remembered the rule yourself:</b> <i>going to</i> = intention, decided before the conversation.",
+   "<b>Arrangement:</b> <i>I am meeting Sara for lunch on Sunday</i> — and you explained why: there is a time and another person.",
+   "<b>Prediction with evidence:</b> <i>Look at those dark clouds… It's going to rain.</i>",
+   "<b>Decision right now:</b> <i>I will buy it on my way home.</i> · <i>I will book the tickets online.</i>",
+   "<b>You corrected yourself:</b> <i>likes it very well… very much</i> · <i>the first part… is done</i>."],
+ "well": [
+   "<b>You think like a linguist:</b> you noticed that <i>I'm attending a seminar</i> is also correct when the tickets are already booked. Exactly right!",
+   "<b>You ask exact questions:</b> <i>herself</i> or <i>by herself</i>? <i>alone</i> or <i>single</i>? <i>I promise that I will do it</i> — is it correct?",
+   "<b>A smart strategy:</b> if the question has <i>will be</i>, you answer with <i>will be</i>: <i>The most important invention will be something in medicine.</i>",
+   "<b>Good questions and wishes in the dialogue:</b> <i>Are you going to join us for a movie night?</i> · <i>Have a safe trip tomorrow, and don't forget your umbrella.</i>",
+   "<b>You tell stories:</b> your daughter's gingerbread, the video about cooking syrniki for her school."],
+ "did": [
+   "<b>Warm-up:</b> Christmas plans, your daughter's gingerbread (hearts, a snowman, angels, bells, candy canes); <i>teach – taught</i>, <i>fry</i>, <i>herself / by herself</i>, <i>alone / single</i>.",
+   "<b>Working on holidays:</b> <i>government bodies / agencies</i>; <i>I'll be working too</i>.",
+   "<b>Four future forms in two colours:</b> plans and decisions vs events and predictions; present continuous, <i>going to</i>, <i>will</i>, present simple; <i>gonna</i>; <i>before you come</i>.",
+   "<b>Dialogue Alex & Jane:</b> <i>I'm thinking of going to the new amusement park, I'm meeting Sara, I'll book the tickets, an electric car exhibition, mainstream, find out, it's going to rain, a movie night, sci-fi, I'm picking up my sister, her flight arrives at 7</i>.",
+   "<b>Your plans:</b> shopping and presents for the weekend, roller skates; <i>I promise I'll… / I promised I would…</i>; the most important invention of the next decade: medicine, genetic engineering, AI."],
+ "errors": _err22("en"),
+ "checktip": "Before you say a sentence about the future, ask: <b>is it in my calendar?</b> → <i>I'm meeting</i>. <b>Did I decide before?</b> → <i>I'm going to</i>. <b>Am I deciding now?</b> → <i>I'll</i>.",
+ "rules": _RULES22["en"],
+ "extra": [("Materials and homework", "<ul><li>📄 <a href='" + _PDF22 + "'>PDF: Talking about the future — the table from our lesson</a> (you can open it on your phone or print it)</li><li>📝 <a href='" + _HW22 + "'>Homework: talking about the future</a> — about 30 minutes</li><li>📐 <a href='" + _GR22 + "'>Grammar page: talking about the future</a></li></ul>")],
+ "next": "<b>By Saturday:</b><ol><li>Look through the <a href='" + _PDF22 + "'>PDF with the table</a>: two colours, four forms.</li><li>Do the <a href='" + _HW22 + "'>homework</a>: Chloe and Ryan's phone call, which form and why, your mistakes, and a voice message about your plans.</li><li>If you have time, the <a href='" + _HW19 + "'>19 December homework</a> is still open.</li></ol><b>Next lesson:</b> Saturday, 26 December, at 12:00. We'll talk about your plans and practise asking about plans, arrangements and predictions.",
+ "ua": {
+ "datehuman": "22 грудня 2026",
+ "lead": "Урок про майбутнє. Ви самі згадали, що <i>going to</i> — це намір, а в діалозі раз за разом обирали правильну форму і пояснювали чому: <i>I am meeting Sara for lunch on Sunday</i> (є час і людина), <i>It's going to rain</i> (темні хмари), <i>I will buy it on my way home</i> (рішення просто зараз). Почали ми з пряників вашої доньки і різниці між <i>herself</i> та <i>by herself</i>.",
+ "focus": FOCUS_F_UA,
+ "level": {"overall": 1.4, "label": "A2+",
+   "skills": [("Розмова з людьми", 1.4, "A2+"), ("Словниковий запас", 2, "B1"), ("Граматика", 1.2, "A2+"), ("Плавність", 1.3, "A2+"), ("Аудіювання (носії)", 1.2, "A2+")],
+   "note": "Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителем. Ваше граматичне мислення росте: ви обираєте форму майбутнього за значенням і пояснюєте свій вибір."},
+ "speed": {"wpm": 66, "fillers": "багато", "fillgoal": 8, "real": 66, "share": 30,
+   "note": "Приблизно. Сьогодні ми багато говорили про правила, часто українською, тому вільної англійської було менше, ніж минулого разу.",
+   "tip": "<b>Спершу скажіть усе речення англійською, а потім перевірте форму.</b> У діалозі вам це вдалося: <i>I will… I will buy it on my way home.</i> Наступний крок: відповідати на питання про плани без зупинок, навіть з маленькою помилкою."},
+ "better": [
+   "<b>Ви самі згадали правило:</b> <i>going to</i> — намір, вирішено ще до розмови.",
+   "<b>Домовленість:</b> <i>I am meeting Sara for lunch on Sunday</i> — і пояснили чому: є час та інша людина.",
+   "<b>Прогноз за ознаками:</b> <i>Look at those dark clouds… It's going to rain.</i>",
+   "<b>Рішення просто зараз:</b> <i>I will buy it on my way home.</i> · <i>I will book the tickets online.</i>",
+   "<b>Ви виправили себе:</b> <i>likes it very well… very much</i> · <i>the first part… is done</i>."],
+ "well": [
+   "<b>Ви мислите як лінгвіст:</b> помітили, що <i>I'm attending a seminar</i> теж правильно, якщо квитки вже куплені. Саме так!",
+   "<b>Ви ставите точні питання:</b> <i>herself</i> чи <i>by herself</i>? <i>alone</i> чи <i>single</i>? <i>I promise that I will do it</i> — це коректно?",
+   "<b>Розумна стратегія:</b> якщо в питанні <i>will be</i>, ви відповідаєте з <i>will be</i>: <i>The most important invention will be something in medicine.</i>",
+   "<b>Гарні питання й побажання в діалозі:</b> <i>Are you going to join us for a movie night?</i> · <i>Have a safe trip tomorrow, and don't forget your umbrella.</i>",
+   "<b>Ви розповідаєте історії:</b> пряники вашої доньки, відео про сирники для її школи."],
+ "did": [
+   "<b>Розминка:</b> плани на Різдво, пряники вашої доньки (сердечка, сніговик, янголи, дзвіночки, льодяники); <i>teach – taught</i>, <i>fry</i>, <i>herself / by herself</i>, <i>alone / single</i>.",
+   "<b>Робота у свята:</b> <i>government bodies / agencies</i>; <i>I'll be working too</i>.",
+   "<b>Чотири форми майбутнього у двох кольорах:</b> плани й рішення та події й прогнози; present continuous, <i>going to</i>, <i>will</i>, present simple; <i>gonna</i>; <i>before you come</i>.",
+   "<b>Діалог Alex & Jane:</b> <i>I'm thinking of going to the new amusement park, I'm meeting Sara, I'll book the tickets, an electric car exhibition, mainstream, find out, it's going to rain, a movie night, sci-fi, I'm picking up my sister, her flight arrives at 7</i>.",
+   "<b>Ваші плани:</b> покупки й подарунки на вихідні, ролики; <i>I promise I'll… / I promised I would…</i>; найважливіший винахід наступного десятиліття: медицина, генна інженерія, AI."],
+ "errors": _err22("ua"),
+ "checktip": "Перш ніж сказати речення про майбутнє, спитайте себе: <b>це стоїть у календарі?</b> → <i>I'm meeting</i>. <b>Я вирішила раніше?</b> → <i>I'm going to</i>. <b>Я вирішую зараз?</b> → <i>I'll</i>.",
+ "rules": _RULES22["ua"],
+ "extra": [("Матеріали й домашнє завдання", "<ul><li>📄 <a href='" + _PDF22 + "'>PDF: Talking about the future — таблиця з нашого уроку</a> (можна відкрити з телефона або роздрукувати)</li><li>📝 <a href='" + _HW22 + "'>Домашнє завдання: talking about the future</a> — приблизно 30 хвилин</li><li>📐 <a href='" + _GR22 + "'>Сторінка граматики: майбутнє</a></li></ul>")],
+ "next": "<b>До суботи:</b><ol><li>Перегляньте <a href='" + _PDF22 + "'>PDF з таблицею</a>: два кольори, чотири форми.</li><li>Виконайте <a href='" + _HW22 + "'>домашнє завдання</a>: телефонна розмова Хлої та Райана, яка форма і чому, ваші помилки і голосове про ваші плани.</li><li>Якщо буде час, <a href='" + _HW19 + "'>домашнє завдання за 19 грудня</a> теж чекає на вас.</li></ol><b>Наступний урок:</b> субота, 26 грудня, о 12:00. Поговоримо про ваші плани й потренуємося питати про плани, домовленості та прогнози."
+ }
+})
