@@ -110,3 +110,55 @@ LESSONS = [{
    ("6. Words from today", "<ul><li><b>a five-kilometer race</b> / <b>a 5K</b> · <b>a Santa hat</b> · <b>striped elf socks</b> (striped = смугастий)</li><li><b>a fever</b> = температура · <b>a bad headache</b> = сильний головний біль</li><li><b>crowds</b> = натовп · <b>noisy</b> = галасливий · <b>get robbed</b> = бути пограбованим</li><li><b>the historical center</b> · <b>fresh air</b> · <b>a beautiful view</b> · <b>go for a long walk</b> · <b>meditate</b></li><li>1 mile = 1.6 km</li></ul>")],
  "next": "<b>This week:</b><ol><li><a href='../lessons/9b/all/hw.html'>Homework 9B</a>: <i>been to</i>, <i>visit</i>, recommending places, a few / very few, and a voice message.</li><li>Record a <b>40-second voice message in Telegram</b>: one place you would recommend and one you would skip, and why (the plan is on the homework page).</li></ol><b>Next lesson.</b> We continue 9B: past participles (<i>been, seen, tried, eaten</i>), present perfect or past simple, and <i>Have you ever …?</i> questions about your life."},
 ]
+
+
+LESSONS.append({
+ "date": "2026-12-21", "datehuman": "21 December 2026",
+ "title": "How long…? Your races, your plans and Christmas in America",
+ "points": ["Small talk: the Santa Run and the Viking Run in February", "Paddle every Sunday: Present Simple", "Present Perfect: How long have you had…? I’ve been to nine countries", "mental well-being, calm, a living being", "Christmas in America: decorated houses and cars"],
+ "lead": "A speaking lesson about your life. You told me about the Santa Run: <i>I ran a race on Sunday. There were a lot of people dressed as Santa. I want to do it again.</i> You already have the next race, the Viking Run in February. Then we used the Present Perfect for your life experience: <i>I’ve been to nine countries · I have run a lot</i>, and you told me about your first race at 20: <i>It was hard for me… but I won.</i> The main thing to work on now: the verb in every sentence (<i>we <b>will stay</b> at home</i>) and the past form for finished stories (<i>we <b>went</b></i>).",
+ "level": {"overall": 1.8, "label": "A2−",
+   "skills": [("Speaking · accuracy", 1.3, "A1+"), ("Speaking · fluency", 1.8, "A2−"), ("Listening", 2.0, "A2"), ("Vocabulary", 2.0, "A2"), ("Grammar", 1.5, "A2−"), ("Pronunciation", 1.8, "A2−")],
+   "note": "AI estimate from the English part of the lesson, checked by your teacher. Longer stories than on Thursday, and you tried the Present Perfect yourself. Part of the lesson was in Russian, so the estimate is approximate."},
+ "speed": {"wpm": 50, "fillers": 11, "fillgoal": 8, "real": 45, "share": 40,
+   "note": "Approximate: only the English part is counted. You spoke more than on Thursday.",
+   "tip": "<b>You tell longer stories now.</b> When you don’t know a word, don’t stop: say it in a simple way. <i>большой забег</i> → <i>a very big event</i>. <i>держит мою менталку</i> → <i>It keeps me calm.</i>"},
+ "better": [
+   "<b>Longer stories in English:</b> the Santa Run, the Viking Run, your first race, Christmas plans.",
+   "<b>You tried the Present Perfect yourself:</b> <i>I have run a lot · Yes, I have · No, I haven’t.</i>",
+   "<b>You took corrections at once:</b> <i>beautiful decorated</i> → <i>beautifully decorated</i> · <i>it kept</i> → <i>It keeps my well-being.</i>",
+   "<b>You asked about the grammar:</b> <i>Это present perfect? Это present simple, да?</i> That’s how you learn the rule."],
+ "well": [
+   "<b>Past simple, correct:</b> <i>I ran a race on Sunday. It was hard for me. But I won.</i>",
+   "<b>A clear wish:</b> <i>I want to do it again.</i>",
+   "<b>A good phrase:</b> <i>dressed as Santa</i>.",
+   "<b>Present simple for habits:</b> <i>Every Sunday we play paddle.</i>",
+   "<b>A short answer with a reason:</b> <i>No, I haven’t. I don’t like riding a horse.</i>",
+   "<b>A plan:</b> <i>I will make a Christmas cake.</i>",
+   "<b>A new phrase:</b> <i>mental well-being</i>, and you noticed it is <i>well + being</i> (from <i>to be</i>)."],
+ "did": [
+   "<b>Small talk:</b> your weekend and the Santa Run, the next race (the Viking Run in February), your video from the finish.",
+   "<b>Christmas plans:</b> stay at home or go to friends, a gift for your friend’s daughter, your artificial Christmas tree.",
+   "<b>Money and plans:</b> <i>pay for</i>, <i>buy</i>, <i>cost</i>; a new car; <i>My plans keep me calm.</i> New: <i>mental well-being, calm, a living being</i>.",
+   "<b>Present Simple:</b> paddle every Sunday, about an hour. <b>There is / there are:</b> the big Christmas tree in St. Augustine.",
+   "<b>Present Perfect:</b> <i>How long have you had…? Have you ever…?</i> Nine countries (Bulgaria, Qatar, Turkey…), your first race at 20, riding a horse, a Christmas cake.",
+   "<b>Christmas in America:</b> decorated houses and cars, the Grinch."],
+ "errors": [
+   ("1. Every sentence needs a verb " + U("найважливіше"), "Maybe we will at home. · For me no comfortable. · because I very small", "Maybe we <b>will stay</b> at home. · It’s <b>not</b> comfortable for me. · because I <b>was</b> very young " + U("без дієслова речення не працює")),
+   ("2. Finished story = past", "I take next race · we, I and my mother, we go to the… · I think we go, we stayed here", "I’ve signed up for the next race. · My mother and I <b>went</b> to Turkey. · I think we’ll stay at home."),
+   ("3. there were + many people", "there was a lot of people", "There <b>were</b> a lot of people. " + U("people = багато, тому were")),
+   ("4. Present Perfect: life experience", "I have 9 countries · the tree for 2 year", "I’ve been to nine countries. · We’ve had the tree for two years. " + U("for + період")),
+   ("5. pay / buy / cost", "we pay dog", "We pay <b>for</b> the dog. · We <b>buy</b> food for the dog. · It <b>costs</b> a lot. " + U("pay for = платити за")),
+   ("6. Telling about plans", "It’s very, uh, plan, plans · My plan, it’s take my mental", "I have a lot of plans. It’s very ambitious. · My plans keep me calm. " + U("тримають мене в тонусі")),
+   ("7. there is + a", "There is big size tree at St. Augustine.", "There is a big Christmas tree <b>in</b> St. Augustine. " + U("in + місто")),
+   ("8. age and need to", "I was 20 years, and my train told me you need running 3 kilometers", "I was 20, and my trainer told me I needed to run 3 kilometers. " + U("trainer = тренер, train = поїзд")),
+   ("9. Right word", "we don’t walk at to downtown center · It’s don’t talk for me", "We don’t go downtown much. · Horses can’t tell us what they like.")],
+ "checktip": "Before you finish a sentence, find the verb: <i>We <b>will stay</b> at home. It <b>is</b> not comfortable. I <b>was</b> very young. We <b>went</b> to Turkey.</i>",
+ "rules": [
+   ("1. Present Perfect: How long…? / Have you ever…?", "<ul><li><b>have / has + 3rd form</b>: <i>I’ve been to nine countries. I’ve run a lot of races.</i></li><li><b>How long</b> + <b>for</b>: <i>How long have you had the tree? — We’ve had it for two years.</i></li><li><b>Have you ever…?</b> <i>Have you ever ridden a horse? — No, I haven’t.</i> " + U("досвід у житті, без точного часу") + "</li><li>Exact time in the past → past simple: <i>I ran my first race when I was 20.</i></li></ul>"),
+   ("2. there is / there are", "<ul><li><b>there is</b> + one thing: <i>There is a big Christmas tree in St. Augustine.</i></li><li><b>there are</b> + many: <i>There are a lot of people.</i></li><li>Past: <b>there was / there were</b>: <i>There were a lot of people dressed as Santa.</i></li></ul>"),
+   ("3. pay, buy, cost", "<ul><li><b>pay for</b> something: <i>We pay for the dog’s food.</i></li><li><b>buy</b> something: <i>I want to buy a new car.</i></li><li>something <b>costs</b> money: <i>It costs a lot.</i></li></ul>"),
+   ("4. Present Simple for habits", "<p><i>Every Sunday we <b>play</b> paddle. We play <b>for</b> about an hour. It <b>takes</b> an hour.</i></p>"),
+   ("5. Words from today", "<ul><li><b>a race</b> · <b>an event</b> · <b>dressed as Santa</b> · <b>beautifully decorated</b> · <b>the Viking Run</b></li><li><b>mental well-being</b> = ментальне здоров’я · <b>calm</b> = спокійний · <b>a living being</b> = жива істота</li><li><b>stay at home</b> · <b>go downtown</b> · <b>an artificial tree</b> · <b>riding a horse</b> · <b>a Christmas cake</b></li><li><b>ambitious</b> plans · <b>save money</b></li></ul>")],
+ "next": "<b>This week:</b><ol><li><a href='../lessons/9-0/all/hw.html'>Homework: Unit 9 words and the Present Perfect</a>.</li><li>If you see decorated cars, take a photo and tell me about it in English: <i>There is a car with…</i></li></ol><b>Next lesson.</b> Write me about Wednesday at 16:00. We continue the Present Perfect: <i>How long…? for / since</i> and your life experience."},
+)
