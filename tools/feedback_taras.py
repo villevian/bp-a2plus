@@ -367,9 +367,10 @@ LESSONS.append({
  "level": {"overall": 2.4, "label": "B1",
    "skills": [("Speaking · accuracy", 1.8, "B1−"), ("Speaking · fluency", 2.8, "B1"), ("Listening", 3, "B1+"), ("Vocabulary", 2.9, "B1 → B1+"), ("Grammar", 1.8, "B1−"), ("Pronunciation", 2, "B1")],
    "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Fluency up a little: three long monologues on hard topics (economy, politics, the future) without switching to Ukrainian."},
- "speed": {"wpm": 83, "fillers": "–", "fillgoal": 8, "real": 83, "share": 44, "note": "This recording didn’t keep the uh’s, so there is no count today. A tired day after a sleepless night.",
-   "tip": "<b>Slower, but much longer answers on difficult topics.</b> You lose time when you look for a word in the middle of a sentence (<i>which… which… which can give you bread</i>). Say a simple version first and go on: <i>a country that gives the world food</i>. Then improve it."},
+ "speed": {"wpm": 82, "fillers": "–", "fillgoal": 8, "real": 82, "share": 44, "note": "This recording didn’t keep the uh’s, so 82 is your real pace without them – compare it with ≈85 (21.12) and ≈87 (17.12), not with the totals. About the same, after a sleepless night. Your longest turn: 164 words, more than two minutes without stopping.",
+   "tip": "<b>The same real pace, but much longer answers on difficult topics:</b> 43 of your answers were 20+ words, and your longest turn (about the generation born after 2014) lasted over two minutes. You lose time when you look for a word in the middle of a sentence (<i>which… which… which can give you bread</i>). Say a simple version first and go on: <i>a country that gives the world food</i>. Then improve it."},
  "better": [
+   "<b>Long turns:</b> you spoke 44% of the lesson, with 43 answers of 20+ words and one turn of 164 words – a real monologue, like in an interview.",
    "<b>A clear conclusion:</b> <i>So if I make some conclusion about my previous speech… a big country which can give you bread and a gun to stay safe.</i> That’s how a B2 speaker finishes an opinion.",
    "<b>You corrected yourself:</b> <i>our country pay… pays</i> · <i>he can do it… and does it</i> · <i>sportsmen</i> · <i>adult man</i>.",
    "<b>New words, used at once:</b> <i>raw materials, agricultural sector, nephew, without fear, resolved, utopia, tiring</i>.",
