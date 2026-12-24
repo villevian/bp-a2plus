@@ -302,3 +302,109 @@ LESSONS.append({
  "next": "<b>Четвер — завершуємо 2.2:</b> рольова гра 1 (ти замовляєш коробки для вечірки BrightCode) і рольова гра 2 (ти працюєш в Eco Boxes). До уроку: <b>дріл</b> (10 хв) і <b>домашка 2.2</b>, і надішли мені <b>голосове</b> в Telegram."
  }
 })
+
+# 24.12 — Christmas speaking lesson (advent calendar of fun activities), unprepared speaking. Built from Fireflies 01MAKMN16QF6VDDVH1RCH3VM04.
+FOCUS24 = [
+ ("1. Word order: who → action → the rest", "<i><b>They played</b> together.</i> Not <i>They together played</i>."),
+ ("2. Now or always?", "Picture, now → <i>The kid <b>is drinking</b>. People <b>are going</b> on foot.</i> · Tradition, always → <i>We <b>eat</b> kutya. We <b>cook</b> twelve dishes.</i>"),
+ ("3. a / some", "<i>It’s <b>a</b> Christmas tree decoration. · <b>some</b> milk · <b>a</b> surprise</i>")]
+FOCUS24_UA = [
+ ("1. Порядок слів: хто → що робить → решта", "<i><b>They played</b> together.</i> Не <i>They together played</i>."),
+ ("2. Зараз чи завжди?", "Картинка, зараз → <i>The kid <b>is drinking</b>. People <b>are going</b> on foot.</i> · Традиція, завжди → <i>We <b>eat</b> kutya. We <b>cook</b> twelve dishes.</i>"),
+ ("3. a / some", "<i>It’s <b>a</b> Christmas tree decoration. · <b>some</b> milk · <b>a</b> surprise</i>")]
+HW24 = "<li>🎄 <a href='../lessons/2-2/all/hw-24.html'>Homework after 24.12 · Christmas</a> — your ABC game, cooking words, silent letters, word order, -ing, a listening, your mistakes, Slack and a voice message</li>"
+HW24_UA = "<li>🎄 <a href='../lessons/2-2/all/hw-24.html'>Домашка після 24.12 · Різдво</a> — твоя гра ABC, слова про готування, німі літери, порядок слів, -ing, аудіювання, твої помилки, Slack і голосове</li>"
+RULES24 = [
+ ("1. Word order", "<ul><li>English shows meaning by <b>word order</b>: <b>who</b> → <b>action</b> → the rest. <i>They played together. · She was playing almost all the time.</i></li><li>Ukrainian can move words (<i>вони разом грали</i>), English can’t: not <s>They together played</s>.</li></ul>"),
+ ("2. bake · roast · grill · fry", "<ul><li><b>bake</b> — bread, cakes, gingerbread in the oven</li><li><b>roast</b> — meat, chicken, vegetables in a hot oven: <i>roast beef</i></li><li><b>grill</b> — on a grill, over fire: <i>grilled meat, shashlik, steak</i></li><li><b>fry</b> — in a pan with oil: <i>fry eggs, fry onions</i></li></ul>"),
+ ("3. Silent letters", "<ul><li><b>salmon</b> /ˈsæmən/ · <b>walk</b> · <b>talk</b> · <b>half</b> · <b>calm</b> · <b>would</b> — we don’t say the <b>l</b>.</li><li><b>dough</b> /dəʊ/ — we don’t say the <b>gh</b>.</li></ul>"),
+ ("4. for making · good at cooking", "<ul><li>After a preposition (<i>for, at, in, about, of</i>) → verb + <b>-ing</b>: <i>things <b>for making</b> gingerbread · good <b>at cooking</b> · interested <b>in learning</b> · let’s talk <b>about going</b> there · I’m thinking <b>of making</b> gingerbread</i>.</li><li>This rule isn’t logical — just remember it. We’ll come back to it often.</li></ul>"),
+ ("5. Guessing: it might be…", "<ul><li><b>It might be</b> a puppy. · <b>I think it is</b> a phone. · <b>I guess it can / could be</b> some food.</li><li>Not sure at all? <b>It can be anything.</b></li></ul>"),
+ ("6. Would you rather…? · pros and cons", "<ul><li><b>Would you rather</b> have a snowball fight or go on a winter hike? — <b>I’d rather</b> have a snowball fight.</li><li><b>pros and cons</b> — good and bad sides: <i>It’s fun, but it’s dangerous.</i></li></ul>"),
+ ("7. be · get · feel (a topic for later)", "<ul><li><b>I am tired</b> — a state. <b>I got tired</b> — I changed from A to B. <b>I’m getting tired</b> — it’s happening now. <b>I feel tired</b> — my feeling.</li><li>Senses: <i>It <b>sounds</b> great. It <b>tastes</b> sour. The borscht <b>is getting</b> sour.</i></li></ul>")]
+RULES24_UA = [
+ ("1. Порядок слів", "<ul><li>Англійська — <b>аналітична</b> мова: зв’язки показує <b>порядок слів</b>. Спочатку <b>хто</b>, потім <b>що робить</b>, потім решта: <i>They played together.</i></li><li>Українська — синтетична, слова можна переставляти (<i>вони разом грали, разом вони грали</i>). В англійській ні: не <s>They together played</s>.</li></ul>"),
+ ("2. bake · roast · grill · fry", "<ul><li><b>bake</b> — випікати в духовці: хліб, торти, пряники</li><li><b>roast</b> — запікати до рум’яної скоринки: м’ясо, птиця, овочі. <i>roast beef</i> = запечена яловичина</li><li><b>grill</b> — на решітці (grill = решітка), над вогнем: <i>grilled meat</i>, шашлик, стейк</li><li><b>fry</b> — смажити на олії: <i>fry eggs, fry onions</i>, картопля фрі</li></ul>"),
+ ("3. Німі літери", "<ul><li><b>salmon</b> /ˈsæmən/ (лосось) · <b>walk</b> · <b>talk</b> · <b>half</b> · <b>calm</b> · <b>would</b> — <b>l</b> не читаємо.</li><li><b>dough</b> /dəʊ/ (тісто) — <b>gh</b> не читаємо.</li></ul>"),
+ ("4. for making · good at cooking", "<ul><li>Після прийменника (<i>for, at, in, about, of</i>) дієслово з <b>-ing</b>: <i><b>for making</b> gingerbread</i> — для виготовлення пряників · <i>good <b>at cooking</b></i> · <i>interested <b>in learning</b></i> · <i>talk <b>about going</b></i> · <i>thinking <b>of making</b></i>.</li><li>Це правило нелогічне — його треба просто запам’ятати. Ми будемо до нього повертатися потрошки, а не довбати тижнями.</li></ul>"),
+ ("5. Припущення: it might be…", "<ul><li><b>It might be</b> a puppy. — може, там цуценя. · <b>I think it is</b> a phone. — я думаю, це телефон. · <b>I guess it can / could be</b> some food. — мабуть, це їжа.</li><li>Зовсім не знаєш? <b>It can be anything.</b> — це може бути що завгодно.</li></ul>"),
+ ("6. Would you rather…? · pros and cons", "<ul><li><b>Would you rather</b>…? — ти б краще…? <b>I’d rather</b> have a snowball fight. — я б краще погралася в сніжки.</li><li><b>pros and cons</b> — плюси і мінуси: <i>It’s fun, but it’s dangerous.</i></li></ul>"),
+ ("7. be · get · feel (окрема тема потім)", "<ul><li><b>I am tired</b> — я втомлена (стан). <b>I got tired</b> — я втомилася (перехід з А в Б). <b>I’m getting tired</b> — я починаю втомлюватися. <b>I feel tired</b> — я почуваюся втомленою.</li><li>Відчуття: <i>It <b>sounds</b> great. It <b>tastes</b> sour. The borscht <b>is getting</b> sour</i> — борщ кисне.</li></ul>")]
+LESSONS.append({
+ "date": "2026-12-24", "datehuman": "24 December 2026", "focus": FOCUS24,
+ "title": "Christmas talk: speaking without preparation",
+ "points": ["Christmas food: kutya, cabbage pies, salmon", "bake · roast · grill · fry", "Advent calendar: a present, a prediction, five illogical things", "It might be… · I think it is…", "Would you rather…? · pros and cons"],
+ "lead": "A Christmas lesson with no preparation — the hardest kind of speaking, and you did it. You told me about babysitting your five-year-old niece, your main dish (kutya), cabbage pies and salted salmon. You found the illogical things in the winter picture, guessed what was behind the presents with <i>I think it is…</i>, and chose a snowball fight over a winter hike. You know more words than you think — today we practised pulling them out fast.",
+ "level": {"overall": 1.6, "label": "A1+ → A2",
+   "skills": [("Understanding (listening, reading)", 2.2, "A2"), ("Vocabulary", 1.7, "A1+ → A2"), ("Grammar accuracy", 1.3, "A1+"), ("Speaking (own ideas)", 1.4, "A1+ → A2"), ("Fluency", 1.2, "A1+")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Speaking your own ideas is up a little: today nothing was prepared, and you still answered in English sentences."},
+ "speed": {"wpm": 50, "fillers": "5", "fillgoal": 8, "real": 47, "share": 24,
+   "note": "A rough number: only your own English sentences. Unprepared speaking is slower for everyone — you looked for words, asked <i>як буде…?</i> and then said the sentence in English. You spoke about a quarter of the lesson; I helped with many new words today.",
+   "tip": "<b>Next step:</b> when a word is missing, say a simple version and go on — <i>a small pie with cabbage</i> instead of stopping. Then ask for the exact word."},
+ "better": [
+   "Full sentences with no preparation: <i>Yesterday I cooked and cleaned, and I was a babysitter for my five-year-old niece.</i>",
+   "You fixed the word order at once: <i>They together played</i> → <i>They played together.</i>",
+   "Our 17.12 focus in use: <i>There are different things on the table. · There are two presents.</i>",
+   "Present Continuous for pictures, after one hint: <i>The kid is drinking. · He is holding the dough.</i>"],
+ "well": [
+   "<b>A great natural sentence:</b> <i>Yesterday I cooked and cleaned, and I was a babysitter for my five-year-old niece.</i>",
+   "<b>Your reason, in English:</b> <i>I always wanted to travel to the Maldives because there is wonderful weather and warm sea.</i>",
+   "<b>-ing after a preposition, right:</b> <i>There are different things on the table for making gingerbread.</i>",
+   "<b>A collocation, the full chunk:</b> <i>I would like to have a snowball fight with friends.</i>",
+   "<b>A joke in English:</b> <i>It’s funny until you hit the tree</i> — we all laughed, and you told your own story."],
+ "did": [
+   "<b>Small talk:</b> babysitting your niece, the tablet, your Christmas table — kutya, cabbage pies, salmon.",
+   "<b>Food and cooking:</b> <i>bake · roast · grill · fry</i>; silent letters: <i>salmon, walk, half, calm, would, dough</i>.",
+   "<b>Advent calendar:</b> react to a present (a sack of potatoes — <i>useful!</i>), a prediction (a trip), three Christmas traditions, five illogical things in a picture.",
+   "<b>Guess what’s behind the present:</b> <i>it might be · I think it is · I guess it can be</i>; <i>would you rather</i>; pros and cons of sledding."],
+ "errors": [
+   ("1. Word order <br>" + U("найважливіше"), "They together played.", "They <b>played together</b>.", "Who → action → the rest.<br>" + U("Хто → що робить → решта; переставляти, як в українській, не можна.")),
+   ("2. Past for yesterday", "(yesterday) she is playing almost time", "she <b>was playing almost all the time</b>", "Yesterday = past: was playing. Keep “all the”.<br>" + U("Учора → минулий час. «Майже весь час» = almost all the time.")),
+   ("3. Traditions = Present Simple", "We also eating kutya. · We cooked twelve dishes (every year).", "We also <b>eat</b> kutya. · On Christmas Eve we <b>cook</b> twelve dishes.", "In general, every year → Present Simple, no -ing.<br>" + U("Традиція, «взагалі» → Present Simple, без -ing і без минулого.")),
+   ("4. Pictures, now = am / is / are + -ing", "People going on foot. · The kid drinks.", "People <b>are going</b> on foot. · The kid <b>is drinking</b>.", "Describing a picture → Present Continuous; don’t lose are / is.<br>" + U("Описуємо картинку → Present Continuous: are / is + -ing.")),
+   ("5. a / some", "It’s surprise. Very surprise for me. · I think it is Christmas tree decoration. · drinking a milk", "It’s <b>a</b> surprise. <b>I’m very surprised.</b> · It’s <b>a</b> Christmas tree decoration. · drinking <b>some</b> milk", "One thing you can count → a. Milk can’t be counted → some.<br>" + U("Одну річ можна порахувати → a. Молоко не рахуємо → some. «Я здивована» = I’m surprised.")),
+   ("6. Negative", "I have not often eat potatoes.", "I <b>don’t often eat</b> potatoes.", "A habit → don’t + verb.<br>" + U("Звичка → Present Simple: don’t + дієслово.")),
+   ("7. Words", "travel on Maldives · hit in the tree · a snowball fight (without a verb)", "travel <b>to the</b> Maldives · <b>crash into</b> a tree · <b>have</b> a snowball fight", "to = direction; crash into; have a snowball fight.<br>" + U("to показує напрямок; врізатися = crash into; гратися в сніжки = have a snowball fight."))],
+ "checktip": "Before you speak, think: <b>who</b> → <b>action</b>. And: is it <b>now</b> (is / are + -ing) or <b>always</b> (eat, cook)?",
+ "rules": RULES24,
+ "extra": [("Materials", "<ul>" + HW24 + "<li>🎯 <a href='../lessons/2-2/all/drill.html'>Drill: your mistakes from 21.12</a></li><li>📞 <a href='../lessons/2-2/all/lesson.html'>2.2 Placing orders on the phone</a> — Roleplays 1 and 2 are still waiting for us</li><li>📚 <a href='../vocab.html'>My vocabulary</a></li></ul>")],
+ "next": "<b>Monday, 28 December, 10:00.</b> More speaking without preparation, and we go back to 2.2 (the two roleplays). Before it: the <b>Christmas homework</b> with your <b>ABC game</b>, and send me your <b>voice message</b> in Telegram.",
+ "ua": {
+ "datehuman": "24 грудня 2026", "focus": FOCUS24_UA,
+ "lead": "Різдвяний урок без підготовки — найскладніший вид говоріння, і ти з ним впоралася. Ти розповіла, як няньчилася з п’ятирічною племінницею, про головну страву (кутю), пиріжки з капустою і засолену сьомгу. Знайшла нелогічні речі на зимовій картинці, вгадувала, що за подарунками, з <i>I think it is…</i>, і вибрала сніжки замість зимового походу. Ти знаєш більше слів, ніж думаєш, — сьогодні ми тренували швидко їх діставати.",
+ "level": {"overall": 1.6, "label": "A1+ → A2",
+   "skills": [("Розуміння (аудіювання, читання)", 2.2, "A2"), ("Словник", 1.7, "A1+ → A2"), ("Граматика", 1.3, "A1+"), ("Говоріння (свої думки)", 1.4, "A1+ → A2"), ("Плавність", 1.2, "A1+")],
+   "note": "Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителькою. Говоріння своїми словами трохи виросло: сьогодні нічого не було підготовлено, а ти все одно відповідала англійськими реченнями."},
+ "speed": {"wpm": 50, "fillers": "5", "fillgoal": 8, "real": 47, "share": 24,
+   "note": "Число приблизне: тільки твої власні англійські речення. Говорити без підготовки повільніше всім — ти шукала слова, питала «як буде…?», а потім казала речення англійською. Ти говорила близько чверті уроку — сьогодні я підказувала багато нових слів.",
+   "tip": "<b>Наступний крок:</b> коли бракує слова, скажи простіше і йди далі — <i>a small pie with cabbage</i> замість зупинки. А тоді спитай точне слово."},
+ "better": [
+   "Повні речення без підготовки: <i>Yesterday I cooked and cleaned, and I was a babysitter for my five-year-old niece.</i>",
+   "Одразу виправила порядок слів: <i>They together played</i> → <i>They played together.</i>",
+   "Наш фокус 17.12 у дії: <i>There are different things on the table. · There are two presents.</i>",
+   "Present Continuous для картинок після однієї підказки: <i>The kid is drinking. · He is holding the dough.</i>"],
+ "well": [
+   "<b>Чудове природне речення:</b> <i>Yesterday I cooked and cleaned, and I was a babysitter for my five-year-old niece.</i>",
+   "<b>Своя причина англійською:</b> <i>I always wanted to travel to the Maldives because there is wonderful weather and warm sea.</i>",
+   "<b>-ing після прийменника — правильно:</b> <i>There are different things on the table for making gingerbread.</i>",
+   "<b>Колокація повністю:</b> <i>I would like to have a snowball fight with friends.</i>",
+   "<b>Жарт англійською:</b> <i>It’s funny until you hit the tree</i> — ми сміялися, і ти розповіла свою історію."],
+ "did": [
+   "<b>Small talk:</b> племінниця, планшет, твій різдвяний стіл — кутя, пиріжки з капустою, сьомга.",
+   "<b>Їжа і готування:</b> <i>bake · roast · grill · fry</i>; німі літери: <i>salmon, walk, half, calm, would, dough</i>.",
+   "<b>Адвент-календар:</b> реакція на подарунок (мішок картоплі — <i>useful!</i>), передбачення (подорож), три різдвяні традиції, п’ять нелогічних речей на картинці.",
+   "<b>Що за подарунком:</b> <i>it might be · I think it is · I guess it can be</i>; <i>would you rather</i>; плюси і мінуси санок."],
+ "errors": [
+   ("1. Порядок слів <br>" + U("найважливіше"), "They together played.", "They <b>played together</b>.", "Хто → що робить → решта; переставляти, як в українській, не можна.<br>" + U("EN: who → action → the rest.")),
+   ("2. Учора = минулий час", "(yesterday) she is playing almost time", "she <b>was playing almost all the time</b>", "Учора → минулий час: was playing. «Майже весь час» = almost all the time.<br>" + U("EN: yesterday = past; keep “all the”.")),
+   ("3. Традиції = Present Simple", "We also eating kutya. · We cooked twelve dishes (every year).", "We also <b>eat</b> kutya. · On Christmas Eve we <b>cook</b> twelve dishes.", "Традиція, «взагалі» → Present Simple, без -ing і без минулого.<br>" + U("EN: in general, every year → Present Simple.")),
+   ("4. Картинка, зараз = am / is / are + -ing", "People going on foot. · The kid drinks.", "People <b>are going</b> on foot. · The kid <b>is drinking</b>.", "Описуємо картинку → Present Continuous: are / is + -ing.<br>" + U("EN: describing a picture → Present Continuous.")),
+   ("5. a / some", "It’s surprise. Very surprise for me. · I think it is Christmas tree decoration. · drinking a milk", "It’s <b>a</b> surprise. <b>I’m very surprised.</b> · It’s <b>a</b> Christmas tree decoration. · drinking <b>some</b> milk", "Одну річ можна порахувати → a. Молоко не рахуємо → some. «Я здивована» = I’m surprised.<br>" + U("EN: countable → a; milk → some.")),
+   ("6. Заперечення", "I have not often eat potatoes.", "I <b>don’t often eat</b> potatoes.", "Звичка → Present Simple: don’t + дієслово.<br>" + U("EN: a habit → don’t + verb.")),
+   ("7. Слова", "travel on Maldives · hit in the tree · a snowball fight (без дієслова)", "travel <b>to the</b> Maldives · <b>crash into</b> a tree · <b>have</b> a snowball fight", "to показує напрямок; врізатися = crash into; гратися в сніжки = have a snowball fight.<br>" + U("EN: to = direction; crash into; have a snowball fight."))],
+ "checktip": "Перед тим як говорити, подумай: <b>хто</b> → <b>що робить</b>. І: це <b>зараз</b> (is / are + -ing) чи <b>завжди</b> (eat, cook)?",
+ "rules": RULES24_UA,
+ "extra": [("Матеріали", "<ul>" + HW24_UA + "<li>🎯 <a href='../lessons/2-2/all/drill.html'>Дріл: твої помилки з 21.12</a></li><li>📞 <a href='../lessons/2-2/all/lesson.html'>2.2 Placing orders on the phone</a> — рольові ігри 1 і 2 ще чекають на нас</li><li>📚 <a href='../vocab.html'>Мої слова</a></li></ul>")],
+ "next": "<b>Понеділок, 28 грудня, 10:00.</b> Ще трохи говоріння без підготовки, і повертаємося до 2.2 (дві рольові гри). До уроку: <b>різдвяна домашка</b> з твоєю <b>грою ABC</b>, і надішли мені <b>голосове</b> в Telegram."
+ }
+})
