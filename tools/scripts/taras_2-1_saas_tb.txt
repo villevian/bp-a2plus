@@ -15,80 +15,140 @@ Note: Lesson aim (Business Partner B1, Unit 2 Industries): vocabulary of economi
 Note: His patterns to listen for and log all lesson: (1) the past for finished things – "In 2022 the industry grew", not "grow"; "investors put", not "puts"; (2) no "I am + verb"; (3) he / she / it + -s – "the industry grows", "the state buys"; (4) decide / plan / want + to. Stop him only for these, recast the rest.
 Note: Numbers! This lesson is full of them – say them correctly: thirty-five billion (no -s), four million drones, two and a half thousand, one trillion dollars, more than ten percent. Make him read every number aloud.
 @open | Opening · 0–3 min
-You: Hi Taras! How are you? Ready for Christmas? Did you buy the tree you wanted to plant?
+You: Hi Taras! Good afternoon! How are you today?
+Taras: (I'm fine, thanks. And you?)
+You: I'm great, thank you. So, Christmas is tomorrow! Did you manage to buy the tree you wanted – the one you can plant?
 Taras: (Yes, we bought… / No, we didn't have time…)
 Note: Past simple for finished actions: "we bought", "we went", "we decided to…". If he says "we decide buy" – raised finger, he self-corrects.
-You: Today we start Unit 2 – industries. And we'll talk about your industry: software, and what AI is doing to it right now.
+You: Oh, nice! Where did you buy it?
+You: And what about the homework from Monday? Did you get a chance to finish it?
+Taras: (Yes, I did… / Not all of it, because…)
+You: OK, thank you. We'll come back to it at the end. Today we're starting Unit 2. It's called Industries. And we're going to talk about your industry: software – and what AI is doing to it right now. Ready?
 
 @after l1 | 1 · Lead-in: images · 3–5 min
-You: Imagine a photo story about the software industry. What pictures would you choose five years ago – and today?
+You: Let's start with a picture in your head. Imagine a photo story about the software industry. Five years ago, what pictures would you choose?
 Taras: (A Silicon Valley campus, a Jira board, a server room… Today: an AI chat window, AI agents, data centres…)
-You: Why would you change the pictures?
+You: Good. And today? What would you add or change?
+Taras: (An AI chat window, AI agents, data centres…)
+You: Why would you change them?
+Taras: (Because AI changed everything…)
+You: Right. Try this phrase: "The industry has shifted from… to…". For example: "The industry has shifted from selling tools to selling AI." Now you – one sentence.
+Taras: (The industry has shifted from… to…)
+You: Perfect. You can also say: "It used to be about…, now it's about…". Repeat that with your own example.
 Note: B2 push: "The industry has shifted from… to…", "It used to be about…, now it's about…".
 @fill l1 | Five years ago I'd show a big office, a Jira board and a server room. Today I'd show an AI chat window next to an IDE and a huge data centre, because the industry has shifted from selling tools to selling AI and computing power.
 
 @after l2 | 2 · Four questions · 5–9 min
-You: Question 1. In what ways is the software business traditional, and in what ways is it very modern?
-You: Question 2. How has SaaS changed the way companies work?
-You: Question 3. How have AI agents had an impact on your work this year? Give real examples from your team.
-You: Question 4. What do these companies make or do?
+You: Now exercise 2 – four questions. Two or three sentences each, please – a reason and an example. Question 1: In what ways is the software business traditional, and in what ways is it very modern?
+Taras: (Traditional: subscriptions, licences… Modern: AI agents, cloud…)
+You: Great. Which one is the biggest change for your team?
+You: Question 2: How has SaaS – software as a service – changed the way companies work?
+Taras: (Everything is in the cloud, you pay every month…)
+You: Good. Notice the tense: "has changed" – from the past until now. But "In 2020 we moved to the cloud" – that's past simple.
+You: Question 3: How have AI agents had an impact on your work this year? Real examples from your team, please.
+Taras: (We use Copilot / Claude for code review, tests…)
+You: Interesting! Did it save you time, or create new problems?
+You: Question 4: What do these companies make or do? One by one. Salesforce?
+You: (after each) Exactly. / Almost – it's actually… Next: ServiceNow… Atlassian… HubSpot… Snowflake… Nvidia… Anthropic.
 Answers: Salesforce – CRM software · ServiceNow – IT service management / workflow platform · Atlassian – Jira, Confluence (team tools) · HubSpot – marketing and sales CRM · Snowflake – cloud data platform · Nvidia – AI chips (GPUs) · Anthropic – AI models (Claude)
 Note: Grammar: "has changed", "have had an impact on … this year" = present perfect (past + now). "Last year we bought Copilot" = past. Contrast if he mixes them.
 @fill l2 | 1 Traditional: you still pay a subscription for a tool, like 15 years ago. Modern: AI agents now do part of the work inside the tools. 2 Companies don't install software anymore – they pay monthly and everything is in the cloud. 3 This year our team started using AI agents for code review and tests – they've saved us a lot of time.
 
 @after p3 | 3 · Video: predictions + first viewing · 9–15 min
-You: Look at the list. Which industries will appear in a video about the SaaSpocalypse? Yes or no – and why?
-You: Let's watch and check. (Play the video. Then he clicks Check.)
+You: Now we're going to watch a short news report from "Business Today". It's about the "SaaSpocalypse" – SaaS plus apocalypse. Before we watch – exercise 3A. Look at the six industries. Which ones will appear in the video? Yes or no – and why?
+Taras: (legal services maybe… agriculture no… project management tools yes…)
+You: OK, these are your predictions. Let's watch and check – just listen for the industries. (Play the video, about 2 minutes.)
+You: So? Were you right? Click Check.
 Answers: 1 legal services – yes · 2 agriculture – no · 3 project management tools – yes · 4 energy – no · 5 AI infrastructure – yes · 6 tourism – no
 Note: legal = Anthropic's agent that automates legal work; project management tools = Jira; AI infrastructure = $470 billion spending.
 
 @after t4 | 4 · True or false · 15–22 min
-You: Read the eight sentences first. Which ones do you remember? Now watch again and choose True or False.
+You: Exercise 4. Read the eight sentences first, quietly. Which ones do you already remember?
+Taras: (I think 3 is false…)
+You: Let's see. Watch again and choose True or False. (Play the video again.) Click Check – how many?
 Answers: 1 T · 2 T · 3 F · 4 T · 5 F · 6 F · 7 F · 8 T
-You: Now correct the false ones – aloud first, then write.
+You: Now let's correct the false ones – out loud first. Number 3: Microsoft's shares did not fall?
+Taras: (No, they fell by more than ten percent.)
+You: Exactly. Number 5: seat-based pricing – one price for all users?
+Taras: (No, you pay for every user, every month.)
+You: Number 6: what did Nvidia's CEO say?
+Taras: (That it's illogical to think AI will replace software companies.)
+You: And number 7 – are big tech companies cutting AI spending?
+Taras: (No, they're spending more than ever.)
+You: Now read the numbers aloud: one trillion dollars… more than ten percent… four hundred and seventy billion… 2008.
+Note: "billion" – no -s after a number; 2008 = two thousand and eight.
+You: Now write the corrections in the box – one minute.
 Answers: 3 Microsoft's shares FELL by more than ten percent. · 5 With seat-based pricing, a company pays for EVERY user, every month. · 6 Nvidia's CEO said the idea that AI will replace software companies is "the most illogical thing in the world". · 7 Big tech companies are spending MORE than ever on AI (over 470 billion dollars).
 Note: Numbers aloud: one trillion dollars, more than ten percent, four hundred and seventy billion, since 2008 (two thousand and eight).
 @fill t4c | 3 Even Microsoft's shares fell by more than ten percent. 5 With seat-based pricing, a company pays for every user, every month. 6 Nvidia's CEO said it is illogical to think AI will replace software companies. 7 Big tech companies are spending more than ever on AI infrastructure.
 
 @after #m5 | 5 · Discussion · 22–28 min
-You: Question 1. Why is seat-based pricing in danger?
+You: Exercise 5 – let's discuss. Question 1: According to the report, why is seat-based pricing in danger?
 Taras: (If one person with AI agents does the work of five, the customer needs fewer seats.)
-You: Question 2. Why do some companies build their own tools with AI instead of buying SaaS? What are the risks?
-You: Question 3 – as a head of a team: which SaaS tool would you replace with an AI agent tomorrow, and which one never? Why?
+You: Exactly – fewer seats, less money. Question 2: Why do some companies build their own tools with AI instead of buying SaaS? And what are the risks?
+Taras: (It's cheaper… but support, security…)
+You: Good. Who maintains the tool when the author leaves the company? That's a big one.
+You: Question 3 – you're a head of a team. Which SaaS tool would you replace with an AI agent tomorrow, and which one never? Why?
+Taras: (I'd replace… I'd never replace… because…)
+You: Use these: "What worries me is…", "It would make sense to…", "I'd never replace X, because…". Try again with two of them.
+Taras: (It would make sense to replace… What worries me is…)
+You: That sounds really B2. Well done.
 Note: B2 push: "What worries me is…", "It would make sense to…", "I'd never replace X, because…". Watch "AI replace" → AI replaces / will replace.
 @fill d5 | 1 Because if one person with AI agents can do the work of five, the customer needs fewer seats, so the SaaS company earns less. 2 It's cheaper and you get exactly what you need. The risks are support and security – and who maintains it when the author leaves. 3 I'd replace our reporting dashboards tomorrow. I'd never replace source control or Jira – there are years of history and processes in them.
 
 @after v6 | 6 · Sectors and industries · 28–32 min
-You: Five words in the box. Read each sentence aloud with the word.
+You: Now vocabulary. Exercise 6. Five words in the box: automotive, manufacturing, retail, service sector, transportation. Read each sentence aloud and put in the word.
+You: Click Check. Now repeat after me: manufacturing… automotive… retail… transportation.
 Answers: 1 service sector · 2 retail · 3 manufacturing · 4 automotive · 5 transportation
 Note: Pronunciation: manufacturing /ˌmænjʊˈfæktʃərɪŋ/, automotive /ˌɔːtəˈməʊtɪv/, retail /ˈriːteɪl/.
 
 @after m7 | 7 · Primary / secondary / tertiary · 32–35 min
 Answers: 1 B Secondary · 2 C Tertiary · 3 A Primary
-You: So where is your company? (Software = tertiary, the service sector.)
+You: Exercise 7 – three sectors: primary, secondary, tertiary. Match them with the descriptions. Click Check.
+You: So where is your company?
+Taras: (Software is the tertiary sector, the service sector.)
+You: Exactly. Say it like this: "I work in the tertiary sector – the service sector."
 
 @after s7 | 8 · Industry + sector · 35–41 min
-You: Name the industry and the sector for each group. Fast, aloud.
+You: Exercise 8. For each group, say the industry and the sector. Fast, out loud. Number 1: bank, neobank app, insurance agent.
+Taras: (finance – tertiary)
+You: Yes! Number 2…
+You: Great. Now write them in – one minute.
 Answers: 1 finance – tertiary · 2 tourism – tertiary · 3 manufacturing – secondary · 4 mining – primary · 5 agriculture – primary · 6 transportation – tertiary · 7 automotive – secondary · 8 retail – tertiary
 Note: ✂ If late: 1–4 aloud now, 5–8 at home.
 
 @after d9 | 9 · Discussion · 41–48 min
-You: Which sectors were important for IT companies in Ukraine in the past – outsourcing, product, gaming? Which are important now?
-You: Some software products declined this year. Why? Which ones grew?
-You: Software is tertiary – but what about a company that makes AI chips? Or one that builds data centres?
+You: Exercise 9 – let's discuss. Question 1: Which sectors were important for IT companies in Ukraine in the past – outsourcing, product, gaming? Which are important now?
+Taras: (Outsourcing was the biggest… now product, defence, AI…)
+You: Question 2: Some software products declined this year. Why? And which ones grew?
+Taras: (Simple tools declined because AI… AI infrastructure grew.)
+You: Good. Useful words: decline, grow rapidly, be hit hard, recover. Use two of them in one sentence.
+Taras: (Simple SaaS tools were hit hard, but AI infrastructure grew rapidly.)
+You: Excellent. Question 3: Software is tertiary – but what about a company that makes AI chips? Or one that builds data centres?
+Taras: (Chips are secondary, manufacturing… data centres – both.)
+You: I agree – the same industry can be in two sectors.
 Note: Past for what happened: "outsourcing was the main model", "many companies moved to product". B2 vocabulary: decline, grow rapidly, shift, be hit hard, recover.
 @fill d9 | 1 In the past outsourcing was the biggest part, then product companies grew. Now defence tech and AI products are important. 2 Simple tools declined because AI can do the same job; AI infrastructure grew. 3 AI chips are secondary – it's manufacturing. Data centres are somewhere between: they build infrastructure but sell a service.
 
 @after p10c | 10 · Project · 48–58 min
-You: 10A is your homework: 100–120 words about one SaaS tool your team uses, for your CTO. Today we do the speaking. First listen to my presentation – then: buy, hold or sell?
+You: The last part – a project. 10A, the writing, is your homework: 100–120 words about one SaaS tool your team uses, for your CTO. Today we do the speaking. First listen to my presentation. Count how many phrases from the "Useful language" box I use.
 You: (Model) Let me tell you about Atlassian. It's a global player in team software – Jira and Confluence – with about twelve thousand employees. It pioneered selling software without a big sales team. Most IT companies use Jira, so its market share is huge. The main risk is AI: if agents plan and track the work, teams may need fewer seats. I'd say hold.
 Taras: (One-minute presentation of a SaaS tool his team uses – Jira, Slack, GitHub, Notion…)
 Note: Push the useful language: X is a global player in… · It has about… employees · It pioneered… · Its market share is… · It is growing fast because… · The main risk is…
-You: 10C – which of the two companies will still be a global player in five years? Buy, hold or sell? Convince me.
+You: How many phrases did you hear?
+Taras: (global player, employees, pioneered, market share, the main risk…)
+You: Great. Now your turn – one minute about a SaaS tool your team uses: Jira, Slack, GitHub, Notion… At least four phrases from the box. I'll time you. Go!
+Note: While he speaks, note 2–3 errors. Then: "Very good! Two small things:…" – he says the corrected sentences again.
+You: 10C – which of our two companies will still be a global player in five years? Buy, hold or sell? Convince me.
+Taras: (I'd buy… because…)
+You: (Disagree on purpose) Hmm, I'm not sure – AI agents could kill it. What do you say to that?
+Note: Push "I see your point, but…", "That's true, however…".
 @fill p10 | (Model) GitHub is a global player in developer tools. It belongs to Microsoft and has about 100 million users. It pioneered social coding, and now it sells Copilot, an AI assistant. Its market share is huge – almost every team uses it. It is growing fast because AI coding tools are popular. The main risk is that AI agents may change how teams write and review code. I'd buy.
 @fill p10c | I'd hold Atlassian and buy GitHub, because GitHub already sells AI, while Jira still depends on paid seats.
 
 @end | Outcome · Homework · 58–60 min
-You: What can you do now? (Name sectors and industries and say how an industry is changing.) Give me three new words you'll use.
-You: Homework: 10A – write 100–120 words about one SaaS tool for your CTO, and record the 2-minute presentation as a voice message. Also finish exercise 8 if we didn't. Have a great Christmas!
+You: OK, Taras, we're almost out of time. What can you do now, after this lesson?
+Taras: (I can talk about sectors and industries…)
+You: Exactly – you can name sectors and industries and explain how an industry is changing. Give me three new words you'll really use.
+You: Your homework: 10A – write 100–120 words about one SaaS tool for your CTO, and record your two-minute presentation as a voice message in Telegram. If we didn't finish exercise 8, finish it too. And one thing from today: past for finished things – "Microsoft's shares fell", "investors started to ask". Thank you, it was a great lesson. Have a wonderful Christmas! Bye!
 Note: After the lesson: log the past-tense errors from today for the feedback.
