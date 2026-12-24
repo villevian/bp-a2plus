@@ -1,0 +1,98 @@
+@open | ⏱ Timing plan · 60 min
+0–3 min: Opening – homework question, Christmas plans (past for finished things!)
+3–9 min: 1–2 Lead-in: images and four questions
+9–15 min: 3 Video – predictions and first viewing
+15–22 min: 4 True or false + correct the false sentences (second viewing)
+22–28 min: 5 Discussion
+28–32 min: 6 Sectors and industries (box)
+32–35 min: 7 Primary / secondary / tertiary
+35–41 min: 8 Industry + sector (8 groups) ✂ do 1–4 aloud, 5–8 at home if late
+41–48 min: 9 Discussion
+48–58 min: 10 Project – your model presentation, his 1-minute version, 10C debate (10A in writing = homework)
+58–60 min: Outcome, homework, goodbye
+Note: Checkpoints: video by minute 9, discussion 5 by 22, vocabulary 6 by 28, project by 48.
+Note: Lesson aim (Business Partner B1, Unit 2 Industries): vocabulary of economic sectors and industries + talking about how an industry is changing right now. For Taras (head of a team, .NET): every discussion question gets a B2 push – "Give me a reason and an example from your work".
+Note: His patterns to listen for and log all lesson: (1) the past for finished things – "In 2022 the industry grew", not "grow"; "investors put", not "puts"; (2) no "I am + verb"; (3) he / she / it + -s – "the industry grows", "the state buys"; (4) decide / plan / want + to. Stop him only for these, recast the rest.
+Note: Numbers! This lesson is full of them – say them correctly: thirty-five billion (no -s), four million drones, two and a half thousand, one trillion dollars, more than ten percent. Make him read every number aloud.
+@open | Opening · 0–3 min
+You: Hi Taras! How are you? Ready for Christmas? Did you buy the tree you wanted to plant?
+Taras: (Yes, we bought… / No, we didn't have time…)
+Note: Past simple for finished actions: "we bought", "we went", "we decided to…". If he says "we decide buy" – raised finger, he self-corrects.
+You: Today we start Unit 2 – industries. And we'll talk about one industry that changed Ukraine's economy: defence tech.
+
+@after l1 | 1 · Lead-in: images · 3–5 min
+You: Imagine you're showing Ukraine's economy to a foreign investor. Before 2022, what pictures would you show? And today?
+Taras: (Before 2022: fields of wheat, steel plants, IT offices… Today: drone workshops, energy, logistics…)
+You: Why would you change the pictures? What happened?
+Note: B2 push: "The economy has shifted from… to…", "It used to be known for…, now it's known for…". Past for 2022: "everything changed", "many companies moved".
+@fill l1 | Before 2022 I'd show fields of wheat, steel plants in the east and IT offices in Kyiv and Lviv. Today I'd add drone workshops, energy start-ups and logistics hubs, because the economy has shifted towards defence tech and the IT industry is now working for it too.
+
+@after l2 | 2 · Four questions · 5–9 min
+You: Question 1. In what ways is Ukraine's economy traditional, and in what ways is it very modern?
+Taras: (Traditional: agriculture, steel. Modern: IT, fintech, monobank, Diia, drones.)
+You: Question 2. How has Ukrainian IT had an impact on the world?
+Taras: (Grammarly, MacPaw, outsourcing for big companies…)
+You: Question 3. How has the defence industry changed since 2022?
+You: Question 4. What do these companies make or do? Go one by one.
+Answers: Brave1 – the state platform for defence-tech start-ups · Grammarly (now Superhuman) – AI writing assistant · MacPaw – software for Mac (CleanMyMac) · monobank – a neobank, a bank in an app · Wild Hornets – FPV drones for the army · General Cherry – drones / defence tech · Nova Poshta – courier and logistics company
+Note: Grammar: "has had an impact on", "has changed since 2022" = present perfect (past + now). But "in 2022 it changed" = past. Contrast them if he mixes them.
+@fill l2 | 1 Traditional: agriculture and steel – we're still one of the biggest grain exporters. Modern: IT, neobanks like monobank, Diia, and now drones. 2 Ukrainian engineers built Grammarly and MacPaw, and thousands of us work for global companies. 3 Before 2022 there were a few drone companies, now there are hundreds, and they work directly with soldiers.
+
+@after p3 | 3 · Video: predictions + first viewing · 9–15 min
+You: Look at the list. Which industries will appear in the video? Yes or no – and why do you think so?
+Taras: (agriculture yes, steel yes, IT yes, banking no, tourism no, defence technology yes)
+You: Let's watch and check. (Play the video. Then he clicks Check.)
+Answers: 1 agriculture – yes · 2 steel – yes · 3 IT – yes · 4 banking – no · 5 tourism – no · 6 defence technology – yes
+Note: Why agriculture, steel and IT are "yes": the video starts with "most people thought of Ukraine's economy in terms of agriculture, steel and IT".
+
+@after t4 | 4 · True or false · 15–22 min
+You: Read the eight sentences first. Which ones do you remember? Now watch again and choose True or False.
+Answers: 1 F · 2 T · 3 T · 4 F · 5 T · 6 F · 7 F · 8 F
+You: Now correct the false ones – aloud first, then write.
+Answers: 1 Before 2022 Ukraine had about TEN drone companies (now about five hundred). · 4 Ukraine started exporting defence products in February 2026 (for the first time since the full-scale invasion). · 6 Brave1 is a STATE platform that helps start-ups test ideas and find investors. · 7 Experts say the SOFTWARE is more valuable than the drone itself. · 8 Companies CAN'T find enough engineers, especially software developers.
+Note: Make him read the numbers: thirty-five times / thirty-five billion, four million drones, seven million, two and a half thousand companies, one hundred and thirty million dollars.
+@fill t4c | 1 Before 2022, Ukraine had about ten drone companies. 4 Ukraine started exporting defence products in February 2026. 6 Brave1 is a state platform that helps start-ups test their ideas and find investors. 7 Many experts say the software is more valuable than the drone itself. 8 Companies can't find enough engineers, especially software developers.
+
+@after #m5 | 5 · Discussion · 22–28 min
+You: Question 1. Why did Ukraine decide to open exports?
+Taras: (Because companies can produce more than the state can buy.)
+You: Question 2. What makes this industry different from a classic defence company?
+Taras: (Speed – feedback from soldiers, updates in weeks, not years.)
+You: Question 3 – the big one. You're a senior .NET engineer. Would you work in defence tech? Give me two reasons for and one against.
+Note: B2 push: "On the one hand… on the other hand…", "What attracts me is…", "My main concern would be…". Correct "decide open" → decided to open.
+@fill d5 | 1 Because companies can now produce more than the state can buy, so exports bring money and investors. 2 Speed: soldiers test a drone, developers change the software and send an update within weeks, not years. 3 On the one hand, the problems are really interesting and the mission matters. On the other hand, my main concern would be security and the stress. I'd consider it for a software-only role.
+
+@after v6 | 6 · Sectors and industries · 28–32 min
+You: Five words in the box. Read each sentence aloud with the word.
+Answers: 1 service sector · 2 manufacturing · 3 automotive · 4 transportation · 5 retail
+Note: Pronunciation: manufacturing /ˌmænjʊˈfæktʃərɪŋ/, automotive /ˌɔːtəˈməʊtɪv/, retail /ˈriːteɪl/. Collocations: work in the service sector, the automotive industry, a retail chain.
+
+@after m7 | 7 · Primary / secondary / tertiary · 32–35 min
+Answers: 1 B Secondary · 2 C Tertiary · 3 A Primary
+You: So where are you? Where is your company? (IT = tertiary, the service sector.)
+
+@after s7 | 8 · Industry + sector · 35–41 min
+You: Name the industry and the sector for each group. Fast, aloud.
+Answers: 1 finance – tertiary · 2 tourism – tertiary · 3 manufacturing – secondary · 4 mining – primary · 5 agriculture – primary · 6 transportation – tertiary · 7 automotive – secondary · 8 retail – tertiary
+Note: ✂ If late: 1–4 aloud now, 5–8 at home.
+
+@after d9 | 9 · Discussion · 41–48 min
+You: Which sectors and industries were important for Ukraine in the past? Which are important now?
+You: Some industries declined after 2022 – metallurgy in the east. Why? Which ones grew?
+You: Defence tech is secondary – or is it? Where would you put a company that only writes software for drones?
+Note: Past for the decline: "Many plants were destroyed / closed / moved", "exports fell". B2 vocabulary to feed: decline, grow rapidly, shift, be hit hard, recover.
+@fill d9 | 1 In the past – agriculture, steel and IT outsourcing. Now defence tech and energy are growing fast. 2 Metallurgy declined because many plants in the east were destroyed or occupied and exports fell. Defence tech and logistics grew. 3 A company that only writes software for drones is tertiary – it sells a service, like any IT company.
+
+@after p10c | 10 · Project · 48–58 min
+You: 10A is your homework: 100–120 words about one Ukrainian company. Today we do the speaking. First listen to my presentation – then you tell me: IT or defence tech, which will have a bigger impact in five years?
+You: (Model) Let me tell you about Nova Poshta. It's a global player in logistics with about thirty thousand employees, and it delivers hundreds of millions of parcels a year. It pioneered self-service post terminals in Ukraine. It's growing fast because e-commerce is booming, and now it's opening branches in Europe. The main risk is the war: attacks on its terminals.
+Taras: (One-minute presentation of a company he knows – e.g. his own company, monobank, MacPaw, Brave1.)
+Note: Push the useful language: X is a global player in… · It has about… employees · It accounts for…% of… · It pioneered… · It is growing fast because… · The main risk is…
+You: 10C – IT or defence tech: which will have a bigger impact on the economy in five years? Convince me.
+@fill p10 | (Model) monobank is a Ukrainian neobank and a global player in mobile banking. It has about 10 million clients but only around 1,000 employees, because it works only in an app. It pioneered a bank without branches in Ukraine. It accounts for a big share of card payments in the country. It is growing fast because people trust it and it adds new services every year. The main risk is competition from other banks with apps.
+@fill p10c | I think defence tech will have a bigger impact in five years, because the state and Europe are investing in it and companies are starting to export. But IT will help it grow, because the real value is the software.
+
+@end | Outcome · Homework · 58–60 min
+You: What can you do now? (Name sectors and industries and say how an industry is changing.) Give me three new words you'll use.
+You: Homework: 10A – write 100–120 words about one Ukrainian company for foreign investors, and record the 2-minute presentation as a voice message. Also finish exercise 8 if we didn't. Have a great Christmas!
+Note: After the lesson: log the past-tense errors from today for the feedback.
