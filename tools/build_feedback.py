@@ -31,14 +31,14 @@ h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 
 .big{font-size:44px;font-weight:800;line-height:1}.big small{font-size:15px;font-weight:600;color:#6a7590;margin-left:4px}
 .zone{position:relative;height:12px;border-radius:99px;margin:16px 0 6px;background:linear-gradient(90deg,#ffe3d6 0 33.3%,#fff1c7 33.3% 55.5%,#dff3e4 55.5% 77.7%,#d9ecff 77.7%)}.zone b.raw{background:none;border-left:3px dashed #1d2433;width:0}
 .zone b{position:absolute;top:-6px;width:4px;height:24px;background:#1d2433;border-radius:2px;transform:translateX(-50%);transition:left 1.2s}
-.zl{position:relative;height:16px;font-size:11px;color:#6a7590}.zl span{position:absolute;transform:translateX(-50%);white-space:nowrap}.leg{font-size:12px;color:#6a7590;margin-top:6px}
+.zl{display:grid;grid-template-columns:33.3% 22.2% 22.2% 22.3%;font-size:11px;line-height:1.3;color:#6a7590}.zl span{padding-right:4px}.spgrid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px;align-items:start}.spgrid>div{min-width:0}@media(max-width:820px){.spgrid{grid-template-columns:minmax(0,1fr)}}.leg{font-size:12px;color:#6a7590;margin-top:6px}
 .focus{border:2px solid #ffd7a8;background:#fffaf3}.focus .fi{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-top:1px solid #f6e6d0}.focus .fi:first-of-type{border-top:0}.focus .fi span{font-size:14px;color:#4a5570}
-.hist{display:flex;align-items:flex-end;gap:30px;padding-left:12px;height:70px;margin-top:14px;border-bottom:1px solid #e6e9f1}
-.hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
-.hist div span{position:absolute;top:100%;margin-top:4px;text-align:center;line-height:1.25;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
-.hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
-.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}.stat div{min-width:0;background:#f7f9fd;border-radius:12px;padding:10px 12px}
-.stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
+.hist{display:flex;align-items:flex-end;gap:6px;padding:22px 2px 0;height:96px;margin-top:10px;border-bottom:1px solid #e6e9f1}
+.hist div{flex:1 1 0;max-width:44px;min-width:0;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
+.hist div span{position:absolute;top:100%;margin-top:5px;text-align:center;line-height:1.25;left:50%;transform:translateX(-50%);font-size:clamp(8px,1.6vw,10px);color:#6a7590;white-space:nowrap}
+.hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:clamp(9px,1.8vw,11px);font-style:normal;font-weight:700}
+.stat{display:flex;flex-direction:column;gap:8px;margin-top:20px}.stat div{display:flex;align-items:baseline;gap:12px;background:#f7f9fd;border-radius:12px;padding:10px 14px}
+.stat b{flex:0 0 64px;font-size:22px;white-space:nowrap}.stat span{font-size:13px;color:#6a7590;line-height:1.35}
 ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
 .ok li::marker{content:"✓  ";color:#2f9d5b;font-weight:700}
 table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin-top:6px}
@@ -88,9 +88,9 @@ def _page(L, hist, goal, raw=False):
 <p class="muted">{levnote}</p></div>
 
 <div class="card"><h2>Your speaking speed{hu_speed}</h2>
-<div class="grid"><div><div class="big">{wpm}<small>words / min</small></div>
-<div class="zone"><b style="left:{realpct:.1f}%"></b><b class="raw" style="left:{wpmpct:.1f}%"></b></div><div class="zl"><span style="left:16%">&lt; 60 slow</span><span style="left:44%">60–100 B1</span><span style="left:67%">100–140 B2</span><span style="left:89%">140+ fluent</span></div><div class="leg">▌ your real pace without uh (≈{real}) · ┆ total with uh ({wpm})</div>
-<div class="stat"><div><b>{fill}</b><span>uh / um per 100 words · goal &lt; {fillgoal}</span></div><div><b>≈{real}</b><span>words / min without uh</span></div><div><b>{share}%</b><span>of the lesson you spoke · goal 60%</span></div></div></div>
+<div class="spgrid"><div><div class="big">{wpm}<small>words / min</small></div>
+<div class="zone"><b style="left:{realpct:.1f}%"></b><b class="raw" style="left:{wpmpct:.1f}%"></b></div><div class="zl"><span>&lt; 60<br>slow</span><span>60–100<br>B1</span><span>100–140<br>B2</span><span>140+<br>fluent</span></div><div class="leg">▌ your real pace without uh (≈{real}) · ┆ total with uh ({wpm})</div>
+<div class="stat"><div><b>{fill}</b><span>uh / um per 100 words · goal &lt; {fillgoal}</span></div><div><b>≈{real}</b><span>words / min without uh</span></div><div><b>{share}%</b><span>your speaking time (you vs teacher) · goal 60%</span></div></div></div>
 <div><div class="muted">Your speaking speed progress</div><div class="hist">{bars}</div><div style="height:34px"></div><p class="muted" style="margin:0;font-size:13px">{speednote}</p></div></div>
 <div class="tip">{speedtip}</div></div>
 
@@ -124,7 +124,7 @@ UA_LABELS = [
  ("<h2>Where you are now</h2>", "<h2>Де ви зараз</h2>"), (">You · ", ">Ви · "), (">Goal · ", ">Мета · "), ("<h3>By skill</h3>", "<h3>За навичками</h3>"),
  ("<h2>Your speaking speed</h2>", "<h2>Темп вашого мовлення</h2>"), ("<small>words / min</small>", "<small>слів / хв</small>"),
  ("&lt; 60 slow", "&lt; 60 повільно"), ("140+ fluent", "140+ вільно"), ("your real pace without uh", "реальний темп без «е-е»"), ("total with uh", "загалом з «е-е»"),
- ("uh / um per 100 words · goal", "«е-е» на 100 слів · мета"), ("words / min without uh", "слів / хв без «е-е»"), ("of the lesson you spoke · goal 60%", "уроку говорили ви · мета 60%"),
+ ("uh / um per 100 words · goal", "«е-е» на 100 слів · мета"), ("words / min without uh", "слів / хв без «е-е»"), ("your speaking time (you vs teacher) · goal 60%", "ваш час говоріння (ви і вчитель) · мета 60%"),
  ("Your speaking speed progress", "Ваш прогрес у темпі мовлення"), ("<h2>Better since last time</h2>", "<h2>Краще, ніж минулого разу</h2>"), ("<h2>What you do well</h2>", "<h2>Що вам вдається</h2>"),
  ("<h2>What we did</h2>", "<h2>Що ми робили</h2>"), ("<h2>What to work on</h2>", "<h2>Над чим попрацювати</h2>"),
  ("Patterns that came up several times, not single slips.", "Помилки, які повторювалися кілька разів, а не випадкові."),
