@@ -314,6 +314,8 @@ FOCUS24_UA = [
  ("3. a / some", "<i>It’s <b>a</b> Christmas tree decoration. · <b>some</b> milk · <b>a</b> surprise</i>")]
 HW24 = "<li>🎄 <a href='../lessons/2-2/all/hw-24.html'>Homework after 24.12 · Christmas</a> — your ABC game, cooking words, silent letters, word order, -ing, a listening, your mistakes, Slack and a voice message</li>"
 HW24_UA = "<li>🎄 <a href='../lessons/2-2/all/hw-24.html'>Домашка після 24.12 · Різдво</a> — твоя гра ABC, слова про готування, німі літери, порядок слів, -ing, аудіювання, твої помилки, Slack і голосове</li>"
+HW28 = "<li>📞 <a href='../lessons/2-2/all/prep-28.html'>Homework: Unit 2 review + get ready for 28.12</a> — Unit 2 words, in stock / out of stock, How many / How much, you as Eco Boxes on the phone, prices and totals, Slack</li>"
+HW28_UA = "<li>📞 <a href='../lessons/2-2/all/prep-28.html'>Домашка: повторення Unit 2 + підготовка до 28.12</a> — слова юніту, in stock / out of stock, How many / How much, ти — Eco Boxes на телефоні, ціни і суми, Slack</li>"
 RULES24 = [
  ("1. Word order", "<ul><li>English shows meaning by <b>word order</b>: <b>who</b> → <b>action</b> → the rest. <i>They played together. · She was playing almost all the time.</i></li><li>Ukrainian can move words (<i>вони разом грали</i>), English can’t: not <s>They together played</s>.</li></ul>"),
  ("2. bake · roast · grill · fry", "<ul><li><b>bake</b> — bread, cakes, gingerbread in the oven</li><li><b>roast</b> — meat, chicken, vegetables in a hot oven: <i>roast beef</i></li><li><b>grill</b> — on a grill, over fire: <i>grilled meat, shashlik, steak</i></li><li><b>fry</b> — in a pan with oil: <i>fry eggs, fry onions</i></li></ul>"),
@@ -334,14 +336,15 @@ LESSONS.append({
  "date": "2026-12-24", "datehuman": "24 December 2026", "focus": FOCUS24,
  "title": "Christmas talk: speaking without preparation",
  "points": ["Christmas food: kutya, cabbage pies, salmon", "bake · roast · grill · fry", "Advent calendar: a present, a prediction, five illogical things", "It might be… · I think it is…", "Would you rather…? · pros and cons"],
- "lead": "A Christmas lesson with no preparation — the hardest kind of speaking, and you did it. You told me about babysitting your five-year-old niece, your main dish (kutya), cabbage pies and salted salmon. You found the illogical things in the winter picture, guessed what was behind the presents with <i>I think it is…</i>, and chose a snowball fight over a winter hike. You know more words than you think — today we practised pulling them out fast.",
+ "lead": "A Christmas lesson with no preparation — the hardest kind of speaking — and <b>you talked a lot</b>. The whole lesson was speaking: every task was a talk, and you kept going in English. You told me about babysitting your five-year-old niece, your main dish (kutya), cabbage pies and salted salmon. You found the illogical things in the winter picture, guessed what was behind the presents with <i>I think it is…</i>, and chose a snowball fight over a winter hike. That is how it worked: you know more words than you think, and today you pulled them out in a live talk with no notes. When a word was missing, you asked for it and went on with your sentence — this is the big step forward from this lesson.",
  "level": {"overall": 1.6, "label": "A1+ → A2",
    "skills": [("Understanding (listening, reading)", 2.2, "A2"), ("Vocabulary", 1.7, "A1+ → A2"), ("Grammar accuracy", 1.3, "A1+"), ("Speaking (own ideas)", 1.4, "A1+ → A2"), ("Fluency", 1.2, "A1+")],
-   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Speaking your own ideas is up a little: today nothing was prepared, and you still answered in English sentences."},
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Speaking your own ideas is up: today nothing was prepared, you talked a lot, and you still answered in English sentences."},
  "speed": {"wpm": 50, "fillers": "5", "fillgoal": 8, "real": 47, "share": 24,
-   "note": "A rough number: only your own English sentences. Unprepared speaking is slower for everyone — you looked for words, asked <i>як буде…?</i> and then said the sentence in English. You spoke about a quarter of the lesson; I helped with many new words today.",
+   "note": "A rough number: only your own English sentences. Unprepared speaking is slower for everyone — you looked for words, asked <i>як буде…?</i> and then said the sentence in English. You talked a lot today. The recording mixed up our voices (some of your sentences went under my name), so your real speaking time is higher than the number here.",
    "tip": "<b>Next step:</b> when a word is missing, say a simple version and go on — <i>a small pie with cabbage</i> instead of stopping. Then ask for the exact word."},
  "better": [
+   "<b>You talked a lot, with no preparation.</b> You asked for the one word you needed, then used it in your own sentence: <i>useful → This present is useful. · I always have potatoes.</i>",
    "Full sentences with no preparation: <i>Yesterday I cooked and cleaned, and I was a babysitter for my five-year-old niece.</i>",
    "You fixed the word order at once: <i>They together played</i> → <i>They played together.</i>",
    "Our 17.12 focus in use: <i>There are different things on the table. · There are two presents.</i>",
@@ -367,18 +370,19 @@ LESSONS.append({
    ("7. Words", "travel on Maldives · hit in the tree · a snowball fight (without a verb)", "travel <b>to the</b> Maldives · <b>crash into</b> a tree · <b>have</b> a snowball fight", "to = direction; crash into; have a snowball fight.<br>" + U("to показує напрямок; врізатися = crash into; гратися в сніжки = have a snowball fight."))],
  "checktip": "Before you speak, think: <b>who</b> → <b>action</b>. And: is it <b>now</b> (is / are + -ing) or <b>always</b> (eat, cook)?",
  "rules": RULES24,
- "extra": [("Materials", "<ul>" + HW24 + "<li>🎯 <a href='../lessons/2-2/all/drill.html'>Drill: your mistakes from 21.12</a></li><li>📞 <a href='../lessons/2-2/all/lesson.html'>2.2 Placing orders on the phone</a> — Roleplays 1 and 2 are still waiting for us</li><li>📚 <a href='../vocab.html'>My vocabulary</a></li></ul>")],
- "next": "<b>Monday, 28 December, 10:00.</b> More speaking without preparation, and we go back to 2.2 (the two roleplays). Before it: the <b>Christmas homework</b> with your <b>ABC game</b>, and send me your <b>voice message</b> in Telegram.",
+ "extra": [("Materials", "<ul>" + HW28 + "<li>🎯 <a href='../lessons/2-2/all/drill.html'>Drill: your mistakes from 21.12</a></li><li>📞 <a href='../lessons/2-2/all/lesson.html'>2.2 Placing orders on the phone</a> — Roleplays 1 and 2 are still waiting for us</li><li>📚 <a href='../vocab.html'>My vocabulary</a></li></ul>")],
+ "next": "<b>Monday, 28 December, 10:00.</b> We go on with Unit 2: a quick review of the Unit 2 words, then the two phone calls from 2.2 (Roleplays 1 and 2) and a short Slack message. Before it: <a href='../lessons/2-2/all/prep-28.html'><b>your homework — Unit 2 review and getting ready for the calls</b></a>.",
  "ua": {
  "datehuman": "24 грудня 2026", "focus": FOCUS24_UA,
- "lead": "Різдвяний урок без підготовки — найскладніший вид говоріння, і ти з ним впоралася. Ти розповіла, як няньчилася з п’ятирічною племінницею, про головну страву (кутю), пиріжки з капустою і засолену сьомгу. Знайшла нелогічні речі на зимовій картинці, вгадувала, що за подарунками, з <i>I think it is…</i>, і вибрала сніжки замість зимового походу. Ти знаєш більше слів, ніж думаєш, — сьогодні ми тренували швидко їх діставати.",
+ "lead": "Різдвяний урок без підготовки — найскладніший вид говоріння — і <b>ти дуже багато говорила</b>. Весь урок був говорінням: кожне завдання — розмова, і ти трималася англійської. Ти розповіла, як няньчилася з п’ятирічною племінницею, про головну страву (кутю), пиріжки з капустою і засолену сьомгу. Знайшла нелогічні речі на зимовій картинці, вгадувала, що за подарунками, з <i>I think it is…</i>, і вибрала сніжки замість зимового походу. Ось як це спрацювало: ти знаєш більше слів, ніж думаєш, і сьогодні діставала їх у живій розмові, без нотаток. Коли бракувало слова, ти питала його і продовжувала своє речення — це і є великий крок уперед на цьому уроці.",
  "level": {"overall": 1.6, "label": "A1+ → A2",
    "skills": [("Розуміння (аудіювання, читання)", 2.2, "A2"), ("Словник", 1.7, "A1+ → A2"), ("Граматика", 1.3, "A1+"), ("Говоріння (свої думки)", 1.4, "A1+ → A2"), ("Плавність", 1.2, "A1+")],
-   "note": "Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителькою. Говоріння своїми словами трохи виросло: сьогодні нічого не було підготовлено, а ти все одно відповідала англійськими реченнями."},
+   "note": "Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителькою. Говоріння своїми словами виросло: сьогодні нічого не було підготовлено, ти багато говорила і все одно відповідала англійськими реченнями."},
  "speed": {"wpm": 50, "fillers": "5", "fillgoal": 8, "real": 47, "share": 24,
-   "note": "Число приблизне: тільки твої власні англійські речення. Говорити без підготовки повільніше всім — ти шукала слова, питала «як буде…?», а потім казала речення англійською. Ти говорила близько чверті уроку — сьогодні я підказувала багато нових слів.",
+   "note": "Число приблизне: тільки твої власні англійські речення. Говорити без підготовки повільніше всім — ти шукала слова, питала «як буде…?», а потім казала речення англійською. Сьогодні ти багато говорила. Запис переплутав наші голоси (частина твоїх речень пішла під моїм ім’ям), тож насправді ти говорила більше, ніж показує це число.",
    "tip": "<b>Наступний крок:</b> коли бракує слова, скажи простіше і йди далі — <i>a small pie with cabbage</i> замість зупинки. А тоді спитай точне слово."},
  "better": [
+   "<b>Ти багато говорила без підготовки.</b> Питала одне потрібне слово і одразу вживала його у своєму реченні: <i>useful → This present is useful. · I always have potatoes.</i>",
    "Повні речення без підготовки: <i>Yesterday I cooked and cleaned, and I was a babysitter for my five-year-old niece.</i>",
    "Одразу виправила порядок слів: <i>They together played</i> → <i>They played together.</i>",
    "Наш фокус 17.12 у дії: <i>There are different things on the table. · There are two presents.</i>",
@@ -404,7 +408,7 @@ LESSONS.append({
    ("7. Слова", "travel on Maldives · hit in the tree · a snowball fight (без дієслова)", "travel <b>to the</b> Maldives · <b>crash into</b> a tree · <b>have</b> a snowball fight", "to показує напрямок; врізатися = crash into; гратися в сніжки = have a snowball fight.<br>" + U("EN: to = direction; crash into; have a snowball fight."))],
  "checktip": "Перед тим як говорити, подумай: <b>хто</b> → <b>що робить</b>. І: це <b>зараз</b> (is / are + -ing) чи <b>завжди</b> (eat, cook)?",
  "rules": RULES24_UA,
- "extra": [("Матеріали", "<ul>" + HW24_UA + "<li>🎯 <a href='../lessons/2-2/all/drill.html'>Дріл: твої помилки з 21.12</a></li><li>📞 <a href='../lessons/2-2/all/lesson.html'>2.2 Placing orders on the phone</a> — рольові ігри 1 і 2 ще чекають на нас</li><li>📚 <a href='../vocab.html'>Мої слова</a></li></ul>")],
- "next": "<b>Понеділок, 28 грудня, 10:00.</b> Ще трохи говоріння без підготовки, і повертаємося до 2.2 (дві рольові гри). До уроку: <b>різдвяна домашка</b> з твоєю <b>грою ABC</b>, і надішли мені <b>голосове</b> в Telegram."
+ "extra": [("Матеріали", "<ul>" + HW28_UA + "<li>🎯 <a href='../lessons/2-2/all/drill.html'>Дріл: твої помилки з 21.12</a></li><li>📞 <a href='../lessons/2-2/all/lesson.html'>2.2 Placing orders on the phone</a> — рольові ігри 1 і 2 ще чекають на нас</li><li>📚 <a href='../vocab.html'>Мої слова</a></li></ul>")],
+ "next": "<b>Понеділок, 28 грудня, 10:00.</b> Ідемо далі по Unit 2: швидко повторимо слова юніту, потім два телефонні дзвінки з 2.2 (рольові ігри 1 і 2) і коротке повідомлення в Slack. До уроку: <a href='../lessons/2-2/all/prep-28.html'><b>домашка — повторення Unit 2 і підготовка до дзвінків</b></a>."
  }
 })

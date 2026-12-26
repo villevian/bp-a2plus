@@ -1,0 +1,169 @@
+@open | 0 · Before you start (read once) + Hello · 4 min
+Note: Where we are: on 21.12 we did 2.2 up to the CAN / CAN’T box (listening 2.01, phrases 2.02, customer or salesperson). Roleplays 1 and 2 are still waiting. On 24.12 we had the Christmas speaking lesson (no homework from it). Today we go on with Unit 2 as it is.
+Note: What we practise and why: Unit 2 words (2.1 orders and deliveries + 2.2 phone phrases) so she can pull them out fast, like on 24.12; then the 2.2 roleplays: she places an order (customer) and takes an order (Eco Boxes). Why: in her real job she talks to clients and suppliers, and a phone call is the hardest place to find words.
+Note: Through-line: the BrightCode New Year party on 30 December. In 2.1 she planned it and ordered food in writing; today she orders the food boxes on the phone and reports to Megan (office manager) in Slack.
+Note: What she takes away: 10 phone phrases she can say without the book, in stock / out of stock, can / can’t answers, and the experience of leading a short call in English.
+Note: Lesson outcomes: she can place a simple order on the phone · take a simple order on the phone · say what is possible and not possible (can / can’t) · write a short Slack update about an order. The lesson ends with a speaking task (8 Final call).
+Note: Timing: hello 4 · 1 words 6 · 2 stock 5 · 3 call in order 7 · 4 can / can’t 5 · roleplay 1 8 · roleplay 2 8 · Slack 6 · final call 8 · goodbye 3 = 60 min.
+Note: You told her on 21.12 you prefer to say “cannot”. Both “can’t” and “cannot” are correct in every task today.
+You: Hi Maryna! Happy holidays! How are you? How was your Christmas?
+Maryna: (Fine, thanks. I … / We ate kutya …)
+You: Lovely. Did your son and your niece play together again?
+Maryna: (Yes, they played together …)
+Note: Listen for “they played together” (word order from 24.12). If she says “they together played”, just repeat it correctly with a smile: “Ah, they played together. Nice.”
+You: On Thursday you talked a lot, and that was great. Today we go back to Unit 2 and our business topic: orders. First, a quick word race. Then two phone calls. Ready?
+Maryna: (Yes!)
+
+@after s1 | 1 · Unit 2 word race · 6 min
+Note: Why: quick recall of the Unit 2 words, the same skill as on 24.12: pulling out words you know, fast. Read each meaning aloud. She says the word first, then types it. Give 5 seconds, then the first letter as a hint.
+You: I read the meaning, you say the word. Fast! Number one: to ask a company to send you something. Two words, p… an o…
+Maryna: (place an order)
+You: Yes! We place an order. Not “make an order”. Number two: a company that sells you things for your business.
+Maryna: (a supplier)
+You: Good. Stress on “-pli-”: sup-PLI-er. Number three: to bring something to a place.
+Maryna: (deliver)
+You: And the noun?
+Maryna: (a delivery)
+You: Perfect. Four: a box near your house where you collect your parcel.
+Maryna: (a parcel locker)
+You: Five: the shop has the product now.
+Maryna: (in stock)
+You: Six: you don’t pay for it.
+Maryna: (free of charge / free)
+You: Seven: how many things you order.
+Maryna: (the quantity)
+You: Eight: all the money together.
+Maryna: (the total)
+You: Great, eight out of eight! Now type them and press Check.
+Answers: 1 place an order · 2 a supplier · 3 deliver · 4 a parcel locker · 5 in stock · 6 free of charge · 7 the quantity · 8 the total
+
+@after s2 | 2 · in stock / out of stock · 5 min
+Note: Why: you taught these on 21.12 (stock, out of, back in stock, low in stock). Now she uses them as a salesperson, which prepares Roleplay 2.
+You: Do you remember “stock”? What is it?
+Maryna: (склад, запас товару)
+You: Yes. In stock: we have it. Out of stock: we don’t have it. Back in stock: it was out of stock, and now we have it again. Low in stock: only a little is left. Look at the Eco Boxes stock and choose.
+Answers: 1 out of stock · 2 in stock · 3 back in stock · 4 low in stock · 5 in stock
+You: Now you work for Eco Boxes. I am a customer. Can I order 100 paper cups?
+Maryna: (I’m sorry, paper cups are low in stock. We only have 40.)
+You: Hmm. Can I order white sushi boxes?
+Maryna: (I’m very sorry, they are out of stock. We have yellow boxes.)
+You: And pizza boxes?
+Maryna: (Yes, pizza boxes are back in stock!)
+Note: If she stops, give the first words: “I’m very sorry, they’re…”. Praise “We only have…” if she uses it.
+
+@after s3 | 3 · A phone order in order · 7 min
+Note: Why: she sees the whole shape of a phone order before she makes one: greeting → who and what → product number → price → quantity → delivery → total → goodbye.
+You: Here is a phone call, but the lines are mixed. Who starts a phone call: the customer or Eco Boxes?
+Maryna: (Eco Boxes. “Eco Boxes. Daniel speaking.”)
+You: Right, the person who answers the phone. Find line 1, then put the rest in order.
+Answers: A 5 · B 1 · C 9 · D 3 · E 7 · F 2 · G 10 · H 4 · I 8 · J 6
+You: Let’s read it. You are Rachel, the customer. I’m Daniel. Ring ring! Eco Boxes. Daniel speaking. How can I help you?
+Maryna: (Hello, this is Rachel Moore from Green Leaf Café. I’d like to order some pizza boxes.)
+You: Of course. Do you have the product reference number?
+Maryna: (Yes, it’s PZB04. How much are they?)
+You: They’re twenty-five pounds per hundred. How many boxes do you need?
+Maryna: (Three hundred, please. Can you deliver by Wednesday?)
+You: I’m very sorry, we cannot. We can deliver on Thursday.
+Maryna: (Thursday is fine. How much does delivery cost?)
+You: It’s free of charge for orders over fifty pounds. So that’s seventy-five pounds in total.
+Maryna: (Great, thank you.)
+You: Certainly, I’ll put your order on the system. Goodbye! Now we change: you are Daniel.
+Note: Read it a second time with roles changed. Check: “PZB” = P-Z-B (zed in British English, zee in American). “£25” = twenty-five pounds. “three hundred” has no -s.
+
+@after s4 | 4 · can / can’t: you are Eco Boxes · 5 min
+Note: Why: this finishes the CAN / CAN’T box from 21.12. A polite salesperson never stops at “no”: sorry → can’t → what we can do.
+You: Remember the rule from Monday: can + verb, no “to”, no “-s”. And a polite “no” has three parts. What are they?
+Maryna: (I’m very sorry, we can’t… We can…)
+You: Exactly: sorry, can’t, and what we can do. Look at the card and answer the customer.
+Answers: 1 can’t (cannot) · can · 2 can · 3 can’t (cannot) · can · 4 can’t (cannot) · can · 5 Can · can
+You: I’m a customer. Can you deliver on Saturday?
+Maryna: (I’m very sorry, we can’t. We can deliver on Monday.)
+You: Can you put our logo on 100 boxes?
+Maryna: (I’m sorry, we can’t. We can put a logo on 200 boxes or more.)
+You: Perfect, that was not on the page, and you did it!
+Note: The second question is a small surprise (100, not 300). It is a mini unprepared answer, like on 24.12.
+
+@fill rp1 | Colours: white and yellow (only yellow in stock)\nPrice: small £20 per 100, big £30 per 100\nDelivery: free (order over £50), three working days, so not tomorrow\nTotal: 100 small + 200 big yellow = £80
+@after rp1 | 5 · Roleplay 1: Maryna orders boxes (she is the customer) · 8 min
+Note: Your information as Eco Boxes (book p. 116, Student B): SUB01 small salad and sushi box, white or yellow, £20 per 100 · SUB02 big salad and sushi box, white or yellow, £30 per 100 · only yellow boxes in stock · delivery £5 for orders under £50, free over £50 · delivery time three working days.
+You: Now it’s real. You are Maryna from BrightCode. You need food boxes for the New Year party on 30 December. Phone Eco Boxes. I am Eco Boxes. Take notes while we talk. Ring ring!
+You: Eco Boxes. Valentyna speaking. How can I help you?
+Maryna: (Hello, this is Maryna from BrightCode. I’d like to order some salad and sushi boxes.)
+You: Of course. Do you have the product reference numbers?
+Maryna: (Yes, SUB01 and SUB02. How much are they?)
+You: SUB01 is twenty pounds for a hundred boxes, and SUB02 is thirty pounds for a hundred boxes.
+Maryna: (What colours do you have?)
+You: White and yellow. How many boxes do you need?
+Maryna: (100 small white boxes and 200 big white boxes.)
+You: I’m very sorry, the white boxes are out of stock. We only have yellow boxes. Is yellow OK?
+Maryna: (Yes, that’s fine. How much does delivery cost?)
+You: It’s free of charge for orders over fifty pounds.
+Maryna: (Can you deliver tomorrow?)
+You: I’m very sorry, we cannot. Delivery time is three working days.
+Maryna: (OK. How much is that in total?)
+You: So that’s 100 small yellow boxes and 200 big yellow boxes. That’s eighty pounds in total, and delivery is free of charge. Can I have your name, please?
+Maryna: (Maryna. M-A-R-Y-N-A.)
+You: Thank you. Certainly, I’ll put your order on the system. Goodbye!
+Note: Let her lead. Give information only when she asks. If she forgets something, wait, then hint: “And the delivery?” After the call she reads her notes aloud. Praise 2 good phrases, correct only 1–2 mistakes.
+You: Well done! Read me your notes, please. What colour are your boxes? When do they arrive?
+Maryna: (Yellow. In three working days. The total is £80.)
+
+@fill rp2 | Name: Rachel Moore\nCompany: Green Leaf Café\nProduct: sandwich boxes and burger boxes (white not in stock)\nQuantity: 500 sandwich, 1,000 burger\nColour: blue\nTotal: £87.50 + £225 = £312.50, delivery free, two working days
+@after rp2 | 6 · Roleplay 2: Maryna works for Eco Boxes (she is the salesperson) · 8 min
+Note: You are the customer (book p. 116): Rachel Moore from Green Leaf Café. You want 500 white sandwich boxes and 1,000 white burger boxes, the prices, colours, delivery cost, the total, and delivery in two days. Prices per 100: sandwich £17.50, burger £22.50. She prepared this call in the homework (Exercise 4), so expect more confidence.
+You: Now we change. You work for Eco Boxes. I am the customer. Answer the phone! Ring ring!
+Maryna: (Eco Boxes. Maryna speaking. How can I help you?)
+You: Hello! I’d like to order some sandwich boxes and burger boxes, please.
+Maryna: (Of course. Can I have your name and company, please?)
+You: Rachel Moore, from Green Leaf Café.
+Maryna: (Can you spell that, please?)
+You: M-O-O-R-E. How much are the boxes?
+Maryna: (Sandwich boxes are £17.50 per hundred, and burger boxes are £22.50 per hundred.)
+You: Great. I need 500 sandwich boxes and 1,000 burger boxes. White, please.
+Maryna: (I’m very sorry, we only have blue boxes in stock. Is blue OK?)
+You: Blue is fine. How much does delivery cost?
+Maryna: (It’s free of charge for orders over £40.)
+You: Can you deliver in two days?
+Maryna: (Yes, we can. Delivery time is two working days.)
+You: How much is that in total?
+Maryna: (It’s £312.50. Delivery is free of charge.)
+You: Great, thank you. Goodbye!
+Maryna: (Thank you. I’ll put your order on the system. Goodbye!)
+Note: If the total is hard, let her use a calculator. The phrases matter more than the maths. Say “three hundred and twelve pounds fifty” together once.
+You: Excellent. Which was easier for you: to be the customer or to be Eco Boxes?
+Maryna: (The customer / Eco Boxes, because …)
+
+@fill sl | Hi Megan! Yes, I called Eco Boxes today and ordered 100 small and 200 big salad and sushi boxes. White boxes are out of stock, so I ordered yellow ones. They can’t deliver tomorrow: delivery is three working days, and it’s free of charge. The total is £80. 🎄
+@after sl | 7 · Slack: tell Megan about the order · 6 min
+Note: Why: written practice as Slack (not email). She reports the result of Roleplay 1 to the office manager. Through-line: the same BrightCode party.
+You: Megan, the office manager, writes to you in Slack. Read her message. Answer her in three or four sentences: what you ordered, the colour, the delivery and the total. Use your notes from Roleplay 1. You have four minutes.
+Maryna: (Hi Megan! Yes, I called Eco Boxes and ordered …)
+Note: While she writes, don’t help. Then she reads it aloud. Check three things only: ordered (past), out of stock / only yellow, can’t + verb. Model answer is in the field above (green).
+You: Read it to me, please. … Very good. One thing to make it better: …
+
+@end | 8 · Final call: Maryna leads, no notes · 8 min + goodbye 3 min
+Note: Why: this is the lesson outcome: one real call, no book, no notes, she leads. It also keeps the 24.12 skill: an unexpected problem she has to react to.
+Note: Your information as Eco Boxes: pizza box PZB04, white or brown, £25 per 100 · paper cup PCU02, white only, £8 per 100 · paper cups are low in stock: only 40 cups left, back in stock on 4 January · delivery £5 under £50, free over £50 · delivery time one working day.
+You: Last task, and it’s your real BrightCode party: 40 people, on 30 December. You need pizza boxes and paper cups. Close your notes. Call Eco Boxes. You start and you lead. I answer only your questions. Ready? Ring ring!
+You: Eco Boxes. Valentyna speaking. How can I help you?
+Maryna: (Hello, this is Maryna from BrightCode. I’d like to order some pizza boxes and paper cups for our New Year party.)
+Maryna: (How much are the pizza boxes? What colours do you have? How many cups do you have?)
+You: Pizza boxes are twenty-five pounds per hundred, white or brown. Paper cups are eight pounds per hundred. How many do you need?
+Maryna: (40 pizza boxes and 80 cups, please.)
+You: I’m very sorry, paper cups are low in stock. We only have 40 cups. They’re back in stock on the fourth of January.
+Maryna: (OK, I’d like 40 cups, then. / Hmm, that’s a problem. OK, 40 cups, please.)
+Maryna: (How much does delivery cost? Can you deliver by the twenty-ninth?)
+You: Delivery is five pounds for orders under fifty pounds. And yes, we can. Delivery time is one working day, so we can deliver on Tuesday the twenty-ninth.
+Maryna: (Can you repeat that, please?)
+You: Tuesday the twenty-ninth.
+Maryna: (How much is that in total?)
+You: Ten pounds for the pizza boxes, three pounds twenty for the cups, and five pounds for delivery. That’s eighteen pounds twenty in total.
+You: (at the end) Certainly, I’ll put your order on the system. Thank you for calling Eco Boxes. Goodbye!
+Note: Answer only what she asks. The cups are the problem she must react to. Say one number fast so she asks you to repeat it. Totals: 40 pizza boxes £10 + 40 cups £3.20 + delivery £5 = £18.20.
+You: Well done! That was a real phone order in English, and you led it. What went well? What was difficult?
+Maryna: (… / Numbers were difficult …)
+Note: Feedback: quote 2 good phrases she used, then correct 1–2 mistakes only (can + verb, How much / How many, out of stock).
+Note: Goodbye · 3 min
+You: Look at the green box: “After this lesson you can…”. Which one is the most useful for you at work?
+Maryna: (Place an order on the phone / say what we can and can’t do …)
+You: Yes, you can! Please do the self-assessment at the bottom. Next time we go on with Unit 2. I’ll send you your homework today. Thank you, Maryna, see you next time. Bye!
