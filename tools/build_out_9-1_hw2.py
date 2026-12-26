@@ -60,7 +60,8 @@ S.append(("2", '<div class="bsec">Ann\'s voice message</div>' + BL("2 · Underst
  + '<p class="ins"><b class="x">2</b>Your friend Ann sends you a voice message. <span class="ua">Подруга Анна надіслала вам голосове.</span></p>'
  '<div class="card">🎧 <b>How to listen:</b> ① Listen once to the end, don\'t stop, and answer A. ② Listen again in parts — stop after each sentence. ③ Only then open the text. '
  '<span class="ua">① Прослухайте до кінця без зупинок — і дайте відповідь на A. ② Слухайте ще раз частинами, зупиняючись після кожного речення. ③ Лише потім відкрийте текст.</span></div>'
- '<div class="msg">🎤 Ann · 0:35 &nbsp; %s %s</div>' % (say(MSG, "▶ Listen"), say(MSG, "🐢 Slow", "0.7"))
+ '<div class="msg">🎤 Ann · voice message<audio id="annAud" controls preload="metadata" src="../audio/ann-gb.mp3" style="width:100%;margin-top:8px"></audio>'
+ '<div class="spd">Speed: <button type="button" data-r="0.75">0.75×</button><button type="button" data-r="0.9">0.9×</button><button type="button" data-r="1" class="on">1×</button></div></div>'
  + '<h4 class="sub">A · The main idea</h4>' + gist + ctl("g2")
  + '<details class="txt"><summary>📄 Open the text (after listening)</summary><p>%s</p></details>' % e(MSG)
  + '<h4 class="sub">B · What is each sentence about?</h4>' + srt + ctl("n2")
@@ -145,6 +146,7 @@ S.append(("8", '<div class="bsec">★ Reply to Ann</div>' + BL("8 · Create (spe
  + ta("x8", "My key words (optional): …", 44) + '<div style="margin-top:20px">%s</div>' % (SELF % "Я можу сказати, що болить, припустити чому (might have…) і дати пораду (should…). Наскільки впевнено?")))
 
 src = open("build_out_9-1_hw.py").read()
+D7 = []
 exec(src[src.index('JS = r"""'):src.index('SK = {')])
 JS += """
 document.head.insertAdjacentHTML("beforeend",`<style>.ex0{background:#f4fbfb;border-radius:8px;padding:8px 10px}.z{display:inline-block;min-width:22px;font-weight:700;color:#2b8185}.done{color:#2b8185;font-size:13px;margin-left:6px}
@@ -154,6 +156,12 @@ document.head.insertAdjacentHTML("beforeend",`<style>.ex0{background:#f4fbfb;bor
 .rule{background:#effafa;border-left:4px solid #3fa9ad;border-radius:6px;padding:10px 14px;margin:14px 0}.bub{display:inline-block;background:#e9f1ff;border-radius:14px 14px 14px 4px;padding:6px 12px;margin:2px 0}
 .wrong{color:#b23a48}.pcs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(max-width:640px){.pcs{grid-template-columns:1fr}}.pc{background:#fff;border:1px solid #e3e8e8;border-radius:10px;padding:10px}.em{font-size:44px;text-align:center}.pc .cue{text-align:center;margin:2px 0 6px}</style>`);"""
 JS += ACC_JS
+JS += r'''
+(function(){const a=document.getElementById("annAud");if(!a)return;
+ function src(){let v="";try{v=(window.bpAccent||localStorage.getItem("bp_accent")||"")+""}catch(e){}const us=/us|am/i.test(v);const want="../audio/ann-"+(us?"us":"gb")+".mp3";if(!a.src.endsWith(want.slice(2))){const r=a.playbackRate;a.src=want;a.playbackRate=r}}
+ src();document.addEventListener("click",e=>{const b=e.target.closest(".spd button");if(b){a.playbackRate=parseFloat(b.dataset.r);a.defaultPlaybackRate=a.playbackRate;document.querySelectorAll(".spd button").forEach(x=>x.classList.toggle("on",x===b));return}setTimeout(src,50)});})();
+document.head.insertAdjacentHTML("beforeend","<style>.spd{margin-top:6px;font-size:14px;font-weight:400}.spd button{font:inherit;border:1.5px solid #3fa9ad;background:#fff;color:#2b8185;border-radius:999px;padding:4px 10px;margin-left:6px;min-height:34px;cursor:pointer}.spd button.on{background:#3fa9ad;color:#fff}</style>");
+'''
 SK = {"d1": "pronunciation", "g2": "listening", "n2": "grammar", "m3": "grammar", "e5": "grammar", "a6": "vocabulary"}
 html = page("9.1", "Why is he ill? What should he do?", "HOMEWORK", "Я можу сказати, що в людини болить, припустити чому (might have…) і дати пораду (should…).",
             "Outcomes Pre-int 9.1 · Homework 2 (19.12)", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=JS, skills=SK)
