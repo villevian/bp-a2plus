@@ -1,0 +1,23 @@
+"""A2 8.4 Pavlo: job interview + online calls + his own About myself chunks (lessons 21.12 and 23.12). Drill data, format as coll_8_1."""
+C = [
+ ("apply for a job", "/əˈplaɪ fər ə dʒɒb/", "подаватися на вакансію", "Emily applied for the QA engineer job at ShopFlow.", "apply", "for a job", "applied", "Interview"),
+ ("my biggest strength", "/maɪ ˈbɪɡɪst streŋθ/", "моя найсильніша сторона", "My biggest strength is problem solving.", "my biggest", "strength", "strength", "Interview"),
+ ("work on a weakness", "/wɜːk ɒn ə ˈwiːknəs/", "працювати над слабкою стороною", "I’m working on my weakness: speaking in meetings.", "work on", "a weakness", "weakness", "Interview"),
+ ("face a challenge", "/feɪs ə ˈtʃælɪndʒ/", "зіткнутися з викликом", "We faced a big challenge before the release.", "face", "a challenge", "challenge", "Interview"),
+ ("deal with a problem", "/diːl wɪð ə ˈprɒbləm/", "впоратися з проблемою", "How did you deal with the problem?", "deal with", "a problem", "deal", "Interview"),
+ ("meet a tight deadline", "/miːt ə taɪt ˈdedlaɪn/", "вкластися в стислий дедлайн", "We met a tight deadline in December.", "meet a tight", "deadline", "tight", "Interview"),
+ ("provide technical support to users", "/prəˈvaɪd ˈteknɪkl səˈpɔːt tə ˈjuːzəz/", "надавати технічну підтримку користувачам", "The main task was to provide technical support to users.", "provide technical support", "to users", "provide", "About myself"),
+ ("help users with their technical issues", "/help ˈjuːzəz wɪð ðeə ˈteknɪkl ˈɪʃuːz/", "допомагати користувачам з технічними проблемами", "In this role I helped users with their technical issues.", "help users", "with their technical issues", "issues", "About myself"),
+ ("write code to reproduce the issue", "/raɪt kəʊd tə ˌriːprəˈdjuːs ði ˈɪʃuː/", "писати код, щоб відтворити проблему", "I wrote code to reproduce the issues.", "write code", "to reproduce the issue", "reproduce", "About myself"),
+ ("check if it is a product bug", "/tʃek ɪf ɪt ɪz ə ˈprɒdʌkt bʌɡ/", "перевірити, чи це баг продукту", "Then I checked if they were product bugs.", "check if", "it is a product bug", "checked", "About myself"),
+ ("confirm the bug", "/kənˈfɜːm ðə bʌɡ/", "підтвердити баг", "When I confirmed the bug, I sent the details to the developers.", "confirm", "the bug", "confirmed", "About myself"),
+ ("provide the details to the developers", "/prəˈvaɪd ðə ˈdiːteɪlz tə ðə dɪˈveləpəz/", "передавати деталі розробникам", "I provided the details to the developers.", "provide the details", "to the developers", "details", "About myself"),
+ ("work with databases and SQL queries", "/wɜːk wɪð ˈdeɪtəbeɪsɪz ənd ˈesˌkjuːˈel ˈkwɪəriz/", "працювати з базами даних і SQL-запитами", "I worked with databases, SQL queries and logs.", "work with databases", "and SQL queries", "queries", "About myself"),
+ ("ask for help", "/ɑːsk fə help/", "просити допомоги", "If I couldn’t reproduce it, I asked the developers for help.", "ask", "for help", "asked", "About myself"),
+ ("collaborate with the development team", "/kəˈlæbəreɪt wɪð ðə dɪˈveləpmənt tiːm/", "співпрацювати з командою розробки", "I often collaborated with the development team.", "collaborate with", "the development team", "collaborated", "About myself"),
+ ("You’re on mute.", "/jɔːr ɒn mjuːt/", "у вас вимкнений мікрофон", "Sorry, I can’t hear you. I think you’re on mute.", "You’re on", "mute.", "mute", "Online calls"),
+ ("You’re breaking up.", "/jɔː ˈbreɪkɪŋ ʌp/", "звук переривається", "Sorry, you’re breaking up. Can you say that again?", "You’re breaking", "up.", "breaking", "Online calls"),
+ ("a bad connection", "/ə bæd kəˈnekʃn/", "погане з’єднання", "My connection is bad. Can I call you back?", "a bad", "connection", "connection", "Online calls"),
+ ("get back to you", "/ɡet ˈbæk tə ju/", "повернутися до вас з відповіддю", "Karen will get back to you on Friday.", "get back", "to you", "back", "Online calls"),
+ ("What’s the next step?", "/wɒts ðə ˌnekst ˈstep/", "Який наступний крок?", "Thank you for your time. What’s the next step?", "What’s the", "next step?", "next", "Online calls"),
+]
