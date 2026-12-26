@@ -13,10 +13,18 @@ ANS = '<p class="ans">✏️ Your answers ↓</p>'
 VOC = [("Health and the mind", ["healthcare /ˈhelθkeə/", "health insurance /ˈhelθ ɪnˌʃʊərəns/", "taxes /ˈtæksɪz/", "a placebo /pləˈsiːbəʊ/", "a nocebo /nəʊˈsiːbəʊ/", "hypnotherapy /ˌhɪpnəʊˈθerəpi/", "meditation /ˌmedɪˈteɪʃn/", "side effects /ˈsaɪd ɪˌfekts/", "blood pressure /ˈblʌd ˌpreʃə/"]),
        ("Word forms (Ex 4)", ["different → a difference /ˈdɪfrəns/", "treatment → treat /triːt/", "science → a scientist /ˈsaɪəntɪst/", "experience (v) → experience (n)", "emotions → emotional /ɪˈməʊʃənl/", "operate → an operation /ˌɒpəˈreɪʃn/", "recovery → recover /rɪˈkʌvə/", "injured → an injury /ˈɪndʒəri/"]),
        ("mind /maɪnd/ and matter /ˈmætə/", ["It's just a question of mind over matter.", "What's the matter?", "I don't mind.", "It doesn't matter.", "Never mind.", "To make matters worse…", "You don't mind? / Would you mind?", "I've got a lot on my mind.", "That's a matter of opinion."])]
+ART_INTRO = "In many countries, the cost of healthcare is increasing, but people don’t want to pay extra taxes to pay for it. Perhaps because of this, interest is growing in how the power of the mind can help us stay fit, prevent illness and even treat ourselves when we are ill. Here are six ways that mind power could make a difference."
+ART = [("PLACEBOS", "If you give asthma sufferers ‘medicine’ and tell them it will help their condition, many of them will report that they feel better after taking it, even when that ‘medicine’ wasn’t actually real – it was a placebo. Sometimes doctors can measure physical changes after patients take a placebo. For example, their blood pressure may fall. So it seems the placebo effect is not just a trick of the mind."),
+ ("NOCEBOS", "The nocebo effect is a kind of opposite of the placebo effect. You get an illness because you believe you will. When doctors give a patient a drug to treat a serious illness, they tell them about problems (or side effects) that the drug might cause, like a headache or a rash. Experiments show that a percentage of people get these side effects even when the drug they receive is just a sugar pill."),
+ ("MEDITATION", "Scientists have studied monks who have learned to control their bodies by meditating. In one experiment, a monk sat in a cold room with a wet sheet over his shoulders. Most people would get very very cold, but the monk concentrated and increased his body temperature to 40°C. He actually dried the sheet!"),
+ ("THE PAIN’S NOT SO BAD", "Scientists have shown that when some people experience pain, for example in a marathon or at the dentist’s, they deal with it better for two reasons. Firstly, they prepare themselves beforehand – they imagine the pain. Secondly, when they feel the pain, their reaction is less emotional: they think ‘Oh I notice there’s a pain in my tooth’, rather than ‘Ahhh! That hurts so badly! Help me!’ The psychologist Dr Martin Paulus has also shown that people can learn how to do this with training."),
+ ("HYPNOTHERAPY", "In 2014, the singer Alama Kante had a successful operation on her throat in France. She was hypnotised before it, so she did not need any drugs and she could sing during the operation. This way her voice was not damaged and she recovered more quickly. Hypnotherapy has also been successful in other areas, such as helping people give up smoking."),
+ ("DON’T GIVE UP", "There is a quote that ‘age is a question of mind over matter. If you don’t mind, it doesn’t matter!’ In the past, many people stopped playing sport, not because of injury, but because they <i>thought</i> they were too old. However, science is discovering that our bodies can work well into old age, if we don’t stop practising. Like Fauja Singh: he ran his first marathon when he was 89 and continued to run after he was 100!")]
+ARTH = '<div class="art"><h2>MIND OVER MATTER</h2><p class="lead">%s</p><div class="cols">%s</div></div>' % (ART_INTRO, "".join('<div class="ap"><h3>%s</h3><p>%s</p></div>' % (h, t) for h, t in ART))
 S = []
 # 1
 S.append(("1", '<img class="hero" src="%shero.jpg" alt="Mind over matter">' % IMG + '<div class="bsec">Reading · The power of the mind</div>'
- + BK("intro", "Introduction to the article, p.83") + BK("ex_1") + ANS
+ + '<div class="art"><p class="lead">%s</p></div>' % ART_INTRO + BK("ex_1") + ANS
  + "".join('<p class="ins">%s</p>%s' % (q, ta("r1_%d" % i, "", 40)) for i, q in enumerate([
    "• In your country, is healthcare paid through tax or do people have private health insurance?",
    "• Is the cost of healthcare a problem in your country? Why? / Why not?",
@@ -27,7 +35,7 @@ S.append(("1", '<img class="hero" src="%shero.jpg" alt="Mind over matter">' % IM
 TOP = ["emotional reactions", "exercise in old age", "hypnotherapy", "meditation", "nocebos", "placebos"]
 S.append(("2", '<div class="bsec">Read the article</div>' + BK("ex_2")
  + '<div class="card">📖 <b>How to read:</b> ① Read the 6 headings first. ② Read fast to the end — don\'t stop for new words. ③ Read again and write one short note for each topic.</div>'
- + BK("article", "Mind over matter, p.83") + ANS
+ + ARTH + ANS
  + "".join('<div class="row"><b>%s:</b> %s</div>' % (e(t), ta("r2_%d" % i, "It can… / They…", 36)) for i, t in enumerate(TOP, 1))))
 # 3
 A3 = ["No", "Yes", "No", "Yes", "No", "Yes", "Yes", "No"]
@@ -81,6 +89,7 @@ S.append(("8", '<div class="bsec">Short dialogues</div>' + BK("ex_8") + ANS + ro
 
 JS = r"""document.head.insertAdjacentHTML("beforeend",`<style>.bkw{margin:8px 0}.bk{width:100%;max-width:640px;display:block;border:1px solid #e6e6e6;border-radius:8px}
 .hero{width:100%;border-radius:10px;margin:0 0 10px}.ans{font-weight:600;color:#2b8185;margin:10px 0 4px}.card{background:#effafa;border:1.5px dashed #3fa9ad;border-radius:8px;padding:10px 14px;margin:12px 0}
+.art{background:#eef8fb;border-radius:10px;padding:14px 18px;margin:10px 0}.art h2{font-size:30px;margin:0 0 8px;color:#2b8185;letter-spacing:1px}.art .lead{color:#5b3f8c;font-size:17px;margin:0 0 10px}.art .cols{columns:2 300px;column-gap:28px}.ap{break-inside:avoid;margin:0 0 12px}.ap h3{margin:0 0 4px;font-size:16px;letter-spacing:.5px}.ap p{margin:0;font-size:16.5px;line-height:1.6;font-family:Georgia,serif}
 .row label.opt{display:inline-block;margin:4px 10px 4px 0;padding:8px 12px;min-height:40px}textarea.g{overflow:hidden;resize:vertical}</style>`);
 const HINT=__HINT__;const WHY=__WHY__;
 function fbk(k,ok){const f=$("fb_"+k);if(!f)return;f.className="fb show "+(ok?"ok":"no");f.querySelector(".h").innerHTML=ok?"✓ "+(WHY[k]||""):"✗ "+(HINT[k]||"Спробуйте ще раз.")}
