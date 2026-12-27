@@ -252,6 +252,58 @@ VOCAB = [
    ("can / can’t", "можу, можемо / не можу, не можемо", "something is possible / not possible", "We can deliver on Monday. We can’t deliver today.", ["Can you …? — Yes, we can. / Sorry, we can’t."]),
   ]),
  ]),
+("2.3", "Email enquiries", [
+  ("Orders and returns", [
+   ("an enquiry", "запит, питання до компанії", "a question to a company (US: inquiry)", "Thank you for your enquiry.", ["to make an enquiry"]),
+   ("a purchase", "покупка", "something you buy", "You have thirty days to return your online purchases.", ["to purchase"]),
+   ("to exchange", "обміняти", "to give a product back and get a different one", "Can I exchange the tablet for a bigger one?", ["an exchange"]),
+   ("to return", "повернути (товар)", "to send a product back to the shop", "You can return your order free of charge.", ["a return"]),
+   ("a refund", "повернення грошей", "money you get back", "The store can refund your money.", ["to refund"]),
+   ("to cancel an order", "скасувати замовлення", "to stop an order before delivery", "There is some time to cancel your order.", ["a cancellation"]),
+   ("a discount", "знижка", "a lower price", "Are there any discounts for large orders?", ["a 10% discount"]),
+   ("a delivery charge", "плата за доставку", "the money you pay for delivery", "Is there a delivery charge?", ["free of charge"]),
+  ]),
+  ("Replying to an enquiry", [
+   ("Thank you for your enquiry.", "Дякуємо за ваш запит.", "the first line of a reply", "Thank you for your enquiry. There are two ways…", ["Thanks for reaching out."]),
+   ("In response to your enquiry, …", "У відповідь на ваш запит, …", "a formal start of an answer", "In response to your enquiry, there are two ways you can return your order.", []),
+   ("Please find attached …", "У вкладенні …", "there is a file with this email", "Please find attached a list of our stores.", ["I’ve attached …"]),
+   ("Please contact us if …", "Звертайтеся до нас, якщо …", "a polite last line", "Please contact us if you have any questions.", []),
+  ]),
+  ("there is / there are", [
+   ("there is / there are", "є (один / багато)", "something exists", "There is a charge for small orders. There are two ways to return it.", ["Is there …? / Are there any …?"]),
+   ("there isn’t any / there aren’t any", "немає", "something doesn’t exist", "There aren’t any delivery charges in the EU.", ["There is no …"]),
+  ]),
+ ]),
+("2.4", "Work skills: Making agreements", [
+  ("Cleaning an office", [
+   ("clean the desks", "протирати столи", "", "The cleaner cleans the desks every morning.", []),
+   ("empty the bins", "виносити сміття", "", "Can the cleaner empty the bins?", ["a bin"]),
+   ("clean / vacuum the floors", "мити / пилососити підлогу", "", "Clean the floors and vacuum the carpet.", ["a vacuum cleaner"]),
+   ("wash the coffee cups", "мити чашки", "", "Can the cleaner wash the coffee cups?", []),
+   ("cleaning products", "засоби для прибирання", "", "Does the price include cleaning products?", ["cleaning equipment"]),
+   ("a cupboard", "шафа, комора", "", "There is a cupboard in the kitchen.", []),
+  ]),
+  ("Making agreements", [
+   ("What do you want … to do?", "Що ви хочете, щоб … робив?", "ask the client", "What do you want the cleaner to do, exactly?", []),
+   ("How many days do you need …?", "Скільки днів вам потрібно …?", "ask the client", "How many days do you need a cleaning service?", []),
+   ("How about …?", "Як щодо …?", "suggest a time or day", "How about coming before we start work? · How about next Monday?", []),
+   ("Does the price include …?", "Ціна включає …?", "ask about the price", "Does the price include cleaning products? — No, it doesn’t.", []),
+   ("We can agree to that.", "Ми можемо на це погодитися.", "say yes to a deal", "OK, we can agree to that.", ["That’s fine."]),
+   ("an invoice", "рахунок-фактура, інвойс", "a document that asks for payment", "We send an invoice each month.", []),
+  ]),
+ ]),
+("2.5", "Business workshop: Planning a work party", [
+  ("A catering order", [
+   ("a caterer / catering", "кейтеринг, компанія з доставки їжі", "a company that brings food to events", "Please arrange for a catering company to do the food.", []),
+   ("a platter", "тарілка-асорті, плато", "a big plate of food for many people", "Each platter serves six people.", []),
+   ("canapés", "канапе", "very small pieces of food for parties", "How many canapés are there per person?", []),
+   ("vegetarian options", "вегетаріанські варіанти", "food with no meat or fish", "Are there any vegetarian options?", ["vegan"]),
+   ("a buffet lunch", "фуршет, обід-буфет", "food on a table, people take it themselves", "We want a light buffet lunch for sixty people.", []),
+   ("a minimum order", "мінімальне замовлення", "the smallest order you can place", "The minimum order is £30.", []),
+   ("next-day delivery", "доставка наступного дня", "delivery tomorrow", "Order before 1.30 p.m. for next-day delivery.", []),
+   ("to celebrate", "святкувати", "", "We’d like to celebrate Emilia’s twenty years with the company.", ["a work anniversary"]),
+  ]),
+ ]),
 ]
 
 def lesson(num):
