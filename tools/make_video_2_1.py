@@ -1,12 +1,10 @@
-"""Render the 2.1 news videos: one narrator (Kokoro), one infographic slide per sentence, burned-in subtitles. Light theme.
-Usage: python3 make_video_2_1.py miltech|saas OUT.mp4"""
+"""Render the 2.1 news videos: one narrator (Google AI Studio track), one infographic slide per sentence, burned-in subtitles. Light theme.
+Usage: python3 make_video_2_1.py miltech OUT.mp4 VOICE.mp3 (saas: add its CUTS first)"""
 import sys, os, subprocess, tempfile, textwrap
-import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
-from kokoro_onnx import Kokoro
 import b1_2_1_scripts as S
 
-VER, OUT = sys.argv[1], sys.argv[2]
+VER, OUT, VOICE = sys.argv[1:4]
 ITEMS = S.MILTECH if VER == "miltech" else S.SAAS
 W, H = 1280, 720
 BG, INK, ACC, ACC2, MUTE = (250, 248, 245), (35, 31, 32), (232, 137, 74), (251, 234, 219), (110, 110, 115)
@@ -93,21 +91,20 @@ def scene(sc, top, bottom):
         d.text((W / 2, y + sz + 87), cap, font=F("SemiBold", 28), fill=(196, 100, 42), anchor="mm")
     return im, d
 
-k = Kokoro("/tmp/kk/kokoro-v1.0.onnx", "/tmp/kk/voices-v1.0.bin")
-segs = []
+# Voice: one Google AI Studio track (never a local synthesizer). CUTS = second where each next sentence starts.
+CUTS = {"miltech": [1.87, 8.40, 14.08, 22.08, 30.26, 38.35, 43.68, 51.52, 54.93, 61.98, 67.20, 71.66, 78.17, 81.06, 87.06, 92.62, 96.97, 102.51, 106.85]}[VER]
+LEN = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", VOICE], capture_output=True, text=True).stdout) + 0.6
+T = [0] + CUTS + [LEN]; assert len(T) == len(ITEMS) + 1
+fr = [round(t * 25) for t in T]; segs = []
 for i, (text, sc) in enumerate(ITEMS):
-    a, sr = k.create(text, voice="af_heart", speed=0.92, lang="en-us")
-    a = np.concatenate([np.zeros(int(sr * .25), a.dtype), a, np.zeros(int(sr * .45), a.dtype)])
-    wav = os.path.join(tmp, "%02d.wav" % i); sf.write(wav, a, sr); dur = len(a) / sr
     im, d = base(""); y0 = subtitle(im, d, text)
     im, d = scene(sc, 80, y0 - 10); subtitle(im, d, text)
     png = os.path.join(tmp, "%02d.png" % i); im.save(png)
     mp4 = os.path.join(tmp, "%02d.mp4" % i)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", png, "-i", wav, "-t", "%.2f" % dur,
-                    "-vf", "fade=t=in:st=0:d=0.25,format=yuv420p", "-r", "25", "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-tune", "stillimage",
-                    "-c:a", "aac", "-b:a", "96k", "-ar", "44100", "-ac", "1", mp4], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "25", "-i", png, "-frames:v", str(fr[i + 1] - fr[i]),
+                    "-vf", "fade=t=in:st=0:d=0.25,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-tune", "stillimage", mp4], check=True)
     segs.append(mp4)
 lst = os.path.join(tmp, "l.txt"); open(lst, "w").write("".join("file '%s'\n" % s for s in segs))
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", OUT], check=True)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-i", VOICE, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                "-af", "loudnorm=I=-16:TP=-1.5,apad=pad_dur=0.6", "-c:a", "aac", "-b:a", "112k", "-ar", "44100", "-shortest", "-movflags", "+faststart", OUT], check=True)
 Image.open(os.path.join(tmp, "03.png")).save(OUT.replace(".mp4", "_poster.png"))
-print("ok", OUT, os.path.getsize(OUT), tmp)
