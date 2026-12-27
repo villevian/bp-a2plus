@@ -177,7 +177,7 @@ s4 = (GUIDE("These are <b>your</b> sentences from Tuesday. Write the whole corre
       '<p class="ins">' + X(4, "A") + '<b>Clean your English.</b> Correct the sentences.</p>' + c4 + ctl("c4") +
       '<p class="ins" style="margin-top:20px">' + X(4, "B") + '<b>I have nobody to go with.</b> Complete with the right word(s). <span class="hint">The preposition goes at the end: nobody to go <b>with</b>.</span></p>' + nb + ctl("nb4") +
       '<p class="ins" style="margin-top:20px">' + X(4, "C") + '<b>who or which?</b> Choose.</p>' + ww + ctl("ww4") +
-      '<p class="ins" style="margin-top:20px">' + X(4, "D") + '<b>Say it right: colleagues.</b> <button class="btn l" type="button" style="padding:2px 10px" onclick="say(\'colleague. colleagues. My colleagues who moved abroad. I still keep in touch with my colleagues.\')">🔊 Listen</button></p>' +
+      '<p class="ins" style="margin-top:20px">' + X(4, "D") + '<b>Say it right: colleagues.</b></p>' +
       pr + ctl("pr4") +
       '<p class="hint" style="margin-top:6px">Now say it 3 times aloud: <i>My <b>colleagues</b> who work in Warsaw · I keep in touch with my old <b>colleagues</b>.</i></p>')
 

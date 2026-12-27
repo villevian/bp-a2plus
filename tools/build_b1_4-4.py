@@ -1,4 +1,4 @@
-"""Business Partner B1 · 4.4 Business skills: Building consensus — LESSON (book version; audio 4.01/4.02 read by browser voices from the audioscript).
+"""Business Partner B1 · 4.4 Business skills: Building consensus — LESSON (book version; original coursebook audio 4.01, 4.02, P4.03).
 Usage: python3 build_b1_4-4.py OUTDIR [STUDENT_CODE]
 """
 import sys, os, json
@@ -22,9 +22,8 @@ A402 = [("M", "So the first thing we are going to do is decide as a group how we
 NAMES = {"M": "Manager", "J": "Jose", "T": "Tanya", "S": "Sam", "D": "Dorothy"}
 def player(n, lines, suf=""):
     script = "".join("<p><b>%s:</b> %s</p>" % (NAMES[s], t) for s, t in lines)
-    return ('<div class="aud"><span class="an">🔊 %s</span><button class="btn" onclick="play(\'%s\')">▶ Listen</button><button class="btn l" onclick="stopA()">■ Stop</button>'
-            '<select class="g rate" onchange="RATE=+this.value"><option value="0.85">slower</option><option value="1" selected>normal</option></select>'
-            '<button class="btn l" onclick="model(\'sc_%s\')">Show script</button><div class="model" id="sc_%s">%s</div></div>') % (n, n, n.replace(".", "") + suf, n.replace(".", "") + suf, script)
+    return ('<div class="aud"><span class="an">🔊 %s</span><audio controls preload="none" style="width:100%%;max-width:560px" src="../audio/4-%s.mp3"></audio>'
+            '<button class="btn l" onclick="model(\'sc_%s\')">Show script</button><div class="model" id="sc_%s">%s</div></div>') % (n, n.split(".")[1], n.replace(".", "") + suf, n.replace(".", "") + suf, script)
 K = {}
 s1 = ('<div class="bsec">Lead-in</div><p class="ins"><b class="x">1</b>Work in small groups and discuss the questions. Then share your ideas with the class.</p>' +
       "".join('<div class="card">%d. %s</div>' % (i + 1, q) for i, q in enumerate([
@@ -76,8 +75,8 @@ s7 = ('<div class="bsec">Functional language</div><p class="ins"><b class="x">7<
       "".join('<div class="row"><span style="display:inline-block;min-width:230px">%s</span>%s%s</div>' % (p, sel("c7a_%d" % (i + 1), CAT, 240), fb("c7a_%d" % (i + 1))) for i, (p, c) in enumerate(P7A)) + ctl("c7a") +
       '<p class="ins" style="margin-top:26px"><b>B</b> Match the phrases in bold (1–6) with the categories in Exercise 7A.</p>' +
       "".join('<div class="row">%d. %s %s%s</div>' % (i + 1, p, sel("c7b_%d" % (i + 1), CAT, 240), fb("c7b_%d" % (i + 1))) for i, (p, c) in enumerate(P7B)) + ctl("c7b") +
-      '<div class="gbox"><div class="gh">Pronunciation bank: consonant–vowel linking</div><p>When a word ends in a consonant and the next word starts with a vowel, we join them: <i>his‿office</i>, <i>not‿a</i>. Click 🔊 and repeat.</p>' +
-      "".join('<div class="row">%d. %s <button class="btn l" style="padding:2px 10px" onclick="say1(\'%s\')">🔊</button></div>' % (i + 1, l, l.replace("‿", " ").replace("’", "\\'")) for i, l in enumerate(LINK)) + '</div>')
+      '<div class="gbox"><div class="gh">Pronunciation bank: consonant–vowel linking</div><p>When a word ends in a consonant and the next word starts with a vowel, we join them: <i>his‿office</i>, <i>not‿a</i>. Listen and repeat.</p><audio controls preload="none" style="width:100%;max-width:560px" src="../audio/p4-03.mp3"></audio>' +
+      "".join('<div class="row">%d. %s</div>' % (i + 1, l) for i, l in enumerate(LINK)) + '</div>')
 s8 = ('<div class="bsec wr">TASK</div><p class="ins"><b class="x">8</b><b>A</b> Choose one of the following topics to discuss, or suggest a different topic. Individually, take a few minutes to note down your ideas.</p>' +
       radios("t8", [("1", "The maximum and minimum number of working hours in a week."), ("2", "The ideal number of public holidays in a year."), ("3", "What makes a good language learner."), ("4", "My own topic (e.g. the best hybrid schedule, the ideal number of meetings a day)")]) +
       ta("t8a", "My ideas …", 90) +
@@ -90,15 +89,8 @@ VOC = [("Building consensus", ["build consensus", "reach agreement", "majority",
        ("Agreeing / disagreeing", ["Yes, I agree, too.", "I agree with …", "I agree that …", "Yes, I think you’re right.", "I’m afraid I disagree.", "Sorry, I don’t agree with you.", "I’m not sure I agree with you on that."]),
        ("Suggesting / reacting", ["I think we should …", "Why don’t we …?", "How about if we …?", "Good idea!", "That’s not a bad idea.", "So we need to …", "I don’t think …"])]
 VOICES = {"M": [1.0, 0], "J": [1.08, 1], "T": [1.15, 2], "S": [0.95, 3], "D": [1.2, 4]}
-XJS = r"""const AUD=__AUD__,VO=__VO__;let RATE=1,qi=0,cur=null;
-function vlist(){const v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang));return v.length?v:speechSynthesis.getVoices()}
-function stopA(){speechSynthesis.cancel();qi=1e9;if(window._A){_A.pause();_A.currentTime=0}}
-function play(n){stopA();const a=window._A||(window._A=new Audio());a.src="../audio/4-"+n.split(".")[1]+".mp3";a.playbackRate=RATE;a.play().catch(()=>{})}
-function say1(t){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=.9;speechSynthesis.speak(u)}
-if(window.speechSynthesis)speechSynthesis.getVoices();
-const st=document.createElement("style");st.textContent=".aud{background:#fff6ee;border:1px solid #f3c9a6;border-radius:6px;padding:8px 12px;margin:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.aud .an{font-weight:600;color:#c4642a}.aud .model{flex-basis:100%}.o6{display:grid;grid-template-columns:80px 1fr 70px;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #f0f0f2}.w6{font-weight:600}.giv{display:inline-block;width:40px;text-align:center;border:1.5px solid #c4642a;border-radius:4px;color:#c4642a}";document.head.appendChild(st);"""
-XJS = XJS.replace("__AUD__", json.dumps({"4.01": A401, "4.02": A402}, ensure_ascii=False)).replace("__VO__", json.dumps(VOICES))
+XJS = r"""const st=document.createElement("style");st.textContent=".aud{background:#fff6ee;border:1px solid #f3c9a6;border-radius:6px;padding:8px 12px;margin:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.aud .an{font-weight:600;color:#c4642a}.aud .model{flex-basis:100%}.o6{display:grid;grid-template-columns:80px 1fr 70px;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid #f0f0f2}.w6{font-weight:600}.giv{display:inline-block;width:40px;text-align:center;border:1.5px solid #c4642a;border-radius:4px;color:#c4642a}";document.head.appendChild(st);"""
 html = page("4.4", "Building consensus", "LESSON", "Learners can use a range of expressions to build consensus in a discussion on a familiar topic.", "BP B1 4.4 Building consensus · Lesson", CODE,
-            [(str(i + 1), s) for i, s in enumerate([s1, s2, s3, s4, s5, s6, s7, s8])], K, VOC, footer="Audio: read aloud by your browser from the coursebook audioscript (4.01, 4.02). ", extra_js=XJS)
+            [(str(i + 1), s) for i, s in enumerate([s1, s2, s3, s4, s5, s6, s7, s8])], K, VOC, footer="", extra_js=XJS)
 open(os.path.join(OUTDIR, "lesson.html"), "w").write(html)
 print("ok")

@@ -21,7 +21,7 @@ U = [
   ("2.2", "The energy industry: AI eats electricity", "Data centres and nuclear power · Past Simple & Continuous · A short story · Games", "updated", "ready"),
   ("2.3", "Dealing with interruptions", "Video: Beata’s induction meeting · Interrupting politely · A meeting about AI and energy", "kept", "ready"),
   ("2.4", "Voice messages at work", "Voice or text: the rules · Leaving a clear message · Listening: voicemail", "updated", "ready"),
-  ("2.5", "Writing: Action points", "Action points in Slack and by email · will & going to", "both", "ready", "Email with action points · will and going to"),
+  ("2.5", "Writing: Action points", "Action points in Slack: the post and the thread · will & going to", "both", "ready", "Email with action points · will and going to"),
   ("W2", "Business workshop: Investing your money", "AI energy, defence tech or batteries? · Investor’s checklist · Review 2", "updated", "ready")]),
  ("3", "Projects", [
   ("3.1", "Project management", "Managing projects: Agile, sprints, Jira · Word building", "updated", "soon"),
