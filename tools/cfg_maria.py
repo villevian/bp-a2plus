@@ -15,14 +15,16 @@ U = [
  ("9", "Experiences", [
   ("9.0", "Unit opener: experiences", "Talk about experiences: good or bad? · Running races, travelling, studying away from home", "kept", "ready"),
   ("9A", "Have you ever been there?", "Vocabulary: visiting places · Grammar: present perfect questions (been, tried) · Recommending: You should! / Don't!", "kept", "ready"),
-  ("9B", "Have you ever done it?", "Vocabulary: experiences (past participles) · Grammar: present perfect + past simple · Speaking: compare experiences", "kept", "ready")]),
+  ("9B", "Have you ever done it?", "Vocabulary: experiences (past participles) · Grammar: present perfect + past simple · Speaking: compare experiences", "kept", "ready"),
+  ("9C", "How long …? My year", "Grammar: How long …? + for / since · Present perfect or past simple: this year · Listening: a New Year's Eve party · Speaking: my 2026 and my plans for 2027", "kept", "ready")]),
 ]
 KEYRE = r"^oa1-([0-9a-z]+(?:-0)?)-([a-z]+)$"   # saved keys: oa1-8a-lesson, oa1-9-0-lesson, oa1-9a-hw, oa1-9a-places
 PAGE_NAMES = {"places": "Places to visit"}
 VARIANTS = {}
 ASSIGNED = {"8.0": {"track": "all", "pages": ["lesson"]}, "8A": {"track": "all", "pages": ["lesson", "extra"]},
             "8B": {"track": "all", "pages": ["lesson", "extra"]}, "8C": {"track": "all", "pages": ["lesson"]},
-            "9.0": {"track": "all", "pages": ["lesson"]}, "9A": {"track": "all", "pages": ["lesson", "hw", "places"]},
-            "9B": {"track": "all", "pages": ["lesson", "hw"]}}
+            "9.0": {"track": "all", "pages": ["lesson", "hw"]}, "9A": {"track": "all", "pages": ["lesson", "hw", "places"]},
+            "9B": {"track": "all", "pages": ["lesson", "hw"]},
+            "9C": {"track": "all", "pages": ["lesson"]}}
 TEACHER = False
 SHOW_ALL = True

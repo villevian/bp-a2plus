@@ -1,0 +1,147 @@
+@fill sp_1 | You told us that a lot of your tasks come back because details are missing.
+@fill sp_2 | Smart Check reads every task before the handover. It flags missing details and risky tasks and gives a quality score from 0 to 100.
+@fill sp_3 | It helps your team find problems early. It saves time by checking every task automatically. Unlike a human reviewer, it works 24/7. In our pilot, the product team sent back 35% fewer tasks.
+@fill sp_4 | For example, if a task has no deadline, Smart Check flags it in Jira and suggests: "Add a due date."
+@fill sp_5 | Mei asked: accuracy, price, start date, data storage, Warsaw team. I promised to check where the data is stored (with our security team). Next step: demo on 14 January.
+@open | ⏱ Timing plan · 60 min
+Note: 0–6 Warm-up: the last day of 2026 (4 questions)
+Note: 6–16 Vocabulary: 2A meanings, 2B collocations, 2C short speaking
+Note: 16–28 Reading: 3A read and discuss, 3B True / False / Not given, 3C find the words
+Note: 28–36 Language: 4A describing Smart Check, 4B the right form + phrase bank
+Note: 36–57 Speaking: 5A prepare (5 min) · 5B pitch to Mei (5 min) · 5C Mei's questions (6 min) · 5D 30-second update to Oleh (4 min)
+Note: 57–60 Wrap-up, Happy New Year and goodbye
+Note: If you are short of time: cut 2C and 3C. Never cut 5B–5D: the lesson ends with speaking.
+Note: Why this lesson now: Unit 4 finished with Lynx's order. In Unit 5 (Design and innovation) Clearline offers Lynx a new AI feature, so the same client and the same people continue. The feature also prepares Unit 6 (data security): Mei asks where the data is stored.
+@open | Opening · 0–6 min
+You: Hello, Kate! How are you today?
+Kate: (I'm fine, thanks. And you?)
+You: I'm great, thank you. It's the last day of the year! Thank you for coming to the lesson today.
+Kate: (answers)
+You: Please open today's page. It's lesson 5.1, "AI-powered products". We're starting Unit 5 today.
+Kate: (Yes, I see it.)
+You: Today we talk about new technology and AI tools at work. We read a short review, learn how to describe a product, and at the end you present a new Clearline feature to our client Mei.
+You: But first, section 1. It's the last day of the year! What are your plans for tonight?
+Kate: (answers, e.g. We're going to have dinner with friends / stay at home and watch a film.)
+You: Sounds lovely. What was the best thing that happened at work in 2026?
+Kate: (answers)
+You: Which new app or AI tool did you start using this year? Do you use it every day?
+Kate: (answers, e.g. I started using ChatGPT / an AI assistant. I use it to write messages.)
+Note: Help her with the phrases in the box: "I use it to + verb", "It helps me + verb". If she says "It helps me to writing", say: "It helps me write. Good!"
+You: And the last question: what is one thing you want to learn or change in 2027?
+Kate: (answers, e.g. I want to speak English more fluently. I'm going to...)
+You: Great goal! Today's lesson is a good step to that.
+@after v1 | 2A · Vocabulary: meanings · 6–11 min
+You: Section 2. These are words we use when we talk about new products and innovation. Match each word with its meaning. Then click Check.
+Kate: (matches the words)
+Answers: 2A: innovative = new and original · user-friendly = easy to use, even without training · time-saving = helps you do things faster · reliable = works well every time, you can trust it · accurate = correct, with no mistakes · cutting-edge = the most modern, using the newest technology · automate = make a program do a task instead of a person · feature = one function or part of a product
+You: Good. Let's practise the pronunciation. Repeat after me: innovative.
+Kate: (innovative)
+You: User-friendly. Reliable. Accurate. Cutting-edge. Automate.
+Kate: (repeats each word)
+You: What's the difference between "reliable" and "accurate"?
+Kate: (Reliable means it works every time. Accurate means it's correct, with no mistakes.)
+You: Exactly. A tool can be reliable but not very accurate.
+@after v2 | 2B · Collocations · 11–14 min
+You: B. Complete the sentences with the verbs in the box: add, improve, launch, meet, reduce, save.
+Kate: (writes: launch, add, save, reduce, meet, improve)
+Answers: 2B: 1 launch · 2 add · 3 save · 4 reduce · 5 meet · 6 improve
+You: Let's read them. Number 1?
+Kate: (We're going to launch the new feature in February.)
+You: Good. Read the others, please.
+Kate: (reads sentences 2–6)
+You: Great. Look at the green box: launch a product, add a feature, save time, reduce errors, meet a need, improve accuracy. These are your key collocations for today.
+@after ~Think_of_a_tool | 2C · Speak · 14–16 min · ✂ cut if short
+You: C. Think of a tool you use at work, for example Jira, Slack or an AI assistant. Is it user-friendly? Reliable? Time-saving? Which feature do you use most?
+Kate: (e.g. I use Jira every day. It's reliable, but it isn't very user-friendly. The feature I use most is the board.)
+You: Nice. Use at least two words from 2A.
+@after r1 | 3B · Reading: True / False / Not given · 16–24 min
+Note: Before 3B: ask her to read the review in 3A silently (3 minutes). Then ask: "Which feature would be most useful for your team? Why?" Expected: (The quality check before handover, because our product team often sends tasks back.)
+You: Now B. Read the sentences. Are they true, false, or not given in the text? Then click Check.
+Kate: (chooses the answers)
+Answers: 3B: 1 T (a summary and a list of action points) · 2 F (it sometimes gives a task to the wrong person) · 3 F (before it goes to the product team) · 4 T (reduced errors by 30%) · 5 NG (no price in the text) · 6 F (companies still want a human)
+You: Number 3. Why is it false?
+Kate: (Because the tool reads tasks before they go to the product team, not after.)
+You: Right. And number 5? Why "not given"?
+Kate: (The text doesn't say anything about the price.)
+You: Exactly. "Not given" means the text doesn't tell us.
+@after r2 | 3C · Find the words · 24–28 min · ✂ cut if short
+You: C. Find the words in the text. The part number is in brackets.
+Kate: (writes: flags, reduced, reliable, instant)
+Answers: 3C: 1 flags · 2 reduced (reduce) · 3 reliable · 4 instant
+You: "Flag" is a very useful word for your job. When your team sees a problem in a task, you flag it. Can you make a sentence with "flag"?
+Kate: (e.g. I flag tasks with no deadline.)
+You: Perfect. And which feature from the text does your team use already, or want to use?
+Kate: (answers)
+@after g1 | 4A · Describing a product · 28–32 min
+You: Section 4. Clearline, your company, is launching a new AI feature. It's called Smart Check. Complete the description with the phrases. Then click Check.
+Kate: (chooses the phrases)
+Answers: 4A: 1 helps you · 2 allows you to · 3 saves time by · 4 is designed for · 5 Unlike
+You: Read the whole description aloud, please.
+Kate: (Smart Check helps you find risky tasks before the handover. It allows you to see all the problems in one place. It saves time by checking every task automatically. It is designed for teams of 20 to 500 people. Unlike a human reviewer, it works 24/7.)
+You: Very good. Look at the verbs after each phrase. "Helps you find", "allows you to see", "saves time by checking". What's different?
+Kate: (After "allows you" we use "to". After "by" we use -ing.)
+You: Exactly.
+@after g2 | 4B · The right form · 32–36 min
+You: B. Choose the correct form. Remember the rule from A.
+Kate: (chooses: work, to see, checking, for, launch)
+Answers: 4B: 1 work (helps your team work) · 2 to see (allows managers to see) · 3 checking (by checking) · 4 for (designed for) · 5 launch (can launch, no "to")
+You: Number 5 is your old friend: "We can launch", no "to" after "can".
+Kate: (Yes.)
+Note: Open the rule box under the exercise with her if she made a mistake in 4B: allow + to; by + -ing; can + verb without "to". Then look at the phrase bank: start, the problem, features and benefits, example and close. She'll use it in the pitch.
+@after ~This_speaking_task | 5 · The course case · 36–37 min
+You: Now the main part, section 5, speaking. Our course case continues. You're Kate at Clearline. In Unit 4, Mei confirmed Lynx's order: 120 seats, and the Warsaw team in March. Now, in Unit 5, Clearline has a new AI feature, Smart Check, and you want to offer it to Lynx.
+You: Look at the box "This speaking task". We practise presenting a new feature to a client: the problem, what it does, the benefits and an example. Why? Because clients don't buy features, they buy solutions to their problems. You take away a four-step pitch you can use for any product or idea.
+@after #m5a | 5A · Prepare the pitch · 37–42 min
+You: Step A. Read the product card. Then make notes in four parts: the problem, the feature, the benefits and an example. Look at the handwritten note. What did Mei say in the autumn?
+Kate: (A lot of their tasks come back because details are missing.)
+You: Exactly. That's the problem. Start your pitch with it. You have five minutes for your notes.
+Kate: (writes notes, then clicks "Show model notes" and compares)
+Answers: 5A model notes: 1 You told us that a lot of your tasks come back because details are missing. 2 Smart Check reads every task before the handover, flags missing details and risky tasks and gives a quality score 0–100. 3 It helps your team find problems early. It saves time by checking every task automatically. Unlike a human reviewer, it works 24/7. Pilot: 35% fewer tasks sent back. 4 For example, if a task has no deadline, Smart Check flags it in Jira and suggests "Add a due date."
+You: Good notes. Remember to finish with a question, for example: "What do you think?" or "Would you like to see a short demo?"
+@after ~Start_2_min | 5B · The pitch (you are Mei) · 42–47 min
+You: Step B. I'm Mei. You call me and present Smart Check. About two minutes. Press the timer when you start.
+You (as Mei): Hi Kate, happy New Year! What can I do for you?
+Kate: (Hi Mei, happy New Year! Thanks for taking the time. I'd like to tell you about our new feature, Smart Check. You told us that a lot of your tasks come back because details are missing. Smart Check reads every task before the handover. It flags missing details and gives a quality score from 0 to 100. It helps your team find problems early, and it saves time by checking every task automatically. Unlike a human reviewer, it works 24/7. In our pilot, the product team sent back 35% fewer tasks. For example, if a task has no deadline, Smart Check flags it in Jira. What do you think?)
+You (as Mei): That sounds really interesting. Thirty-five percent fewer tasks sent back, that's a lot.
+Note: If she stops after the feature, help her as Mei: "OK, and how does it help my team?" If she forgets the example: "Can you give me an example?"
+@after sp_5 | 5C · Mei's questions · 47–53 min
+You (as Mei): I have a few questions. How accurate is it?
+Kate: (In our pilot, it found most of the problems. / Let me check the exact number and come back to you.)
+You (as Mei): And how much will it cost us?
+Kate: (It's free for Clearline Pro clients for three months, then four euros per seat per month.)
+You (as Mei): So for our 120 seats, that's... about 480 euros a month?
+Kate: (Yes, that's right. / Let me check and come back to you.)
+You (as Mei): When can we start?
+Kate: (We're launching it on 15 February.)
+You (as Mei): And where is our data stored? Our security team will ask.
+Kate: (Good question. Let me check with our security team and come back to you.)
+You (as Mei): Can the Warsaw team use it too? They join in March.
+Kate: (Yes, of course. It works in English, Polish and Ukrainian.)
+You (as Mei): Great. Can you show it to my team leads?
+Kate: (Of course. Would you like a short demo on 14 January?)
+You (as Mei): The 14th is perfect. Thanks, Kate!
+You: OK, let's stop. Very good! How did you feel?
+Kate: (answers)
+You: You used "Let me check and come back to you" at the right moment. That's what a professional does. Now write in the notes: what did Mei ask, and what did you promise to check?
+Kate: (writes: price, data storage, demo on 14 January)
+Note: Give one or two language corrections from your notes. Typical for Kate: "it helps to find" → fine, but "it helps finding" → "it helps find"; "a 30% less" → "30% fewer tasks"; missing "the" before "product team".
+@after #m5d | 5D · 30-second update to Oleh (you are Oleh) · 53–57 min
+You: Step D, the last one. I'm Oleh, your Head of Sales. Give me a 30-second update: how Mei reacted, what she asked, and the next step. Use the box. Press the timer.
+You (as Oleh): Hi Kate, did you talk to Lynx about Smart Check?
+Kate: (Quick update on Lynx. I presented Smart Check to Mei today. She liked it, because her team often gets tasks back with missing details. She asked about the price and where the data is stored. I told her it's free for three months, and I'll check the data question with our security team. Next step: a short demo for her team leads on 14 January, and I'll send her the details by Friday.)
+You (as Oleh): Great news. Who will you ask about the data?
+Kate: (our security team)
+You (as Oleh): Perfect. Thanks, Kate!
+Note: If she goes over 30 seconds, say as Oleh: "In one sentence, Kate: what's the next step?"
+@end | Wrap-up, Happy New Year and goodbye · 57–60 min
+You: Wonderful work, Kate. Let's look back. Can you now describe a new product and present it to a client?
+Kate: (Yes.)
+You: What are the four steps of your pitch?
+Kate: (the problem, the feature, the benefits and an example)
+You: Exactly. Please scroll down and rate yourself from 0 to 5: how well can you present a new product feature to a client?
+Kate: (rates herself)
+You: One thing you did really well today was ... . One thing to work on is ... .
+You: Next time, in Unit 5.2, we'll talk about how Clearline tests Smart Check with users before the launch.
+You: Any questions?
+Kate: (answers)
+You: Thank you so much for this year, Kate. It was a pleasure to work with you. Happy New Year! Have a wonderful evening, and see you in 2027. Bye!

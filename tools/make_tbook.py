@@ -61,7 +61,7 @@ function fillAll(){if(typeof KEY==='undefined')return;for(const k in KEY){const 
 function anchorEl(a){if(!a)return null;if(a[0]==='~'){const t=a.slice(1).replace(/_/g,' ');for(const sec of document.querySelectorAll('section.sec'))for(const c of sec.children)if(!c.classList.contains('tbs')&&c.textContent.includes(t))return c;return null}if(a[0]==='#')return document.getElementById(a.slice(1));const r=document.getElementById('r_'+a);if(r)return r.closest('.ctl')||r.parentElement;
  const f=document.querySelector('[data-k="'+a+'"]');if(f){let x=f;const p=f.closest('.chat,.row,.ctl');return p||f}const sec=document.getElementById(a);return sec&&sec.tagName==='SECTION'?sec:null}
 function place(){const secs=[...document.querySelectorAll('section.sec')];B.forEach(b=>{const d=document.createElement('div');d.innerHTML=b.html;const el=d.firstChild;
- if(b.kind==='open'){secs[0].parentNode.insertBefore(el,secs[0])}else if(b.kind==='end'){const l=secs[secs.length-1];l.parentNode.insertBefore(el,l.nextSibling)}
+ if(b.kind==='open'){secs[0].parentNode.insertBefore(el,secs[0])}else if(b.kind==='end'){const l=window.__tbEnd||secs[secs.length-1];l.parentNode.insertBefore(el,l.nextSibling);window.__tbEnd=el}
  else{const a=anchorEl(b.anchor);if(!a){console.warn('tbook anchor missing',b.anchor);(secs[secs.length-1]).appendChild(el);return}
   if(b.kind==='before'){if(a.tagName==='SECTION')a.insertBefore(el,a.firstChild);else a.parentNode.insertBefore(el,a)}
   else if(a.tagName==='SECTION')a.appendChild(el);else a.parentNode.insertBefore(el,a.nextSibling)}})}
