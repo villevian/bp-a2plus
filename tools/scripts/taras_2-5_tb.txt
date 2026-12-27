@@ -3,18 +3,18 @@
 4–10 min: 1 Check the listening: the factory in Indonesia
 10–18 min: 2 Five tips
 18–29 min: Grammar: will and going to
-29–36 min: 3 Classic: order of steps, talk through the email (he writes it at home)
-36–50 min: 4 Updated: the chat and the Slack message (he writes in class)
-50–57 min: Game: The meeting minute or Plan or promise
+29–36 min: 3 Order of steps, talk through the #leadership post (he writes it at home)
+36–51 min: 4 The team’s channel: the post, then replies in the thread
+51–57 min: Game: The meeting minute or Plan or promise
 57–60 min: Closing
-Note: Lesson aim: he can turn a meeting into action points: what, who, by when. Classic = an email to a CEO. Updated = a Slack message to his team. The second one is his real life, so give it more time.
+Note: Lesson aim: he can turn a meeting into action points: what, who, by when. Everything happens in Slack, as in his real work: one clear post, then quick replies in the thread.
 Note: Patterns to listen for: after “when” and “if” no “will”; “we decided to …”; “Marta checks” (-s); no “am” before a normal verb.
 @open | Opening · 0–4 min
 You: Hi there, Taras! How are you? What’s new?
 Taras: (…)
 You: Think about your last meeting. Who wrote down the decisions? And did everybody do what they promised?
 Taras: (Not always. Sometimes nobody writes it down.)
-You: Then it’s your lesson today! You’ll learn to write action points so that nobody can say “I didn’t know”. We’ll do it in two styles: an email to a CEO and a Slack message to your team.
+You: Then it’s your lesson today! You’ll learn to write action points so that nobody can say “I didn’t know”. And we’ll do it in Slack: first the post, then the replies, because the real work starts in the thread.
 @after a1 | 1 · The factory in Indonesia · 4–10 min
 You: You listened to the meeting at home. What are they planning?
 Taras: (They’re going to build a factory in Indonesia.)
@@ -24,19 +24,19 @@ You: Imagine you’re the manager. Which point is the most dangerous if somebody
 Taras: (The licence, because without it they can’t start.)
 @fill l1b | The flights: Matthew has to book them by tomorrow. But the licence is the most important one, because nothing can start without it.
 @after t2_5 | 2 · Five tips · 10–18 min
-You: Here are five tips. Find an example of each one in the email.
-Answers: 1 we’re going to build a factory … we had a meeting yesterday · 2 licence → visit → bank account · 3 get, visit, open, choose … · 4 Matthew · 5 by tomorrow
+You: Here are five tips. Find an example of each one in Alice’s post.
+Answers: 1 we’re going to build a factory … we had a call yesterday · 2 licence → visit → bank account · 3 get, visit, open, choose … · 4 Matthew · 5 by tomorrow
 You: Tip 3: why is it important that all points begin with a verb?
 Taras: (It’s clear what to do. / It’s easy to read.)
 You: And here’s a problem: only one point has a name and a date. What will happen with the others?
 Taras: (Nobody will do them!)
-@fill t2_1 | we are going to build a factory in Indonesia next year; we had a meeting with our partner yesterday
+@fill t2_1 | we are going to build a factory in Indonesia next year; we had a call yesterday with Stanley
 @fill t2_2 | get licence, visit Indonesia, open bank account
 @fill t2_3 | get, visit, open, choose, register, organise, interview, book
 @fill t2_4 | Matthew
 @fill t2_5 | by tomorrow
 @after g3 | Grammar · 18–26 min
-You: Two sentences from the email: “We are going to build a factory.” Did they decide before the email or now?
+You: A sentence from Alice’s post: “We are going to build a factory.” Did they decide before the post or now?
 Taras: (Before.)
 You: So it’s a plan: going to. Now listen. The phone is ringing … “I’ll answer it!” Did I plan that?
 Taras: (No, you decided now.)
@@ -50,34 +50,42 @@ You: And one promise to them. What will you do for them?
 Taras: (I’ll protect them from extra meetings!)
 You: I like that! When exactly?
 @fill g3b | We’re going to start a new automation project, and we’re going to hire a tester. I’ll write the plan before Friday.
-@after o3 | 3 · Classic: the takeover · 29–33 min
+@after o3 | 3 · The takeover · 29–33 min
 You: The second recording was about a takeover: one company buys another. In what order are they going to tell people?
 Answers: letter to employees 3 · customer feedback x · meeting with all staff 2 · staff opinions x · individual customers 4 · email inviting staff 1 · press release 5
 You: Why does the press release come last?
 Taras: (Because staff and customers must hear it first from the company.)
-@after w3b | 3 · Classic: the email · 33–36 min
-You: You’ll write this email at home. Tell me your plan now: how do you begin?
-Taras: (As you know, we had a meeting yesterday to discuss …)
-You: Good. Then the points. Say the first one with a name and a date.
-Taras: (Email all staff and invite them to a meeting: Susan, today.)
-You: Excellent. About a hundred words, formal, no smileys!
-@fill w3c | It’s formal: “As you know”, “Here are the key action points”. From the model I’ll take the last line, which says what happens next.
-@after w4b | 4 · Updated: the chat · 36–46 min
+@after w3b | 3 · The post for #leadership · 33–36 min
+You: You’re Susan now. The CEO reads this channel. You’ll write the post at home. Tell me your first line now.
+Taras: (Hi all, quick recap of my call with Kenzo …)
+You: Good. Then the points. Say the first two with a name and a date.
+Taras: (Invite all staff to a meeting: me, today. Explain the situation: Kenzo, Friday.)
+You: Excellent. Sixty to eighty words. The CEO is there, so it’s friendly but not too casual: one 👋 is fine, five aren’t!
+@fill w3c | It’s friendly but professional: full sentences, no jokes. From Alice I took “As you know” and “what we agreed”. From the model I’ll take the last line, which says what happens next.
+@after w4b | 4A–B · Your team’s channel · 36–44 min
 You: Now your world. Read the chat. What did the team decide?
 Taras: (They’re going to run the AI jobs at night.)
 You: Who does what? Tell me before you write.
-Answers: Taras: alert, today · Marta: consumption figures, by Wednesday · Olena: start night jobs on Monday, two-week test · Ihor: offer for a generator, before the 15th · don’t tell the investors yet
+Answers: Kenji: alert, today · Marta: consumption figures, by Wednesday · Olena: start night jobs on Monday, two-week test · Ibrahim: offer for a generator, before the 15th · don’t tell the investors yet
 You: There’s an old friend in this chat: “Sorry to interrupt” and “As I was saying”. Which lesson was that?
-You: Now write the Slack message. Five minutes, sixty to eighty words. I’ll be quiet.
+You: Now write the post. Four minutes, sixty to eighty words. I’ll be quiet.
 Note: While he writes, write down his grammar for the closing. Don’t interrupt. Then he reads it aloud to you.
 You: Read it to me. … Can I find every name and every date in ten seconds? Yes, I can! / Hmm, who does this one?
-@after w4c | 4 · Compare · 46–50 min
-You: Compare the email and the Slack message. What’s different?
-Taras: (Slack is shorter, there’s no greeting, I use @names.)
-You: And what stays the same?
-Taras: (The structure: background, points, names, dates.)
-@fill w4c | In the email I greet the CEO and write full sentences; in Slack I start with the topic and use @names. The verbs, names and dates stay the same.
-@after s6 | 🎲 Game · 50–57 min
+@after th_3 | 4C–D · The thread · 44–51 min
+You: And now real life begins: people reply. Read Marta’s message. What’s the problem, and what do you decide?
+Taras: (She can’t do it by Wednesday. Friday is OK.)
+You: Write it. React first, then decide, then a date. … Good. Now Ibrahim and Olena.
+You: Ready for the live thread? I’ll write to you in our chat. One minute for each answer!
+Note: Type these into the call chat, one by one. Wait for his reply before the next one.
+You: (type) Hi! I’ve finished the alert, but it woke up the whole team at 4 a.m. 🙈 What should I change?
+You: (type) The client asks if we’re going to have any outages next week. What can I promise them?
+You: (type) I’m ill, sorry. Who can take my task? It’s due tomorrow.
+Taras: (Oh no! Please send the alert only to the person on duty. Can you fix it by tonight?)
+You: Read your thread aloud. Is it clear now who does what?
+@fill th_1 | Hi Marta, thanks for the heads-up! Friday is fine, Olena needs the numbers before the 15th. Ping me on Thursday if the dashboard is still down.
+@fill th_2 | Nice! Please ask for both prices in writing. I’ll check the budget and get back to you tomorrow by noon.
+@fill th_3 | Good catch! I’ll watch the first night, and Kenji is going to take over on Tuesday.
+@after s6 | 🎲 Game · 51–57 min
 You: “The meeting minute”. I’ll read a messy situation once. You have one minute to say the action points: what, who, by when. If something is missing, ask me!
 You: “An investor is coming on Thursday. The demo doesn’t work, the slides are old and the meeting room is booked.”
 Taras: (Who’s responsible for the demo? … OK. Fix the demo: Ihor, by Wednesday …)
@@ -85,7 +93,7 @@ You: Now “Plan or promise?”. The generator has just stopped. What do you do?
 Taras: (I’ll call the supplier!)
 @end | Closing · 57–60 min
 You: Let’s finish with action points for you! What, who, by when?
-Taras: (Do the homework: Taras, by Thursday. Write the email: Taras, by Thursday.)
+Taras: (Do the homework: Taras, by Thursday. Write the #leadership post: Taras, by Thursday.)
 You: Perfect, and mine: check it, Valentyna, the same day. I promise: I’ll do it! One thing to correct: you said “…”.
 Taras: (…)
 You: Exactly. Next time we’re going to use the whole unit: you’ll have money and you’ll choose a company to invest in. Please do Review 2 before that and listen to the podcast in the workshop, step 6. Thank you, Taras. Great work today! See you next time. Bye!

@@ -1,0 +1,134 @@
+@open | ⏱ Timing plan · Thursday 31.12 · 60 min
+0–4 min: Opening – New Year's Eve, homework from Monday (the investor voice message), what we do today and why
+4–12 min: 1–2 Compound nouns, questions, stress
+12–24 min: 3–5 Dana’s post and the article (he reads the article at home if you set it before; in class: main idea + questions)
+24–33 min: 6 Discussion
+33–43 min: 7–8 Grammar: background and events
+43–51 min: 9 Story A and retelling
+51–57 min: One game: Alibi or Taboo
+57–60 min: Homework, outcome, goodbye
+Note: Lesson aim: tell a past event so that the listener sees the scene. Past Continuous = background; Past Simple = events. The unit vocabulary from 2.1 (demand, production capacity, investor, reliable) comes back inside the energy topic.
+Note: Checkpoints: article finished by minute 24, grammar by 43. If you’re late, skip Story A in writing: he tells it from the verbs in brackets.
+Note: Taras’s patterns to listen for: (1) present instead of past for finished things; (2) “decide do” → decided to do; (3) “I am agree”; (4) missing -s. Correct these with a raised finger and wait. Write down the rest for the end.
+Note: Where we are: on Monday 28.12 we finished lesson 2.1 (sectors and industries, the investor role-play). Today is a new lesson: 2.2 The energy industry. The homework after today is on his page (2.2 Homework) – add it to his dashboard after the lesson.
+Note: The thread through Unit 2: Taras's own company and team inside Ukraine's economy. Today the link is the power cut: in exercise 10 and in the game he tells a story about a power cut or an incident at his work.
+Note: Outcome for today (say it at the start and at the end): "You can use the Past Simple and the Past Continuous to tell a story about a past event – what was happening and what happened."
+@open | Opening · 0–4 min
+You: Hello, Taras! How are you today?
+Taras: (I'm fine, thanks. And you?)
+You: I'm good, thank you. It's the last day of the year! What are you doing tonight?
+Taras: (We're going to celebrate at home / with friends…)
+You: Sounds great. And what were you doing yesterday at about eight in the evening?
+Taras: (I was watching… / I was having dinner… / I was working.)
+Note: Listen for "was / were + -ing" here. If he says "I watched" – that's fine too; just remember his answer, it comes back in exercise 7.
+You: Remember this question – we'll need it today. Did you have time to record your investor presentation from Monday?
+Taras: (Yes, I sent it… / Not yet, because…)
+You: Thank you. I'll listen to it and you'll get feedback. Today we start lesson 2.2. We're going to talk about energy, because AI is eating more and more electricity. And you'll learn to tell a story about the past so that I can see it like a film. Why? You need it for incident reports, for meetups and for small talk – "What happened?", "What were you doing when…?" By the end of the lesson you'll be able to tell a past event with background and events. Ready?
+Taras: (Yes, let's go.)
+@after m1 | 1 · Compound nouns · 4–7 min
+You: Let’s start with exercise 1. Match the two parts. Take one minute, then read me the whole phrase.
+Taras: (climate change, fossil fuel, electricity bill …)
+Answers: 1 d climate change · 2 a fossil fuel · 3 b electricity bill · 4 e global warming · 5 f renewable energies · 6 h greenhouse gases · 7 c solar panels · 8 g power cut · 9 i data centre
+You: Good. What’s the difference between climate change and global warming?
+Taras: (Global warming is about temperature; climate change is everything: storms, rain …)
+You: Exactly. And which of these nine things did you have at home last winter?
+Taras: (Power cuts! And electricity bills.)
+@after c2 | 2 · Questions + stress · 7–12 min
+You: Exercise 2A. Complete the five questions. Read each one aloud, please.
+Answers: 1 renewable energy · 2 solar panels · 3 fossil fuel · 4 power cut · 5 data centre
+You: Now let’s answer them. Number 4 first: what does your team do when there’s a power cut in the middle of a release?
+Taras: (We use backup power / we move to mobile internet / we wait.)
+You: Tell me about the last time. What were you doing when the power went off?
+Taras: (I was testing … when the power went off.)
+Note: Don’t explain the grammar yet. If he says “I test when power go off”, say it back correctly as a question: “Oh, you were testing when it went off?”
+You: And number 5: would you live next to a data centre? Give me one reason for and one against.
+@after pb | Pronunciation · 1 minute
+You: Which word is stronger: BACKUP power or backup POWER? Say both. Now let’s check with the recording and repeat.
+Answers: backup power, electricity bill, energy supply, greenhouse gases, power cut and wind energy: first word strong · global warming and solar panel: second word strong
+@after r3 | 3 · Dana’s post · 12–14 min
+You: Read Dana’s post silently. One minute. What was the problem?
+Taras: (There was a power cut in her street, but the data centre had light.)
+You: Right. How do you think she felt? And what do you think she did about it?
+Taras: (She was angry. She wrote to the company / bought a generator.)
+@fill r3 | The problem was a power cut in Dana’s street, while the data centre still had electricity. I think she complained to the town or bought a generator.
+@after r5_6 | 4–5 · The article · 14–24 min
+You: Read only the first paragraph. Were you right?
+Taras: (No, she went to a town meeting and asked who pays.)
+You: Good question, isn’t it? Now read the whole article. Don’t stop at new words, you have three minutes. Then tell me in one sentence what it’s about.
+Taras: (AI needs a lot of energy, so tech companies invest in nuclear plants.)
+You: Great summary. Now question 1: what does “hungry for power” mean? There are two meanings.
+Answers: 1 AI needs a lot of electricity / a person who wants control · 2 demand grows 17% vs about 3%; they work day and night · 3 electricity from Three Mile Island for twenty years · 4 No, the accident was in the other reactor; this one closed in 2019 because it was losing money · 5 reactors take years, AI can’t wait, many centres use gas · 6 wait for clean energy or keep growing on fossil fuels
+You: Question 4 is a trap. Is it the reactor that had the accident?
+Taras: (No, it’s the other one. It closed because it was losing money.)
+You: Excellent. Say these numbers for me: seventeen percent, 1979, one point six billion dollars, six hundred and fifty million.
+Note: Billion and million have no -s after a number. 1979 = nineteen seventy-nine.
+@after d6 | 6 · Discussion · 24–33 min
+You: Now I want your opinion. Exercise 6. For each question: your opinion, a reason and an example. Question 1: In what ways does it make good or bad business sense for a tech company to invest in a power plant?
+Taras: (I think it makes sense, because they get a reliable supply for many years…)
+You: Interesting. And what's the main risk?
+Taras: (The main risk is that AI becomes more efficient and they won't need so much energy.)
+You: Good point. Let me argue with you: isn't it wrong that a private company gets its own nuclear plant?
+Taras: (It depends on… On the one hand… on the other hand…)
+You: Question 3 – Dana's question: who should pay for the new power lines? Tech companies, residents or the state?
+Taras: (I think the tech companies should pay, because they use the most electricity…)
+You: Question 4. Ukraine's drone plants also need a reliable supply. Imagine you have to scale up production at a drone plant. What would you do about energy?
+Taras: (I'd buy generators, install solar panels and find two suppliers.)
+You: Say that again with "reliable supply" and "production capacity".
+Taras: (To increase production capacity, we need a reliable supply, so I'd…)
+You: And the last one, question 5 – this is about your team. How often does your team use AI agents when a simple script would do the same job?
+Taras: (Quite often… / Sometimes we use an agent, but a script is cheaper…)
+You: Ha! So your team is also "hungry for power"! Good.
+Note: Question 2 (why the transition to renewable energies is so slow) is for spare time only. Push for longer turns: "Go on." "Such as?" "How do you know?" He should talk about 70% of this stage.
+@fill d6 | It makes sense because they get a reliable supply for twenty years. The main risk is the price: if AI becomes more efficient, demand will fall. For a drone plant I’d combine solar panels, a backup generator and two suppliers.
+@after g7 | 7 · Grammar · 33–38 min
+You: Now grammar. Exercise 7A. Look at three sentences from Dana's post. Imagine a film. "It was raining all evening… I was finishing a report… when suddenly all the lights went out." Which actions are already running when the film starts?
+Taras: (It was raining, she was finishing a report.)
+You: Exactly. And what happens suddenly?
+Taras: (The lights went out.)
+You: So: the background, the action in progress, is was or were plus -ing – the Past Continuous. The short event is the Past Simple. How do we make the Past Continuous?
+Taras: (was / were + verb + -ing)
+You: Perfect. Now exercise 7B. Read the five rules and say a or b. a is the Past Simple, b is the Past Continuous.
+Taras: (1 b, 2 b, 3 a, 4 a, 5 b)
+Answers: 1 b · 2 b · 3 a · 4 a · 5 b
+You: Click Check. Number 4 and 5 are useful: "when" + short event – "when the lights went out"; "while" + long action – "while I was sitting in the dark".
+@fill g7a | was raining, was finishing, was sitting = Past Continuous (was/were + verb + -ing); went out, looked = Past Simple (second form / -ed)
+@after g8 | 8 · Practice · 38–43 min
+You: Exercise 8. Read each sentence and tell me: which action is the background? Do 1 to 5 aloud with me, 6 to 8 on your own.
+Answers: 1 was studying, started · 2 told, were having · 3 was presenting, went out · 4 were getting, decided · 5 were you doing, tried · 6 was thinking, called · 7 started, were sitting · 8 got, was already working
+You: Number 4 has no interruption. Why “were getting tired”?
+Taras: (It was a process, little by little.)
+You: Exactly. Now make one true sentence about you with “while”.
+@after s9a | 9 · Story A · 43–51 min
+You: Now a real story: Three Mile Island, four in the morning. Read it and put the verbs in the right form. You have three minutes.
+Answers: 1 were sleeping · 2 was working · 3 stopped · 4 were ringing / rang · 5 were flashing / flashed · 6 was losing · 7 didn’t show · 8 made · 9 had · 10 lost
+You: Close the text. Write six key words only: who, when, where, what was happening, what happened, the end. Now tell me the story in one minute.
+Taras: (It was four in the morning. Most people were sleeping …)
+You: What a story! One question: why did they make the wrong decision?
+Note: Story B (Nvidia) is for home. Answers: 1 met · 2 were drinking · 3 talked · 4 started · 5 were going · 6 was losing · 7 let go · 8 were using · 9 used · 10 won.
+@fill n9 | who: the night team · when: 28 March 1979, 4 a.m. · background: people were sleeping, the team was working · events: pumps stopped, instruments didn’t show the problem, wrong decision · ending: under control by the evening, trust lost
+@after w10 | 10 · Writing (homework)
+You: Exercise 10 is for home. Look at the plan: background, events, conclusion. Which title do you like?
+Taras: (What a stressful release!)
+You: Tell me only the first sentence now. When was it, and what was happening?
+Taras: (It was a Friday evening, and we were waiting for …)
+@after s8 | 🎲 One game · 51–57 min
+You: Let’s play. Somebody switched off the servers last night at three o’clock, and I think it was you! Take a card.
+You: Where were you at three? What were you doing? Who was with you? What did you hear? What did you do then? … And where were you before that? What was your friend wearing?
+Taras: (I was at the airport. I was waiting for my wife …)
+You: But a minute ago you said you were alone! OK, you’re innocent. Now you’re the detective: eight questions for me.
+Note: If he needs words more than grammar, play Taboo: 14 cards from 2.1 and 2.2, one minute each side.
+@end | Closing · 57–60 min
+You: OK, Taras, we're almost out of time. What did we practise today?
+Taras: (Telling stories about the past – the Past Simple and the Past Continuous.)
+You: Exactly. Why do you need it?
+Taras: (For incident reports, for meetups, for small talk.)
+You: Yes. So what can you do now that you couldn't do an hour ago?
+Taras: (I can tell a story with background and events.)
+You: Yes! You said two very good things today: "…" and "…". And two things to fix. You said "…". What's the correct version?
+Taras: (…)
+You: Perfect. Your homework is on your page: a reading about the big blackout in Spain, some exam-style word tasks, your own grammar and your story about a power cut or an incident at work. Before our next lesson, please also watch the short videos in lesson 2.3, steps 2 and 3. We won't watch them in class – we'll talk about them. Any questions?
+Taras: (No, everything's clear.)
+You: Great work today, Taras, and great work this year! Happy New Year! I wish you and your family peace, health and a quiet sky. See you next year! Bye!
+Taras: (Happy New Year! Bye!)
+Note: After the lesson: open 2.2 Homework and 2.3 on his dashboard (ask me – I add them to his page). Check that the Fireflies recording is Multi-Language so the feedback can be made.
+@fill l2b | renewable: wind, sun · advantages: lower bills, backup · not a fossil fuel: wood · power cut: generator, mobile internet · data centre: jobs, but noise and higher bills
