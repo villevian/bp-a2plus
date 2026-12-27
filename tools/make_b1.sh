@@ -34,6 +34,7 @@ echo "template bp-b1 ✓"
 for S in $STUDENTS; do
   [ -d $R/bp-$S ] || { echo "skip bp-$S (no folder)"; continue; }
   C=$(python3 -c "import cfg_$S as c; print(c.STUDENT['code'])")
+  python3 -c "import cfg_$S as c,sys; sys.exit(0 if getattr(c,'TRAINER',None) else 1)" && python3 build_word_trainer.py $R/bp-$S/trainer.html trainer_b1 B1 cfg_$S >/dev/null || true
   L=student build $R/bp-$S $C
   python3 build_contents.py $R/bp-$S/index.html cfg_$S >/dev/null
   python3 build_student_home.py $R/bp-$S/index.html cfg_$S >/dev/null

@@ -136,7 +136,9 @@ LESSONS.forEach(l=>$("fl").insertAdjacentHTML("beforeend",`<option value="${l.n}
 html = html.replace("__GV__", _GV)
 html = (html.replace("__ITEMS__", json.dumps(items, ensure_ascii=False)).replace("__LESSONS__", json.dumps(lessons, ensure_ascii=False))
         .replace("__TITLE__", "My vocabulary" if CODE else "My vocabulary — Business Partner " + LEVEL).replace("__BADGE__", "📚" if CODE else LEVEL).replace("__LEVEL__", LEVEL).replace("__CODE__", CODE).replace("ACC2", ACC2).replace("ACC", ACC).replace("DARK", DARK))
-open(OUT, "w").write(html)
 import os as _o
+if _o.path.exists(_o.path.join(_o.path.dirname(_o.path.abspath(OUT)), "trainer.html")):  # word trainer with spaced repetition (build_word_trainer.py)
+    html = html.replace("🏠 My dashboard</a>", """🏠 My dashboard</a><a href="trainer.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🧠 Word trainer</a>""", 1)
+open(OUT, "w").write(html)
 json.dump({"level": LEVEL, "items": items}, open(_o.path.join(_o.path.dirname(_o.path.abspath(OUT)), "vocab.json"), "w"), ensure_ascii=False)
 print("ok", len(items), "words")

@@ -26,6 +26,7 @@ for u, title, ls in CFG.U:
 _d = os.path.dirname(os.path.abspath(OUT))
 LINKS = []
 if getattr(CFG, "VOCAB", False) or os.path.exists(os.path.join(_d, "vocab.html")): LINKS.append(("vocab.html", "📚", "My vocabulary"))
+if getattr(CFG, "TRAINER", None): LINKS.append(("trainer.html", "🧠", "Word trainer"))
 if getattr(CFG, "GLOSSARY", False) or os.path.exists(os.path.join(_d, "glossary.html")): LINKS.append(("glossary.html", "📖", "Glossary"))
 LINKS.append(("feedback/index.html", "📝", "Lesson feedback"))
 LINKS.extend(getattr(CFG, "EXTRA_LINKS", []))  # cfg: [(url, icon, label)] e.g. the latest feedback, a PDF, current homework
