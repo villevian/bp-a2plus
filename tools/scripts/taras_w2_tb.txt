@@ -1,0 +1,68 @@
+@open | ⏱ Timing plan · 60 min
+0–4 min: Opening + today’s aim
+4–9 min: 1 Background
+9–20 min: 2–4 Three industries
+20–29 min: 5 Charts and a decision
+29–37 min: 6 Investor’s checklist (podcast done at home)
+37–54 min: 7 Task: present a company
+54–60 min: Decision and closing of the unit
+Note: Lesson aim: he uses the whole unit in one task: vocabulary (2.1), the past (2.2), interruptions (2.3), clear short speaking (2.4), decisions with names and dates (2.5). Don’t teach new grammar today.
+Note: Recordings BW 2.01–2.03 from the book (graphene, tourism, snacks) are replaced by three research notes on our topic. The podcast BW 2.04 is the original.
+@open | Opening · 0–4 min
+You: Hi there, Taras! How are you? I’ve got good news: today I’m giving you two hundred thousand euros. Not real ones, sorry! What will you do with them?
+Taras: (I’ll invest them / I’ll buy …)
+You: Good, because today we’re an investment club. You’ll choose an industry and a company, and you’ll convince me. We’re going to use everything from Unit 2.
+@after w1 | 1 · Background · 4–9 min
+You: Read the background. Then answer the questions without looking.
+Answers: 1 invest their own money · 2 alone they didn’t have enough · 3 less money needed, shared knowledge, joint decisions, shared risk · 4 each has researched one industry; now they have to agree · 5 his own answer
+You: Would you invest money together with your friends? What could go wrong?
+@fill w1 | They want to invest, but alone they didn’t have enough money. In a club they share knowledge, decisions and risk. I’d invest in energy software, because I understand it.
+@after w2 | 2 · True or false · 9–14 min
+You: Read the three notes. Then decide: true or false? Show me the sentence that proves it.
+Answers: 1 F (ten or twenty years) · 2 T · 3 F (only about $130 million) · 4 T · 5 F (from old batteries) · 6 T
+You: Franco asks an honest question. Are you comfortable with investing in defence tech? You can say “I’d rather not answer”.
+@after w3_3 | 3–4 · Ask the friends · 14–20 min
+You: Write one strength, one weakness and one question for each. Key words only. Then ask me: I’m Melanie.
+Taras: (How long do we have to wait for the profit?)
+You: At least five years. But the income is reliable, and …
+Taras: (Sorry to interrupt, but what if demand falls?)
+You: Good interruption! And a good question.
+@fill w3_1 | strength: reliable income, long contracts / weakness: expensive, slow / question: what happens if demand falls?
+@fill w3_2 | strength: fast growth / weakness: few investors, strict rules / question: can we sell our share later?
+@fill w3_3 | strength: independent from imports / weakness: depends on metal prices / question: how old is the technology?
+@after w5a | 5A · Charts · 20–24 min
+You: Describe the first chart in two sentences.
+Taras: (In 2025 the demand from AI data centres grew by 50 percent, much faster than …)
+You: Now the second one. Use “from … to …”.
+Taras: (The production capacity has grown from one billion to thirty-five billion dollars.)
+Note: grow by 17% = the difference; grow to 35 billion = the result.
+@fill w5a | Demand from AI data centres grew by 50 percent, about seventeen times faster than demand in the whole world. Defence production capacity grew from 1 to 35 billion dollars.
+@after w5c | 5B–C · Decide · 24–29 min
+You: We have three minutes to agree on one industry. I want battery recycling. Convince me!
+You: OK, you’ve convinced me. / I still don’t agree. What if we take a small part of both?
+You: The summary, 60 to 80 words, is for home.
+@after w6 | 6 · Checklist · 29–37 min
+You: What would you like to know about a company before you give it money? Make a list, one minute.
+Taras: (profits, sales, team, debts, competitors …)
+You: And what did the speaker in the podcast say?
+Answers: 1 history · 2 set up · 3 when · 4 reports · 5 worth · 6 strengths and weaknesses · 7 Management · 8 experience · 9 employees · 10 Future · 11 risky · 12 social
+@after w6c | 6C · Five questions · (inside 29–37 min)
+You: Now write five questions. The first one is ready: “When was the company founded?”
+Answers: for example: Who set it up? · How many people work there? · Did the company make a profit last year? · What are its plans? · Who manages it, and what experience do they have?
+@after w7a | 7A · Task: prepare · 37–41 min
+You: Choose one of the three companies. I’ll take another one. Three minutes to prepare. Key words, not sentences.
+@fill w7a | GridMind, Lviv, 2021, two engineers were working at a bank, set up / now: customers in 3 countries / plans: an office in Germany / why: demand, clean, but one big client
+@after w7c | 7B–C · Present and decide · 41–56 min
+You: Dear investors, please welcome our first speaker, Taras! Two minutes.
+Taras: (Good afternoon. I’d like to present GridMind. Two engineers set it up in 2021 while they were working at a bank …)
+You: Thank you. I have three questions. Why hasn’t the company made a profit yet? What happens if your biggest client leaves? And who’s going to sell in Germany?
+You: Now listen to me. SkyAnvil started in a garage in 2022 … Interrupt me with at least two questions, please.
+You: Time to decide. Which company is best for our club, and why? Say the decision as two action points.
+Taras: (Ask for the financial reports: Taras, by Monday. Meet the founder: Valentyna, next week.)
+@fill w7c | Decision: we’re going to invest in GridMind if the reports are good.\n• ask for the financial reports for three years – Taras, by Monday\n• meet the founders online – Valentyna, next Wednesday
+@end | Closing of the unit · 56–60 min
+You: That was Unit 2! What was the most useful thing for your real work?
+Taras: (The interruptions / the action points.)
+You: And three words from this unit that you’ll never forget?
+Taras: (demand, reliable supply, outage …)
+You: I’ve heard real progress. In December you said “…”, and today you said “…”. You see the difference? I’m proud of your work. The next unit is about projects, so it’s about your everyday life. Have a great week, Taras! See you next time. Bye!

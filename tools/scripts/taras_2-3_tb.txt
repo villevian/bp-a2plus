@@ -1,0 +1,114 @@
+@open | ⏱ Timing plan · 60 min
+0–4 min: Opening + today’s aim
+4–11 min: 1 Lead-in
+11–20 min: 2–5 Talk about the videos (he watched them at home)
+20–25 min: 6 Reflection
+25–35 min: 7 Functional language + stress
+35–43 min: 8 Role-plays
+43–54 min: 9 Task: the meeting
+54–57 min: Quick game or a second round of the meeting
+57–60 min: Closing
+Note: Lesson aim: he can ask for the turn, give it, keep it and return to his point. As a team lead he needs all four. The videos are from the book; the situations come from our unit.
+Note: Before the lesson check that steps 2 and 3 are done. If he hasn’t watched the videos, show only Option A (about 2 minutes) and let him predict Option B.
+Note: Patterns to listen for: sorry for interrupting (not “for interrupt”); let me finish (not “let me to finish”); decide to do; he interrupts / she wants (-s).
+@open | Opening · 0–4 min
+You: Hi there, Taras! How are you? How was your week at work?
+Taras: (Busy. We had a lot of meetings.)
+You: How many meetings did you have? And how many of them were useful?
+Taras: (Ten, maybe four were useful …)
+You: That’s exactly today’s topic. In the next hour you’ll learn to interrupt politely, to stop somebody who interrupts you, and to come back to your point. The person who controls the turns controls the meeting. And you’re a team lead, so it’s for you.
+@after l1a | 1A · Meetings in your country · 4–7 min
+You: In Ukraine, is it OK to interrupt somebody in a meeting? Is it rude, or does it show interest?
+Taras: (It depends. With the boss it’s not OK, but in my team it’s normal.)
+You: And in an international team? Have you noticed any difference?
+Taras: (Yes, people from … wait. / Germans finish their point.)
+@fill l1a | In my team it’s normal: if we don’t interrupt, we don’t finish on time. But with clients or a senior manager it can look rude, so I wait or write in the chat.
+@after l1b | 1B · Five statements · 7–11 min
+You: Look at the five statements. Do you agree? Tell me about each one, and give me an example.
+Taras: (I agree with number 2, because … I don’t agree with number 4 …)
+You: Number 4: “never interrupt someone, even if you disagree”. What if the person is giving wrong information about your system?
+Taras: (Then I must interrupt!)
+Answers: There is no single correct answer. 3: you can’t prepare a reaction to other people’s ideas. 4: interrupting is fine if somebody dominates, is wrong, or something isn’t clear.
+@fill l1b | I agree with 1, 2 and 5. 3 is true for my own topic, but I can’t prepare for other people’s ideas. I disagree with 4: if the numbers are wrong, I have to interrupt, politely.
+@after v2 | 2 · Talk about video 1 · 11–13 min
+You: You watched Beata at home. Tell me four facts about her new company.
+Answers: a family business · 145 people · successful in Europe · a contract with a hospital in Brazil
+You: Jessica said, “Feel free to ask questions as we go along.” Do you say this when you present? Is it a good idea?
+Taras: (Sometimes. It can take a lot of time.)
+@after b3_4 | 3 · Compare Options A and B · 13–18 min
+You: Which video did you watch first, and why?
+Taras: (Option A, because I wanted to see the problem.)
+You: What did Beata do in Option A? And how did the others react?
+Taras: (She asked many questions, and the others were annoyed.)
+You: And in Option B?
+Taras: (She asked one good question, and the atmosphere was friendly.)
+You: Which Beata would you hire? Be honest!
+Note: Option A: many questions, the others are annoyed, Jessica stays polite but gives the turn to someone else. Option B: Beata asks permission, one useful question, a positive atmosphere.
+@after c5 | 4–5 · Which is more effective? · 18–20 min
+You: So which approach is more effective, and why?
+Taras: (Option B, because she respects the others.)
+You: The video gave two pieces of advice. What were they?
+Answers: Know when to listen. Watch the other participants, so you know when to interrupt.
+You: How do you “watch the participants” in an online call with cameras off?
+Taras: (I use the chat / the “raise hand” button / I listen for a pause.)
+@fill d4 | Option B is more effective: she got her answer, and the others liked her. In Option A she got more information but made a bad impression.
+@after r6_3 | 6 · Reflection · 20–25 min
+You: Now about you. How comfortable are you interrupting in Ukrainian, from one to five? And in English?
+Taras: (In Ukrainian five, in English two.)
+You: What stops you in English?
+Taras: (While I’m preparing my sentence, the moment is gone.)
+You: That’s very common. That’s why we learn ready phrases: you don’t need to think. Last question: who in your team never interrupts, even when they should? What do you do about it?
+@after f7c | 7 · Functional language · 25–33 min
+You: Look at the dialogue. Beata says “Sorry to interrupt”. What does Jessica answer?
+Taras: (Please go ahead.)
+You: And how does she return to her topic?
+Taras: (So, as I was saying …)
+Answers: 7A: 1 b · 2 a · 3 c · 7B: she says something nice about Beata’s enthusiasm, then invites a question from someone else · 7C: 1 b · 2 b · 3 a · 4 c · 5 c · 6 a · 7 c · 8 d · 9 d · 10 a
+You: Now match the ten phrases with the four categories. Then we’ll test them. I’ll say a function, you say a phrase, quickly. Ask permission! … Accept! … Prevent! … Go back! … Prevent, but very politely!
+Taras: (Can I just finish my point? …)
+@after pb | Stress · 33–35 min
+You: These phrases have two strong places. Listen: SORry to interRUPT. Say it. Now find the two strong parts in the other five.
+Answers: PLEASE conTINue · AS I was SAYing · the POINT I was MAKing · exCUSE me for interRUPting · PLEASE go aHEAD
+You: Let’s listen to the recording and repeat after it.
+@after s8 | 8 · Role-plays · 35–43 min
+You: Let’s use them. Choose a situation from our unit. I like number 4: you explain to an investor why you need more production capacity, and I’m the investor. I’ll be a bit difficult!
+Taras: (We need a second line, because demand has doubled …)
+You: Sorry to interrupt, but how much is it?
+Taras: (Before you speak, let me just say one thing … / Good question. It’s about …)
+You: If I could just ask you: when will I get my money back?
+Taras: (Can I just finish my point? … So, as I was saying …)
+You: Very good! Now change: I’m the supplier and I talk a lot. You need only one thing from me, a date. Interrupt me!
+You: (speak without stopping) Well, you know, raw materials are a difficult story this year. First the port was closed, then our driver was ill, and my manager was travelling to Romania, and prices, oh, prices are going up every week …
+Taras: (Excuse me for interrupting, but when exactly will you deliver?)
+Note: Goal: 2 × ask permission, 2 × accept or prevent, 2 × go back. Count on your fingers so that he sees it.
+@fill s8 | Excuse me for interrupting. / Can I just finish my point? / Sure, please continue. / Going back to what I was saying …
+@after t9b | 9 · Task: prepare · 43–46 min
+You: Now a real meeting. Choose one of the scenarios. Which one is the most interesting for you?
+Taras: (Number 5: AI tools with a limit.)
+You: Take two minutes. Write arguments for and against, key words only. I’ll be against you, whatever you choose!
+@fill t9b | For: lower costs, people think before they ask, less energy.\nAgainst: slower work, unhappy developers, private accounts are a security risk.
+@after t9d | 9 · Task: the meeting · 46–54 min
+You: You’re leading the meeting. Open it, please: say why we’re here and what we have to decide.
+Taras: (Thanks for joining. Today we have to decide …)
+You: Can I just say something here? Our developers will hate this.
+Taras: (Sure, go ahead. / Can I just finish my point first?)
+You: (argue, interrupt three or four times, once with a wrong number: “AI costs us only ten euros a month!”)
+Taras: (Sorry to interrupt, but that’s not correct …)
+You: OK, so what’s our decision? Sum it up, please.
+Taras: (So, we’ve decided to … for one month.)
+You: Thank you. How was it? What went well, and what will you do differently next time?
+Note: Feedback question from the book: ask him to finish the sentence “In future meetings I will …” three times.
+@fill t9d | I prevented an interruption twice, but I forgot to go back to my point. Next time I’ll say “As I was saying” and I’ll ask the quiet person for an opinion.
+@after s9 | 🎲 If there is time · 54–57 min
+You: One minute: “Keep the floor”. Take a card and speak. I’ll interrupt three times. Accept once, prevent once, and always come back to your point.
+@end | Closing · 57–60 min
+You: Which three phrases will you use this week? Say them without looking.
+Taras: (…)
+You: Great. Use one of them in a real meeting and tell me about it next time. You said today: “…”. How do we say it correctly?
+Taras: (…)
+You: Exactly. The homework is on your page: a story about a meeting that cost a company a whole day, some exam-style tasks, and then you speak. For the next lesson, please listen to the voicemail messages in lesson 2.4 at home, steps 2 and 3. Any questions? Thank you, Taras, you controlled that meeting very well. See you next time! Bye!
+@fill r6_1 | In Ukrainian 5, in English 2: while I’m preparing my sentence, the moment is gone.
+@fill r6_2 | I use a ready phrase, raise my hand in the call or write “one question” in the chat.
+@fill r6_3 | Two people talk the most, and our tester never interrupts. I ask him directly: “Ihor, what do you think?”
+@fill v2b_1 | They can ask questions at any moment.
+@fill v2b_2 | People may interrupt a lot, so it can take longer.

@@ -1,9 +1,9 @@
 LEVEL = "B1"
 ACC, ACC2 = "#e8894a", "#fbeadb"
 HOME_ACC = "#ff6b3d"   # student home page accent for B1 (brighter orange than the lesson pages)
-VARIANTS = {"1.1": ["all"], "1.2": ["all"], "1.3": ["all"], "1.4": ["all"], "1.5": ["all"], "2.1": ["all"], "4.2": ["all"], "4.3": ["all"], "4.4": ["all"], "4.5": ["all"]}
+VARIANTS = {"1.1": ["all"], "1.2": ["all"], "1.3": ["all"], "1.4": ["all"], "1.5": ["all"], "2.1": ["all"], "2.2": ["all"], "2.3": ["all"], "2.4": ["all"], "2.5": ["all"], "W2": ["all"], "4.2": ["all"], "4.3": ["all"], "4.4": ["all"], "4.5": ["all"]}
 GRAD = ("#c4642a", "#f2a66e")
-PAGES = {"1.1": ["flip", "lesson", "speak", "hw", "words", "clean", "extra"], "1.2": ["flip", "lesson"], "1.3": ["flip", "lesson", "hw"], "1.4": ["lesson", "hw", "hw-17"], "1.5": ["lesson"], "2.1": ["miltech", "hw-miltech", "saas"], "4.2": ["lesson", "extra"], "4.3": ["lesson"], "4.4": ["lesson"], "4.5": ["lesson"]}
+PAGES = {"1.1": ["flip", "lesson", "speak", "hw", "words", "clean", "extra"], "1.2": ["flip", "lesson"], "1.3": ["flip", "lesson", "hw"], "1.4": ["lesson", "hw", "hw-17"], "1.5": ["lesson"], "2.1": ["miltech", "hw-miltech", "saas"], "2.2": ["lesson", "hw", "extra"], "2.3": ["lesson", "hw"], "2.4": ["lesson", "hw"], "2.5": ["lesson", "hw"], "W2": ["lesson", "review"], "4.2": ["lesson", "extra"], "4.3": ["lesson"], "4.4": ["lesson"], "4.5": ["lesson"]}
 TEACHER = True
 VOCAB = True
 GLOSSARY = True
@@ -18,11 +18,11 @@ U = [
   ("W1", "Business workshop: Remote hiring", "Online job interviews · Discuss candidates", "updated", "soon")]),
  ("2", "Business sectors", [
   ("2.1", "Growing sectors: MilTech or SaaSpocalypse", "Two versions, one vocabulary: A · Ukraine’s defence tech boom · B · AI agents vs software · Sectors and industries · Research a company", "updated", "ready"),
-  ("2.2", "The energy industry", "Past Simple & Continuous · A short story", "kept", "soon"),
-  ("2.3", "Dealing with interruptions", "Interrupting politely in video meetings", "kept", "soon"),
-  ("2.4", "Voice messages", "Voicemail → voice notes and short async videos (Loom, Telegram)", "kept", "soon"),
-  ("2.5", "Writing: Action points", "Meeting notes and action items in Slack / Notion / Jira · will & going to", "both", "soon", "Email with action points · will and going to"),
-  ("W2", "Business workshop: Investing your money", "Investor’s checklist · Choose a company to invest in", "kept", "soon")]),
+  ("2.2", "The energy industry: AI eats electricity", "Data centres and nuclear power · Past Simple & Continuous · A short story · Games", "updated", "ready"),
+  ("2.3", "Dealing with interruptions", "Video: Beata’s induction meeting · Interrupting politely · A meeting about AI and energy", "kept", "ready"),
+  ("2.4", "Voice messages at work", "Voice or text: the rules · Leaving a clear message · Listening: voicemail", "updated", "ready"),
+  ("2.5", "Writing: Action points", "Action points in Slack and by email · will & going to", "both", "ready", "Email with action points · will and going to"),
+  ("W2", "Business workshop: Investing your money", "AI energy, defence tech or batteries? · Investor’s checklist · Review 2", "updated", "ready")]),
  ("3", "Projects", [
   ("3.1", "Project management", "Managing projects: Agile, sprints, Jira · Word building", "updated", "soon"),
   ("3.2", "Large-scale projects", "Comparatives & superlatives · Choosing the winning bid", "kept", "soon"),

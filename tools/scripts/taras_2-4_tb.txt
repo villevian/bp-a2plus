@@ -1,0 +1,103 @@
+@open | ⏱ Timing plan · 60 min
+0–4 min: Opening + today’s aim
+4–10 min: 1 Lead-in
+10–25 min: Rules: article, table, voice or text
+25–31 min: 2–3 Check the listening from home
+31–38 min: 4 Functional language
+38–50 min: 5 Task: two messages
+50–57 min: One or two games
+57–60 min: Closing
+Note: Lesson aim: he can decide when a voice message is a good idea and leave one that is clear in under a minute. In the book this is about voicemail; we keep every exercise and add the modern part: voice notes and their rules.
+Note: Check before the lesson that steps 2 and 3 (listening) are done at home.
+Note: Patterns to listen for: look forward to hearing; thanks for calling; “I need” (not “I am need”); “she doesn’t have”.
+@open | Opening · 0–4 min
+You: Hi there, Taras! How are you? Did you interrupt anybody this week, politely?
+Taras: (Yes! I said “Sorry to interrupt” in a call …)
+You: Wonderful! What happened next?
+Taras: (They stopped and listened to me.)
+You: That’s great. Today: voice messages. Everybody sends them, some people hate them, and nobody knows the rules. In one hour you’ll have clear rules for your team, and you’ll record a message that people want to listen to.
+@after l1a | 1A · 4–6 min
+You: How many times do you listen to a voice message in English before you understand it?
+Taras: (Two or three times.)
+You: And in Ukrainian? Do you listen at normal speed or faster?
+@fill l1a | In English usually twice. The first time I understand the topic, the second time I write down the details.
+@after l1b | 1B · Why is it difficult? · 6–8 min
+You: Why is it difficult? Give me four reasons.
+Taras: (People speak too fast, there’s noise, they don’t say the topic …)
+Answers: too fast / too quiet · background noise · a strong accent · you don’t know the context · no full name or contact details
+@fill l1b | People speak too fast, it’s noisy, they don’t say what they want, and the important number is in the middle.
+@after l1c | 1C · 8–10 min
+You: From one to five, how comfortable are you when you record a message in English? Why?
+Taras: (Three. I don’t like my voice / I write it first.)
+You: Almost nobody likes their own voice, it’s normal. At the end of the lesson I’ll ask you again.
+@fill l1c | 3: I can say what I want, but I usually record it three times.
+@after ra_2 | R · The article · 10–17 min
+You: Read the article. Three minutes. One question only: does the writer say yes or no to voice messages at work?
+Taras: (Not yes and not no. It depends on how we use them.)
+You: Exactly. Which number surprised you?
+Taras: (Seven billion / two in five delete a voicemail.)
+You: Why did people in the Oxford study understand voice notes better?
+Answers: 1 They heard the tone and didn’t think the manager was angry · 2 It’s quick for the speaker, but the listener needs the whole time and can’t find information easily
+You: “We need to talk about your report.” Say it as an angry manager. Now say it as a friendly one. You see? In writing it’s the same sentence.
+@after rb | R · The rules · 17–21 min
+You: Look at the table. Green: record. Red: type. Which rule does your team break most often?
+Taras: (They send voice notes to the group chat!)
+You: What do you do when you get one like that? Which rule would you add for your team?
+Taras: (If it’s longer than a minute, call me.)
+Note: Important: there are no official rules, these are recommendations. He should change them for his own team and defend his choice.
+@fill rb | People send voice messages in the group chat, and nobody listens. I’d add: if it’s longer than a minute, book a call.
+@after rv | R · Voice or text? · 21–25 min
+You: Eight situations. Say voice or text, and tell me which rule helped you.
+Answers: 1 V (tone) · 2 T (they will copy it) · 3 T (they’ll look for it later) · 4 V (tone) · 5 T (urgent) · 6 V (hard to write) · 7 T (a new contact) · 8 T (decisions, a group)
+You: I don’t agree with number 5! It’s urgent, so voice is faster. Convince me.
+Taras: (The manager may be in a meeting. He can read a text, but he can’t listen.)
+@fill rc | Number 5: voice is faster for me, but the manager may be in a meeting, so a short text is better.
+@after l2b | 2 · Listening from home · 25–28 min
+You: You listened to three messages at home. What’s the problem with each caller?
+Answers: Caller 1 speaks too fast · Caller 2 is unclear · Caller 3 sounds annoyed
+You: And message 1: who called, about what, and what does he want?
+Answers: 1 Emma Newman · 2 Mark Thomas · 3 logistics · 4 called · 5 call him back · 6 44 7623 911 129 · 7 4 p.m. · 8 send email
+You: Read the phone number to me, please, slowly, in groups.
+Note: If something is wrong, play only that part (2.02), once.
+@after l3b | 3 · Message 4 · 28–31 min
+You: The fourth message is a good one. What does Daniella want?
+Answers: 3A: 1 and 3 · 3B: she did everything except repeat her contact details
+You: Which rule from our table does she follow? And what would you improve?
+Taras: (She should repeat the number / send it in writing.)
+@after f4b | 4 · Functional language · 31–38 min
+You: Seven steps, seven phrases. Complete 4A, then read them as one message.
+Answers: 4A: 1 Daniella · 2 to contact · 3 re-send · 4 doesn’t have · 5 leave a message · 6 available to talk · 7 hope to hear · 4B: 1 c · 2 b · 3 d · 4 d · 5 b · 6 c · 7 a · 8 g · 9 f · 10 b · 11 e
+You: “I look forward to hearing from you.” Why hearing, and not hear?
+Taras: (Because “to” is a preposition here.)
+You: Right. Three more: I look forward to … meet you. … work with you. … see the results.
+Taras: (meeting, working, seeing)
+@after t5a | 5 · Task: prepare · 38–42 min
+You: You’re Alex, head of infrastructure. There was an outage last night. Read the card and write key words only. No sentences! Two minutes. Then practise once quietly.
+@fill t5a | Alex Moroz, infrastructure · outage last night, testing servers, generator stopped · technician + copy of contract · 0038 044 555 01 72 · tomorrow 10 a.m. · email is fine
+@after t5b | 5 · Task: record and listen · 42–47 min
+You: Ready? 60 seconds. Go!
+Taras: (Hi Hanna, this is Alex Moroz from … I’m calling about last night’s outage. While our team was testing …)
+You: Thank you. I wrote down: Alex, outage, technician, contract, ten o’clock. What did I miss?
+You: Now it’s my turn. I’m Hanna. Listen once and write it down. “Hello Alex, this is Hanna Berg from your energy supplier. I’m calling about the price. Demand is growing, so our prices are going to change in February, and I’d like to explain the new offer to you personally. Could you call me back for fifteen minutes? My number is 0049 30 555 01 94, I’ll repeat that: 0049 30 555 01 94. And could you send me your consumption figures for the last three months? I’m available until Thursday. If you can’t call, please write to my colleague Jonas. I look forward to speaking to you. Bye!”
+@fill t5b | Hanna Berg, energy supplier · new price from February · call back 15 min + consumption figures for 3 months · 0049 30 555 01 94 · by Thursday, or write to Jonas
+@after t5d | 5 · Review · 47–50 min
+You: Take the checklist and look at your message. Which steps did you do? What will you change?
+You: Now say it again, shorter: 40 seconds. The second time is always better.
+You: And the last question: which part should also go in writing?
+Taras: (The number, the deadline and the contract.)
+@fill t5c | It was clear because I said the reason first. Next time I’ll say the deadline at the end and speak more slowly.
+@fill t5d | Technician at site 2 + copy of the service contract, by 10:00 tomorrow. My number: 0038 044 555 01 72.
+@after s7 | 🎲 Games · 50–57 min
+You: “Fix the message”. Read the card. What’s wrong with it?
+Taras: (He doesn’t say his name or the reason.)
+You: Say it again properly, in half the time!
+You: And “Beat the beep”: 45 seconds, three words, one situation. Go!
+Note: If he is tired, take the two-minute debate instead: he likes to argue, and it repeats the phrases from 2.3.
+@end | Closing · 57–60 min
+You: The same question again: from one to five, how comfortable are you now with a voice message in English?
+Taras: (Four!)
+You: Good! Tell me the three most important rules for your team.
+Taras: (Short, one topic, numbers in writing.)
+You: Perfect. One correction from today: you said “…”. And the correct way?
+Taras: (…)
+You: The homework is on your page. At the end there’s a voice message. If you want to, send it to me, I’ll listen with pleasure. For the next lesson please listen to two meetings in lesson 2.5, steps 1 and 3. Thank you, Taras! See you next time. Bye!

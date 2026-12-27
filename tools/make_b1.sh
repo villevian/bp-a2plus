@@ -17,6 +17,9 @@ build() { D=$1; C=$2
   python3 build_b1_1-3.py $D/lessons/1-3/all $C >/dev/null
   python3 build_b1_1-3_hw.py $D/lessons/1-3/all $C >/dev/null
   python3 build_b1_2-1.py $D/lessons/2-1/all $C >/dev/null
+  for n in 2 3 4 5; do python3 build_b1_2-$n.py $D/lessons/2-$n/all $C >/dev/null; mkdir -p $D/lessons/2-$n/all/audio; done
+  python3 build_b1_2-extra.py $D/lessons $C >/dev/null; mkdir -p $D/lessons/W2/all/audio
+  U=audio/b1_u2; cp $U/p2-01.mp3 $D/lessons/2-2/all/audio/; cp $U/p2-02.mp3 $D/lessons/2-3/all/audio/; cp $U/2-01.mp3 $U/2-02.mp3 $U/2-03.mp3 $D/lessons/2-4/all/audio/; cp $U/2-04.mp3 $U/2-05.mp3 $D/lessons/2-5/all/audio/; cp $U/bw2-04.mp3 $D/lessons/W2/all/audio/
   python3 build_b1_4-2.py $D/lessons/4-2/all $C >/dev/null
   python3 build_b1_4-3.py $D/lessons/4-3/all $C >/dev/null
   python3 build_b1_4-4.py $D/lessons/4-4/all $C >/dev/null
