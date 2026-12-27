@@ -184,4 +184,4 @@ You: Look at the "Why we do this" box. Today we reviewed all the key language of
 You: Please give yourself a score from 0 to 5 for today. … Thank you.
 You: Next time we'll do the final A2 test – I'll tell you the day in Telegram. Pavlo, thank you for this year – you've worked really hard, and your English is much better now. Happy New Year to you and your family! See you next year!
 Pavlo: (Thank you! Happy New Year! See you next year. Bye!)
-@fill s8 | My best answer was about my support steps. Next year I want to practise speaking faster.
+@fill f8 | My best answer was about my support steps. Next year I want to practise speaking faster.

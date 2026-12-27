@@ -243,4 +243,4 @@ You: You are looking for a junior role in IT, so now you know what the interview
 You: Please give yourself a score from 0 to 5 for today. … Thank you.
 You: On Thursday we'll review the whole Unit 8, and you'll talk about your year. I'll send you the homework in Telegram. Thank you for today, Pavlo – have a great day, and see you on Thursday!
 Pavlo: (Thank you! See you on Thursday. Bye!)
-@fill s8 | I explained my decision clearly. Next time I want to use more linking words: on the other hand, to sum up.
+@fill f8 | I explained my decision clearly. Next time I want to use more linking words: on the other hand, to sum up.
