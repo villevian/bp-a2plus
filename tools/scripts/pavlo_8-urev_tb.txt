@@ -1,0 +1,187 @@
+@open | Before you start · plan for 60 minutes
+Note: Time plan: Homework 8.5 check 4 min · 1 Lead-in 3 · 2A Collocations 5 · 2B Definitions 3 · 3 Serhii's Slack post 6 · 4 Present Perfect or Past Simple 6 · 5 -ing / to / used to 5 · 6 Work with mistakes 7 · 7 Slack: my year 6 · 8 My year in review + quick interview 12 · Goodbye 3.
+Note: This is the last lesson of the year and the review of Unit 8, the last unit of Business Partner A2. Through-line: Serhii (joined ShopFlow in 8.3) writes his end-of-year Slack post; at the end Pavlo tells the story of his own year and does a quick mock interview.
+Note: You read the blue boxes word for word. Pavlo's expected answers are in brackets. Green = correct answers already filled in. No audio in this lesson.
+Note: If time is short, do Step 2B and Step 5 quickly (just check answers), but always do Step 6 and Step 8.
+Note: Pavlo is on "ви" in Ukrainian. If you switch to Ukrainian, use "ви".
+You: Hello Pavlo! How are you today? Happy New Year's Eve!
+Pavlo: (Hello! I'm fine, thank you. Happy New Year's Eve to you too!)
+You: Thank you! Are you ready for tonight? How are you going to celebrate?
+Pavlo: (I'm going to celebrate with my family at home. We're going to have a big dinner.)
+You: Sounds lovely. Before we start, let's look at your homework from Monday. Did you finish your Slack message to Karen? Who did you choose?
+Pavlo: (Yes, I did. I chose Olivia Chen, because she has experience in technical support.)
+Note: Keep the homework check short (about 4 minutes). Praise one good sentence from his homework, then move on.
+You: Great. Today is our last lesson of the year, and we review the whole Unit 8 – the last unit of the A2 book. At the end you'll tell me about your year and we'll do a quick interview. Let's open the Unit 8 review.
+
+@after l1 | Step 1 · Lead-in (3 min)
+You: It's the last day of the year. Question one: what have you done this year that you are proud of?
+Pavlo: (I've finished my C# course. I've built a few apps, and I've started a full-stack project.)
+You: That's a lot! Question two: what was the most difficult thing this year?
+Pavlo: (The most difficult thing was to find a job. / to learn React.)
+You: And question three: what do you want to do in 2027?
+Pavlo: (I want to find a job as a junior developer and improve my English.)
+You: Great goals. Look – in your answers you used two tenses: "I've finished" and "the most difficult thing was". Today we'll practise exactly that.
+@fill l1 | This year I've finished my C# course and I've built a few apps. The most difficult thing was to start a big full-stack project. In 2027 I want to find a job as a junior developer.
+
+@after k2 | Step 2A · Collocations from Unit 8 (5 min)
+You: Let's start with words. Complete the collocations from memory – there's no word box. All of them were in 8.1 to 8.5.
+Note: Give him 2–3 minutes, then check with the Check button. If he doesn't remember a word, give the first letter only.
+You: Let's check. Number 1 – apply … a job?
+Pavlo: (for – apply for a job.)
+You: Number 2 and 3?
+Pavlo: (meet a deadline, deal with an angry customer.)
+You: Number 4 – make the problem happen again?
+Pavlo: (reproduce an issue.)
+You: Numbers 5 to 8?
+Pavlo: (be responsible for, get back to you, you're breaking up, make a job offer.)
+You: And 9 to 12?
+Pavlo: (screen CVs, a team worker, transferable skills, commercial experience.)
+Answers: 1 for · 2 deadline · 3 with · 4 reproduce · 5 for · 6 back · 7 breaking · 8 offer · 9 CVs · 10 worker · 11 skills · 12 experience
+You: Excellent. Now make a sentence about you with "commercial experience".
+Pavlo: (I have two years of commercial experience in technical support.)
+You: Perfect.
+
+@after d2 | Step 2B · What's the word? (3 min)
+You: Now choose the word for each definition. Quickly – one minute.
+You: Let's check. Read the word for number 1.
+Pavlo: (a vacancy)
+You: Numbers 2 to 4?
+Pavlo: (a shortlist, a strength, a weakness)
+You: Numbers 5 to 8?
+Pavlo: (a red flag, a cover letter, a reference, upskill)
+Answers: 1 a vacancy · 2 a shortlist · 3 a strength · 4 a weakness · 5 a red flag · 6 a cover letter · 7 a reference · 8 upskill
+You: How did you upskill this year?
+Pavlo: (I finished a C# course and I learned TypeScript and React.)
+
+@after p3 | Step 3A · Serhii's year at ShopFlow (4 min)
+You: Do you remember Serhii from lesson 8.3? He joined ShopFlow. Today he writes a Slack post on the last day of the year. Read it and choose the right form: Past Simple or Present Perfect.
+Note: Give him 2 minutes, then check with the Check button. For each answer, ask "why?" – the reason is more important than the form.
+You: Number 1 – "I … ShopFlow in October."
+Pavlo: (joined – because "in October" is a finished time.)
+You: Number 2 – "so I … here for almost three months now."
+Pavlo: ('ve worked – because he still works there, up to now.)
+You: Number 3 – "In my first week I … my first bug."
+Pavlo: (fixed – in my first week, a finished time.)
+You: Numbers 4 and 5 – "Since then I … 46 tickets, and I … a lot."
+Pavlo: ('ve closed and 've learned – because of "since then", up to now.)
+You: Numbers 6 and 7 – "Last month Tom … me to help, and we … it on 15 December."
+Pavlo: (asked, launched – last month, on 15 December – finished time.)
+You: And number 8 – "I … with such a friendly team."
+Pavlo: ('ve never worked – experience in his life up to now.)
+Answers: 1 joined · 2 've worked · 3 fixed · 4 've closed · 5 've learned · 6 asked · 7 launched · 8 've never worked
+You: Very good – eight out of eight, and every time you knew why.
+
+@after s4 | Step 3B · Answer about Serhii (2 min)
+You: Now answer my questions about Serhii. How long has he worked at ShopFlow?
+Pavlo: (He has worked there for almost three months.)
+You: What did he do in his first week?
+Pavlo: (He fixed his first bug on the payment page.)
+You: What has he done since then?
+Pavlo: (He has closed 46 tickets and he has learned a lot about the stock system.)
+You: Great. Look: my question had "has" – your answer has "has". My question had "did" – your answer has the Past Simple.
+@fill r3 | He has worked at ShopFlow for almost three months. In his first week he fixed his first bug on the payment page. Since then he has closed 46 tickets and he has learned a lot about the stock system.
+
+@after g4 | Step 4 · Present Perfect or Past Simple? (6 min)
+You: Now complete the sentences. Use the verb in brackets, or one word – have or did.
+Note: Give him 3 minutes. Then check together. If he makes a mistake, don't correct at once – ask "Is there a time? Is it finished?"
+You: Number 1 – Olivia … in support for two years, from 2023 to 2025.
+Pavlo: (worked – it's finished, from 2023 to 2025.)
+You: Number 2 – Jake … two apps since the bootcamp.
+Pavlo: (has built – since the bootcamp, up to now.)
+You: Number 3 – When … you start your C# course?
+Pavlo: (did – "when" always goes with the Past Simple.)
+You: Number 4 – I … to a job interview in English. Never, be.
+Pavlo: (I've never been to a job interview in English.)
+You: Is that true for you?
+Pavlo: (No, I've been to two interviews in English. / Yes, it's true.)
+You: Number 5 – Karen … the references yesterday.
+Pavlo: (called – yesterday.)
+You: Number 6 – … you ever written a cover letter?
+Pavlo: (Have you ever written a cover letter?)
+You: Number 7 – We … a job offer to Olivia. Just, make.
+Pavlo: (We've just made a job offer to Olivia.)
+You: And number 8 – How long … you work at Devart?
+Pavlo: (did – because Devart is my old job, it's finished.)
+Answers: 1 worked · 2 has built · 3 did · 4 have never been · 5 called · 6 Have · 7 have just made · 8 did
+You: Very important for your interviews: your old job – Past Simple. "How long did you work at Devart?" – "I worked there for two years." Your current project – Present Perfect or Present Continuous: "I've been working on it for two months" or "I'm working on it now". Open the rule if you want to see it again.
+
+@after f5 | Step 5 · -ing or to? used to (5 min)
+You: These are the patterns from your 8.4 homework. Choose the right form.
+You: Let's check. Number 1 – I enjoy …
+Pavlo: (solving problems – enjoy plus -ing.)
+You: Number 2 – I'd like …
+Pavlo: (to work as a junior developer – would like plus to.)
+You: Number 3 – I stopped … at Devart last year.
+Pavlo: (working.)
+You: Numbers 4 to 6?
+Pavlo: (I want to learn Azure. I used to work in technical support. Did you use to live in another city?)
+You: Numbers 7 and 8?
+Pavlo: (The app allows users to manage their finances. I'm interested in building web apps.)
+Answers: 1 solving · 2 to work · 3 working · 4 to learn · 5 work · 6 live · 7 to manage · 8 building
+You: Great. Tell me one thing you used to do, but you don't do now.
+Pavlo: (I used to work in technical support, but now I'm a developer. / I used to live in another city.)
+
+@after s7 | Step 6 · Work with mistakes (7 min)
+You: Now let's look at some sentences you said in our lessons on 21 and 23 December. On the right you see why each one is a mistake. Read the reason, then say the correct sentence aloud, then write it.
+You: Number 1 – "My last job is technical support engineer." What's wrong?
+Pavlo: (It's my old job, so it's past: My last job was technical support engineer.)
+You: Number 2 – "I am working for a software development role."
+Pavlo: (I'm applying for a software development role.)
+You: Number 3 – "I feel experience in programming."
+Pavlo: (I have experience in programming.)
+You: Number 4 – "It's DVART company."
+Pavlo: (I worked at Devart.)
+You: Number 5 – "My commercial experience not enough."
+Pavlo: (My commercial experience is not enough for a middle role.)
+You: Number 6 – "It records my incomes and expenses."
+Pavlo: (It records my income and expenses. Income is uncountable.)
+You: Number 7 – "Difficult for me was started working with people."
+Pavlo: (The most difficult thing was to start working with people.)
+You: And number 8 – "I asked users additional information."
+Pavlo: (I asked users for more information.)
+You: Excellent. Now all eight sentences once more, fast, from the correct column. These are the sentences you'll use in a real interview, so they need to be automatic.
+@fill m6_0 | My last job was technical support engineer.
+@fill m6_1 | I'm applying for a software development role.
+@fill m6_2 | I have experience in programming.
+@fill m6_3 | I worked at Devart.
+@fill m6_4 | My commercial experience is not enough for a middle role.
+@fill m6_5 | It records my income and expenses.
+@fill m6_6 | The most difficult thing was to start working with people.
+@fill m6_7 | I asked users for more information.
+
+@after s8 | Step 7 · Your year in Slack (6 min)
+You: Now write a short end-of-year Slack post for your team or your study group, like Serhii. Five or six sentences. Follow the five points in the box: what you've done this year, one moment with a time, what you're working on now, one plan for 2027, and thank people.
+Note: Give him 4 minutes. Don't help while he writes. Then ask him to read it aloud and correct one or two things only (tense choice).
+You: Please read your post to me.
+Pavlo: (Hi everyone! What a year! This year I've finished my C# course and I've built three apps. In the summer I made a WPF app that replaced paper forms. Now I'm working on a full-stack stock management system. Next year I want to find a job as a junior developer. Thank you all and happy New Year!)
+You: Lovely post. You used the Present Perfect for this year and the Past Simple for "in the summer" – exactly right.
+@fill w7 | Hi everyone! What a year! 🎉 This year I've finished my C# course and I've built three apps. In the summer I made a WPF app that replaced paper forms. Now I'm working on a full-stack stock management system with C#, .NET and React. Next year I want to find a job as a junior developer. Thank you all, and happy New Year!
+
+@after s9 | Step 8 · Final speaking: my year in review + quick interview (12 min)
+You: Last task of the year. Part A: talk for one or two minutes about your year. Use your Slack post, but don't read – just look at the key words. Start with "This year has been… for me."
+Pavlo: (This year has been busy for me. I've finished my C# course and I've built a few apps. In the summer I made a WPF app with C# and SQL Server. The most difficult thing was to start working on a big project alone. Now I'm working on a full-stack stock management system. In 2027 I want to find a job as a junior developer.)
+You: Thank you, that was a really good story. Now Part B – a quick interview. I'll ask the eight typical questions. Answer each one in two or three sentences with an example. Ready?
+Pavlo: (Yes, I'm ready.)
+You: Tell me about yourself.
+Pavlo: (I'm a C# developer and I'm applying for a junior role. Most recently I worked at Devart as a technical support engineer. Since then I've completed a C# course and I've built a few apps.)
+You: What were your main responsibilities in your last job?
+Pavlo: (My main responsibilities were technical support for users of database access components. I reproduced issues and worked with SQL queries.)
+You: What did you do when a customer reported an issue?
+Pavlo: (First, I asked the user for more information. Then I wrote code to reproduce the issue and checked if it was a product bug. If it was a bug, I sent the details to the developers.)
+You: Have you ever worked in a team?
+Pavlo: (Yes, I have. At Devart I collaborated with the development team every day.)
+You: What are your strengths?
+Pavlo: (My biggest strength is problem solving. For example, I found the cause of many difficult issues in the logs.)
+You: What is your weakness?
+Pavlo: (Sometimes I speak slowly in English, so now I practise every week.)
+You: What are you working on now?
+Pavlo: (I'm working on a full-stack stock management system with C#, .NET, TypeScript and React.)
+You: Why are you applying for a junior role?
+Pavlo: (Because my commercial experience as a developer is not enough for a middle role, and I want to grow in a good team.)
+You: Thank you, Pavlo. That was a great interview.
+Note: Give feedback: TWO strong points (quote his good sentences, e.g. "I asked the user for more information", a correct Past Simple story) and ONE thing to practise. Don't mark down for small grammar slips.
+You: Look at the "Why we do this" box. Today we reviewed all the key language of Unit 8: the job and interview words, Present Perfect and Past Simple, -ing and to, used to, and your own typical mistakes. This is the last unit of the A2 book, so before the final A2 test and your real interviews, these words and tenses need to come fast.
+You: Please give yourself a score from 0 to 5 for today. … Thank you.
+You: Next time we'll do the final A2 test – I'll tell you the day in Telegram. Pavlo, thank you for this year – you've worked really hard, and your English is much better now. Happy New Year to you and your family! See you next year!
+Pavlo: (Thank you! Happy New Year! See you next year. Bye!)
+@fill s8 | My best answer was about my support steps. Next year I want to practise speaking faster.

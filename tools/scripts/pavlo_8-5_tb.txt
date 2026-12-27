@@ -1,0 +1,246 @@
+@open | Before you start · plan for 60 minutes
+Note: Time plan: Homework 8.4 check 5 min · 1 Lead-in 3 · 2A Guess words 5 · 2B Listening (gist) 4 · 2C Listening (gaps) 5 · 3 Three candidates 6 · 4 Interview questions 5 · 5 Role-play: Pavlo is the candidate 8 · 6 Role-play: Pavlo is the interviewer 8 · 7 Slack decision 5 · 8 Hiring meeting 5 · Goodbye 1.
+Note: Through-line of Unit 8: 8.2 ShopFlow chose candidates; 8.3 Serhii joined ShopFlow; 8.4 Tom interviewed Emily online and Pavlo had his own interview. Today (8.5 workshop) ShopFlow hires a Junior Technical Support Engineer – exactly Pavlo's Devart role. He is the candidate first, then the interviewer, then he decides who to hire.
+Note: You read the blue boxes word for word. Pavlo's expected answers are in brackets. Green = correct answers already filled in.
+Note: If time is short, shorten Step 3C and Step 7 (he can finish the Slack message at home), but always do Step 5, Step 6 and Step 8.
+Note: Audio: Steps 2B/2C play lessons/8-5/audio/8-5-2b.mp3. If there is no player on the page, read the dialogue yourself – the full script is in the box under Step 2B (you read both Karen and Tom; change your voice a little).
+Note: Pavlo is on "ви" in Ukrainian. If you switch to Ukrainian, use "ви".
+You: Hello Pavlo! How are you today?
+Pavlo: (Hello! I'm fine, thank you. And you?)
+You: I'm good, thank you. Are you ready for the New Year? Have you bought any presents yet?
+Pavlo: (Yes, I have. I've bought presents for my family. / Not yet, I'll buy them this week.)
+You: Great. Before we start, let's look at your homework for 8.4 – your support job in five steps. Can you tell me the five steps without looking? Just the short titles.
+Pavlo: (A customer reports an issue. I ask for more details. I reproduce the issue. I check if it is a product bug. I solve it or send it to the developers.)
+You: Excellent! That's exactly it. Now one more time, but as a story about Devart, in the past. Start with "Users contacted us when…"
+Pavlo: (Users contacted us when they had a problem with our database access components. First, I asked the user for more information. Then I wrote code to reproduce the issue. I investigated it to check whether it was a product bug. If I could solve it, I sent the user a solution. If it was a confirmed bug, I sent the details to the developer team.)
+Note: Listen for "asked the user FOR more information" and "couldn't reproduce" – the two patterns from his feedback. If he says "I asked users additional information", just say: "Asked users…?" and wait for "for".
+You: Very good – and you said "asked the user for more information". That was a problem last time, and now it's right. Well done.
+You: Today is our workshop for Unit 8. We put together everything from 8.1 to 8.4. ShopFlow is hiring again – and this time the job is Junior Technical Support Engineer. Does that sound familiar?
+Pavlo: (Yes! That was my job at Devart.)
+You: Exactly. So today you are on both sides: first you are the candidate, then you are the interviewer, and at the end you decide who ShopFlow should hire. Let's open lesson 8.5.
+
+@after l1 | Step 1 · Lead-in (3 min)
+You: In 8.4 you were the candidate. Question one: have you ever been the interviewer – for example, when your team chose a new person?
+Pavlo: (No, I've never been an interviewer. / Yes, once. At Devart I talked to a new support engineer.)
+You: OK. Question two. Today many companies use AI tools to read CVs before a person reads them. Is that a good idea? Why or why not?
+Pavlo: (It's a good idea because there are many CVs and it's fast. But the AI can make mistakes and reject good people.)
+You: Good point – fast, but it can make mistakes. You've already used three words from today's lesson. Let's see how ShopFlow does it.
+@fill l1 | I've never been an interviewer. I think AI tools are good because they are fast and there are a lot of CVs. But they can make mistakes and reject good candidates.
+
+@after s2 | Step 2A · Guess from context (5 min)
+You: Read about the new job at ShopFlow. Don't translate yet. What do you think each word in bold means? Explain in English or in simple words.
+You: Number 1. "More than 200 people have applied. An AI tool screens the CVs first." What does "screen the CVs" mean?
+Pavlo: (It looks at all the CVs quickly and chooses the good ones.)
+You: Exactly. Number 2. "Karen has a shortlist of three candidates. She invites them to an interview." What's a shortlist?
+Pavlo: (A short list of the best candidates.)
+You: Yes. Number 3. "Is the AI tool fair? Does it use the same rules for everyone?"
+Pavlo: (Fair means the same rules for everyone. Чесний.)
+You: Good. Number 4. "The AI tool can have a bias: it likes long CVs and doesn't like short ones."
+Pavlo: (A bias – it likes one group more than another, for no good reason.)
+You: Very good. Number 5. "The AI tool rejected some good people. They never got an interview."
+Pavlo: (Reject means to say no to a candidate.)
+You: Number 6. "Every candidate does a small test task."
+Pavlo: (A small task to show your skills. Тестове завдання.)
+You: Have you ever done a test task for a job?
+Pavlo: (Yes, I have. I did a test task in C#. / Not yet.)
+You: Number 7. "He has changed jobs four times in two years. Karen thinks it's a red flag."
+Pavlo: (A sign of a possible problem.)
+You: Right. Number 8 – a cover letter.
+Pavlo: (A short letter with your CV: why you want the job.)
+You: Number 9. "Tom calls the candidates' references – their old managers."
+Pavlo: (People from your old job who say what kind of worker you are.)
+You: And number 10 – hire and make a job offer.
+Pavlo: (Hire – give someone a job. A job offer – the company says "we want you".)
+You: Great. Now open "Check" under each sentence. Were you right?
+Note: If he guesses wrong, don't give the answer at once: point to the words around it ("200 people applied", "three candidates", "the same rules for everyone", "they never got an interview").
+@fill c2_0 | look at all the CVs quickly and choose the good ones
+@fill c2_1 | a short list of the best candidates
+@fill c2_2 | the same rules for everyone
+@fill c2_3 | it likes one group more than another for no good reason
+@fill c2_4 | say no to a candidate
+@fill c2_5 | a small task to show your skills
+@fill c2_6 | a sign of a possible problem
+@fill c2_7 | a short letter with the CV: why you want the job
+@fill c2_8 | old managers who say what kind of worker you are
+@fill c2_9 | give someone a job · the company says "we want you"
+
+@after v2a | Step 2B · Listening for the main idea (4 min)
+You: Now Karen from HR and Tom, the team lead, talk about the candidates for this job. First read the five questions. … Ready? Listen once, without stopping, and choose the answers.
+Note: Press play once. Don't stop the audio. After it ends, give him 30 seconds to choose, then check with the Check button.
+You: Let's check. Number 1 – what job?
+Pavlo: (Junior Technical Support Engineer.)
+You: Number 2 – how many applications?
+Pavlo: (More than two hundred.)
+You: Number 3 – what problem can the AI tool have?
+Pavlo: (It can have a bias. It likes long CVs with key words.)
+You: Number 4 – who has worked in technical support?
+Pavlo: (Olivia Chen.)
+You: And number 5 – what will they do by Friday?
+Pavlo: (Make one job offer.)
+Answers: 1 Junior Technical Support Engineer · 2 more than two hundred · 3 It can have a bias. · 4 Olivia Chen · 5 make one job offer
+You: Perfect, five out of five. Who do you like most so far?
+Pavlo: (Olivia, because she has support experience. / Jake, because he can code.)
+Note: Dialogue (read it yourself only if there is no player). Karen: Hi Tom. Have you got a minute? It's about the support job. Tom: Sure, Karen. The Junior Technical Support Engineer? Karen: Yes. We've had more than two hundred applications. Our AI tool screened the CVs, and now we have a shortlist of three candidates. Tom: Only three? That's great. But is the AI tool fair? Last year it rejected some good people. Karen: I know. So this time I checked the CVs myself too. The AI tool can have a bias. For example, it likes long CVs with lots of key words. Tom: Right. So who's on the shortlist? Karen: First, Maya Lopez. She's worked in a call center for three years, and she's very good with customers. But she hasn't worked with databases. Tom: Hmm. What about the second one? Karen: Jake Turner. He finished a C# bootcamp last year, and he's built two apps. His test task was excellent. But there's one red flag. He's changed jobs four times in two years. Tom: That's a lot. And the third? Karen: Olivia Chen. She worked in technical support for a software company for two years. She reproduced bugs, wrote SQL queries and sent the details to the developers. Her cover letter was short but very clear. Tom: She sounds good. Has she done the test task? Karen: Not yet. She'll do it on Monday. Tom: OK. Let's interview all three, and let's call their references too. Karen: Good idea. Then we'll make one job offer by Friday. Tom: Perfect. And remember, Karen: we hire people, not CVs.
+
+@after v2 | Step 2C · Listening for exact words (5 min)
+You: Now listen again. This time you can pause. Complete the sentences from memory – there is no word box. One word in each gap.
+Note: Pause after each sentence with a gap, so he has time to write. Then check together with the Check button.
+You: Let's check. Number 1 – "Our AI tool … the CVs."
+Pavlo: (screened)
+You: Numbers 2 to 5?
+Pavlo: (shortlist, fair, rejected, bias)
+You: Number 6 – "But she hasn't worked with …"
+Pavlo: (databases)
+You: Look: "She hasn't worked with databases" – which tense, and why?
+Pavlo: (Present Perfect – her experience up to now, no time.)
+You: And Olivia: "She worked in technical support for two years. She reproduced bugs." Why Past Simple here?
+Pavlo: (Because it's finished – it was her old job.)
+You: Exactly – just like your Devart story. Numbers 7 to 12?
+Pavlo: (task, flag, letter, references, offer, hire)
+Answers: 1 screened · 2 shortlist · 3 fair · 4 rejected · 5 bias · 6 databases · 7 task · 8 flag · 9 letter · 10 references · 11 offer · 12 hire
+You: Very good. "We hire people, not CVs." Do you agree with Tom?
+Pavlo: (Yes, I agree. A CV doesn't show everything about a person.)
+
+@after r3 | Step 3A–3B · Three candidates (4 min)
+You: Now read the job ad first. What is essential for this job?
+Pavlo: (One year or more in technical support or customer service, basic SQL and good English.)
+You: And what is useful?
+Pavlo: (C# and .NET, experience with bug reports, calm with angry customers.)
+You: Good. Now read the three profiles from the shortlist and answer "Who…?" Take two minutes.
+Note: Give him 2 minutes of silent reading, then check with the Check button.
+You: Number 1 – who has worked with SQL in a real job?
+Pavlo: (Olivia Chen.)
+You: Number 2 – who has built apps?
+Pavlo: (Jake Turner.)
+You: Number 3 – who talks to the most customers every day?
+Pavlo: (Maya Lopez – forty or fifty customers a day.)
+You: Number 4 – who has changed jobs a lot?
+Pavlo: (Jake Turner – four jobs in two years.)
+You: Number 5 – who hasn't done the test task yet?
+Pavlo: (Olivia Chen – it's on Monday.)
+You: And number 6 – who has just started learning SQL?
+Pavlo: (Maya Lopez.)
+Answers: 1 Olivia Chen · 2 Jake Turner · 3 Maya Lopez · 4 Jake Turner · 5 Olivia Chen · 6 Maya Lopez
+
+@after s5 | Step 3C · Strengths and red flags (2 min)
+You: Now for each candidate, write one strength and one red flag or question. Key words only. Let's start with Maya. What is her strength?
+Pavlo: (Great with customers, very calm.)
+You: And her red flag?
+Pavlo: (No SQL, no databases.)
+You: Jake?
+Pavlo: (Strength: he can code, his test task was 10 out of 10. Red flag: four jobs in two years.)
+You: Olivia?
+Pavlo: (Strength: two years in tech support, SQL, bug reports. Question: we don't know her test task result yet.)
+You: Great notes. You'll use them in your interviews.
+@fill t3_0a | very good with customers, calm
+@fill t3_0b | no SQL / no databases yet
+@fill t3_1a | can code, 2 apps, test task 10/10
+@fill t3_1b | 4 jobs in 2 years
+@fill t3_2a | 2 years tech support, SQL, bug reports
+@fill t3_2b | test task not done yet
+
+@after q4 | Step 4A · Interview questions (3 min)
+You: Karen wrote questions for the interviews. Complete them with have, did, are or for.
+You: Let's check. Number 1?
+Pavlo: (Have you ever worked with SQL?)
+You: Number 2?
+Pavlo: (How long have you worked in customer service?)
+You: Numbers 3, 4 and 5?
+Pavlo: (When did you finish the bootcamp? What did you do when a customer was angry? Why did you change jobs so often?)
+You: Number 6?
+Pavlo: (What are you working on now?)
+You: Numbers 7 and 8?
+Pavlo: (Have you ever written a bug report? Why do you want to work for ShopFlow?)
+Answers: 1 Have · 2 have · 3 did · 4 did · 5 did · 6 are · 7 Have · 8 for
+You: Look at the grey box. "Have you ever worked with SQL?" – why "have"?
+Pavlo: (Because it's experience up to now. Present Perfect.)
+You: And "When did you finish the bootcamp?"
+Pavlo: (Past Simple, because "when" asks about a finished time.)
+You: Perfect. Remember: with "when" we never use Present Perfect. Not "When have you finished", but "When did you finish".
+
+@after s6 | Step 4B · Your own questions (2 min)
+You: Now write two more questions for the candidates: one with "Have you ever…?" and one with "When…" or "What did you…?"
+Pavlo: (Have you ever worked with angry customers? / When did you start learning SQL?)
+You: Very good. Read them to me. … Great – you can ask them in your interview.
+@fill w4a | Have you ever worked with an angry customer?
+@fill w4b | When did you start learning SQL?
+
+@after s7 | Step 5 · Role-play 1: Pavlo is the candidate (8 min)
+You: Now it's your interview. You apply for this job – Junior Technical Support Engineer at ShopFlow. I'm Karen from HR. Look at your five support steps and the questions, but don't read – just look at the key words. Answer with an example and a result. Ready?
+Pavlo: (Yes, I'm ready.)
+You: Hi Pavlo, it's Karen from ShopFlow. Can you hear me OK?
+Pavlo: (Hi Karen, yes, I can hear you well. Thank you for inviting me.)
+You: Thanks for joining the call. Let's start. Tell me about yourself.
+Pavlo: (I'm a C# developer. I'm looking for a junior role. In my most recent role, I worked as a Technical Support Engineer at Devart. Since then, I've completed a C# course and I've built a few apps. Now I'm working on a full-stack stock management system.)
+You: Have you ever worked in technical support?
+Pavlo: (Yes, I have. I worked in technical support at Devart.)
+You: What did you do when a customer reported an issue?
+Pavlo: (First, I asked the user for more information. Then I wrote code to reproduce the issue. I checked if it was a product bug. If I could solve it, I sent the user a solution. If it was a confirmed bug, I sent the details to the developers.)
+You: Can you give me an example?
+Pavlo: (Once a customer had an error with a database connection. I reproduced it and found that it was a bug in the component, so I sent the details to the developers and they fixed it.)
+You: Have you ever worked with SQL?
+Pavlo: (Yes, I have. I wrote SQL queries every day at Devart.)
+You: What are you working on now?
+Pavlo: (I'm working on a full-stack stock management system with C#, .NET, TypeScript and React.)
+You: Why do you want to work for ShopFlow?
+Pavlo: (Because I have support experience and I want to grow as a developer. I like e-commerce and your product.)
+You: Thank you, Pavlo. That was very clear. Do you have any questions for me?
+Pavlo: (Yes. What does a typical day look like? And what's the next step?)
+You: You answer customers' questions and work with the developers every day. Tom, our team lead, will get back to you on Friday.
+Pavlo: (Thank you for your time. Have a nice day!)
+You: OK, we're out of the role-play. That was really good. Your best answer was the five steps – clear and in the right order. One thing to make better: …
+Note: Give ONE strong point (a quote of a good sentence he said) and ONE thing to make better (one pattern only, e.g. "asked FOR", Past Simple in the Devart story, or "couldn't reproduce"). Ask him to say that one sentence again correctly.
+@fill p5 | My best answer was the five support steps. Next time I want to give a short example with a result.
+
+@after s8 | Step 6 · Role-play 2: Pavlo is the interviewer (8 min)
+You: Now we change sides. You are Tom, the team lead. I'm a candidate. Which candidate do you want to interview: Maya, Jake or Olivia?
+Note: Best choice for the lesson: Jake Turner (the most interesting case – great skills, but a red flag). If Pavlo chooses another one, use the role notes below for that candidate.
+Note: You as Jake: "I finished a C# bootcamp in Denver last year. Since then I've built two apps, a to-do app and a weather bot. I've had four jobs in two years – barista, delivery driver, intern and freelancer – because I was learning and I needed money. Now I want a stable job where I can learn fast. I've never worked in support, but I'm good at finding bugs. Once a customer of my weather bot said it showed the wrong city. I found the bug in one hour."
+Note: You as Maya: "I've worked in a call center for an internet company for three years. I talk to 40–50 customers a day. When a customer is angry, I listen first and say sorry, then I find a solution. I haven't worked with databases, but I started an online SQL course this month. I want to move into IT."
+Note: You as Olivia: "I worked in technical support for a software company in Seattle for two years. I reproduced customers' problems, wrote SQL queries and sent bug reports to the developers. Customers gave me 4.8 out of 5. I know some C#. My test task is on Monday."
+You: Choose five questions from Exercise 4, start the call, ask them and take notes. Give me a score from 1 to 5. Start when you're ready.
+Pavlo: (Hi Jake, thanks for joining the call. I'm Tom, the team lead. Can you hear me well?)
+You: Hi Tom! Yes, I can hear you very well. Thanks for inviting me.
+Pavlo: (Tell me about yourself.)
+You: (answer as the candidate – see the notes above)
+Pavlo: (Have you ever worked in technical support? / When did you finish the bootcamp? / Why did you change jobs so often? / Have you ever written a bug report? / Why do you want to work for ShopFlow?)
+You: (answer as the candidate)
+Pavlo: (Can you give me an example?)
+You: (give the example from your notes)
+Pavlo: (Thank you for your time. Karen will get back to you by Friday.)
+You: Thank you, Tom. Have a nice day! … OK, we're out of the role-play. How was it to be the interviewer? Easy or difficult?
+Pavlo: (It was interesting. It was difficult to ask follow-up questions.)
+You: And what scores did you give me?
+Pavlo: (Tech skills 4, experience with customers 2, communication 4, motivation 4.)
+Note: Correct only question forms here: "When have you finished" → "When did you finish", "Why you changed" → "Why did you change". If he forgets "did", say "Why … you change?" and wait.
+@fill s6_1_0 | 4
+@fill s6_1_1 | 2
+@fill s6_1_2 | 4
+@fill s6_1_3 | 4
+@fill n6_1 | 2 apps, good at bugs; 4 jobs in 2 years, no support exp.
+
+@after s9 | Step 7 · Your decision in Slack (5 min)
+You: Now you know all three candidates. Write a short Slack message to Karen: who should ShopFlow hire? Give two reasons, and say why not the others. Four to six sentences. Use the useful language. It's Slack, so short and friendly – no "Dear".
+Note: Give him 3–4 minutes. While he writes, don't help. Then ask him to read it aloud. Correct one or two things only (tense or "for/to").
+You: Please read your message to me.
+Pavlo: (Hi Karen! I've interviewed the three candidates for the support job. I think we should hire Olivia Chen. She's worked in technical support for two years, and she has written SQL queries and bug reports. Jake has great tech skills, but four jobs in two years is a red flag. Maya is great with customers, but she hasn't worked with databases. Can we make Olivia a job offer by Friday?)
+You: Very good message. Clear decision, two reasons and why not the others.
+@fill w7 | Hi Karen! I've interviewed the three candidates for the support job. I think we should hire Olivia Chen. She's worked in technical support for two years, and she's written SQL queries and bug reports. Jake has great tech skills, but four jobs in two years is a red flag. Maya is great with customers, but she hasn't worked with databases yet. Can we make Olivia a job offer by Friday? Let's call her references first.
+
+@after s10 | Step 8 · Final speaking: the hiring meeting (5 min)
+You: Last task – the hiring meeting. I'm Tom and Karen. Present your decision in about one minute: who, why, and why not the others. Then I'll ask you some questions. Start with "I'd like to start with…"
+Pavlo: (I'd like to start with my decision. In my opinion, Olivia Chen is the best person for the job, because she has two years of experience in technical support and she can write SQL queries. On the other hand, Jake has great tech skills, but he has changed jobs four times. Maya is very good with customers, but she hasn't worked with databases. To sum up, I think we should hire Olivia.)
+You: Thank you. But why not Jake? His test task was the best.
+Pavlo: (Because this is a support job. Experience with customers is more important than coding. And he changes jobs very often.)
+You: Is Maya's customer experience important for this job?
+Pavlo: (Yes, it's important, but she needs SQL too. Maybe in one year she can apply again.)
+You: Do you think our AI tool is fair?
+Pavlo: (Not always. It can have a bias, so a person should check the CVs too.)
+You: Last question. Would you like an AI tool to screen your CV? Why or why not?
+Pavlo: (Yes, if it's fair – it's fast. / No, because my commercial experience is short and the AI can reject me.)
+You: Great answers, Pavlo. Look at the "Why we do this" box. Today you practised all the Unit 8 language in one real situation: you read CVs, you asked interview questions with "Have you ever" and "When did you", you answered as a candidate with your five support steps, and you explained a decision in Slack and in a meeting.
+You: You are looking for a junior role in IT, so now you know what the interviewer looks for – and your own answers become stronger.
+You: Please give yourself a score from 0 to 5 for today. … Thank you.
+You: On Thursday we'll review the whole Unit 8, and you'll talk about your year. I'll send you the homework in Telegram. Thank you for today, Pavlo – have a great day, and see you on Thursday!
+Pavlo: (Thank you! See you on Thursday. Bye!)
+@fill s8 | I explained my decision clearly. Next time I want to use more linking words: on the other hand, to sum up.
