@@ -22,7 +22,7 @@ build() { D=$1; C=$2
   U=audio/b1_u2; cp $U/p2-01.mp3 $D/lessons/2-2/all/audio/; cp $U/p2-02.mp3 $D/lessons/2-3/all/audio/; cp $U/2-01.mp3 $U/2-02.mp3 $U/2-03.mp3 $D/lessons/2-4/all/audio/; cp $U/2-04.mp3 $U/2-05.mp3 $D/lessons/2-5/all/audio/; cp $U/bw2-04.mp3 $D/lessons/W2/all/audio/
   python3 build_b1_4-2.py $D/lessons/4-2/all $C >/dev/null
   python3 build_b1_4-3.py $D/lessons/4-3/all $C >/dev/null
-  python3 build_b1_4-4.py $D/lessons/4-4/all $C >/dev/null
+  python3 build_b1_4-4.py $D/lessons/4-4/all $C >/dev/null; mkdir -p $D/lessons/4-4/audio; cp audio/b1_4-4/*.mp3 $D/lessons/4-4/audio/
   python3 build_b1_4-5.py $D/lessons/4-5 $C >/dev/null
   python3 build_vocab.py $D/vocab.html vocab_b1 B1 "$C" >/dev/null
   python3 build_glossary.py $D/glossary.html glossary_b1 ${L:-B1} "#e07a3f" "#fdf0e7" "#b85a24" >/dev/null
