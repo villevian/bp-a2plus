@@ -24,7 +24,7 @@ def script(sc):
 def video(f, label):
     return ('<div class="card" style="background:#f4f6ff;border-left:4px solid #5b5fc7;margin:10px 0">🎬 <b>%s</b><br>'
             '<video controls preload="metadata" playsinline poster="video/%s" style="width:100%%;max-width:720px;margin-top:8px;border-radius:10px;background:#faf8f5" src="video/%s"></video>'
-            '<div class="hint">Subtitles are in the video · speed: ⋮ → Playback speed.</div></div>') % (label, f.replace(".mp4", "_poster.png"), f)
+            '<div class="hint">Subtitles are in the video · speed: ⋮ → Playback speed.</div></div>') % (label, f.replace(".mp4", "_poster.png"), f + "?v=2")
 def qs(items): return "".join('<div class="row">%d %s</div>' % (i + 1, q) for i, q in enumerate(items))
 def v(*a):
     out = []
