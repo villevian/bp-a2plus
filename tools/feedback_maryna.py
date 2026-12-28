@@ -482,7 +482,7 @@ LESSONS.append({
  "checktip": "Before <i>there is / there are</i>, ask: <b>one</b> or <b>many</b>? And put the place <b>at the end</b>.",
  "rules": RULES28,
  "extra": [("Materials", "<ul>" + HW28B + "<li>📖 <a href='../lessons/2-3/all/book.html'>2.3 GearHub — our lesson page</a></li><li>📘 <a href='../lessons/2-3/all/grammar.html'>Grammar reference: there is / there are</a></li><li>📚 <a href='../vocab.html'>My vocabulary</a></li></ul>")],
- "next": "<b>Wednesday, 31 December, 10:00.</b> Before it: <a href='../lessons/2-3/all/hw-28.html'><b>homework after 28.12</b></a> and <a href='../lessons/2-3/all/hw.html'><b>Homework 2.3</b></a>, and send me a <b>voice message</b> in Telegram with <i>there is / there are</i>.",
+ "next": "<b>Wednesday, 30 December, 10:00.</b> Before it: <a href='../lessons/2-3/all/hw-28.html'><b>homework after 28.12</b></a> and <a href='../lessons/2-3/all/hw.html'><b>Homework 2.3</b></a>, and send me a <b>voice message</b> in Telegram with <i>there is / there are</i>.",
  "ua": {
  "datehuman": "28 грудня 2026", "focus": FOCUS28_UA,
  "lead": "Урок читання з великою кількістю нових бізнес-слів, і ти добре впоралася. Ти прочитала вголос усю сторінку FAQ GearHub і дві відповіді клієнтам і правильно їх переклала: <i>доставка безкоштовна в Європейському Союзі для замовлень 200 євро і вище</i>. Коли я закрила текст, ти все одно відповідала на мої питання повними англійськими реченнями: <i>Yes, you have 30 days to return your online purchase free of charge.</i> Ти сама впіймала свою помилку — <i>а, це change, а я читаю charge</i> — і ставила правильні питання: <i>що таке ways?</i>, <i>there — це як там?</i> А правило there is / there are ти навіть знайшла сама: <i>перекладати теж краще з кінця, так?</i>",
@@ -520,6 +520,6 @@ LESSONS.append({
  "checktip": "Перед <i>there is / there are</i> спитай себе: <b>одне</b> чи <b>багато</b>? І місце — <b>в кінець</b>.",
  "rules": RULES28_UA,
  "extra": [("Матеріали", "<ul>" + HW28B_UA + "<li>📖 <a href='../lessons/2-3/all/book.html'>2.3 GearHub — сторінка нашого уроку</a></li><li>📘 <a href='../lessons/2-3/all/grammar.html'>Граматика: there is / there are</a></li><li>📚 <a href='../vocab.html'>Мої слова</a></li></ul>")],
- "next": "<b>Середа, 31 грудня, 10:00.</b> До уроку: <a href='../lessons/2-3/all/hw-28.html'><b>домашка після 28.12</b></a> і <a href='../lessons/2-3/all/hw.html'><b>Homework 2.3</b></a>, і надішли мені <b>голосове</b> в Telegram з <i>there is / there are</i>."
+ "next": "<b>Середа, 30 грудня, 10:00.</b> До уроку: <a href='../lessons/2-3/all/hw-28.html'><b>домашка після 28.12</b></a> і <a href='../lessons/2-3/all/hw.html'><b>Homework 2.3</b></a>, і надішли мені <b>голосове</b> в Telegram з <i>there is / there are</i>."
  }
 })
