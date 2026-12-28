@@ -703,6 +703,7 @@ _RULES28 = {
   ("3. I've had it for a few days now", "<ul><li><b>Present perfect + for</b> — почалося в минулому й триває досі: <i>I've had it (the flu) for a few days now.</i> — уже кілька днів.</li><li>Не <i>I have it for a few days</i>.</li></ul>"),
   ("4. Слова з аудіо", "<ul><li><b>weak</b> (w-e-a-k) — слабкий ≠ <b>week</b> — тиждень · <b>tired</b> · <i>my muscles <b>ache</b></i> — болять м'язи</li><li><b>a cold</b> — застуда ≠ <b>the flu</b> — грип · <b>spread</b> it — рознести, заразити інших</li><li><b>sneeze</b> — чхати, <b>sore</b> eyes — запалені очі, <b>rub</b> them — терти, it makes them <b>worse</b> — гірше · <b>the chemist's</b> = аптека · <b>sunglasses</b> — сонячні окуляри</li><li><i>I always <b>get like this</b> at this time of year.</i> — я завжди така в цю пору року · <i>the fifth time in as many minutes</i> — п'ятий раз за п'ять хвилин</li></ul>")]}
 _L91 = "../lessons/outcomes-9-1/all/lesson.html"
+_HW28 = "../lessons/outcomes-9-1/all/hw-28.html"
 _LV28 = {"overall": 1.4, "label": "A2+",
    "skills": [("Speaking with people", 1.4, "A2+"), ("Vocabulary", 2, "B1"), ("Grammar accuracy", 1.2, "A2+"), ("Fluency", 1.3, "A2+"), ("Listening (native speed)", 1.2, "A2+")],
    "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Today was a listening lesson, so the level stays the same. You understood the main idea after the first listening, and almost everything with the script."}
@@ -736,8 +737,8 @@ LESSONS.append({
  "errors": _err28("en"),
  "checktip": "When you talk about another person, check the verb: <b>he / she → -s</b> (<i>she has, she takes</i>). And before a noun, ask: <b>first time → a</b>, <b>we know who → the</b>.",
  "rules": _RULES28["en"],
- "extra": [("Today's lesson", "<ul><li>📘 <a href='" + _L91 + "'>Lesson 9.1 Under the weather</a> — the audio and the script are under exercises 6 and 7</li></ul>")],
- "next": "<b>By Wednesday:</b><ol><li>Open <a href='" + _L91 + "'>lesson 9.1</a> and listen to both conversations once more. Then read the script under exercise 6.</li><li>Do exercise 7 again from memory: three words in each gap.</li><li>Write 3 reactions you liked: <i>You poor thing! · That sounds horrible. · Take it easy!</i></li></ol><b>Next lesson:</b> Wednesday, 30 December, at 18:00. We'll start with exercise 7 and the reactions again, and then practise giving advice: <i>should, ought to, why don't you</i>."
+ "extra": [("Homework and today's lesson", "<ul><li>📝 <a href='" + _HW28 + "'>Homework: listen, react, advise</a> — about 30 minutes</li><li>📘 <a href='" + _L91 + "'>Lesson 9.1 Under the weather</a> — the audio and the script are under exercises 6 and 7</li></ul>")],
+ "next": "<b>By Wednesday:</b> do the <a href='" + _HW28 + "'>homework</a>:<ol><li>Listen to both conversations again, then read the script.</li><li>Do exercise 7 again from memory: three words in each gap.</li><li>Repeat the words, the reactions (<i>You poor thing! · That sounds horrible. · Take it easy!</i>) and give advice with <i>should, ought to, why don't you</i>.</li><li>Correct your mistakes from Monday and reply to Jennifer in Slack.</li></ol><b>Next lesson:</b> Wednesday, 30 December, at 18:00. We'll start with exercise 7 and the reactions again, and then practise giving advice: <i>should, ought to, why don't you</i>."
  , "ua": {
  "datehuman": "28 грудня 2026",
  "title": "Listening 9.1: грип і алергія · реакції й поради",
@@ -769,7 +770,7 @@ LESSONS.append({
  "errors": _err28("ua"),
  "checktip": "Коли говорите про іншу людину, перевірте дієслово: <b>he / she → -s</b> (<i>she has, she takes</i>). А перед іменником спитайте себе: <b>уперше → a</b>, <b>знаємо, про кого → the</b>.",
  "rules": _RULES28["ua"],
- "extra": [("Сьогоднішній урок", "<ul><li>📘 <a href='" + _L91 + "'>Урок 9.1 Under the weather</a> — аудіо й скрипт під вправами 6 і 7</li></ul>")],
- "next": "<b>До середи:</b><ol><li>Відкрийте <a href='" + _L91 + "'>урок 9.1</a> і ще раз прослухайте обидві розмови. Потім прочитайте скрипт під вправою 6.</li><li>Зробіть ще раз вправу 7 з пам'яті: по три слова в кожен пропуск.</li><li>Запишіть 3 реакції, які сподобалися: <i>You poor thing! · That sounds horrible. · Take it easy!</i></li></ol><b>Наступний урок:</b> середа, 30 грудня, о 18:00. Почнемо з вправи 7 і реакцій, а далі потренуємося давати поради: <i>should, ought to, why don't you</i>."
+ "extra": [("Домашнє завдання й сьогоднішній урок", "<ul><li>📝 <a href='" + _HW28 + "'>Домашнє завдання: listen, react, advise</a> — приблизно 30 хвилин</li><li>📘 <a href='" + _L91 + "'>Урок 9.1 Under the weather</a> — аудіо й скрипт під вправами 6 і 7</li></ul>")],
+ "next": "<b>До середи:</b> виконайте <a href='" + _HW28 + "'>домашнє завдання</a>:<ol><li>Ще раз прослухайте обидві розмови, потім прочитайте скрипт.</li><li>Зробіть ще раз вправу 7 з пам'яті: по три слова в кожен пропуск.</li><li>Повторіть слова, реакції (<i>You poor thing! · That sounds horrible. · Take it easy!</i>) і дайте поради з <i>should, ought to, why don't you</i>.</li><li>Виправте свої помилки з понеділка й дайте відповідь Дженніфер у Slack.</li></ol><b>Наступний урок:</b> середа, 30 грудня, о 18:00. Почнемо з вправи 7 і реакцій, а далі потренуємося давати поради: <i>should, ought to, why don't you</i>."
  }
 })
