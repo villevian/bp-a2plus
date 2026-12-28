@@ -1,12 +1,12 @@
-@open | Before the lesson (read this first) · 60 minutes · Wed 30.12, 18:00
+@open | Before the lesson (read this first) · 60 minutes · Mon 28.12, 18:00
 Note: Plan: 1 Warm-up 5 min → 2 Ann's message 7 → 3 How sure? 10 → 4 Detective 9 → 5 Mark's mistakes 8 → 6 Mistake clinic 5 → 7 At work 6 → 8 Speaking 10.
-Note: Through-line: Mark (Ann's husband from 9.1) is ill. Today we guess WHY (must / might / can't have) and say what he SHOULD have done. On Friday (1.01) the same Mark story goes into the third conditional.
+Note: Through-line: Mark (Ann's husband from 9.1) is ill. Today we guess WHY (must / might / can't have) and say what he SHOULD have done. On Wednesday (30.12) the same Mark story goes into the third conditional.
 Note: Send her the lesson link at the start. Larysa speaks slowly (66 words/min) and switches to Ukrainian for grammar. Keep the rules short; make her say every sentence aloud in English.
 Note: Her typical slips: "might has", "maybe + might", 3rd form missing (forget instead of forgotten), "Yesterday I have…". Correct gently, ask her to repeat the whole sentence.
 @after s1 | 1 · Warm-up · 5 min (18:00–18:05)
 You: Hello, Larysa! How are you today?
 Larysa: (I'm fine, thank you. A bit tired.)
-You: Oh, you must be tired — it's the end of the year! How was your week? Did you have time to rest?
+You: Oh, you must be tired — it's the end of the year! How was your weekend? Did you have time to rest?
 Larysa: (Not really. I worked a lot. Clients call every day.)
 You: I see. What happened at work after the news about the fifth of January?
 Larysa: (Clients call and ask about the deferment. There are no new rules yet.)
@@ -73,7 +73,7 @@ You: Numbers 3 and 4 on your own.
 Larysa: (He shouldn't have gone to the office. He should have called the doctor earlier.)
 You: And number 5 is about Ann. Her friends waited for an hour! It was possible to tell them, but she didn't. We use could have — it's a soft criticism, like "Ти могла б сказати".
 Larysa: (She could have told them.)
-You: Do you remember from Saturday — "She could at least have waited until five"? Same idea.
+You: Do you remember from our last lesson — "She could at least have waited until five"? Same idea.
 Answers: 1 He shouldn't have walked for so long. · 2 He should have worn a warm hat. · 3 He shouldn't have gone to the office. · 4 He should have called the doctor earlier. · 5 She could have told them.
 @after e6 | 6 · Mistake clinic · 5 min (18:39–18:44)
 You: Now let's be teachers. These sentences have mistakes. Some of them are from our lessons. Read the sentence, find the mistake, and say the correct sentence. Then write it.
@@ -113,8 +113,8 @@ Note: If she stops, help with the first words only: "He must have…" — and wa
 You: Last question, about you. Your year 2026. One thing you should have done, one thing you shouldn't have done, and one thing you're glad you did.
 Larysa: (In 2026 I should have rested more. I shouldn't have worked on weekends. I'm glad I finished my professional course.)
 You: Thank you, Larysa! That was really good. Today you said a lot of sentences with have plus the third form. Please give yourself a mark from 0 to 5 at the bottom.
-You: On Friday we continue the story of Mark — with "If he hadn't walked in the park, he wouldn't have got ill". It's the third conditional. Happy New Year, and see you on Friday! Bye!
-Larysa: (Bye! Happy New Year!)
+You: On Wednesday we continue the story of Mark — with "If he hadn't walked in the park, he wouldn't have got ill". It's the third conditional. See you on Wednesday! Bye!
+Larysa: (Bye! See you on Wednesday!)
 @fill w7_1 | He might not have sent all the documents. He should have checked the list.
 @fill w7_2 | She can't have read the news. She should have asked me first.
 @fill w7_3 | He must have made a mistake in the bank app. He should have called me before he paid.

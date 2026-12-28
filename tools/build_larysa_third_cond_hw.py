@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Larysa · Homework after the 1.01 lesson (third conditional) — DRAFT made before the lesson, adjust after the recording.
+"""Larysa · Homework after the 30.12 lesson (third conditional) — DRAFT made before the lesson, adjust after the recording.
 Not on the dashboard until Vale assigns it. No audio. Usage: python3 build_larysa_third_cond_hw.py OUT_FILE [STUDENT_CODE]"""
 import sys
 from bp_page import page, fb, sel, inp, ta, ctl, SELF
@@ -77,6 +77,6 @@ S.append(("6", '<div class="bsec">★ Voice message</div>'
  + '<div style="margin-top:20px">%s</div>' % (SELF % "Я можу уявити інше минуле: If + had + 3-тя форма, … would / might have + 3-тя форма. Наскільки впевнено?")))
 
 SK = {"c1": "grammar:Third conditional", "f2": "grammar:Third conditional", "j3": "grammar:Third conditional", "e4": "grammar:Third conditional"}
-html = page("1.01", "If only…", "HOMEWORK", "Я можу уявити інше минуле й пояснити, що було б інакше: If + had + 3-тя форма, … would / might have + 3-тя форма.",
-            "Larysa · Third conditional · Homework 1.01", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=why_js(WHY, HINT), skills=SK)
+html = page("30.12", "If only…", "HOMEWORK", "Я можу уявити інше минуле й пояснити, що було б інакше: If + had + 3-тя форма, … would / might have + 3-тя форма.",
+            "Larysa · Third conditional · Homework 30.12", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=why_js(WHY, HINT), skills=SK)
 open(OUT, "w").write(html); print("ok", OUT, len(K), "keys")

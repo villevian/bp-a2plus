@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Larysa · Homework after the 30.12 lesson (modals in the past), due before Fri 1.01.
+"""Larysa · Homework after the 28.12 lesson (modals in the past), due before Wed 30.12.
 Recall → transform → should have → mistakes (why UA+EN) → Slack reply to a colleague → voice message. No audio.
 Usage: python3 build_larysa_past_modals_hw.py OUT_FILE [STUDENT_CODE]"""
 import sys
@@ -79,6 +79,6 @@ S.append(("6", '<div class="bsec">★ Voice message</div>'
  + '<div style="margin-top:20px">%s</div>' % (SELF % "Я можу припустити, що сталося, і сказати, що варто було зробити інакше. Наскільки впевнено?")))
 
 SK = {"c1": "grammar:Modals in the past", "t2": "grammar:Modals in the past", "r3": "grammar:Modals in the past", "e4": "grammar:Modals in the past"}
-html = page("30.12", "Guesses and regrets", "HOMEWORK", "Я можу припустити, що сталося (must / might / can't have), і сказати, що варто було зробити інакше (should have).",
-            "Larysa · Modals in the past · Homework 30.12", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=why_js(WHY, HINT), skills=SK)
+html = page("28.12", "Guesses and regrets", "HOMEWORK", "Я можу припустити, що сталося (must / might / can't have), і сказати, що варто було зробити інакше (should have).",
+            "Larysa · Modals in the past · Homework 28.12", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=why_js(WHY, HINT), skills=SK)
 open(OUT, "w").write(html); print("ok", OUT, len(K), "keys")

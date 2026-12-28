@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Larysa · Lesson Fri 1.01.2027 · Third conditional (agreed 26.12: modals in the past + 3rd conditional).
-Through-line continues: Mark's terrible week (30.12: what might have happened / should have) → today: If he hadn't…, he wouldn't have…
+"""Larysa · Lesson Wed 30.12.2026 (moved from 1.01) · Third conditional (agreed 26.12: modals in the past + 3rd conditional).
+Through-line continues: Mark's terrible week (28.12: what might have happened / should have) → today: If he hadn't…, he wouldn't have…
 No audio (reading story), so nothing depends on AI Studio. Usage: python3 build_larysa_third_cond.py OUT_FILE [STUDENT_CODE]"""
 import sys
 from bp_page import page, fb, sel, inp, ta, ctl, SELF
@@ -13,14 +13,14 @@ VOC = [("Third conditional", ["If + had (not) + 3rd form, … would (not) have +
        ("New Year", ["a New Year's resolution — новорічна обіцянка собі", "look back on — озиратися назад", "I'm glad I… — я радий / рада, що…"])]
 
 # 1 WARM-UP
-S.append(("1", '<div class="bsec">Happy New Year! <span class="sub">warm-up</span></div>'
+S.append(("1", '<div class="bsec">Almost New Year! <span class="sub">warm-up</span></div>'
  '<p class="ins"><b class="x">1</b>Talk with your teacher. <span class="ua">Поговоріть з викладачкою — спершу все речення англійською.</span></p>'
- '<ol class="qs"><li>How did you celebrate New Year? What did you eat?</li><li>Looking back on 2026: what was the best thing that happened?</li><li>Do you have a New Year\'s resolution for 2027?</li></ol>'
+ '<ol class="qs"><li>Are you ready for New Year? What are your plans for tomorrow night?</li><li>Looking back on 2026: what was the best thing that happened?</li><li>Do you have a New Year\'s resolution for 2027?</li></ol>'
  + ta("w1", "My notes (optional)", 60)))
 
 # 2 QUICK REVIEW — past modals (30.12)
-R2 = [("Everybody is very tired on 1 January. They <b>___</b> gone to bed very late. (I'm sure)", "must have", "Є доказ — усі втомлені → must have."),
-      ("Your friend didn't answer your New Year message. She <b>___</b> been asleep. (maybe)", "might have", "Можливо → might have."),
+R2 = [("Everybody at the office is very tired this morning. They <b>___</b> gone to bed very late. (I'm sure)", "must have", "Є доказ — усі втомлені → must have."),
+      ("Your friend didn't answer your message last night. She <b>___</b> been asleep. (maybe)", "might have", "Можливо → might have."),
       ("Tom says he cooked all the dishes himself. He <b>___</b> — he can't cook at all! (I'm sure he didn't)", "can't have done it", "Точно ні → can't have."),
       ("I ate too much last night. I <b>___</b> eaten the third piece of cake. (bad idea)", "shouldn't have", "Зробила, але не варто було → shouldn't have."),
       ("I didn't buy tickets for the concert, and now they're sold out. I <b>___</b> bought them in November. (good idea, but I didn't)", "should have", "Варто було, але не зробила → should have.")]
@@ -29,8 +29,8 @@ for i, (t, a, w) in enumerate(R2, 1):
     k = "r2_%d" % i; K[k] = [a] + (["may have", "could have"] if a == "might have" else []); HINT[k] = "Sure / maybe / sure it didn't / good idea / bad idea?"; WHY[k] = w
     opts = ["must have", "might have", "can't have done it", "should have", "shouldn't have"]
     rows += '<div class="row">%d. %s%s</div>' % (i, t.replace("<b>___</b>", sel(k, opts, 170)), fb(k))
-S.append(("2", '<div class="bsec">Remember Wednesday? <span class="sub">must / might / can\'t / should have</span></div>'
- '<p class="ins"><b class="x">2</b>Quick review. Choose the right form. <span class="ua">Швидке повторення з середи.</span></p>' + rows + ctl("r2")))
+S.append(("2", '<div class="bsec">Remember Monday? <span class="sub">must / might / can\'t / should have</span></div>'
+ '<p class="ins"><b class="x">2</b>Quick review. Choose the right form. <span class="ua">Швидке повторення з понеділка.</span></p>' + rows + ctl("r2")))
 
 # 3 STORY — reading
 STORY = ("<b>Mark's terrible week</b><br>Last Sunday was a beautiful but freezing day. Ann wanted to stay at home, but Mark said, “Let's go for a walk!” "
@@ -120,7 +120,7 @@ S.append(("7", '<div class="bsec">Real life <span class="sub">work and your year
 
 # 8 SPEAKING
 S.append(("8", '<div class="bsec">★ Speaking <span class="sub">Sliding doors · 2026</span></div>'
- + TARGET("the third conditional (<i>If I hadn\'t…, I wouldn\'t have…</i>) together with <i>should have / might have</i> from Wednesday.",
+ + TARGET("the third conditional (<i>If I hadn\'t…, I wouldn\'t have…</i>) together with <i>should have / might have</i> from Monday.",
           "we use it to talk about regrets, lucky moments and the reasons for problems — with friends, in the family and with clients (“If you had sent the documents on time, …”).",
           "you can look back on the year and explain how one thing led to another, in English, in long sentences.",
           "I can imagine a different past with If + had + 3rd form · I can say what would or might have happened · I can tell a short chain story.")
@@ -133,6 +133,6 @@ S.append(("8", '<div class="bsec">★ Speaking <span class="sub">Sliding doors �
  + '<div style="margin-top:20px">%s</div>' % (SELF % "Я можу уявити інше минуле: If + had + 3-тя форма, … would / might have + 3-тя форма. Наскільки впевнено?")))
 
 SK = {"r2": "grammar:Modals in the past", "t3": "reading", "c4": "grammar:Third conditional", "b5": "grammar:Third conditional", "e6": "grammar:Third conditional"}
-html = page("1.01", "If he hadn't gone…", "LESSON", "Я можу уявити інше минуле й пояснити, що сталося б інакше: If + had + 3-тя форма, … would / might have + 3-тя форма.",
-            "Larysa · Third conditional · Lesson 1.01", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=why_js(WHY, HINT), skills=SK)
+html = page("30.12", "If he hadn't gone…", "LESSON", "Я можу уявити інше минуле й пояснити, що сталося б інакше: If + had + 3-тя форма, … would / might have + 3-тя форма.",
+            "Larysa · Third conditional · Lesson 30.12", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=why_js(WHY, HINT), skills=SK)
 open(OUT, "w").write(html); print("ok", OUT, len(K), "keys")

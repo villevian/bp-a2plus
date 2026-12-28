@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Larysa · Lesson Wed 30.12.2026 · Modals in the past (agreed at the end of the 26.12 lesson).
-Through-line: Mark (Ann's husband from 9.1 'Under the weather') — 30.12 what might have happened / what he should have done,
-1.01 if he hadn't…, he wouldn't have… (third conditional). Real audio only: Ann's voice message from 9.1 hw2 (already in the cabinet).
+"""Larysa · Lesson Mon 28.12.2026 (moved from 30.12 when Vale added a Monday lesson) · Modals in the past (agreed at the end of the 26.12 lesson).
+Through-line: Mark (Ann's husband from 9.1 'Under the weather') — 28.12 what might have happened / what he should have done,
+30.12 if he hadn't…, he wouldn't have… (third conditional). Real audio only: Ann's voice message from 9.1 hw2 (already in the cabinet).
 Usage: python3 build_larysa_past_modals.py OUT_FILE [STUDENT_CODE]"""
 import sys
 from bp_page import page, fb, sel, inp, ta, ctl, SELF
@@ -16,7 +16,7 @@ VOC = [("How sure am I?", ["must have + 3rd form = I'm sure it happened", "might
 # 1 WARM-UP
 S.append(("1", '<div class="bsec">Warm-up <span class="sub">your week</span></div>'
  '<p class="ins"><b class="x">1</b>Talk with your teacher. Short answers are OK — say the whole sentence in English first. <span class="ua">Поговоріть з викладачкою. Спершу все речення англійською, навіть з пропущеним словом.</span></p>'
- '<ol class="qs"><li>How was your week? Did you have time to rest?</li><li>What happened at work after the news about 5 January?</li><li>Did anything go wrong this week? What happened?</li></ol>'
+ '<ol class="qs"><li>How was your weekend? Did you have time to rest?</li><li>What happened at work after the news about 5 January?</li><li>Did anything go wrong this week? What happened?</li></ol>'
  + ta("w1", "My notes (optional)", 60)))
 
 # 2 REMEMBER MARK — real audio from 9.1 hw2
@@ -132,6 +132,6 @@ S.append(("8", '<div class="bsec">★ Speaking <span class="sub">What happened?<
  + '<div style="margin-top:20px">%s</div>' % (SELF % "Я можу припустити, що сталося (must / might / can't have…), і сказати, що варто було зробити інакше (should have…). Наскільки впевнено?")))
 
 SK = {"r2": "listening", "s3": "grammar:Modals in the past", "d4": "grammar:Modals in the past", "m5": "grammar:Modals in the past", "e6": "grammar:Modals in the past"}
-html = page("30.12", "What might have happened?", "LESSON", "Я можу припустити, що сталося в минулому (must / might / can't have + 3-тя форма), і сказати, що варто було зробити інакше (should / shouldn't have).",
-            "Larysa · Modals in the past · Lesson 30.12", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=why_js(WHY, HINT), skills=SK)
+html = page("28.12", "What might have happened?", "LESSON", "Я можу припустити, що сталося в минулому (must / might / can't have + 3-тя форма), і сказати, що варто було зробити інакше (should / shouldn't have).",
+            "Larysa · Modals in the past · Lesson 28.12", CODE, S, K, VOC, acc="#3fa9ad", acc2="#e6f4f4", dark="#2b8185", grad2="#5cc1c4", footer="", extra_js=why_js(WHY, HINT), skills=SK)
 open(OUT, "w").write(html); print("ok", OUT, len(K), "keys")

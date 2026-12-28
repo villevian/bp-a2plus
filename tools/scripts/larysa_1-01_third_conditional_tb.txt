@@ -1,28 +1,28 @@
-@open | Before the lesson (read this first) · 60 minutes · Fri 1.01, 18:00
+@open | Before the lesson (read this first) · 60 minutes · Wed 30.12, 18:00
 Note: Plan: 1 Warm-up 5 min → 2 Review 5 → 3 Story 8 → 4 How does it work? 8 → 5 The chain 10 → 6 Mistake clinic 6 → 7 Real life 6 → 8 Speaking 12.
-Note: Through-line: Mark's terrible week. On Wednesday we guessed why he got ill and said what he should have done. Today: "If he hadn't…, he wouldn't have…".
+Note: Through-line: Mark's terrible week. On Monday we guessed why he got ill and said what he should have done. Today: "If he hadn't…, he wouldn't have…".
 Note: The key idea for her: the third conditional says the OPPOSITE of what really happened. Ask "Did it really happen?" after every sentence — this is how she understands it without translating.
 Note: Her typical slips: "would" in the if-part, past simple instead of had + 3rd form, missing 3rd form after would have. Correct gently and ask her to say the whole sentence again.
 @after s1 | 1 · Warm-up · 5 min (18:00–18:05)
-You: Hello, Larysa! Happy New Year! How are you today?
-Larysa: (Happy New Year! I'm fine, a little tired.)
-You: You must be tired — it was a long night! How did you celebrate New Year? What did you eat?
-Larysa: (Free answer — e.g. We celebrated at home with my family. We ate salads and a cake.)
+You: Hello, Larysa! How are you today?
+Larysa: (I'm fine, a little tired.)
+You: You must be tired — it's the last week of the year! Are you ready for New Year? What are your plans for tomorrow night?
+Larysa: (Free answer — e.g. We're going to celebrate at home with my family. I'm going to make salads.)
 You: Lovely. Looking back on 2026 — what was the best thing that happened?
 Larysa: (Free answer — e.g. I finished my professional course.)
 You: That's great! And do you have a New Year's resolution for 2027? A promise to yourself?
 Larysa: (Free answer — e.g. I want to speak English more. I want to rest more.)
-Note: If she makes a past simple mistake ("Yesterday we celebrate"), repeat correctly: "Yesterday you celebrated…" and let her repeat.
-You: Thank you! Today we finish Mark's story. But first — a quick review of Wednesday. Open step 2.
-@after r2 | 2 · Remember Wednesday? · 5 min (18:05–18:10)
-You: Five sentences about New Year's Eve. Choose the right form. Read each sentence aloud.
+Note: If she uses will for a plan ("I will celebrate at home"), repeat it as a plan: "So you're going to celebrate at home" and let her repeat.
+You: Thank you! Today we finish Mark's story. But first — a quick review of Monday. Open step 2.
+@after r2 | 2 · Remember Monday? · 5 min (18:05–18:10)
+You: Five sentences. Choose the right form. Read each sentence aloud.
 Larysa: (1 They must have gone to bed very late. 2 She might have been asleep…)
 You: Number 3. Tom says he cooked all the dishes himself, but he can't cook at all. Are you sure he didn't do it?
 Larysa: (Yes. He can't have done it.)
 You: And 4 and 5 — a bad idea and a good idea.
 Larysa: (I shouldn't have eaten the third piece of cake. I should have bought them in November.)
 Answers: 1 must have · 2 might have (may / could have also OK) · 3 can't have done it · 4 shouldn't have · 5 should have
-You: Perfect. You remember everything from Wednesday!
+You: Perfect. You remember everything from Monday!
 @after t3 | 3 · Mark's terrible week · 8 min (18:10–18:18)
 You: Now let's read the end of Mark's story. First, read fast to the end. Don't stop at new words. Then answer True or False.
 Note: Give her 2–3 minutes for reading. If she asks about words: "finally" = нарешті, "miss a deadline" = не встигнути до терміну, "none of this" = нічого з цього.
@@ -107,8 +107,8 @@ Note: If she stops, give only the start: "If you hadn't stayed late…" and wait
 You: Brilliant! Now your 2026. About one minute. Three moments: a lucky moment — If I hadn't…, I wouldn't have…; a regret — If I had…, I would have…; and a guess — If…, I might have…
 Larysa: (Free answer — e.g. If I hadn't done the course, I wouldn't have got new knowledge. If I had rested more, I would have felt better. If I had started English earlier, I might have passed a B1 exam.)
 You: Wonderful, Larysa. These are long, difficult sentences, and you made them! Please give yourself a mark from 0 to 5 at the bottom.
-You: Next time we'll practise these forms in conversation, so they become automatic. Have a wonderful start to the year — see you next week! Bye!
-Larysa: (Bye! Thank you!)
+You: On Friday we'll practise all these forms in conversation, so they become automatic. Happy New Year — see you on Friday! Bye!
+Larysa: (Bye! Happy New Year!)
 @fill w7_1 | If the government had adopted the new rules earlier, my clients wouldn't have called me every day.
 @fill w7_2 | If the internet had worked, we would have finished the listening.
 @fill w7_3 | If I hadn't done the professional course, I wouldn't have understood the new rules so well.
