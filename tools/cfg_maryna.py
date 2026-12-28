@@ -7,3 +7,7 @@ SHOW_ALL = True
 ASSIGNED["2.1"]["pages"] = ASSIGNED["2.1"]["pages"] + ["grammar"]
 ASSIGNED["2.2"]["pages"] = ASSIGNED["2.2"]["pages"] + ["grammar", "pron"]
 ASSIGNED["2.3"]["pages"] = ASSIGNED["2.3"]["pages"] + ["book", "book-classic", "hw", "grammar", "pron"]
+
+# 28.12: homework after the 28.12 lesson first in 2.2
+ASSIGNED["2.2"]["pages"] = ["hw-28"] + ASSIGNED["2.2"]["pages"]
+PAGE_NAMES = {"hw-28": "Homework after 28.12", "lesson-28": "Lesson 28.12", "prep-28": "Get ready for 28.12"}
