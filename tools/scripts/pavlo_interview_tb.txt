@@ -1,0 +1,182 @@
+@open | Before you start · plan for 60 minutes
+Note: Time plan: Warm-up 3 min · 1 Lead-in 4 · 2A Phrases in context 7 · 2B From memory 3 · 3 Upgrade your answer 5 · 4 Buying time 4 · 5 Tricky questions 7 · 6 Questions to the interviewer 4 · 7 Prepare 7 · 8 Mock interview 13 · Goodbye 3.
+Note: Goal: real job-interview English for ANY IT company, not only support or C#. New phrases + tricky questions (weakness, leaving a job, CV gap, salary, five years) + buying time + questions for the interviewer.
+Note: You read the blue boxes word for word. Pavlo's expected answers are in brackets. Green = correct answers already filled in. No audio in this lesson.
+Note: If time is short, check 2B and Step 3 quickly, but always do Step 5 and Step 8 (the mock interview).
+Note: Pavlo is on "ви" in Ukrainian. If you switch to Ukrainian, use "ви".
+You: Hello Pavlo! How are you today?
+Pavlo: (Hello! I'm fine, thank you. And you?)
+You: I'm good, thanks. Did you have a nice weekend?
+Pavlo: (Yes, it was good / quiet. I worked on my project.)
+You: Great. Today is a special lesson. You're preparing for real job interviews, so today we learn phrases that work in any IT interview – not only for support or C# jobs. At the end we'll do a full mock interview. Ready?
+Pavlo: (Yes, I'm ready.)
+
+@after l1 | Step 1 · Lead-in (4 min)
+You: Think about your next real interview in English. Which question are you most afraid of?
+Pavlo: ("What are your salary expectations?" / "What is your weakness?" / "Tell me about yourself.")
+You: Why that one?
+Pavlo: (Because I don't know what to say. / Because I'm afraid to say a wrong number.)
+You: And what do you usually do when you don't know what to say?
+Pavlo: (I stop and say "uh…". / I answer very short.)
+You: Very honest, thank you. Now look at number 3. "I like coding" or "I'm passionate about building things people actually use." Which sounds better in an interview?
+Pavlo: (The second one. It sounds more professional and more interesting.)
+You: Exactly. Today you'll get about twenty phrases like that, and a plan for every difficult question.
+@fill l1 | The question I'm most afraid of is "What are your salary expectations?" because I don't want to say a wrong number. When I don't know what to say, I usually stop and say "uh".
+
+@after s2 | Step 2A · Phrases in context (7 min)
+You: These are answers from real IT interviews. Read each one. Don't translate yet – what does the phrase in bold mean? Tell me in simple English.
+You: Number 1. "I'm passionate about building products that people actually use."
+Pavlo: (I love doing it. It gives me energy.)
+You: Exactly. What are you passionate about?
+Pavlo: (I'm passionate about building web apps. / about solving problems.)
+You: Number 2. "I'm a quick learner. I picked up React in about two months."
+Pavlo: (I learn new things fast.)
+You: And "picked up React"?
+Pavlo: (Learned React, without a long course.)
+You: Number 3. "I take ownership of it from start to finish."
+Pavlo: (It's my task, I'm responsible, I finish it.)
+You: Number 4. "I thrive in teams where people share ideas."
+Pavlo: (I work very well in teams like that.)
+You: Number 5. "What I bring to the table is a mix of support and coding experience."
+Pavlo: (What I can give the company, my value.)
+You: Number 6. "I'm keen to grow as a full-stack developer."
+Pavlo: (I really want to grow.)
+You: Number 7. "I'm a good fit for this role."
+Pavlo: (I'm the right person for this job.)
+You: Number 8. "My career goal is to lead a small team in five years."
+Pavlo: (What I want to achieve in my career.)
+You: Number 9. "My salary expectations are in the range of … to …"
+Pavlo: (How much money I want – between one number and another number.)
+You: And number 10. "Presenting the demo meant stepping out of my comfort zone."
+Pavlo: (Doing something new and difficult, not comfortable.)
+You: Excellent. Open "Check" under each sentence – were you right?
+Note: If he can't guess, point to the context: "picked up React in two months" → fast; "from start to finish" → responsible; "share ideas" → good teams.
+@fill c2_0 | I love doing it, it gives me energy
+@fill c2_1 | a person who learns new things fast
+@fill c2_2 | I'm responsible for it and I finish it
+@fill c2_3 | I work very well in this kind of team
+@fill c2_4 | the value / skills I give the company
+@fill c2_5 | I really want to
+@fill c2_6 | the right person for this job
+@fill c2_7 | what I want to achieve in my career
+@fill c2_8 | how much money I want, between X and Y
+@fill c2_9 | do something new and difficult
+
+@after v2 | Step 2B · From memory (3 min)
+You: Now don't look at 2A. Complete the phrases from memory. One word in each gap.
+You: Let's check. Read the full sentences, please.
+Pavlo: (I'm passionate about building useful products. I'm a quick learner. I take ownership of my tasks. I thrive in teams where people share ideas. What I bring to the table is support and coding experience. I'm keen to grow as a full-stack developer. I think I'm a good fit for this role. My salary expectations are in the range of … to … It meant stepping out of my comfort zone.)
+Answers: 1 about · 2 learner · 3 ownership · 4 thrive · 5 table · 6 keen · 7 fit · 8 range · 9 zone
+You: Perfect. Watch the small words: passionate ABOUT, keen TO, thrive IN, a good fit FOR.
+
+@after u3 | Step 3 · Upgrade your answer (5 min)
+You: These answers are correct, but very simple. Choose the stronger interview version.
+You: Number 1 – "I like working with people."
+Pavlo: (I enjoy collaborating with different teams.)
+You: Number 2 – "I learn fast."
+Pavlo: (I'm a quick learner – for example, I picked up TypeScript in a month.)
+You: Why is that better?
+Pavlo: (Because it has an example.)
+You: Exactly – phrase plus example. Numbers 3 and 4?
+Pavlo: (I'm keen to join a product company where I can grow. I take ownership of my tasks and see them through.)
+You: "See them through" – what does it mean?
+Pavlo: (Finish them completely.)
+You: Numbers 5 and 6?
+Pavlo: (I believe I'm a good fit for this role because… It was a chance to step out of my comfort zone, and it went well.)
+Answers: 1 I enjoy collaborating with different teams. · 2 I'm a quick learner – for example, I picked up TypeScript in a month. · 3 I'm keen to join a product company where I can grow. · 4 I take ownership of my tasks and see them through. · 5 I believe I'm a good fit for this role because … · 6 It was a chance to step out of my comfort zone, and it went well.
+You: Now you: upgrade this – "I'm good at problems."
+Pavlo: (I'm a strong problem solver. For example, at my last job I found the cause of difficult bugs in the logs.)
+
+@after b4 | Step 4 · When you need time (4 min)
+You: Sometimes you don't know what to say. Silence or "uh… uh…" sounds unsure. These phrases give you time and sound confident. Complete them with the words in the box.
+You: Let's check.
+Pavlo: (That's a great question. Let me think about that for a second. Could you rephrase the question, please? Just to make sure I understand – do you mean…? Off the top of my head, I'd say… I haven't worked with that yet, but I'm keen to learn it. Let me give you an example.)
+Answers: 1 question · 2 rephrase · 3 understand · 4 head · 5 keen · 6 example
+You: Let's practise. I ask a strange question, you use a phrase. "Have you ever worked with Kubernetes in production?"
+Pavlo: (I haven't worked with it in production yet, but I've read about it and I'm keen to learn it.)
+You: "What's the most important thing in software development?"
+Pavlo: (That's a great question. Let me think about that for a second. I'd say … communication / clean code.)
+You: Great – no panic, a phrase, then an answer.
+
+@after t5 | Step 5 · Tricky questions (7 min)
+You: Now the questions people are afraid of. Choose the best answer to each one.
+You: Number 1 – "What's your biggest weakness?" Which answer?
+Pavlo: (Sometimes I spend too long on details, so now I set time limits for each task.)
+You: Why not "I don't have any weaknesses"?
+Pavlo: (Because nobody believes it. It's better to be honest and say what you do about it.)
+You: Number 2 – "Why did you leave your last job?"
+Pavlo: (I wanted to move from support into development, so I took a course and started building my own projects.)
+You: Rule: never say bad things about your old company. Talk about growth. Number 3 – a gap in your CV.
+Pavlo: (I focused on upskilling: I completed a C# course and built three projects.)
+You: Number 4 – salary.
+Pavlo: (Based on my research, I'm looking for something in the range of … to …, but I'm open to discussing it.)
+You: Very important: give a range, not one number, and add "I'm open to discussing it." And number 5 – five years.
+Pavlo: (I see myself as a strong full-stack developer, maybe mentoring juniors.)
+Answers: 1 honest weakness + what you do about it · 2 move into development, a course, own projects · 3 upskilling: a course and three projects · 4 a range + open to discussing it · 5 a strong full-stack developer, mentoring juniors
+You: Now your own answer. Pavlo, what's YOUR biggest weakness? Use "Sometimes I…, so now I…"
+Pavlo: (Sometimes I speak slowly in English, so now I practise every week and prepare key phrases.)
+You: Excellent – honest, and it shows you work on it.
+
+@after q6 | Step 6A · Questions to the interviewer (2 min)
+You: At the end of every interview they ask: "Do you have any questions for us?" Never say "No". Which questions are good to ask?
+Pavlo: (1 to 4 are good. 5 and 6 are better not.)
+You: Why not number 5?
+Pavlo: (Because it's only about money, and it sounds strange in the first interview.)
+Answers: 1–4 Good to ask · 5–6 Better not
+
+@after s7 | Step 6B · Your two questions (2 min)
+You: Write two questions you want to ask in your next interview.
+Pavlo: (What does a typical day look like for this role? What technologies is the team using right now?)
+You: Great. Keep them – you'll ask them in the mock interview.
+@fill w6a | What does a typical day look like for this role?
+@fill w6b | What technologies is the team using right now?
+
+@after s8 | Step 7 · Prepare your answers (7 min)
+You: Now prepare. For each question write key words only – not full sentences – and use at least one new phrase in each answer. You have five minutes.
+Note: Let him work. Walk through quickly at the end: ask which phrase he chose for each question. Don't correct grammar now.
+You: Which phrase did you choose for "Tell me about yourself"?
+Pavlo: (I'm passionate about building web apps.)
+You: And for "Why do you want to work for us"?
+Pavlo: (I'm keen to join a product company… I think I'm a good fit because…)
+@fill p7_0 | C# / .NET dev · support at Devart · passionate about building useful apps · now: full-stack project
+@fill p7_1 | quick learner (React in 2 months) · take ownership · strong problem solver
+@fill p7_2 | product company · keen to grow · good fit: understand users + code
+@fill p7_3 | first demo for a client / first big project alone · comfort zone · went well
+@fill p7_4 | sometimes slow in English → practise every week, key phrases
+@fill p7_5 | research · in the range of … to … · open to discussing it
+
+@after s9 | Step 8 · Final speaking: mock interview (13 min)
+You: Now the mock interview. I'm the interviewer at a product company. It's a video call. Answer each question with a new phrase and an example. If you need time, use a phrase from Exercise 4. Look at your key words, but don't read. Ready?
+Pavlo: (Yes, I'm ready.)
+You: Hi Pavlo, thanks for joining the call. Can you hear me well?
+Pavlo: (Hi! Yes, I can hear you well. Thank you for inviting me.)
+You: Great. Let's start. Tell me about yourself.
+Pavlo: (I'm a C# and .NET developer. I'm passionate about building apps that people actually use. Most recently I worked at Devart in technical support, where I worked with databases and SQL every day. Since then I've completed a C# course and now I'm building a full-stack project with React.)
+You: What can you bring to the table?
+Pavlo: (What I bring to the table is a mix of support and coding experience. I understand users' problems and I can fix them in code.)
+You: Why do you want to work for us?
+Pavlo: (I'm keen to join a product company where I can grow. I like your product, and I think I'm a good fit because I understand both users and code.)
+You: Tell me about a time you stepped out of your comfort zone.
+Pavlo: (When I started my first full-stack project, I had never used React. It meant stepping out of my comfort zone, but I'm a quick learner and I picked it up in two months.)
+You: What's your biggest weakness?
+Pavlo: (Sometimes I speak slowly in English, so now I practise every week.)
+You: Why did you leave your last job?
+Pavlo: (I wanted to move from support into development, so I took a course and started building my own projects.)
+You: Where do you see yourself in five years?
+Pavlo: (I see myself as a strong full-stack developer, maybe mentoring juniors.)
+You: What are your salary expectations?
+Pavlo: (Based on my research, I'm looking for something in the range of … to …, but I'm open to discussing it.)
+You: Thank you. Do you have any questions for us?
+Pavlo: (Yes, two questions. What does a typical day look like for this role? And what technologies is the team using right now?)
+You: Good questions. You'd work with C#, .NET and React, and we have a short stand-up every morning. We'll get back to you by Friday.
+Pavlo: (Thank you for your time. What are the next steps?)
+You: Our HR manager will send you a short test task. Thank you, Pavlo, have a nice day!
+Pavlo: (Thank you! Have a nice day!)
+You: OK, we're out of the role-play. That was a really strong interview. Tell me: which new phrases did you use?
+Pavlo: (passionate about, bring to the table, keen to, a good fit, comfort zone, in the range of.)
+Note: Feedback: quote TWO of his best sentences (with a new phrase + example) and give ONE thing to practise (one pattern only). Don't mark down for small grammar slips.
+You: Look at the "Why we do this" box. Today you practised ready-made phrases for any IT interview: talking about yourself and your strengths, why this company, tricky questions, buying time, and your questions for the interviewer. You take away about twenty phrases, your own answers to nine typical questions, and two questions for the interviewer.
+You: Please give yourself a score from 0 to 5 for today. … Thank you.
+You: For homework, record your answers to three questions as a voice message and send it to me in Telegram. I'll send you the details. Thank you for today, Pavlo – see you on Thursday!
+Pavlo: (Thank you! See you on Thursday. Bye!)
+@fill f8 | I used: passionate about, bring to the table, keen to, comfort zone, in the range of. Next time: off the top of my head.
