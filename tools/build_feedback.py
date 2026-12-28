@@ -55,6 +55,17 @@ pre.pr{white-space:pre-wrap;background:#f7f9fd;border:1px solid #e6e9f1;border-r
 nav.top{display:flex;justify-content:space-between;margin:0 0 12px}nav.top a{color:#4a78e0;font-weight:700;text-decoration:none;padding:10px 4px;min-height:44px}
 footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 """
+# level scale: "You"/"Goal" labels on separate rows, clamped inside the scale (no overlap)
+PINFIX_CSS = r"""/* level scale: "You" and "Goal" labels on separate rows, kept inside the scale */
+.scale:has(> .pin){margin-top:66px}
+.pin{top:auto;bottom:6px;line-height:1.25;text-align:center;transform:translateX(calc(-50% + var(--dx,0px)))}
+.pin:after{transform:translateX(calc(-1 * var(--dx,0px)))}
+.pin.now{z-index:3}.pin.goal{z-index:2}.pin.goal:after{height:44px}
+.pin.now .pt{background:#fff;padding:1px 5px;border-radius:6px;box-shadow:0 0 0 2px #fff}
+.pin.wrap{white-space:normal}"""
+CSS += PINFIX_CSS
+PINFIX_JS = r"""<script id="pinfix-js">(function(){function fit(s){var sr=s.getBoundingClientRect();if(!sr.width)return;var up=0;s.querySelectorAll('.pin').forEach(function(p){if(!p.querySelector('.pt')){var t=document.createElement('span');t.className='pt';while(p.firstChild)t.appendChild(p.firstChild);p.appendChild(t);}p.style.setProperty('--dx','0px');p.classList.remove('wrap');p.style.width='';var r=p.getBoundingClientRect(),room=sr.width+12;if(r.width>room){p.classList.add('wrap');p.style.width=room+'px';r=p.getBoundingClientRect();}var dx=0,lo=sr.left-6,hi=sr.right+6;if(r.left<lo)dx=lo-r.left;else if(r.right>hi)dx=hi-r.right;p.style.setProperty('--dx',Math.round(dx)+'px');up=Math.max(up,sr.top-r.top);});s.style.marginTop=Math.max(40,Math.ceil(up)+10)+'px';}function all(){S().forEach(fit);}function S(){return Array.prototype.filter.call(document.querySelectorAll('.scale'),function(s){return s.querySelector('.pin');});}if(window.ResizeObserver){var ro=new ResizeObserver(function(es){es.forEach(function(e){fit(e.target);});});S().forEach(function(s){ro.observe(s);});}window.addEventListener('resize',all);window.addEventListener('load',all);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(all);all();})();</script>"""
+
 
 def lvpos(v):  # 0..6 -> %
     return v / (len(LV) - 1) * 100
@@ -116,7 +127,7 @@ def _page(L, hist, goal, raw=False):
     js = """<script>function cpy(b){const t=b.parentElement.querySelector('pre').innerText;navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy prompt',1500)})}requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script>"""
     if raw: return body, js
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<title>Lesson feedback · %s</title><style>%s</style></head><body><div class="wrap">%s</div>%s</body></html>') % (L["datehuman"], CSS, body, js)
+            '<title>Lesson feedback · %s</title><style>%s</style></head><body><div class="wrap">%s</div>%s%s</body></html>') % (L["datehuman"], CSS, body, js, PINFIX_JS)
 
 
 UA_LABELS = [
@@ -149,7 +160,7 @@ document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>set(b.dataset
     body = bar + '<div data-l="en" class="on">%s</div><div data-l="ua">%s</div>' % (en_b, ua_b)
     js = js.replace("b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy prompt',1500)", "const o=b.textContent;b.textContent='✓';setTimeout(()=>b.textContent=o,1500)")
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<title>Lesson feedback · %s</title><style>%s%s</style></head><body><div class="wrap">%s</div>%s%s</body></html>') % (L["datehuman"], CSS, LCSS, body, js, ljs)
+            '<title>Lesson feedback · %s</title><style>%s%s</style></head><body><div class="wrap">%s</div>%s%s%s</body></html>') % (L["datehuman"], CSS, LCSS, body, js, ljs, PINFIX_JS)
 
 import re, calendar, datetime
 def strip(x): return re.sub(r"<[^>]+>", "", x)
@@ -211,7 +222,7 @@ def index(lessons, name=""):
             '<header><div class="kick">Lesson feedback</div><h1>Your lessons</h1><p class="lead">Choose a day in the calendar. Hover over a blue day to see what we did.</p></header>%s'
             '<div class="cal">%s</div><div class="list" style="margin-top:8px">%s</div><footer>Valentyna Hordiienko · Middle Learning Architect</footer>') % (focus_html(lessons[-1].get("focus")) if lessons else "", cal, lst)
     return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<title>Lesson feedback</title><style>%s%s</style></head><body><div class="wrap">%s</div></body></html>') % (CSS, ICSS, body)
+            '<title>Lesson feedback</title><style>%s%s</style></head><body><div class="wrap">%s</div>%s</body></html>') % (CSS, ICSS, body, PINFIX_JS)
 
 if __name__ == "__main__":
     st, out = sys.argv[1], sys.argv[2]
