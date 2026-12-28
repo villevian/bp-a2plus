@@ -135,13 +135,21 @@ h5 = (bsec("Part 5 · Future forms", "one topic at a time")
       + gaps(K, "gx", MIX, MA, "grammar:Future forms", 170))
 
 # ---------- Part 6 · your mistakes from Monday ----------
-MIST = []   # filled from the 28.12 recording: (what you said, correct version, why EN, why UA)
+MIST = [
+ ("We with my wife go to the market and buy some gifts last weekend.", ["My wife and I went to the market and bought some gifts last weekend."], "The weekend is finished → past: went, bought. Say ‘my wife and I’.", "Вихідні минули → друга форма: went, bought. Кажемо my wife and I."),
+ ("We plan it a long time ago.", ["We planned it a long time ago."], "‘A long time ago’ = finished time → past.", "«Давно» — минуле → planned."),
+ ("My wife not agree with me.", ["My wife doesn't agree with me.", "My wife does not agree with me."], "One person + negative → doesn’t + verb.", "Вона + заперечення → doesn’t + дієслово."),
+ ("He combine two jobs.", ["He combines two jobs."], "he / she / it → -s.", "Він → -s: combines."),
+ ("It’s still the most part of our business.", ["It's still the biggest part of our business.", "It makes up most of our business.", "It's still a major part of our business."], "After ‘the most’ we need an adjective; say ‘the biggest part’ or ‘makes up most of’.", "Після the most — прикметник; кажемо the biggest part або makes up most of."),
+ ("All of steel fabrics was in occupied territory.", ["All the steel plants were in the occupied territories.", "All the steel mills were in the occupied territories.", "All the steel factories were in the occupied territories."], "fabric = cloth; a steel factory is a plant or a mill. Plural → were.", "fabric = тканина; завод — plant / mill. Множина → were."),
+ ("When you join a MilTech company, you should sign a contract. There is no choice.", ["When you join a MilTech company, you have to sign a contract. There is no choice."], "No choice, a rule → have to (should = advice).", "Немає вибору → have to; should — лише порада."),
+ ("You can got many feedbacks very speed.", ["You can get a lot of feedback very fast.", "You can get a lot of feedback very quickly."], "can + base verb; ‘feedback’ has no plural; ‘fast’, not ‘speed’.", "Після can — get; feedback незлічуване; fast / quickly, не speed.")]
 def mist_block():
     if not MIST:
         return ""
     r = ""
     for i, (wrong, right, en, ua) in enumerate(MIST, 1):
-        k = "mk_%d" % i; K.add(k, right if isinstance(right, list) else [right], en)
+        k = "mk_%d" % i; rr = right if isinstance(right, list) else [right]; K.add(k, rr + [x.rstrip(".") for x in rr] + [x.replace("'", "’") for x in rr], en)
         r += ('<div class="mk"><div class="mw"><span class="w">%d</span>✗ <s>%s</s></div><div>✓ %s%s</div>'
               '<details class="why"><summary>Why? · Чому?</summary><div>🇬🇧 %s<br>🇺🇦 %s</div></details></div>') % (i, wrong, inp(k, 380, "write the correct sentence"), fb(k), en, ua)
     K.SK["mk"] = "grammar:Your mistakes"
