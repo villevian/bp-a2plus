@@ -48,6 +48,8 @@ h2 = (bsec("Part 2 · Listen for the main idea", "first listening") + LISTEN + A
       + ins("2", "Were any of your predictions from Part 1 in the podcast? Which ones?", "B") + ta("l2b", "Yes: … / No: …", 50))
 K.SK["l2"] = "listening"
 
+LP = ('<div class="lp"><b>🔊 Podcast</b> <span class="hint">the same recording · pause it while you write</span>'
+      '<audio controls preload="none" src="audio/hw-future.mp3?v=2"></audio></div>')
 # ---------- Part 3C · phrases from 17.12 in the podcast ----------
 PHT = ('<p><b>Jessica:</b> I only {1} you last week! · <b>Brian:</b> I’ll try to {2} brief and realistic.</p>'
        '<p><b>Jessica:</b> Let’s {3} with the big one. Ukraine is {4} the war …</p>'
@@ -93,7 +95,7 @@ GA = [(["scale up"], "Two words: to grow production fast. From lesson 2.1."),
       (["might", "may"], "One word: perhaps, he isn’t sure."),
       (["likely"], "‘it’s … to’ = it will probably."),
       (["player"], "a global …: a big company that works all over the world. From 2.1.")]
-h3 = (bsec("Part 3 · Listen for details", "no word box")
+h3 = (bsec("Part 3 · Listen for details") + LP
       + ins("3", "Listen again. Stop the recording when you need to. Write <b>exactly</b> what you hear: one or two words in each gap.")
       + gaps(K, "l3", GT, GA, "listening", 120)
       + ins("3", "Listen one more time. Who says it: <b>Jessica</b> or <b>Brian</b>?", "B")
@@ -102,7 +104,7 @@ h3 = (bsec("Part 3 · Listen for details", "no word box")
                        ("“Everybody says there aren’t enough software engineers.”", ["Jessica", "Brian"], 0, "It’s her question about people."),
                        ("“The real value is the software.”", ["Jessica", "Brian"], 1, "He answers the question about AI.")], "listening")
       + PH
-      + '<details class="rule"><summary>📄 Script (open after Part 3)</summary><div class="rb" id="scr"></div></details>')
+      + '<details class="rule"><summary>📄 Script (open only after you finish 3A–3D)</summary><div class="rb" id="scr"></div></details>')
 
 # ---------- Part 4 · think: evaluate the predictions ----------
 h4 = (bsec("Part 4 · Think", "do you believe him?")
@@ -238,7 +240,7 @@ VOC = [("Future forms", ["I expect (sth) to …", "will / won’t", "will probab
        ("From 2.1", ["demand (for)", "to scale up", "to export", "abroad", "a joint venture", "an investor", "to disrupt", "a global player", "a supplier", "reliable"]),
        ("From the podcast", ["to look ahead", "to keep growing", "to come in (money)", "salaries rise", "outsourcing", "the main risk", "in real conditions"])]
 CSS2 = ('<style>.rule{border:1.5px solid #f0d692;background:#fff9e8;border-radius:10px;padding:6px 14px;margin:12px 0}.rule summary{cursor:pointer;font-weight:600;color:#8a5a00}.rb{padding:6px 0}'
-        '.mk{border-bottom:1px solid #f0f0f2;padding:8px 0}.mw s{color:#b3261e}.why summary{cursor:pointer;color:#2b5fb0;font-size:15px}.why div{background:#f4f8ff;border-radius:8px;padding:6px 10px;margin-top:4px;font-size:15px}</style>')
+        '.mk{border-bottom:1px solid #f0f0f2;padding:8px 0}.mw s{color:#b3261e}.why summary{cursor:pointer;color:#2b5fb0;font-size:15px}.why div{background:#f4f8ff;border-radius:8px;padding:6px 10px;margin-top:4px;font-size:15px}.lp{position:sticky;top:var(--navh,0px);z-index:35;background:#fff6ee;border:1px solid #f3c9a6;border-radius:10px;padding:8px 12px;margin:10px 0;box-shadow:0 2px 8px rgba(0,0,0,.06)}.lp audio{width:100%;max-width:560px;display:block;margin:4px 0 0}.wrap .top>a[href*=index]{display:none!important}.mk-pill{position:static!important;margin:16px auto 28px!important;width:max-content;max-width:calc(100% - 24px);flex-wrap:wrap}</style>''<script>(function(){function f(){var n=document.querySelector("nav");var h=0;if(n){var cs=getComputedStyle(n);if(cs.position==="sticky")h=n.offsetHeight}document.documentElement.style.setProperty("--navh",h+"px")}addEventListener("load",f);addEventListener("resize",f);addEventListener("scroll",f,{passive:true});setTimeout(f,800)})();</script>')
 secs = [("1 Predict", h1), ("2 Listen", h2), ("3 Details", h3), ("4 Think", h4), ("5 Grammar", h5)]
 mb = mist_block()
 if mb: secs.append(("6 Mistakes", mb))
