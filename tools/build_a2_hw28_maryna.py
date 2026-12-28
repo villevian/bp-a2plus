@@ -31,7 +31,9 @@ def rule(html): return '<details class="rl"><summary>📘 Відкрий, под
 K = {}; H = {}
 FBC = '<a class="fbl" href="%s">📝 <b>Feedback on our lesson 28.12</b> — what you did well, your mistakes and the rules →</a>' % FB
 HW23 = ('<div class="card" style="background:#f1faf5;border-color:#bfe5cf">📌 <b>Your homework has two parts.</b> This page, and <a href="hw.html"><b>Homework 2.3</b></a> — the one we opened at the end of the lesson. '
-        + ua("Домашка з двох частин: ця сторінка і «Homework 2.3», яку ми відкрили в кінці уроку. Маєш чотири вихідні — роби потроху.") + '</div>')
+        + ua("Домашка з двох частин: ця сторінка і «Homework 2.3», яку ми відкрили в кінці уроку. Маєш чотири вихідні — роби потроху.") + '</div>'
+        '<div class="card">📚 <b>New in <a href="../../../vocab.html">My vocabulary</a>:</b> <i>fit, suit, a response, attach, charge, change, … back, a pick-up point, a way, FAQ · FYI · ASAP</i> — lesson 2.3, group “From our lesson 28.12”. '
+        + ua("Я додала слова з уроку в твій словник, як обіцяла: тренуй їх там (картки, Learn, Write).") + '</div>')
 LET = "ABCDEF"
 
 # 1 Match — two short parts
@@ -92,7 +94,13 @@ s3 = ('<div class="bsec">Vocabulary <span class="sub">back · charge or change?<
       + ua("Обери фразу з back.") + '</p>' + rule(R3) +
       "".join('<div class="row">%d %s%s</div>' % (i + 1, q.replace("___", sel("d_%d" % (i + 1), OPT3, 190)), fb("d_%d" % (i + 1))) for i, (q, _) in enumerate(Q3)) + ctl("d") +
       '<p class="ins" style="margin-top:18px"><b class="q">B</b>Now choose <i>change, charge</i> or <i>charges</i>. ' + ua("На уроці ти прочитала change як charge — тут потренуємо різницю.") + '</p>' + rule(R4) +
-      "".join('<div class="row">%d %s%s</div>' % (i + 1, q.replace("___", sel("e_%d" % (i + 1), OPT4, 110)), fb("e_%d" % (i + 1))) for i, (q, _) in enumerate(Q4)) + ctl("e"))
+      "".join('<div class="row">%d %s%s</div>' % (i + 1, q.replace("___", sel("e_%d" % (i + 1), OPT4, 110)), fb("e_%d" % (i + 1))) for i, (q, _) in enumerate(Q4)) + ctl("e") +
+      '<div class="card">🗣 <b>Say it aloud, three times, slowly then fast:</b> <i>Can I <b>change</b> my order? · How much do you <b>charge</b>? · Returns are free of <b>charge</b>. · There is some time to <b>change</b> or cancel your order.</i> '
+      + ua("change — «чейндж», charge — «ча:дж». Читай повільно і дивись на літеру: n чи r.") + '</div>'
+      '<div class="card">✉️ <b>Short forms in chats</b> (we talked about FAQ, FYI and ASAP): '
+      '<i><b>FAQ</b> — frequently asked questions · <b>FYI</b> — for your information · <b>ASAP</b> — as soon as possible · <b>ETA</b> — estimated time of arrival (коли приїде / буде готово) · '
+      '<b>EOD</b> — end of day (до кінця дня) · <b>BTW</b> — by the way (до речі)</i>. '
+      + ua("Читаємо по літерах: F-A-Q, F-Y-I. Використай одне скорочення у відповіді Тайлеру (вправа 7).") + '</div>')
 H["d"] = "Подивись, хто і що повертає: дзвінок → call back, товар поштою → send back, гроші → get back."
 H["e"] = "Змінити → change. Гроші, плата → charge. Банкомат (it) → -s."
 
@@ -192,7 +200,7 @@ s6 = ('<div class="bsec">Your English <span class="sub">Work with mistakes</span
 H["m"] = "Прочитай пояснення під реченням. Зміни тільки одне–два слова."
 
 # 7 Your reply in the support chat — word box
-BOX = ["Thank you for your inquiry.", "In response to your inquiry, …", "There are two ways …", "There is / isn’t a charge.", "free of charge", "You have 30 days to …",
+BOX = ["Thank you for your inquiry.", "In response to your inquiry, …", "ASAP / FYI", "There are two ways …", "There is / isn’t a charge.", "free of charge", "You have 30 days to …",
        "exchange", "a refund", "send it back", "a pick-up point", "a courier", "Please find attached …", "Please contact us if you have any questions."]
 s7 = ('<div class="bsec">Writing <span class="sub">Support chat</span></div><p class="ins"><b class="x">7</b>You work in GearHub Support. Answer Tyler in the support chat (4–6 sentences). '
       + ua("План: подякуй за запит → так, можна обміняти або повернути гроші (30 днів) → чи є плата → два способи повернути → фраза в кінці. Візьми фрази з рамки.") + '</p>'
