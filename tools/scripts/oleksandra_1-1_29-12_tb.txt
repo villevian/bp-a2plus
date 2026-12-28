@@ -1,0 +1,143 @@
+@fill w1 | Pretty busy, to be honest.
+@fill k2_1 | mitigate
+@fill k2w_1 | I’d start the other parts early and plan extra time before the deadline, so a late delivery won’t hurt the schedule.
+@fill k2_2 | avoid
+@fill k2w_2 | I’d move the party indoors or change the date, so we don’t take the risk at all.
+@fill k2_3 | reduce
+@fill k2w_3 | I’d ask a senior developer to review his code and pair with him, so there are fewer mistakes.
+@fill k2_4 | mitigate
+@fill k2w_4 | I’d ask him to write instructions and train a second person before his holiday.
+@fill d5_1 | Yes, about three years. Time flies! And you? When did you join?
+@fill d5_2 | Yes, I love it, especially in winter. How about you? Do you work from home?
+@fill d5_3 | It was OK, quite quiet. We stayed at home and watched a film. Did you do anything nice?
+@fill d5_4 | Yes, it is, so I’m a bit nervous, to be honest. Any tips for a beginner?
+@fill s6a | sales → head of sales team · love planning, deadlines · just moved into PM · responsible for schedule, keep everyone in the loop · Q: How long have you been on the team? What’s the biggest challenge in this project?
+@open | 0:00–1:00 · Hello (1 min)
+You: Hi Oleksandra! How are you? How’s everyone at home?
+Oleksandra: (Hi! I’m fine, thanks. Everyone’s OK now / … )
+You: I’m so glad to hear that. Today we’re starting your course for real. The plan is simple: first a bit of small talk, then we’ll rescue a project with the phrases from your starter pack, you’ll fix my mistakes, and then something new: how to introduce yourself at work. At the end you’ll have a kick-off call with me. And today you talk most of the time, okay?
+Oleksandra: (Okay! / Sounds good.)
+Note: Open her page on the screen: step 1. Turn on Fireflies.
+@after w1 | 1:00–6:00 · Small talk warm-up (5 min)
+You: Imagine we’re waiting for a meeting to start. People always do small talk. The rule is easy: answer, add one detail, and ask a question back. Look at the three boxes. I’ll go first. How am I getting ready for the New Year? Pretty busy, to be honest. I’m still buying presents. What about you? How are you getting ready for the New Year?
+Oleksandra: (We’re … I’m going to … / Not much yet, to be honest …)
+You: Oh, nice! Did you notice? I said “Oh, nice!” That’s the reaction box. Now question two. What do you feel like doing on the first of January?
+Oleksandra: (I feel like sleeping / I feel like doing nothing / staying at home …)
+You: Ha, me too! Good: “I feel like + -ing”, exactly from our first lesson. And now you ask me back. Use the box.
+Oleksandra: (And what about you? / How about you?)
+You: I feel like walking in the park and then watching a film. Last one: is there anything you’d like to start in the new year, or something you don’t want to postpone any more?
+Oleksandra: (I don’t want to postpone … / I’d like to start …)
+Note: If she says “I want to start to …”, accept it, but recast: “Oh, you’d like to start running?” Don’t stop her for small mistakes here.
+You: Great. Which phrase from my answers did you like? Write it in the box.
+Answers: any phrase, e.g. Pretty busy, to be honest.
+@after r2 | 6:00–13:00 · Project rescue A (7 min)
+You: Now, the phrases from your starter pack. Did you have time to look at it?
+Oleksandra: (Yes, a bit / Not yet, I didn’t have time …)
+You: No problem at all. We’ll use the same phrases today, but in a different way: not matching, real decisions. Meet Laura. She’s a project manager at a small agency in Denver, and her project is in trouble. Read situation one aloud, please.
+Oleksandra: (reads situation 1)
+You: What should Laura say? Choose, and then tell me why.
+Oleksandra: (That’s scope creep. Let’s agree on the scope in writing. Because the client keeps adding features.)
+You: Exactly. What’s wrong with “Let’s allocate more resources to marketing”?
+Oleksandra: (It doesn’t solve the problem. The problem is the client, not marketing.)
+You: Perfect. Number two.
+Oleksandra: (Let’s prepare a plan B to mitigate the risk.)
+You: Why not “avoid the deadline”?
+Oleksandra: (You can’t avoid a deadline. We miss or meet a deadline.)
+You: Yes! Deadlines we meet or miss. Three and four together, please.
+Oleksandra: (She’s the main bottleneck. We need to allocate more resources. / I’ll send a short status update every Friday to keep her in the loop.)
+You: Great. What does “keep her in the loop” mean in your own words?
+Oleksandra: (Give her information all the time, so she knows what’s happening.)
+You: Exactly. Five and six.
+Oleksandra: (We need the client to sign off on the plan by Wednesday. / Let’s finish with the action items: who does what and by when.)
+You: Lovely. Press Check. Which phrase do you think you’ll really use at work?
+Oleksandra: (Keep someone in the loop / action items …)
+Answers: 1 That’s scope creep. Let’s agree on the scope in writing. · 2 Let’s prepare a plan B to mitigate the risk. · 3 She’s the main bottleneck. We need to allocate more resources. · 4 I’ll send a short status update every Friday to keep her in the loop. · 5 We need the client to sign off on the plan by Wednesday. · 6 Let’s finish with the action items: who does what and by when.
+@after k2w_4 | 13:00–18:00 · Project rescue B: you are the PM (5 min)
+You: Now you are the PM. Four risks. Remember the difference: avoid, reduce, minimise, mitigate. Can you explain mitigate in your own words first?
+Oleksandra: (The risk can happen, but we prepare a cushion before, so it’s not so bad.)
+You: Beautiful, “a cushion”. Number one: your expert often sends materials late, the deadline is in two weeks. What do you do?
+Oleksandra: (Mitigate. I start the other parts early and plan extra time.)
+You: That’s exactly what I do at work, honestly. Number two, the storm.
+Oleksandra: (Avoid. We move the party inside or change the date.)
+You: Yes, then there’s no risk at all. Three, the new developer.
+Oleksandra: (Reduce or minimise. Someone checks his code.)
+You: Good. Both are fine. And four, the only person who knows the payment system goes on holiday.
+Oleksandra: (Mitigate. He writes instructions and teaches another person before the holiday.)
+You: Excellent. There’s no single right answer here: what matters is that your plan fits the word. If you’re not sure, open the rule box.
+Note: Push for full sentences with “I’d …”: “I’d start early”, “I’d move the party”.
+@after x3 | 18:00–23:00 · Fix the teacher A (5 min)
+You: Now a little game. I wrote a story about my first English teacher, but I made your mistakes from last week. One mistake in each sentence. You are the teacher now. Read sentence one and fix it.
+Oleksandra: (When I was in third grade, I had my first English teacher.)
+You: Yes! Why?
+Oleksandra: (Pupil and form are old words. Now we say grade.)
+You: Exactly. Two.
+Oleksandra: (She showed me pictures of animals, not her.)
+You: Good. Three is tricky.
+Oleksandra: (I studied with her for five years, because it’s finished.)
+You: Perfect, past simple. “Have been learning” would mean I’m still studying with her now. Four.
+Oleksandra: (Then she told me that she had already taught me everything. / She said that …)
+You: Great: told me, or said. And “had taught”, because it’s a story about the past. Five.
+Oleksandra: (Sometimes I couldn’t make myself do my homework.)
+You: Yes, no -ing after make myself. And six has two mistakes, sorry, I cheated!
+Oleksandra: (Now I don’t even remember her name, and I feel a bit sad about it.)
+You: Brilliant. “Don’t even” and “feel sad”, never “feel myself”. Press Check. These were all your sentences from our first lesson, so you just corrected yourself.
+Answers: 1 When I was in third grade / a third grader, I had my first English teacher. · 2 She showed me pictures of animals, and I loved it. · 3 I studied with her for five years, until I finished school. · 4 Then she told me / said that she had already taught me everything. · 5 Sometimes I couldn’t make myself do my homework. · 6 Now I don’t even remember her name, and I feel a bit sad about it.
+@after ~Your_turn | 23:00–26:00 · Fix the teacher B: your story (3 min)
+You: Now tell me about a teacher who influenced you. Maybe your university teacher, or someone else. Past simple, and at least one “she said” or “she told me”. One minute.
+Oleksandra: (My university teacher was … She told me that … I studied … )
+Note: Count the past simple verbs on your fingers. Correct only past simple and said / told at the end, not during her story.
+You: Thank you, that was a lovely story. I heard: (quote 2 good sentences). One thing to fix: (one mistake, if any).
+@after y4 | 26:00–33:00 · Kick-off call A: read and understand (7 min)
+You: Now something new. When you start a new job or a new project, there’s usually a kick-off call: the first meeting of the team. And everybody introduces themselves. Let’s read it like a play. You are Emily, I’m Jason and Carlos. Emily is like you: her background is in sales, and she’s just moved into project management.
+You: (reads Jason’s first line)
+Oleksandra: (reads Emily’s lines)
+Note: Read the whole call with her. Then do 4B.
+You: Who is new in project management?
+Oleksandra: (Emily.)
+You: How do you know?
+Oleksandra: (She says “I’ve just moved into project management”.)
+You: Great. Do the rest and press Check.
+Answers: a Emily · b Jason · c Carlos · d Jason · e Carlos · f Emily
+@after f4 | 33:00–41:00 · Kick-off call B: steal the phrases (8 min)
+You: Now let’s steal the best phrases. Find the phrase in the call that means “my previous experience is in…”.
+Oleksandra: (My background is in.)
+You: Yes. Make a sentence about you.
+Oleksandra: (My background is in sales.)
+You: Perfect. Go on with the rest.
+Oleksandra: (I’m in charge of · I joined the team in October · I’ll be responsible for · looking forward to working with you all · feel free to ask me · let’s get down to business)
+You: Look at the rule box: why “I’ve been with the company for six years” but “I joined the team in October”?
+Oleksandra: (Six years is until now, so present perfect. October is a date in the past, so past simple.)
+You: Exactly. Now tell me in two sentences: what will you be responsible for in your dream job?
+Oleksandra: (I’ll be responsible for the schedule and for keeping everyone in the loop.)
+Answers: 1 my background is in · 2 I’m in charge of · 3 I joined the team in October · 4 I’ll be responsible for · 5 looking forward to working with you all · 6 feel free to ask me · 7 let’s get down to business
+@after d5_4 | 41:00–48:00 · Keep the conversation going (7 min)
+You: In the call, Carlos and Emily didn’t just answer. They answered, added something, and asked back. Look at the boxes. Now look at these answers: “Yes.” “It was OK.” They kill the conversation. Let’s fix them. Number one: have you been here long?
+Oleksandra: (Yes, about three years. Time flies! And you? When did you join?)
+You: Great. I’ll ask you, and you answer like Carlos. Do you like working remotely?
+Oleksandra: (Yes, I love it, especially … How about you?)
+You: I love it too. Did you have a good weekend?
+Oleksandra: (It was OK, quite quiet. We … Did you do anything nice?)
+You: Last one: is this your first project as a PM?
+Oleksandra: (Yes, it is, so I’m a bit nervous, to be honest. Any tips for a beginner?)
+You: Wonderful. Write the four answers quickly, you can compare them with the examples.
+Note: Speed matters more than perfect grammar here.
+@after s6a | 48:00–56:00 · Role-play: your first kick-off call (8 min)
+You: And now the main task. You’re the new project manager on my team. I’m Jason, the team lead. Take one minute to write key words in the box: your background, why project management, what you’ll be responsible for, and two questions for me.
+Oleksandra: (writes notes)
+You: Ready? Okay, I think everyone’s here. Welcome to the kick-off call! Since we have a new project manager, let’s start with you. Could you introduce yourself?
+Oleksandra: (Hi, everyone. I’m Oleksandra. My background is in sales: I was head of a sales department. I’ve just moved into project management because I love planning … I’ll be responsible for the schedule and for keeping everyone in the loop. Looking forward to working with you!)
+You: Welcome! Have you worked on a digital project before?
+Oleksandra: (No, not yet, so it’s new for me, to be honest. But I managed a team in sales. How long have you been on the team?)
+You: About six years. Time flies! Anything else you’d like to ask?
+Oleksandra: (What’s the biggest challenge in this project?)
+You: Good question. Probably the deadline: we launch in March. Okay, round two. Bad news: our designer will be away for two weeks in January. What do we do?
+Oleksandra: (That’s a risk. To mitigate it, we can … / The designer could prepare the main screens before her holiday … Let’s agree on an action item: …)
+You: Great, so the action item is (repeat her action item). Thanks, everyone, let’s get down to business!
+Note: During the role-play don’t correct. Write down 2 good sentences and 2 mistakes for the feedback.
+@after s6 | 56:00–60:00 · Feedback and goodbye (4 min)
+You: That was really good. Let me tell you what I heard. Good: (quote 2 sentences). Let’s fix: (2 mistakes, give the correct versions).
+You: Look at the green box: today we practised small talk, project management phrases in decisions, your patterns from last week and introducing yourself at work. Why? Because the first minutes of any new job are introductions and small talk. What you take away: a ready introduction and the formula answer + detail + question back.
+You: How confident do you feel now, from zero to five? Click a number.
+Oleksandra: (Four / Three …)
+You: Great. Your feedback and homework will be in your cabinet after the lesson. Happy New Year, Oleksandra! See you next week. Bye!
+Oleksandra: (Thank you! Happy New Year! Bye!)
