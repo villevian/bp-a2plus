@@ -500,3 +500,92 @@ LESSONS.append({
 
 # 23 Dec: page published from the saved copy (feedback/2026-12-23.html); stub for the calendar and meters
 LESSONS.append({"date": "2026-12-23", "datehuman": "23 December 2026", "title": "8.4 Interview game: Devart, your course, your first app", "points": ["Interview game (8.4)", "Your projects: from a Telegram bot to a stock management system", "New words: inventory, superset, statically typed", "Grammar: ask somebody for, -ing after start, used to"], "level": {"overall": 1.0, "label": "A2+ → B1"}, "speed": {"wpm": 50, "kind": "interview game"}, "ua": {"speed": {"wpm": 50, "kind": "гра-інтерв'ю"}}})
+
+# 28 Dec: Job interview: phrases that work (from the Fireflies recording)
+_HW28 = "https://villevian.github.io/bp-pavlo/lessons/interview/all/hw.html"
+_LS28 = "https://villevian.github.io/bp-pavlo/lessons/interview/all/lesson.html"
+LESSONS.append({
+ "date": "2026-12-28", "datehuman": "28 December 2026",
+ "title": "Job interview: phrases that work",
+ "points": ["Small talk: the news", "10 interview phrases: passionate about, take ownership, thrive, bring to the table…", "Recall from memory: all 9 phrases", "-ing after a preposition: about building, open to discussing", "Salary: in the range of … but I’m open to discussing it"],
+ "lead": "A new kind of lesson: phrases that work in any job interview, not only for one role. You went through all ten phrases, guessed many from context and then remembered <b>all nine</b> in the gap-fill: <i>I’m a quick learner · I’m keen to grow · I’m a good fit · in the range of · stepping out of my comfort zone</i>. Your salary answer is ready to use: <i>My salary expectations are in the range of 800 to 1,200 dollars, but I’m open to discussing it.</i>",
+ "level": dict(_LV, note="AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Today was a vocabulary lesson, so we mostly looked at new phrases, not at free speaking."),
+ "speed": {"wpm": 45, "fillers": 10, "fillgoal": 4, "real": 40, "share": 30, "kind": "new phrases",
+   "note": "Approximate: a vocabulary lesson with lots of reading aloud and short answers.",
+   "tip": "<b>Learn each phrase as one block</b>, with its small word: <i>passionate <b>about</b> · keen <b>to</b> · thrive <b>in</b> · a good fit <b>for</b> · open <b>to</b> discussing</i>. Say each block three times aloud, then use it in your own sentence."},
+ "better": [
+   "<b>You remembered all nine phrases</b> in the gap-fill from memory: <i>learner, keen, fit, range, comfort zone…</i>",
+   "<b>You chose the right answer and explained why:</b> <i>I enjoy collaborating</i>, not <i>I’m liking people</i>, because <i>I’m liking</i> is “right now” (Present Continuous).",
+   "<b>You worked out the meaning yourself:</b> <i>keen to = I’d really like to</i> · <i>a good fit = I suit this role</i> · <i>bring to the table = what value I give</i>.",
+   "<b>You used a news phrase in English:</b> <i>It is like the situation of Ukraine. The same rhetoric…</i>"],
+ "well": [
+   "<b>Clear reading of real interview answers:</b> <i>I thrive in teams where people share ideas and help each other.</i>",
+   "<b>A ready salary answer:</b> <i>My salary expectations are in the range of 800 to 1,200 dollars.</i>",
+   "<b>Your own “bring to the table”:</b> <i>What I bring to the table is knowledge of different programming languages and experience in technical support.</i>",
+   "<b>Good questions about words:</b> <i>salary expectations</i> – “my expectations about the salary?”, <i>presenting</i> – “like a presentation?”",
+   "<b>You don’t translate word for word</b> – you look for the idea, and that is exactly the right way."],
+ "did": [
+   "<b>Small talk:</b> the night of 26 December, alerts and strikes, the news about Cuba. Words: <i>an alert, a strike, a launch, a sabotage group, independent media, rhetoric</i>.",
+   "<b>10 interview phrases (2A):</b> passionate about, quick learner, take ownership, thrive, bring to the table, keen to, a good fit, career goal, salary expectations, step out of my comfort zone.",
+   "<b>Recall from memory (2B):</b> one word in each gap – all correct.",
+   "<b>Upgrade your answer (3):</b> we started it – <i>I enjoy collaborating</i> vs <i>I’m liking people</i>.",
+   "<b>Word families:</b> learn → learner, employ → employer, buy → buyer; own → owner → ownership (partnership).",
+   "<b>pick up:</b> lift, collect a child from school, pick up a language / a skill, pick up a bad habit."],
+ "errors": [
+   ("1. After a preposition: -ing " + U("найважливіше"), "I’m passionate about built product. · I’m open to discuss it.", "I’m passionate about <b>building</b> products. · I’m open to <b>discussing</b> it."),
+   ("2. take ownership of", "I take all of my tasks from start to finish.", "I take <b>ownership of</b> my tasks from start to finish."),
+   ("3. knowledge of", "What I bring to the table is knowledge different languages.", "What I bring to the table is knowledge <b>of</b> different <b>programming</b> languages."),
+   ("4. experience in + area", "experience in support engineer", "experience in <b>technical support</b>"),
+   ("5. there were / there could be", "Many was many groups.", "<b>There were</b> many groups. · <b>There could be</b> a lot of groups in our city."),
+   ("6. Numbers in a range", "in the range of 800 to 1,000, uh, 200 dollars", "in the range of 800 to <b>1,200</b> dollars <b>a month</b>")],
+ "checktip": "Before a verb, look left: is there <i>about, to (= до), in, for</i>? Then add <b>-ing</b>: <i>about building, open to discussing, interested in learning.</i>",
+ "rules": [
+   ("1. Preposition + -ing", "<ul><li><i>I’m passionate <b>about</b> build<b>ing</b> products.</i></li><li><i>I’m open <b>to</b> discuss<b>ing</b> it.</i> Here <b>to</b> = «до», not an infinitive.</li><li><i>I’m interested <b>in</b> learn<b>ing</b> Azure.</i></li></ul>"),
+   ("2. What I bring to the table is …", "<ul><li><i>What I bring to the table is</i> + your value: <i>a mix of support and coding experience</i>.</li><li>Also: <i>I can bring valuable experience / fresh ideas / a new perspective to the table.</i></li></ul>"),
+   ("3. thrive vs survive", "<p><b>survive</b> = виживати, ледве-ледве · <b>thrive</b> = процвітати, найкраще працювати. Anchor: <i>I don’t want to survive, I want to thrive.</i> <i>I thrive in teams where people share ideas.</i></p>"),
+   ("4. pick up", "<ul><li>lift: <i>She picked up her bag.</i></li><li>collect: <i>I pick my son up from school.</i></li><li>learn: <i>I picked up React in two months.</i></li><li>a habit: <i>He picked up a bad habit.</i></li></ul>"),
+   ("5. Salary answer", "<p><i>Based on my research, my salary expectations are <b>in the range of</b> … <b>to</b> … a month, <b>but I’m open to discussing it.</b></i> Learn it by heart – they always ask.</p>"),
+   ("6. there is / there are / there could be", "<ul><li>Something exists: <i>There <b>were</b> many groups.</i> (not <i>Many was</i>)</li><li>Maybe: <i>There <b>could be</b> a lot of groups in our city.</i></li></ul>")],
+ "next": "<b>Homework before Wednesday 30.12 (13:00)</b> – <a href=\"" + _HW28 + "\">open the homework</a>:<ol><li>Exercise 1: choose the stronger answer and <b>write why the other one is wrong</b> yourself; then check (and ask GPT if you want).</li><li>Exercise 2: clarifying and buying-time phrases – all written out with Ukrainian.</li><li>Exercise 3: tricky questions – weakness, leaving a job, a gap in your CV, salary, five years, comfort zone: write your answers.</li><li>A voice message: three tricky questions, 1–2 minutes.</li></ol>Next lesson: <b>Wednesday 30 December, 13:00</b> – tricky questions and a mock interview. <a href=\"" + _LS28 + "\">Lesson page</a>",
+ "ua": {
+  "title": "Співбесіда: фрази, які працюють",
+  "lead": "Новий тип уроку: фрази, які працюють на будь-якій співбесіді, а не лише для однієї ролі. Ви пройшли всі десять фраз, багато вгадали з контексту, а потім згадали <b>всі дев’ять</b> у вправі з пропусками: <i>I’m a quick learner · I’m keen to grow · I’m a good fit · in the range of · stepping out of my comfort zone</i>. Ваша відповідь про зарплату вже готова: <i>My salary expectations are in the range of 800 to 1,200 dollars, but I’m open to discussing it.</i>",
+  "level": dict(_LV, note="Оцінка AI за записом уроку (дескриптори CEFR), перевірена викладачкою. Сьогодні був урок лексики, тому ми більше працювали з новими фразами, ніж з вільним мовленням."),
+  "speed": {"wpm": 45, "fillers": 10, "fillgoal": 4, "real": 40, "share": 30, "kind": "нові фрази",
+    "note": "Приблизно: урок лексики з читанням уголос і короткими відповідями.",
+    "tip": "<b>Вчіть кожну фразу як один блок</b>, разом з маленьким словом: <i>passionate <b>about</b> · keen <b>to</b> · thrive <b>in</b> · a good fit <b>for</b> · open <b>to</b> discussing</i>. Скажіть кожен блок тричі вголос, а потім у своєму реченні."},
+  "better": [
+    "<b>Ви згадали всі дев’ять фраз</b> у вправі з пропусками: <i>learner, keen, fit, range, comfort zone…</i>",
+    "<b>Обрали правильну відповідь і пояснили чому:</b> <i>I enjoy collaborating</i>, а не <i>I’m liking people</i>, бо <i>I’m liking</i> – це «прямо зараз» (Present Continuous).",
+    "<b>Самі вивели значення:</b> <i>keen to = I’d really like to</i> · <i>a good fit = я підходжу ролі</i> · <i>bring to the table = яку цінність я даю</i>.",
+    "<b>Сказали англійською про новини:</b> <i>It is like the situation of Ukraine. The same rhetoric…</i>"],
+  "well": [
+    "<b>Чітко читали реальні відповіді зі співбесід:</b> <i>I thrive in teams where people share ideas and help each other.</i>",
+    "<b>Готова відповідь про зарплату:</b> <i>My salary expectations are in the range of 800 to 1,200 dollars.</i>",
+    "<b>Ваш власний «bring to the table»:</b> <i>What I bring to the table is knowledge of different programming languages and experience in technical support.</i>",
+    "<b>Хороші питання про слова:</b> <i>salary expectations</i> – «мої очікування щодо зарплати?», <i>presenting</i> – «як презентація?»",
+    "<b>Ви не перекладаєте дослівно</b> – шукаєте думку, і це саме правильний підхід."],
+  "did": [
+    "<b>Small talk:</b> ніч на 26 грудня, тривоги й удари, новини про Кубу. Слова: <i>an alert, a strike, a launch, a sabotage group, independent media, rhetoric</i>.",
+    "<b>10 фраз для співбесіди (2A):</b> passionate about, quick learner, take ownership, thrive, bring to the table, keen to, a good fit, career goal, salary expectations, step out of my comfort zone.",
+    "<b>Згадати з пам’яті (2B):</b> одне слово в кожен пропуск – усе правильно.",
+    "<b>Upgrade your answer (3):</b> почали – <i>I enjoy collaborating</i> vs <i>I’m liking people</i>.",
+    "<b>Словотвір:</b> learn → learner, employ → employer, buy → buyer; own → owner → ownership (partnership).",
+    "<b>pick up:</b> підняти, забрати дитину зі школи, освоїти мову чи навичку, перейняти погану звичку."],
+  "errors": [
+    ("1. Після прийменника: -ing " + U("найважливіше"), "I’m passionate about built product. · I’m open to discuss it.", "I’m passionate about <b>building</b> products. · I’m open to <b>discussing</b> it."),
+    ("2. take ownership of", "I take all of my tasks from start to finish.", "I take <b>ownership of</b> my tasks from start to finish."),
+    ("3. knowledge of = знання чогось", "What I bring to the table is knowledge different languages.", "What I bring to the table is knowledge <b>of</b> different <b>programming</b> languages."),
+    ("4. experience in + сфера", "experience in support engineer", "experience in <b>technical support</b>"),
+    ("5. there were / there could be", "Many was many groups.", "<b>There were</b> many groups. · <b>There could be</b> a lot of groups in our city."),
+    ("6. Числа в діапазоні", "in the range of 800 to 1,000, uh, 200 dollars", "in the range of 800 to <b>1,200</b> dollars <b>a month</b>")],
+  "checktip": "Перед дієсловом подивіться ліворуч: чи є <i>about, to (= до), in, for</i>? Тоді додайте <b>-ing</b>: <i>about building, open to discussing, interested in learning.</i>",
+  "rules": [
+   ("1. Прийменник + -ing", "<ul><li><i>I’m passionate <b>about</b> build<b>ing</b> products.</i></li><li><i>I’m open <b>to</b> discuss<b>ing</b> it.</i> Тут <b>to</b> = «до», а не інфінітив.</li><li><i>I’m interested <b>in</b> learn<b>ing</b> Azure.</i></li></ul>"),
+   ("2. What I bring to the table is …", "<ul><li><i>What I bring to the table is</i> + ваша цінність: <i>a mix of support and coding experience</i>.</li><li>Також: <i>I can bring valuable experience / fresh ideas / a new perspective to the table.</i></li></ul>"),
+   ("3. thrive vs survive", "<p><b>survive</b> = виживати, ледве-ледве · <b>thrive</b> = процвітати, найкраще працювати. Якір: <i>I don’t want to survive, I want to thrive.</i></p>"),
+   ("4. pick up", "<ul><li>підняти: <i>She picked up her bag.</i></li><li>забрати: <i>I pick my son up from school.</i></li><li>освоїти: <i>I picked up React in two months.</i></li><li>перейняти звичку: <i>He picked up a bad habit.</i></li></ul>"),
+   ("5. Відповідь про зарплату", "<p><i>Based on my research, my salary expectations are <b>in the range of</b> … <b>to</b> … a month, <b>but I’m open to discussing it.</b></i> Вивчіть напам’ять – про це питають завжди.</p>"),
+   ("6. there is / there are / there could be", "<ul><li>Щось є: <i>There <b>were</b> many groups.</i> (а не <i>Many was</i>)</li><li>Можливо є: <i>There <b>could be</b> a lot of groups in our city.</i></li></ul>")],
+  "next": "<b>Домашнє до середи 30.12 (13:00)</b> – <a href=\"" + _HW28 + "\">відкрити домашку</a>:<ol><li>Вправа 1: оберіть сильнішу відповідь і <b>самі напишіть, чому інша неправильна</b>; потім перевірте (і, якщо хочете, спитайте GPT).</li><li>Вправа 2: фрази, щоб уточнити питання й виграти час – усе прописано з перекладом.</li><li>Вправа 3: складні питання – слабка сторона, чому пішли з роботи, перерва в CV, зарплата, п’ять років, зона комфорту: напишіть свої відповіді.</li><li>Голосове: три складні питання, 1–2 хвилини.</li></ol>Наступний урок: <b>середа, 30 грудня, 13:00</b> – складні питання і mock interview. <a href=\"" + _LS28 + "\">Сторінка уроку</a>"}
+})
