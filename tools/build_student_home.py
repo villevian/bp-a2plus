@@ -67,7 +67,7 @@ if DEMO:  # sample data for design previews only: fictional student, nothing is 
                        {"id": "s4", "date": "2026-11-26", "lesson": "1.1", "wpm": 134, "fluency": 3, "accuracy": 3, "range": 4, "pron": 4,
                         "comment": "Your pace is right where it should be. Next step: fewer “emm” — pause silently instead."}],
             "auto": [], "vocab": {"known": 168, "learning": 74, "total": 310, "at": "2026-11-26"}}}
-DATA = {"units": units, "student": {"name": ST["name"], "code": ST.get("code", "")}, "links": LINKS, "plan": getattr(CFG, "PLAN", None),
+DATA = {"units": units, "student": {"name": ST["name"], "code": ST.get("code", "")}, "links": LINKS, "now": getattr(CFG, "NOW", None), "plan": getattr(CFG, "PLAN", None),
         # optional, for courses other than Business Partner (e.g. Outcomes): DIRS = {lesson number: folder} when the folder is not
         # the number with "." -> "-"; KEYRE = JS regex for saved lesson keys, group 1 = folder, group 2 = page; PAGE_NAMES = extra page labels
         "dirs": getattr(CFG, "DIRS", {}), "keyre": getattr(CFG, "KEYRE", None), "nm": getattr(CFG, "PAGE_NAMES", {}),
@@ -109,6 +109,7 @@ aside{background:var(--pan);border-right:1px solid var(--line);padding:20px 14px
 .nv i{font-style:normal;width:20px;text-align:center;flex:none}
 .nvsep{height:1px;background:var(--line);margin:9px 6px}
 aside .sp{flex:1;min-height:14px}
+aside .nv{flex-shrink:0}
 .tch{font-size:12.5px;color:var(--mut);padding:11px 10px;border-top:1px solid var(--line)}
 .tch b{display:block;color:var(--ink);font-weight:600;font-size:13px}
 .tbtn{margin-top:9px;width:100%;font:inherit;font-size:12.5px;color:var(--mut);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px;min-height:44px;cursor:pointer}

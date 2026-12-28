@@ -144,7 +144,7 @@ function glassHero(){ const el=$("gh"); if(!el)return;
  if(!days&&CAB.schedule){ const t=String(CAB.schedule).toLowerCase(), r=t.match(/\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*\s*[–-]\s*(mon|tue|wed|thu|fri|sat|sun)/);
   if(r){ days=[]; for(let i=DS.indexOf(r[1]);;i=(i+1)%7){ days.push(i); if(i===DS.indexOf(r[2])||days.length>7)break; } }
   else { const m=t.match(/\b(mon|tue|wed|thu|fri|sat|sun)/g); if(m) days=[...new Set(m.map(x=>DS.indexOf(x)))]; } }
- const next=assignList().find(a=>!a.sent);                                    // the one actionable next step
+ const NOW=D.now||null, next=(NOW&&NOW.next)||assignList().find(a=>!a.sent);   // the one actionable next step (D.now: the teacher's current lesson, outside the course units)
  const sp=D.progress.speech.slice().sort(byDate).filter(s=>s.wpm), last=sp[sp.length-1];
  const pts=sp.map(s=>s.wpm), lo=Math.min(...pts,100), hi=Math.max(...pts,150);
  const line=pts.length>1?pts.map((v,i)=>(i*(116/(pts.length-1))+2)+","+(26-((v-lo)/(hi-lo))*22)).join(" "):"";
@@ -154,9 +154,9 @@ function glassHero(){ const el=$("gh"); if(!el)return;
  const wk=[0,1,2,3,4,5,6].map(i=>{const d=new Date(mon);d.setDate(mon.getDate()+i);const isL=(days||[]).includes(d.getDay()),isT=d.toDateString()===now.toDateString();
   return `<span class="${isL?"on":""} ${isT?"td":""}" title="${isL?"Lesson day":""}">${d.toLocaleDateString("en-GB",{weekday:"short"}).slice(0,2)}<b>${d.getDate()}</b></span>`}).join("");
  el.innerHTML=`<div><div class="eb">${h<12?"Good morning":h<18?"Good afternoon":"Good evening"}</div><h1>${esc(first)}</h1>
-  ${cur?`<h2>Lesson ${esc(cur.n)} · ${esc(cur.t)}</h2><p>${esc(cur.d)}</p>`:"<p>Your first lesson will appear here.</p>"}
+  ${NOW?`<h2>${esc(NOW.t)}</h2><p>${esc(NOW.d)}</p>`:cur?`<h2>Lesson ${esc(cur.n)} · ${esc(cur.t)}</h2><p>${esc(cur.d)}</p>`:"<p>Your first lesson will appear here.</p>"}
   ${next?`<div class="ns"><div><small>Your next step${next.due?" · due "+fdate(next.due):""}</small><b>${esc(next.title)}</b></div><a class="btn" href="${esc(next.url)}">Start</a></div>`:""}
-  ${cur?`<div class="bs">${cur.pages.slice(0,next?3:4).map((p,j)=>`<a class="btn ${next||j?"l":""}" href="${path(cur.n,cur.tr,p)}">${NM[p]||p}</a>`).join("")}<a class="btn l" href="#course">All pages</a></div>`:""}
+  ${NOW?`<div class="bs">${(NOW.btns||[]).map(([u,l])=>`<a class="btn l" href="${esc(u)}">${esc(l)}</a>`).join("")}<a class="btn l" href="#materials">All materials</a></div>`:cur?`<div class="bs">${cur.pages.slice(0,next?3:4).map((p,j)=>`<a class="btn ${next||j?"l":""}" href="${path(cur.n,cur.tr,p)}">${NM[p]||p}</a>`).join("")}<a class="btn l" href="#course">All pages</a></div>`:""}
   ${days||nx||CAB.schedule?`<div class="wk7" aria-label="This week">${days?wk:""}${nx?`<em>Next lesson: <b style="color:var(--ink)">${nx.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"})} · ${hm(nx)}</b> · ${rel(nx)}</em>`:CAB.schedule?`<em>Lessons: <b style="color:var(--ink)">${esc(CAB.schedule)}</b></em>`:""}</div>`:""}
   ${CAB.note?`<div class="note">💬 <b>From your teacher:</b> ${esc(CAB.note)}</div>`:""}</div>
   <div class="gf"><div class="frame">${ILLU}</div>
