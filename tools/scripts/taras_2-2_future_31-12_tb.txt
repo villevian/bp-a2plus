@@ -1,13 +1,14 @@
 @open | ⏱ Timing plan · Thursday 31.12 · 60 min
 0–5 min: Opening – New Year's Eve, homework check (the podcast homework "What will happen next year?")
-5–12 min: 2 Listen to the podcast again + true or false
-12–22 min: 3 Notice – the future forms in the podcast: form + why
-22–32 min: 4 Rules – five ways to talk about the future + choose the better option
-32–40 min: 5 Practice – energy and AI (words from 2.2)
-40–48 min: 6A Predict – cards, one minute each
-48–56 min: 6B Final speaking – January planning call (you are his manager)
+5–12 min: 2A Listen to the podcast again + true or false
+12–16 min: 2B Phrases from 17.12 in the podcast – match + say the sentence
+16–24 min: 3 Notice – the future forms in the podcast: form + why
+24–32 min: 4 Rules – five ways to talk about the future + choose the better option
+32–39 min: 5 Practice – energy and AI (words from 2.2)
+39–47 min: 6A Predict – cards, one minute each
+47–56 min: 6B Final speaking – January planning call (you are his manager)
 56–60 min: Outcome, homework, Happy New Year
-Note: Why this lesson: on 28.12 you decided to teach the future as grammar on 31.12, built on the podcast from his homework (Jessica Moore and Brian Walker, 2:07, AI Studio). He listened to it at home, so today it's the second time: first the meaning, then the forms.
+Note: Why this lesson: on 28.12 you decided to teach the future as grammar on 31.12, built on the podcast from his homework (Jessica Moore and Brian Walker, about 3 minutes, AI Studio). The podcast also brings back the phrases from 17.12 (in the midst of, ease your way into, dive straight in, come up with, stick to, look up to, get the hang of, touch base, follow up with, get back to, reach out to) – we hadn't used them since. He listened to it at home, so today it's the second time: first the meaning, then the forms.
 Note: The thread through Unit 2: his company and team inside Ukraine's economy. Today: predictions for the industry (podcast) → plans for his team in January (final call).
 Note: Outcome (say it at the start and at the end): "You can talk about predictions, plans and arrangements and choose the right future form."
 Note: His patterns to listen for today: (1) "We going to…" – no am/is/are → "We're going to…"; (2) "will to" / "might grows" → will grow, might grow; (3) present simple for a plan: "Tomorrow I meet the client" → "I'm meeting"; (4) I am agree / he-she-it -s. Raise a finger and wait – he corrects himself. Write the rest down for the end.
@@ -31,7 +32,7 @@ Taras: (Yes, let's go.)
 @after t2 | 2 · Listen + true or false · 5–12 min
 You: Let's listen to the podcast again – the same one from your homework. Just listen for the meaning first. Then exercise 2: five sentences, true or false. Read them first, please.
 Taras: (reads the five sentences)
-You: OK, here we go. (Play the podcast, 2:07.)
+You: OK, here we go. (Play the podcast, about 3 minutes.)
 You: Now tell me: true or false? Number 1?
 Taras: (False – he thinks it will keep growing.)
 You: Yes. Number 2?
@@ -45,7 +46,22 @@ Taras: (False – it won't disappear, but it's likely to get smaller.)
 Answers: 1 False · 2 True · 3 False · 4 True · 5 False
 You: Click Check. Perfect. Now listen to the answers you just gave me: "will keep growing", "are opening", "won't disappear", "is likely to get smaller". The podcast is full of future forms. Let's look at them.
 
-@after nf | 3 · Notice: form + why · 12–22 min
+@after vp | 2B · Phrases from 17.12 · 12–16 min
+You: Did you notice something else in the podcast? Jessica and Brian use phrases from our lesson on the seventeenth of December – networking phrases. We haven't used them since, so let's bring them back. Exercise 2B. Match each phrase with its meaning. One minute.
+Taras: (in the midst of – a, ease your way into – b, dive straight in – c…)
+Answers: in the midst of – a · ease your way into – b · dive straight in – c · come up with – d · stick to – e · look up to – f · get the hang of – g · touch base – h · follow up with – i · get back to – j
+You: Click Check. Now, which sentence from the podcast had "in the midst of"?
+Taras: (Ukraine is in the midst of the war.)
+You: Exactly. Make your own sentence with it – about your company or your life.
+Taras: (Our team is in the midst of a big release. / We're in the midst of changes.)
+You: Great. What did Brian say about European partners?
+Taras: (They don't dive straight in. They ease their way into it: first a small test order.)
+You: Perfect. And how did they say goodbye – what will they do in June?
+Taras: (Jessica: Can we touch base again in the summer? Brian: Follow up with me in June, and I'll get back to you with fresh numbers.)
+You: Look – "I'll get back to you" is a promise, so it's will. That's our next topic. Let's look at all the future forms in the podcast.
+Note: If he doesn't remember one sentence, play that part again (the end of the podcast: touch base / follow up with / get back to).
+
+@after nf | 3 · Notice: form + why · 16–24 min
 You: Exercise 3. These eight sentences are from the podcast. For each one, choose two things: the form, and why Brian uses it. Let's do number 1 together. "Will it keep growing? – I think it will, yes." Which form?
 Taras: (will)
 You: And why will? Is it a fact from a calendar, or evidence, or his opinion?
@@ -66,7 +82,7 @@ Taras: (More sure – probably.)
 You: Perfect. So we have a scale: will – very sure; is likely to – probably; might – perhaps.
 Note: Draw the scale in the air or in the chat: won't (0%) – might (≈50%) – is likely to (≈70–80%) – will (≈90–100%).
 
-@after p4 | 4 · Rules + choose the better option · 22–32 min
+@after p4 | 4 · Rules + choose the better option · 24–32 min
 You: Now open the rules box. Read it to yourself for one minute. Then tell me in your own words: when do we use going to?
 Taras: (For a plan we decided before, and when we see evidence now.)
 You: Excellent. And Present Continuous for the future?
@@ -91,7 +107,7 @@ Answers: 1 are you doing · 2 'll answer · 3 are going to hire · 4 might · 5 
 You: Click Check. Six out of six? Great.
 Note: If he chooses "will hire" in 3 – ask: "When did you decide? Last week or right now?" (Last week → going to.)
 
-@after e5 | 5 · Practice: energy and AI · 32–40 min
+@after e5 | 5 · Practice: energy and AI · 32–39 min
 You: Do you remember lesson 2.2 – energy? Data centres, power cuts, solar panels. Exercise 5. Put the verb in the right future form. Look at the clue in each sentence first: "I'm sure", "look at", "the date is fixed"… Read the sentence aloud with your answer.
 Taras: (1 I'm sure data centres will need even more electricity next year.)
 You: Yes – "I'm sure" plus will. Number 2?
@@ -114,7 +130,7 @@ Taras: (Present Continuous for the future / likely to…)
 You: OK, we'll practise that one more in the final task.
 Note: "I don't think AI will…" sounds more natural than "I think AI won't…". Point it out once.
 
-@after #gm_d6 | 6A · Predict: cards · 40–48 min
+@after #gm_d6 | 6A · Predict: cards · 39–47 min
 You: Now let's speak. Exercise 6A. Take a card – press "New card". You have one minute. Make predictions and say how sure you are. Use at least three forms: will, going to, might, is likely to. I'll start the timer.
 Taras: (Data centres in 2030… I'm sure they will use more electricity, because… They're likely to build their own power plants… Some countries might stop new data centres…)
 You: Very good! I heard "will use", "are likely to build" and "might stop". Next card.
@@ -124,10 +140,10 @@ Taras: (You said "we going to" – it should be "we're going to".)
 You: Exactly – well done!
 Note: Do 3–4 cards. After each card give one correction and one compliment. Push: "How sure are you? Why? What's your evidence?"
 
-@after f6 | 6B · Final speaking: January planning call · 48–56 min
+@after f6 | 6B · Final speaking: January planning call · 47–56 min
 You: The final task. You're a team lead, and I'm your manager. We have a call about January. Tell me, in two minutes: two arrangements with dates, two plans you've decided, one prediction and one risk. Write key words first – one minute.
 Taras: (writes key words)
-You: Hi Taras! Thanks for joining. So, what's happening in January?
+You: And one more thing: use at least two phrases from 17.12 – for example "touch base", "stick to the plan", "get back to you", "ease our way into". Ready? Hi Taras! Thanks for joining. So, what's happening in January?
 Taras: (On the 5th we're starting a new sprint. On the 12th I'm meeting the client to show the demo.)
 You: Great. And what have you decided to do?
 Taras: (We're going to hire one more developer. We're going to move the tests to the new pipeline.)
@@ -136,7 +152,7 @@ Taras: (I think it will be busy, but the release is likely to be on time.)
 You: And is there any risk?
 Taras: (The client might change the requirements. / A developer might get sick.)
 You: What are you going to do if that happens?
-Taras: (We'll… / I'm going to talk to…)
+Taras: (We'll stick to the plan and touch base with the client every week. / I'll get back to you with a new date.)
 You: Thank you, Taras. That sounds like a clear plan. I'm happy.
 Note: Listen for the three key mistakes: "we going to", "will to", "Monday I meet the client". Write them down for the closing.
 @fill f6 | Arrangements: sprint starts on 5 Jan (we're starting); demo with the client on 12 Jan (I'm meeting). Plans: we're going to hire one more developer; we're going to move tests to the new pipeline. Prediction: I think January will be busy; the release is likely to be on time. Risk: the client might change the requirements.

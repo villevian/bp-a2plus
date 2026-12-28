@@ -23,7 +23,7 @@ s1 = (TODAY + bsec("Warm-up", "your homework")
 
 # ---------- 2 listen ----------
 NOA = '<div class="noa" style="display:none;color:#a24c17;margin-top:6px">⏳ The recording will be here soon.</div>'
-AUD = ('<div class="am"><b>🔊 Podcast · “Next Year in Tech”</b> <span class="hint">2:07 · Jessica Moore and Brian Walker · the same recording as in your homework</span>'
+AUD = ('<div class="am"><b>🔊 Podcast · “Next Year in Tech”</b> <span class="hint">about 3 minutes · Jessica Moore and Brian Walker · the same recording as in your homework</span>'
        '<audio controls preload="none" src="../../2-1/all/audio/hw-future.mp3"></audio>' + NOA + '</div>')
 T2 = [("Brian thinks defence tech will stop growing next year.", ["True", "False"], 1, "He says ‘I think it will, yes’: it will keep growing."),
       ("Two new joint ventures are opening in the spring.", ["True", "False"], 0, "‘two new joint ventures are opening in Poland and Denmark in the spring’."),
@@ -31,7 +31,20 @@ T2 = [("Brian thinks defence tech will stop growing next year.", ["True", "False
       ("For Brian, the main risk is people: not enough engineers.", ["True", "False"], 0, "‘That’s the main risk. If companies can’t hire developers …’"),
       ("Brian thinks outsourcing will disappear.", ["True", "False"], 1, "‘Outsourcing won’t disappear, but it’s likely to get smaller.’")]
 s2 = (bsec("Listen", "the podcast again") + AUD
-      + ins("2", "Listen once without stopping. True or false?") + mcq(K, "t2", T2, "listening"))
+      + ins("2", "Listen once without stopping. True or false?") + mcq(K, "t2", T2, "listening")
+      + ins("2", "Jessica and Brian also use <b>phrases from our lesson on 17.12</b>. Match each phrase with its meaning. Then say the sentence from the podcast with it.", "B")
+      + letters(K, "vp", [("in the midst of", "a", "Brian: Ukraine is … the war."),
+                          ("ease your way into", "b", "European partners start with a small test order."),
+                          ("dive straight in", "c", "Jessica starts with the big question at once."),
+                          ("come up with", "d", "Teams that … new ideas fast."),
+                          ("stick to", "e", "… a plan."),
+                          ("look up to", "f", "Young engineers … founders like that."),
+                          ("get the hang of", "g", "A developer can … drone software in a few months."),
+                          ("touch base", "h", "Can we … again in the summer?"),
+                          ("follow up with", "i", "… me in June."),
+                          ("get back to", "j", "I’ll … you with fresh numbers.")],
+                [("a", "in the middle of a crisis or a change"), ("b", "start slowly"), ("c", "start fast"), ("d", "think of an idea"), ("e", "keep following"),
+                 ("f", "admire a person"), ("g", "learn to do it well"), ("h", "have a short check-in"), ("i", "contact someone again about the same thing"), ("j", "reply later")], "vocabulary"))
 
 # ---------- 3 notice the forms ----------
 FORMS = ["will", "won’t", "going to", "Present Continuous", "might", "likely to"]
@@ -106,7 +119,7 @@ s6 = (bsec("Speak", "predictions and plans")
       + ta("f6", "Arrangements: … / Plans: … / Prediction: … / Risk: …", 70))
 
 VOC = [("Future forms", ["will / won’t", "will probably", "be going to", "am / is / are + -ing (arrangement)", "might / may", "be likely to", "be unlikely to"]),
-       ("From the podcast", ["to keep growing", "to scale up", "a joint venture", "to come in (money)", "salaries rise", "the main risk", "a global player"]),
+       ("From the podcast", ["to keep growing", "to scale up", "a joint venture", "the main risk", "a global player"]), ("Back from 17.12", ["in the midst of", "ease your way into", "dive straight in", "come up with", "stick to", "look up to", "get the hang of", "touch base", "follow up with", "get back to", "reach out to"]),
        ("Energy (2.2)", ["a data centre", "an electricity bill", "a power cut / an outage", "backup power", "solar panels", "a reliable supply", "demand (for)"])]
 CSS2 = '<style>.rule{border:1.5px solid #f0d692;background:#fff9e8;border-radius:10px;padding:6px 14px;margin:12px 0}.rule summary{cursor:pointer;font-weight:600;color:#8a5a00}.rb{padding:6px 0}</style>'
 build(O + "/lesson-31.html", "2.2", "The future: predictions and plans", "LESSON · Thu 31.12",

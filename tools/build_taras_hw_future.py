@@ -35,7 +35,7 @@ h1 = (ROUTE + bsec("Part 1 · Before you listen", "your predictions")
 
 # ---------- Part 2 · listen for the main idea ----------
 NOA = '<div class="noa" style="display:none;color:#a24c17;margin-top:6px">⏳ The recording will be here soon.</div>'
-AUD = ('<div class="am"><b>🔊 Podcast · “Next Year in Tech”</b> <span class="hint">about 2½ minutes · Jessica Moore talks to Brian Walker, a tech analyst</span>'
+AUD = ('<div class="am"><b>🔊 Podcast · “Next Year in Tech”</b> <span class="hint">about 3 minutes · Jessica Moore talks to Brian Walker, a tech analyst</span>'
        '<audio controls preload="none" src="audio/hw-future.mp3"></audio>' + NOA + '</div>')
 Q2 = [("What is the podcast mainly about?",
        ["How Ukrainian tech and defence tech may change next year", "How to start a drone company", "Why investors left Ukraine this year", "How AI agents work"], 0,
@@ -47,6 +47,36 @@ h2 = (bsec("Part 2 · Listen for the main idea", "first listening") + LISTEN + A
       + ins("2", "Listen once, without stopping. Choose the best answer.") + mcq(K, "l2", Q2, "listening")
       + ins("2", "Were any of your predictions from Part 1 in the podcast? Which ones?", "B") + ta("l2b", "Yes: … / No: …", 50))
 K.SK["l2"] = "listening"
+
+# ---------- Part 3C · phrases from 17.12 in the podcast ----------
+PHT = ('<p><b>Jessica:</b> I only {1} you last week! · <b>Brian:</b> I’ll try to {2} brief and realistic.</p>'
+       '<p><b>Jessica:</b> Let’s {3} with the big one. Ukraine is {4} the war …</p>'
+       '<p><b>Brian:</b> Most European partners don’t dive straight in. They {5} it: first a small test order, then a bigger contract.</p>'
+       '<p><b>Jessica:</b> A {6} question on that … · <b>Brian:</b> In teams that can {7} new ideas fast and then {8} a plan. Many young engineers {9} founders like that.</p>'
+       '<p><b>Brian:</b> A good developer can {10} drone software in a few months.</p>'
+       '<p><b>Jessica:</b> Can we {11} again in the summer? · <b>Brian:</b> {12} me in June, and I’ll {13} you with fresh numbers.</p>'
+       '<p><b>Jessica:</b> If a word was new today, {14} and use it this week.</p>')
+PHA = [(["reached out to"], "Contact someone for the first time. Past!"),
+       (["keep it"], "keep it professional / brief / simple …"),
+       (["dive straight in"], "Start fast, without a slow intro."),
+       (["in the midst of"], "In the middle of a crisis or a change."),
+       (["ease their way into"], "Start slowly. ‘They’ → their."),
+       (["follow-up"], "A question about what someone just said. With a hyphen."),
+       (["come up with"], "Think of an idea. Three words."),
+       (["stick to"], "Keep following a plan."),
+       (["look up to"], "Admire a person. Three words."),
+       (["get the hang of"], "Learn to do it well. Four words."),
+       (["touch base"], "A short check-in. Two words."),
+       (["follow up with", "Follow up with"], "Contact someone again about the same thing."),
+       (["get back to"], "Reply later."),
+       (["look it up"], "Check a word in a dictionary: look + it + ?")]
+PHBOX = " · ".join(["reach out to", "keep it …", "dive straight in", "in the midst of", "ease your way into", "a follow-up question", "come up with", "stick to", "look up to", "get the hang of", "touch base (with)", "follow up with", "get back to", "look something up"])
+PH = (bsec("Part 3C · Phrases you already know", "from our lesson on 17.12")
+      + ins("3", "Jessica and Brian use the phrases from our lesson on 17.12. Listen again and complete the sentences. <b>Change the form if you need to</b> (past, their, it …).", "C")
+      + '<div class="card" style="background:#f4f6ff;border:1px solid #d9dbf3;border-radius:12px;padding:10px 14px;font-weight:500">' + PHBOX + '</div>'
+      + gaps(K, "ph", PHT, PHA, "vocabulary", 150)
+      + ins("3", "<b>Say it.</b> Retell Brian’s ideas in one minute. Use at least <b>five</b> phrases from the box, for example: <i>Ukraine is in the midst of …, European partners ease their way into …, investors look up to teams that …</i>", "D")
+      + ta("ph_d", "Key words only …", 50))
 
 # ---------- Part 3 · details: gap fill from what you hear ----------
 GT = ('<p><b>Brian:</b> The demand is still huge, and now the companies can export. So next year I expect them to {1} production and sell more {2}, mostly to Europe.</p>'
@@ -71,6 +101,7 @@ h3 = (bsec("Part 3 · Listen for details", "no word box")
                        ("“Investors don’t ignore that for long.”", ["Jessica", "Brian"], 1, "He explains why money will come."),
                        ("“Everybody says there aren’t enough software engineers.”", ["Jessica", "Brian"], 0, "It’s her question about people."),
                        ("“The real value is the software.”", ["Jessica", "Brian"], 1, "He answers the question about AI.")], "listening")
+      + PH
       + '<details class="rule"><summary>📄 Script (open after Part 3)</summary><div class="rb" id="scr"></div></details>')
 
 # ---------- Part 4 · think: evaluate the predictions ----------
@@ -158,7 +189,7 @@ def mist_block():
             + r + ctl("mk"))
 
 # ---------- Part 7 · your turn ----------
-BOX = " · ".join(["I expect … to", "is likely to", "might", "we’re going to", "I’m sure … will", "scale up", "demand (for)", "investors", "a joint venture", "export", "disrupt", "a global player", "reliable", "the main risk is"])
+BOX = " · ".join(["in the midst of", "come up with", "stick to", "reach out to", "touch base", "get back to", "I expect … to", "is likely to", "might", "we’re going to", "I’m sure … will", "scale up", "demand (for)", "investors", "a joint venture", "export", "disrupt", "a global player", "reliable", "the main risk is"])
 h7 = (bsec("Part 7 · Your turn", "write and speak")
       + ins("7", "<b>Write a Slack post</b> in <i>#team-leads</i> (80–100 words): <i>“Next year: what I expect for our team and our industry.”</i> Give at least <b>three</b> predictions, <b>one</b> decided plan and <b>one</b> risk. Use at least <b>six</b> words or phrases from the box.", "A")
       + '<div class="card" style="background:#f4f6ff;border:1px solid #d9dbf3;border-radius:12px;padding:10px 14px;font-weight:500">' + BOX + '</div>'
