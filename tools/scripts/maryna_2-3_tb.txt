@@ -1,79 +1,76 @@
-@open | 0 · Before you start (read once) + Hello · 4 min
-Note: Where we are: 28.12 we reviewed the Unit 2 words and did the 2.2 roleplays (Maryna as customer and as Eco Boxes). Today is 2.3 Enquiries, the next lesson of Unit 2.
-Note: The book pages for 2.3 can’t be read from here (the coursebook PDF is a scan), so this lesson follows the book’s plan for 2.3 (FAQ reading, /tʃ/ and /dʒ/, there is / there are, a reply to an enquiry), with texts written for her. The email task is a website chat, as you asked.
-Note: What we practise and why: customers ask companies questions every day (“Is there a minimum order? Can I return it?”). In her job she talks to clients, so she needs to read an FAQ, ask with Is there…? / Are there…?, and answer politely in a chat and on the phone.
-Note: Through-line: Eco Boxes, the supplier from 2.2. In 2.2 she ordered boxes for the BrightCode party and took an order as Eco Boxes. Today the same company gets questions from customers, and she answers them.
-Note: What she takes away: 8 FAQ words (refund, return, track, cancel…), there is / there are in all three forms, a polite chat reply, and the two sounds /tʃ/ and /dʒ/.
-Note: Lesson outcomes: she can read an FAQ page · say what there is and what there isn’t · ask Is there…? / Are there…? · answer a customer’s enquiry in a chat · answer questions on the phone with no notes. The lesson ends with speaking (task 9).
-Note: Timing: hello 4 · lead-in 3 · words 5 · FAQ reading 7 · true/false 4 · there is / there are 7 · /tʃ/ /dʒ/ 4 · answer from the FAQ 5 · chat reply 8 · final calls 10 · goodbye 3 = 60 min.
-Note: It’s New Year’s Eve. Keep the hello warm and short.
+@open | 0 · Before you start (read once) + Hello · 3 min
+Note: Where we are: on Monday 28.12 we did the 2.3 book page (lessons/2-3/all/book.html, GearHub) up to Exercise 3B: the words exchange / purchase / refund / return, back (give / call / send / get / take back), fit vs suit, the GearHub FAQ (free of charge, there is a charge, change vs charge, discounts, ASAP / FYI / FAQ), the replies to Mrs Meyer and Mr Weber, the phrases (In response to your inquiry · Please find attached · Please contact us · Thank you for your inquiry) and the there is / there are rule. You moved this lesson from 31.12 to Wednesday 30.12, 10:00.
+Note: Her homework: hw-28 (fit / suit, back, charge / change, GearHub Support listening, there is / there are aloud, her mistakes, a support chat reply, a voice message) and Homework 2.3. In class you set: say there is / there are aloud. Task 1 checks that.
+Note: What we practise today and why: on Monday she understood there is / there are, but said herself “it flies out of my head when I start speaking”. Today it moves from understanding to speaking: questions, negatives, short answers, then a chat reply and calls. Customers ask “Is there…? Are there any…?” every day, and in her job she answers clients.
+Note: Through-line: Eco Boxes, the supplier from 2.2, now gets questions from customers, and she answers them, like the GearHub support on Monday.
+Note: What she takes away: there is / there are in all three forms without thinking, a polite chat reply with Monday’s phrases, change vs charge said right (/tʃ/ /dʒ/).
+Note: Lesson outcomes: she can say what there is and what there isn’t · ask Is there…? / Are there any…? · answer a customer’s enquiry in a chat · answer questions on the phone with no notes. The lesson ends with speaking (task 8).
+Note: Timing: hello 3 · homework check 6 · recall 4 · FAQ + true / false 6 · there is / there are 8 · /tʃ/ /dʒ/ 5 · answer from the FAQ 5 · chat reply 8 · final calls 10 · goodbye 3 = 58 min (2 min spare).
+Note: Tomorrow is New Year’s Eve. Keep the hello warm and short.
 You: Hi Maryna! How are you today?
 Maryna: (I’m fine, thanks. And you?)
-You: I’m good, thank you. It’s the last day of the year! What are you doing tonight?
-Maryna: (We are going to … / I’m cooking … / We’re having dinner with my family …)
-You: Lovely. And what are you cooking for New Year?
-Maryna: (I’m cooking … / My mum is cooking …)
-Note: Listen for “I’m cooking” (am + -ing) and Present Simple for traditions (“We always eat…”) from 24.12. Repeat her sentence correctly if she slips, with a smile, no explanation.
-You: Sounds delicious! On Monday you were great on the phone. Today we go on with Unit 2: lesson 2.3, Enquiries. Questions from customers. Let’s start.
+You: I’m good, thank you. Tomorrow is New Year’s Eve! Are you ready? What are you cooking?
+Maryna: (I’m cooking … / We are going to … / My mum is cooking …)
+Note: Listen for “I’m cooking” (am + -ing) and Present Simple for traditions (“We always eat…”). Repeat her sentence correctly if she slips, with a smile, no explanation.
+You: Sounds delicious! Today we go on with 2.3. On Monday we read the GearHub FAQ and learned there is and there are. Today we say it, and you answer customers. Let’s start with your homework.
 
-@after s1 | 1 · Lead-in · 3 min
-Note: Why: she thinks about her own experience before the text, so the topic feels real.
-You: Question one. You have a question about an order. What do you do? Do you call, write in a chat or read the FAQ page?
-Maryna: (I write in a chat. / I read the FAQ page.)
-You: Me too. And what does FAQ mean?
-Maryna: (Frequently Asked Questions / часті питання)
-You: Exactly: Frequently Asked Questions. Last question: what questions do customers often ask an online shop?
-Maryna: (How much is delivery? When do you deliver? Can I return …?)
-You: Great questions. Let’s see if they are on the Eco Boxes FAQ page. But first, some words.
+@after s1 | 1 · Homework check: there is / there are aloud · 6 min
+Note: Why: this was the homework you set on Monday (“тренуємося говорити there is, there are”). Short answer + one more sentence, the place at the end.
+You: Your homework was to say there is and there are aloud. Let’s check. Question one: Is there a store near your home?
+Maryna: (Yes, there is. There is a small supermarket near my house. / No, there isn’t. There isn’t a store near my home.)
+You: Good. Where did you put “near my home”?
+Maryna: (At the end.)
+You: Yes, the place goes at the end. Question two: Are there any good cafés in your city?
+Maryna: (Yes, there are. There are some good cafés in the centre. / No, not really. There aren’t many cafés in my city.)
+You: Three: Is there a coffee machine in your office?
+Maryna: (Yes, there is. / No, there isn’t.)
+You: And you don’t drink coffee, right? So what do you drink at work?
+Maryna: (I drink tea / water …)
+You: Four: Are there many people in your team?
+Maryna: (Yes, there are. There are … people in my team.)
+You: Last one: what doesn’t fit you or doesn’t suit you?
+Maryna: (These jeans don’t fit me, they are too small. / Green doesn’t suit me. / Monday morning doesn’t suit me.)
+Note: Check fit vs suit: size or space → fit; colour, style, time → suit. If she mixes them, ask “Size or colour?” and let her fix it.
+You: Great. Did you send me the voice message? Was it easy or difficult?
+Maryna: (Easy / difficult, because …)
 
-@after s2 | 2 · Words for an FAQ page · 5 min
-Note: Why: these words are in the FAQ text. If she knows them first, reading is easy and she can focus on the meaning.
-You: Match the words with the meanings. Write the letter. Start with the words you know.
-Answers: 1 C · 2 G · 3 E · 4 A · 5 H · 6 F · 7 B · 8 D
-You: Good. What’s the difference between a refund and to return?
-Maryna: (Return — we send the product back. Refund — we get the money back.)
-You: Perfect. You return the boxes, and you get a refund. And “to track an order”, where do you do that?
-Maryna: (On the website / in the app, Nova Poshta …)
-You: Yes, like Nova Poshta or DHL. One more: “enquiry”. In American English it’s often “inquiry”. It’s just a question to a company.
+@after a | 2 · Remember Monday? · 4 min
+Note: Why: spaced repetition of Monday’s words before we use them in the chat reply and the calls.
+You: Nine sentences from Monday. Say the word first, then write it. Quick!
+Answers: 1 exchange · 2 refund · 3 charge · 4 change · 5 fit · 6 suit · 7 attached · 8 inquiry · 9 back
+You: Number three and number four. What’s the difference between charge and change?
+Maryna: (Charge — брати плату / плата. Change — змінити.)
+You: Perfect. On Monday you read change as charge, and you caught it yourself. Today we practise how to say them.
 
-@after s3 | 3 · Reading: the FAQ page · 7 min
-Note: Why: reading for specific information, the way she reads FAQ pages at work. Give her 3 minutes to read alone, then check.
-You: This is the Eco Boxes FAQ page. The questions are missing. Read the answers and find the right answer for each question. You have three minutes.
-Answers: 1 B · 2 H · 3 A · 4 G · 5 E · 6 C · 7 F · 8 D
-You: Let’s check. Number one: How much does delivery cost?
-Maryna: (B. Delivery is £5 for orders under £50 …)
-You: Yes. Read the whole answer, please.
-Maryna: (Delivery is £5 for orders under £50. For orders over £50, delivery is free of charge.)
-You: Great reading. Number two: Can I cancel my order?
-Maryna: (H.)
-Note: Go through all eight quickly. For each one she says the letter and reads one sentence. Praise clear reading; she reads well.
-
-@after s4 | 4 · True or false · 4 min
-Note: Why: checks real understanding. Ask “why?” every time, so she answers with a full sentence from the text.
-You: True or false? And tell me why. Number one: You can order 50 boxes.
-Maryna: (False. The minimum order is 100 boxes.)
+@after c | 3 · One more FAQ page: true or false · 6 min
+Note: Why: a fast reading of a new FAQ (Eco Boxes, the supplier from 2.2). Monday was matching; today it’s true / false with a reason, so she answers in full sentences from the text. The answers are full of there is / there are.
+You: Eco Boxes, our supplier from 2.2, has an FAQ page too. Read it fast, two minutes. Then true or false, and tell me why.
+You: Number one: You can order 50 boxes.
+Maryna: (False. There is a minimum order. The minimum order is 100 boxes.)
 You: Exactly. Number two: Delivery for a £60 order is free.
 Maryna: (True. For orders over £50, delivery is free of charge.)
 You: Three: Eco Boxes delivers on Saturday.
 Maryna: (False. There are no deliveries at the weekend.)
 You: Four: You can see where your parcel is.
-Maryna: (True. There is a tracking number.)
+Maryna: (True. There is a tracking number in the order email.)
 You: Five: You get a refund for boxes with your logo.
 Maryna: (False. There is no refund for boxes with your logo.)
 You: Six: You can pay in cash.
-Maryna: (False. They don’t take cash.)
+Maryna: (False. There are three payment methods, and they don’t take cash.)
 Answers: 1 F · 2 T · 3 F · 4 T · 5 F · 6 F
-You: Did you notice? Many answers have “there is” and “there are”. That’s our grammar today.
+You: Did you notice? How many times is “there is” or “there are” on this page?
+Maryna: (A lot / many times.)
+You: Yes. Companies use it all the time. Now let’s practise it.
 
-@after s5 | 5 · there is / there are · 7 min
-Note: Why: 2.3 grammar “saying something exists”. She used it on 17.12 (fridge) and 24.12 (“There are different things on the table”), so this is a review with questions and negatives.
+@after s4 | 4 · there is / there are · 8 min
+Note: Why: on Monday you explained the rule (no translation of there, the place at the end, negative, question, short answers), but there was no time to practise it. Now she practises all three forms.
 You: Look at the box. When do we say “there is”, and when “there are”?
 Maryna: (There is — one thing. There are — many things.)
 You: Right. And the question?
 Maryna: (Is there …? Are there …?)
 You: Yes: we change the order. And short answers?
 Maryna: (Yes, there is. No, there isn’t. Yes, there are. No, there aren’t.)
-You: Perfect. Ukrainian helps here: «У нас є знижка» is “There is a discount.” Not “Is a discount.” Now complete the sentences.
+You: Perfect. And remember Monday: we don’t translate “there”, and we translate from the end. «У нас є знижка» is “There is a discount.” Not “Is a discount.” Now complete the sentences.
 Answers: 1 There is · 2 There are · 3 Is there · 4 Are there · 5 There isn’t (There is no) · 6 There aren’t · 7 There is · 8 Are there
 You: Now quick questions about the FAQ. Answer short. Is there a minimum order?
 Maryna: (Yes, there is.)
@@ -83,16 +80,17 @@ You: Is there a discount for 2,000 boxes?
 Maryna: (Yes, there is. There is a 10% discount.)
 Note: If she says “There is three payment methods”, ask: “Three. One or many?” Let her fix it herself.
 
-@after s6 | 6 · Pronunciation /tʃ/ and /dʒ/ · 4 min
-Note: Why: the 2.3 pronunciation point. Ukrainian has both sounds (ч, дж), so this is easy for her and a confidence boost. Watch “large” and “package”: she may say a hard g.
+@after s5 | 5 · Pronunciation /tʃ/ and /dʒ/ · 5 min
+Note: Why: the 2.3 pronunciation point, and it fixes Monday’s change / charge mix-up. Ukrainian has both sounds (ч, дж), so this is easy for her and a confidence boost. Watch “large” and “package”: she may say a hard g.
 You: Two sounds: /tʃ/, like Ukrainian «ч»: check. And /dʒ/, like «дж»: job. Say each word and choose.
 Answers: charge /tʃ/ · job /dʒ/ · check /tʃ/ · large /dʒ/ · chat /tʃ/ · manager /dʒ/ · cheap /tʃ/ · package /dʒ/ · change /tʃ/ · July /dʒ/
 You: Now read the sentence in the box, slowly, then fast.
 Maryna: (Delivery is free of charge for large orders. Please check your package and chat with our manager.)
-You: Very clear. “Large” with «дж» at the end: large. And “package”: PACK-idge.
+You: Very clear. “Large” with «дж» at the end: large. And “package”: PACK-idge. Now say these two after me: change … charge. Change your order. How much do you charge?
+Maryna: (Change your order. How much do you charge?)
 
-@after s7 | 7 · Answer from the FAQ (speaking) · 5 min
-Note: Why: the step from reading to speaking. She keeps the FAQ open and answers as Eco Boxes. Then in task 9 she does it with no page.
+@after s6 | 6 · Answer from the FAQ (speaking) · 5 min
+Note: Why: the step from reading to speaking. She keeps the FAQ open and answers as Eco Boxes. Then in task 8 she does it with no page.
 You: Now you work for Eco Boxes, and I’m a customer. Use the FAQ page. Ready? Hello, I have some questions. Is there a minimum order for boxes?
 Maryna: (Yes, there is. The minimum order is 100 boxes.)
 You: OK. And are there any discounts?
@@ -107,19 +105,19 @@ You: Can I pay in cash?
 Maryna: (I’m sorry, we don’t take cash.)
 You: Thank you very much! You were a great salesperson.
 
-@fill ch | Hi Jessica! Thank you for your message. There isn’t a minimum order for paper cups, so you can order any number. Yes, there is a discount: 10% on orders over 1,000 boxes. You can pay by card, bank transfer or PayPal. I’m sorry, we don’t deliver at the weekend, but we can deliver on Monday. Have a nice day!
-@after ch | 8 · Writing: reply in the website chat · 8 min
+@fill ch | Hi Jessica! Thank you for your inquiry. There isn’t a minimum order for paper cups, so you can order any number. Yes, there is a discount: 10% on orders over 1,000 boxes. You can pay by card, bank transfer or PayPal. I’m sorry, we don’t deliver at the weekend, but we can deliver on Monday. Please contact us if you have any questions. Have a nice day!
+@after ch | 7 · Writing: reply in the website chat · 8 min
 Note: Why: the 2.3 writing task (a response to an enquiry), done as a website chat, not an email. She answers four questions in one polite message.
 You: A customer writes in the Eco Boxes chat. Read her message. How many questions does she have?
 Maryna: (Four.)
-You: Yes, four. Answer all four in your reply. Start with “Hi Jessica! Thank you for your message.” and finish with “Have a nice day!”. Use the FAQ page. You have five minutes.
+You: Yes, four. Answer all four in your reply. Start with “Hi Jessica! Thank you for your inquiry.” Use the FAQ page and the phrases from Monday in the box, and finish with “Please contact us if you have any questions.” You have five minutes.
 Note: Don’t help while she writes. Then she reads it aloud. Check three things only: there is / there are, “I’m sorry, we don’t…”, and that all four questions are answered. Model answer is in the field (green).
 Note: Watch the first question: it’s about paper cups, and there isn’t a minimum order for cups. The discount is for boxes (10% over 1,000 boxes).
 You: Read it to me, please. … Very good. Did you answer all four questions? Let’s count.
 Maryna: (Minimum order — yes, discount — yes, card — yes, Saturday — yes.)
 You: Excellent. One small thing to make it even better: …
 
-@end | 9 · Final task: two calls, no notes · 10 min + goodbye 3 min
+@end | 8 · Final task: two calls, no notes · 10 min + goodbye 3 min
 Note: Why: this is the lesson outcome. She asks questions (Is there…? Are there…? Can I…?) and answers them, with no page.
 Note: Call 1, your information as Eco Boxes (new things, not on the page): minimum order 200 boxes for food boxes · discount 5% over 500 boxes · delivery Monday to Thursday · payment card or bank transfer, no PayPal this month.
 You: Close the FAQ page, please. Call one: you are the customer. BrightCode needs boxes for a team lunch in January. Call me. I’m Eco Boxes. Ask four questions. Ring ring! Eco Boxes, Valentyna speaking. How can I help you?
@@ -153,6 +151,6 @@ Note: Feedback: quote 2 good sentences she said, correct 1–2 mistakes only (th
 Note: Goodbye · 3 min
 You: Look at the green box: “After this lesson you can…”. Which one is the most useful for your work?
 Maryna: (Answer a customer’s question in a chat / ask Is there…?)
-You: Great. Please do the self-assessment at the bottom. I’ll send you the feedback and homework. And now: Happy New Year, Maryna! I wish you and your family peace, health and a lot of good English in the new year!
+You: Great. Please do the self-assessment at the bottom. I’ll send you the feedback and homework. And tomorrow is New Year’s Eve: Happy New Year, Maryna! I wish you and your family peace, health and a lot of good English in the new year!
 Maryna: (Thank you! Happy New Year to you too!)
 You: See you next year! Bye!
