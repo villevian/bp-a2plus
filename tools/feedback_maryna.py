@@ -412,3 +412,114 @@ LESSONS.append({
  "next": "<b>Понеділок, 28 грудня, 10:00.</b> Ідемо далі по Unit 2: швидко повторимо слова юніту, потім два телефонні дзвінки з 2.2 (рольові ігри 1 і 2) і коротке повідомлення в Slack. До уроку: <a href='../lessons/2-2/all/prep-28.html'><b>домашка — повторення Unit 2 і підготовка до дзвінків</b></a>."
  }
 })
+
+# 28.12 — the lesson was 2.3 Enquiries from the book page (GearHub), not the planned 2.2 roleplays. Built from Fireflies 01MAXTTSC2YWB5YHC1Q8EE6858 (Multi-Language).
+FOCUS28 = [
+ ("1. there is / there are", "One → <i><b>There is</b> a charge.</i> Many → <i><b>There are</b> two ways.</i> The place goes at the end: <i>There isn’t a store <b>near my home</b>.</i>"),
+ ("2. many = -s", "<i>some <b>discounts</b> · any <b>discounts</b> · two <b>ways</b> · online <b>purchases</b></i>"),
+ ("3. it + -s", "<i>Standard delivery <b>costs</b> €9.90. · The ATM <b>charges</b> $5.</i>")]
+FOCUS28_UA = [
+ ("1. there is / there are", "Одне → <i><b>There is</b> a charge.</i> Багато → <i><b>There are</b> two ways.</i> Місце — в кінці: <i>There isn’t a store <b>near my home</b>.</i>"),
+ ("2. багато = -s", "<i>some <b>discounts</b> · any <b>discounts</b> · two <b>ways</b> · online <b>purchases</b></i>"),
+ ("3. it + -s", "<i>Standard delivery <b>costs</b> €9.90. · The ATM <b>charges</b> $5.</i>")]
+HW28B = ("<li>📝 <a href='../lessons/2-3/all/hw-28.html'>Homework after 28.12</a> — fit / suit, <i>back</i>, charge / change, a call to GearHub Support (listening), there is / there are aloud, your mistakes, a support chat reply, a voice message</li>"
+         "<li>🏠 <a href='../lessons/2-3/all/hw.html'>Homework 2.3</a> — the one we opened at the end of the lesson</li>")
+HW28B_UA = ("<li>📝 <a href='../lessons/2-3/all/hw-28.html'>Домашка після 28.12</a> — fit / suit, <i>back</i>, charge / change, дзвінок у підтримку GearHub (аудіювання), there is / there are уголос, твої помилки, відповідь у чаті підтримки, голосове</li>"
+            "<li>🏠 <a href='../lessons/2-3/all/hw.html'>Homework 2.3</a> — та, яку ми відкрили в кінці уроку</li>")
+FITSUIT = ("<ul><li><b>fit</b> — підходить за розміром, влазить, вписується. Об’єктивно, можна виміряти: <i>The shoes don’t fit. · The monitor doesn’t fit on my desk. · It doesn’t fit our budget. · I don’t fit in.</i></li>"
+           "<li><b>suit</b> — личить, пасує, влаштовує. Суб’єктивно, «мені здається»: <i>Green doesn’t suit me. · Does Wednesday suit you? · This job doesn’t suit me.</i></li>"
+           "<li>👗 <b>This dress fits, but it doesn’t suit her.</b> — підходить за розміром, але не личить. Картка з картинкою — у домашці, вправа 2.</li></ul>")
+RULES28 = [
+ ("1. fit or suit", "<ul><li><b>fit</b> — the right size or shape, there is space; also a budget, rules, a team: <i>The shoes don’t fit. · It doesn’t fit our budget. · I don’t fit in.</i></li><li><b>suit</b> — it looks good on you or it is right for you: <i>Green doesn’t suit me. · Does Wednesday suit you? · This job doesn’t suit me.</i></li><li>👗 <b>This dress fits, but it doesn’t suit her.</b></li></ul>"),
+ ("2. … back", "<ul><li><b>give back · call back · send back · get back · take back</b> — back = to the place or person it came from.</li><li><i>You didn’t call me back.</i> The pronoun goes in the middle: <i>call <b>you</b> back, send <b>it</b> back</i>.</li></ul>"),
+ ("3. charge · change · free of charge", "<ul><li><b>change</b> /tʃeɪndʒ/ — make different: <i>change your order</i>.</li><li><b>charge</b> /tʃɑːdʒ/ — ask money: <i>How much do you charge?</i> (not <i>How much do you take?</i>) · <b>a charge</b> — the money: <i>There is a delivery charge.</i></li><li><b>free of charge</b> — you don’t pay: <i>Returns are free of charge.</i></li></ul>"),
+ ("4. there is / there are", "<ul><li>We don’t translate <i>there</i>: <i>There is a charge</i> — Є плата.</li><li>One → <b>there is</b>; many → <b>there are</b>. The place goes at the end: <i>There are not many cafés <b>in my city</b>.</i></li><li>Negative: <b>there isn’t / there aren’t any</b>. Question: <b>Is there …? Are there any …?</b> Short answers: <i>Yes, there is. / Sure. · No, there isn’t. / Not really.</i></li></ul>"),
+ ("5. Replying to an inquiry", "<ul><li><i>Thank you for your inquiry.</i> — at the start or at the end · <i>In response to your inquiry, …</i></li><li><i>Please find attached …</i> (attach = add a file) · <i>Please contact us if you have any questions.</i></li><li><b>a response</b> — an answer or a reaction (no answer is a response too).</li></ul>"),
+ ("6. Little words", "<ul><li><b>FAQ</b> — frequently asked questions · <b>FYI</b> — for your information · <b>ASAP</b> — as soon as possible.</li><li><b>a way</b> — a road and a method: <i>There are two ways to return it.</i> · <b>pick up</b> — collect: <i>a pick-up point · I pick my son up from school.</i></li></ul>")]
+RULES28_UA = [
+ ("1. fit чи suit", FITSUIT),
+ ("2. … back", "<ul><li><b>back</b> — «назад», прийменник руху: <b>give back</b> — віддати назад · <b>call back</b> — передзвонити (<i>You didn’t call me back.</i> — Ти мені не передзвонила.) · <b>send back</b> — відіслати назад · <b>get back</b> — отримати назад · <b>take back</b> — забрати назад.</li><li>Займенник посередині: <i>call <b>you</b> back, send <b>it</b> back</i>.</li></ul>"),
+ ("3. charge · change · free of charge", "<ul><li><b>change</b> /tʃeɪndʒ/ «чейндж» — змінити: <i>change your order</i>.</li><li><b>charge</b> /tʃɑːdʒ/ «ча:дж» — брати плату: <i>How much do you charge?</i> — Скільки ти береш? (не <i>How much do you take?</i>) · <b>a charge</b> — плата, можна порахувати: <i>There is a delivery charge.</i></li><li><b>free of charge</b> — безкоштовно, дослівно «вільно від плати»: <i>Returns are free of charge.</i></li><li>На письмі схожі: <b>n</b>ge = change, <b>r</b>ge = charge — читай повільно.</li></ul>"),
+ ("4. there is / there are", "<ul><li><i>there</i> не перекладаємо: <i>There is a charge</i> — Є плата.</li><li>Одне → <b>there is</b>, багато → <b>there are</b>. Порядок: there is / are + що + <b>де</b> (у кінці). Тому перекладаємо з кінця: <i>There are not many cafés in my city</i> — <b>У моєму місті</b> не так багато кафе.</li><li>Заперечення: not до is / are — <b>there isn’t / there aren’t any</b>. Питання — is / are наперед: <b>Is there …? Are there any …?</b> Відповідь: <i>Yes, there is. / Yeah, sure. · No, there isn’t. / No, not really.</i></li><li>А просто «там» — <i>it’s over there · up there · down there</i>.</li></ul>"),
+ ("5. Відповідь на запит", "<ul><li><b>an inquiry</b> — запит, звернення за інформацією · <b>make an inquiry</b> — зробити запит · <b>inquire</b> — запитувати.</li><li><i>Thank you for your inquiry.</i> — на початку або в кінці · <i>In response to your inquiry, …</i> — у відповідь на ваш запит.</li><li><i>Please find attached …</i> — у вкладенні (attach = прикріпити файл, і в Slack теж) · <i>Please contact us if you have any questions.</i></li><li><b>a response</b> — відповідь, реакція; навіть ігнор — теж response.</li></ul>"),
+ ("6. Маленькі слова", "<ul><li><b>FAQ</b> — часті питання · <b>FYI</b> — до відома (у нас кажуть «фуй» 😊) · <b>ASAP</b> — якомога швидше.</li><li><b>a way</b> — шлях і спосіб (Френк Сінатра, <i>My Way</i>): <i>There are two ways to return it.</i> · <b>pick up</b> — забирати: <i>a pick-up point · I have to pick him up.</i></li></ul>")]
+LESSONS.append({
+ "date": "2026-12-28", "datehuman": "28 December 2026", "focus": FOCUS28,
+ "title": "Enquiries: returns, refunds and a support reply",
+ "points": ["exchange · purchase · refund · return", "fit or suit?", "give · call · send · get · take back", "GearHub FAQ: free of charge, there is a charge", "there is / there are", "In response to your inquiry…"],
+ "lead": "A reading lesson with a lot of new business words, and you did it well. You read the whole GearHub FAQ and two replies to customers aloud, and you translated them correctly: <i>доставка безкоштовна в Європейському Союзі для замовлень 200 євро і вище</i>. When I closed the text, you still answered my questions in full English sentences: <i>Yes, you have 30 days to return your online purchase free of charge.</i> You also caught your own mistake — <i>а, це change, а я читаю charge</i> — and you asked the right questions: <i>what is ways?</i>, <i>there — це як там?</i> You even found the there is / there are rule yourself: <i>перекладати теж краще з кінця, так?</i>",
+ "level": {"overall": 1.6, "label": "A1+ → A2",
+   "skills": [("Understanding (listening, reading)", 2.3, "A2"), ("Vocabulary", 1.8, "A1+ → A2"), ("Grammar accuracy", 1.3, "A1+"), ("Speaking (own ideas)", 1.3, "A1+"), ("Fluency", 1.2, "A1+")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Reading and understanding moved up: a real FAQ page and business replies. Today was more reading than free speaking, so your own speaking stays where it was."},
+ "speed": {"wpm": 45, "fillers": "6", "fillgoal": 8, "real": 45, "share": 24,
+   "note": "A rough number. Today you mostly read aloud — reading was about 90 words a minute, which is good. Your own sentences (answers and opinions) were about 45 words a minute: you looked for words and then said them in English.",
+   "tip": "<b>Next step:</b> say <i>there is / there are</i> aloud every day for a minute — about your street, your office, your city. When it comes out without thinking, your speaking gets faster."},
+ "better": [
+   "<b>Answers with the text closed.</b> <i>Yes, there are some discounts for teams. · Yes, you have 30 days to return your online purchase free of charge.</i>",
+   "<b>You caught your own mistake:</b> you read <i>change</i> as <i>charge</i>, saw it, and fixed it.",
+   "<b>You worked out a rule yourself:</b> <i>there is / there are</i> → translate from the end.",
+   "<b>Your opinion with a reason:</b> <i>For me, better to get a refund … I can order another thing.</i>"],
+ "well": [
+   "<b>Confident reading of a business reply:</b> <i>Dear Mrs Meyer, there are two ways you can return your tablet … We can also collect the tablet from your office free of charge. Please click on this link to book a courier.</i>",
+   "<b>Prices on the phone way:</b> <i>Standard delivery … nine ninety euros, express delivery … fourteen ninety.</i>",
+   "<b>You knew the new words:</b> <i>exchange — обмін, purchase — покупка, FAQ — поширені питання.</i>",
+   "<b>A clear answer from the FAQ:</b> <i>You can write to support in the chat as soon as possible.</i>",
+   "<b>Small talk in English:</b> <i>I don’t drink coffee. I have a problem with my pressure.</i>"],
+ "did": [
+   "<b>Small talk:</b> Monday, coffee, your son on holiday, Brawl Stars.",
+   "<b>Returns:</b> match <i>exchange, purchase, refund, return</i>; <i>give / call / send / get / take back</i>; why people exchange things — <i>it doesn’t fit</i>; <b>fit</b> vs <b>suit</b>.",
+   "<b>GearHub FAQ:</b> read, translate, match the questions; <i>free of charge, there is a charge, charge vs change, discounts, cancel, 30 days, two ways</i>; <i>FAQ, FYI, ASAP</i>.",
+   "<b>Two replies to customers</b> (Mrs Meyer, Mr Weber) and the phrases <i>In response to your inquiry · Please find attached · Please contact us · Thank you for your inquiry</i>.",
+   "<b>Grammar:</b> <i>there is / there are</i> — no translation of <i>there</i>, the place at the end, negative, question, short answers."],
+ "errors": [
+   ("1. many = -s <br>" + U("найважливіше"), "There are some discount for teams. · Are there any discount for large orders?", "There are some <b>discounts</b> for teams. · Are there any <b>discounts</b> for large orders?", "there are / some / any + plural.<br>" + U("Після there are / some / any — множина: discounts.")),
+   ("2. change ≠ charge", "There is some time to charge or cancel your order.", "There is some time to <b>change</b> or cancel your order.", "change = make different; charge = ask money.<br>" + U("change — змінити; charge — брати плату.")),
+   ("3. it + -s", "Standard delivery cost €9.90.", "Standard delivery <b>costs</b> €9.90.", "delivery = it → costs.<br>" + U("Delivery = it → дієслово з -s.")),
+   ("4. A sentence needs a verb", "For me, better to get a refund.", "For me, <b>it’s better</b> to get a refund.", "Subject + verb: it’s better.<br>" + U("Підмет і дієслово: it’s better.")),
+   ("5. another / different", "I can order anything things.", "I can order <b>another thing</b>. · I can order <b>something different</b>.", "another + one thing; something different.<br>" + U("another — інша (одна) річ; something different — щось інше.")),
+   ("6. Words", "Size doesn’t… · He has vacation. · there is a charge (for large orders → discounts)", "<b>It doesn’t fit.</b> · He’s <b>on holiday</b>. · There are some <b>discounts</b> for large orders.", "Wrong size → it doesn’t fit; school break → holiday; a lower price → a discount.<br>" + U("Не той розмір → it doesn’t fit; канікули → holiday; нижча ціна → discount, а charge — плата.")),
+   ("7. Pronunciation", "рефунд · EU as «A» · курьєр", "<b>refund</b> /ˈriːfʌnd/ · <b>EU</b> /ˌiː ˈjuː/ · <b>courier</b> /ˈkʊriə/ · <b>purchase</b> /ˈpɜːtʃəs/", "Say these four words aloud three times.<br>" + U("Скажи ці чотири слова вголос тричі."))],
+ "checktip": "Before <i>there is / there are</i>, ask: <b>one</b> or <b>many</b>? And put the place <b>at the end</b>.",
+ "rules": RULES28,
+ "extra": [("Materials", "<ul>" + HW28B + "<li>📖 <a href='../lessons/2-3/all/book.html'>2.3 GearHub — our lesson page</a></li><li>📘 <a href='../lessons/2-3/all/grammar.html'>Grammar reference: there is / there are</a></li><li>📚 <a href='../vocab.html'>My vocabulary</a></li></ul>")],
+ "next": "<b>Wednesday, 31 December, 10:00.</b> Before it: <a href='../lessons/2-3/all/hw-28.html'><b>homework after 28.12</b></a> and <a href='../lessons/2-3/all/hw.html'><b>Homework 2.3</b></a>, and send me a <b>voice message</b> in Telegram with <i>there is / there are</i>.",
+ "ua": {
+ "datehuman": "28 грудня 2026", "focus": FOCUS28_UA,
+ "lead": "Урок читання з великою кількістю нових бізнес-слів, і ти добре впоралася. Ти прочитала вголос усю сторінку FAQ GearHub і дві відповіді клієнтам і правильно їх переклала: <i>доставка безкоштовна в Європейському Союзі для замовлень 200 євро і вище</i>. Коли я закрила текст, ти все одно відповідала на мої питання повними англійськими реченнями: <i>Yes, you have 30 days to return your online purchase free of charge.</i> Ти сама впіймала свою помилку — <i>а, це change, а я читаю charge</i> — і ставила правильні питання: <i>що таке ways?</i>, <i>there — це як там?</i> А правило there is / there are ти навіть знайшла сама: <i>перекладати теж краще з кінця, так?</i>",
+ "level": {"overall": 1.6, "label": "A1+ → A2",
+   "skills": [("Розуміння (аудіювання, читання)", 2.3, "A2"), ("Словник", 1.8, "A1+ → A2"), ("Граматика", 1.3, "A1+"), ("Говоріння (свої думки)", 1.3, "A1+"), ("Плавність", 1.2, "A1+")],
+   "note": "Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителькою. Читання і розуміння пішли вгору: справжня сторінка FAQ і бізнесові відповіді. Сьогодні було більше читання, ніж вільного говоріння, тож говоріння своїми словами лишається на тому ж рівні."},
+ "speed": {"wpm": 45, "fillers": "6", "fillgoal": 8, "real": 45, "share": 24,
+   "note": "Число приблизне. Сьогодні ти здебільшого читала вголос — це було близько 90 слів на хвилину, і це добре. Твої власні речення (відповіді й думки) — близько 45 слів на хвилину: ти шукала слова, а потім казала їх англійською.",
+   "tip": "<b>Наступний крок:</b> щодня хвилину кажи вголос <i>there is / there are</i> — про свою вулицю, офіс, місто. Коли воно піде без роздумів, говоріння стане швидшим."},
+ "better": [
+   "<b>Відповіді з закритим текстом.</b> <i>Yes, there are some discounts for teams. · Yes, you have 30 days to return your online purchase free of charge.</i>",
+   "<b>Ти впіймала свою помилку:</b> прочитала <i>change</i> як <i>charge</i>, побачила і виправила.",
+   "<b>Ти сама вивела правило:</b> <i>there is / there are</i> → перекладаємо з кінця.",
+   "<b>Своя думка з причиною:</b> <i>For me, better to get a refund … I can order another thing.</i>"],
+ "well": [
+   "<b>Впевнене читання бізнесової відповіді:</b> <i>Dear Mrs Meyer, there are two ways you can return your tablet … We can also collect the tablet from your office free of charge. Please click on this link to book a courier.</i>",
+   "<b>Ціни так, як кажуть уголос:</b> <i>nine ninety euros, fourteen ninety</i>.",
+   "<b>Ти знала нові слова:</b> <i>exchange — обмін, purchase — покупка, FAQ — поширені питання.</i>",
+   "<b>Чітка відповідь з FAQ:</b> <i>You can write to support in the chat as soon as possible.</i>",
+   "<b>Small talk англійською:</b> <i>I don’t drink coffee. I have a problem with my pressure.</i>"],
+ "did": [
+   "<b>Small talk:</b> понеділок, кава, син на канікулах, Brawl Stars.",
+   "<b>Повернення:</b> <i>exchange, purchase, refund, return</i>; <i>give / call / send / get / take back</i>; чому люди міняють речі — <i>it doesn’t fit</i>; <b>fit</b> чи <b>suit</b>.",
+   "<b>FAQ GearHub:</b> читали, перекладали, з’єднували питання з розділами; <i>free of charge, there is a charge, charge і change, discounts, cancel, 30 днів, two ways</i>; <i>FAQ, FYI, ASAP</i>.",
+   "<b>Дві відповіді клієнтам</b> (Mrs Meyer, Mr Weber) і фрази <i>In response to your inquiry · Please find attached · Please contact us · Thank you for your inquiry</i>.",
+   "<b>Граматика:</b> <i>there is / there are</i> — <i>there</i> не перекладаємо, місце в кінці, заперечення, питання, короткі відповіді."],
+ "errors": [
+   ("1. багато = -s <br>" + U("найважливіше"), "There are some discount for teams. · Are there any discount for large orders?", "There are some <b>discounts</b> for teams. · Are there any <b>discounts</b> for large orders?", "Після there are / some / any — множина: discounts.<br>" + U("EN: there are / some / any + plural.")),
+   ("2. change ≠ charge", "There is some time to charge or cancel your order.", "There is some time to <b>change</b> or cancel your order.", "change — змінити; charge — брати плату.<br>" + U("EN: change = make different; charge = ask money.")),
+   ("3. it + -s", "Standard delivery cost €9.90.", "Standard delivery <b>costs</b> €9.90.", "Delivery = it → дієслово з -s.<br>" + U("EN: delivery = it → costs.")),
+   ("4. У реченні потрібне дієслово", "For me, better to get a refund.", "For me, <b>it’s better</b> to get a refund.", "Підмет і дієслово: it’s better.<br>" + U("EN: subject + verb.")),
+   ("5. another / different", "I can order anything things.", "I can order <b>another thing</b>. · I can order <b>something different</b>.", "another — інша (одна) річ; something different — щось інше.<br>" + U("EN: another + one thing.")),
+   ("6. Слова", "Size doesn’t… · He has vacation. · there is a charge (для великих замовлень → знижки)", "<b>It doesn’t fit.</b> · He’s <b>on holiday</b>. · There are some <b>discounts</b> for large orders.", "Не той розмір → it doesn’t fit; канікули → holiday; нижча ціна → discount, а charge — плата.<br>" + U("EN: wrong size → it doesn’t fit; a lower price → a discount.")),
+   ("7. Вимова", "рефунд · EU як «A» · курьєр", "<b>refund</b> /ˈriːfʌnd/ · <b>EU</b> /ˌiː ˈjuː/ · <b>courier</b> /ˈkʊriə/ · <b>purchase</b> /ˈpɜːtʃəs/", "Скажи ці чотири слова вголос тричі.<br>" + U("EN: say them aloud three times."))],
+ "checktip": "Перед <i>there is / there are</i> спитай себе: <b>одне</b> чи <b>багато</b>? І місце — <b>в кінець</b>.",
+ "rules": RULES28_UA,
+ "extra": [("Матеріали", "<ul>" + HW28B_UA + "<li>📖 <a href='../lessons/2-3/all/book.html'>2.3 GearHub — сторінка нашого уроку</a></li><li>📘 <a href='../lessons/2-3/all/grammar.html'>Граматика: there is / there are</a></li><li>📚 <a href='../vocab.html'>Мої слова</a></li></ul>")],
+ "next": "<b>Середа, 31 грудня, 10:00.</b> До уроку: <a href='../lessons/2-3/all/hw-28.html'><b>домашка після 28.12</b></a> і <a href='../lessons/2-3/all/hw.html'><b>Homework 2.3</b></a>, і надішли мені <b>голосове</b> в Telegram з <i>there is / there are</i>."
+ }
+})
