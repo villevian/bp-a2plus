@@ -422,9 +422,9 @@ FOCUS28_UA = [
  ("1. there is / there are", "Одне → <i><b>There is</b> a charge.</i> Багато → <i><b>There are</b> two ways.</i> Місце — в кінці: <i>There isn’t a store <b>near my home</b>.</i>"),
  ("2. багато = -s", "<i>some <b>discounts</b> · any <b>discounts</b> · two <b>ways</b> · online <b>purchases</b></i>"),
  ("3. it + -s", "<i>Standard delivery <b>costs</b> €9.90. · The ATM <b>charges</b> $5.</i>")]
-HW28B = ("<li>📝 <a href='../lessons/2-3/all/hw-28.html'>Homework after 28.12</a> — fit / suit, <i>back</i>, charge / change, a call to GearHub Support (listening), there is / there are aloud, your mistakes, a support chat reply, a voice message</li>"
+HW28B = ("<li>📝 <a href='../lessons/2-3/all/hw-28.html'>Homework after 28.12</a> — fit / suit and <i>back</i>, a call to GearHub Support (listening), there is / there are, your mistakes, a reply to a client in Slack, speaking (Telegram or ChatGPT)</li>"
          "<li>🏠 <a href='../lessons/2-3/all/hw.html'>Homework 2.3</a> — the one we opened at the end of the lesson</li>")
-HW28B_UA = ("<li>📝 <a href='../lessons/2-3/all/hw-28.html'>Домашка після 28.12</a> — fit / suit, <i>back</i>, charge / change, дзвінок у підтримку GearHub (аудіювання), there is / there are уголос, твої помилки, відповідь у чаті підтримки, голосове</li>"
+HW28B_UA = ("<li>📝 <a href='../lessons/2-3/all/hw-28.html'>Домашка після 28.12</a> — fit / suit і <i>back</i>, дзвінок у підтримку GearHub (аудіювання), there is / there are, твої помилки, відповідь клієнту в Slack, говоріння (Telegram або ChatGPT)</li>"
             "<li>🏠 <a href='../lessons/2-3/all/hw.html'>Homework 2.3</a> — та, яку ми відкрили в кінці уроку</li>")
 FITSUIT = ("<ul><li><b>fit</b> — підходить за розміром, влазить, вписується. Об’єктивно, можна виміряти: <i>The shoes don’t fit. · The monitor doesn’t fit on my desk. · It doesn’t fit our budget. · I don’t fit in.</i></li>"
            "<li><b>suit</b> — личить, пасує, влаштовує. Суб’єктивно, «мені здається»: <i>Green doesn’t suit me. · Does Wednesday suit you? · This job doesn’t suit me.</i></li>"
