@@ -170,4 +170,10 @@ UA = [(">Check<", ">Перевірити<"), ("Next step", "Наступний �
       ("Questions for your teacher (optional)", "Питання до вчительки (якщо є)"), ("Teacher’s comment", "Коментар вчительки"), (">LESSON<", ">УРОК<"),
       ("Saving…", "Зберігаю…"), ('"Saved ✓ "', '"Збережено ✓ "'), ('"Your answers save automatically."', '"Відповіді зберігаються автоматично."'), ("Loading…", "Завантаження…")]
 for a, b in UA: html = html.replace(a, b)
+from oa_pre_9_1_scripts import T53_1, T53_2
+_dl = lambda L: "".join('<p style="margin:2px 0"><b>%s:</b> %s</p>' % (w, e(t)) for w, t in L)
+_SCR = ('<details class="ascr" style="margin:8px 0;border:1.5px solid #3fa9ad;border-radius:8px;padding:6px 12px;background:#f7fcfc"><summary style="cursor:pointer;font-weight:600;color:#2b8185;min-height:36px;padding:4px 0">📄 Audio script — open after you listen · Скрипт аудіо (відкрийте після прослуховування)</summary>'
+        '<p style="margin:6px 0 2px"><b>Conversation 1</b> (A and B — the flu)</p>' + _dl(T53_1) + '<p style="margin:10px 0 2px"><b>Conversation 2</b> (C and D — hay fever)</p>' + _dl(T53_2) + '</details>')
+_M = 'track53-2.mp3" style="width:100%"></audio></div>'
+html = html.replace(_M, _M + _SCR)
 open(OUT, "w").write(html); print("ok", OUT, len(html))
