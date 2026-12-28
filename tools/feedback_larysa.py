@@ -647,3 +647,129 @@ LESSONS.append({
  "next": "<b>До суботи:</b><ol><li>Перегляньте <a href='" + _PDF22 + "'>PDF з таблицею</a>: два кольори, чотири форми.</li><li>Виконайте <a href='" + _HW22 + "'>домашнє завдання</a>: телефонна розмова Хлої та Райана, яка форма і чому, ваші помилки і голосове про ваші плани.</li><li>Якщо буде час, <a href='" + _HW19 + "'>домашнє завдання за 19 грудня</a> теж чекає на вас.</li></ol><b>Наступний урок:</b> субота, 26 грудня, о 12:00. Поговоримо про ваші плани й потренуємося питати про плани, домовленості та прогнози."
  }
 })
+
+# 26.12: the page itself was built by hand in another session (feedback/2026-12-26.html, not rebuilt from here).
+# Minimal entry so that later pages show 26.12 in the level / speed history and the calendar.
+_LV26 = {"overall": 1.4, "label": "A2+", "skills": [("Speaking with people", 1.4, "A2+"), ("Vocabulary", 2, "B1"), ("Grammar accuracy", 1.2, "A2+"), ("Fluency", 1.3, "A2+"), ("Listening (native speed)", 1.2, "A2+")], "note": ""}
+LESSONS.append({
+ "date": "2026-12-26", "datehuman": "26 December 2026", "title": "Modal verbs by function · What’s wrong with Mark?",
+ "points": ["Listening 9.1: Mark is ill", "might / may have + 3rd form", "must, have to, mustn’t, ought to", "deferment, exemption, benefits", "Speaking speed: ≈66 words/min"],
+ "lead": "", "focus": [], "level": _LV26,
+ "speed": {"wpm": 66, "fillers": "many", "fillgoal": 8, "real": 66, "share": 20, "note": "", "tip": ""},
+ "better": [], "well": [], "did": [], "errors": [], "checktip": "", "rules": [], "next": "",
+ "ua": {"datehuman": "26 грудня 2026", "level": dict(_LV26, skills=[("Розмова з людьми", 1.4, "A2+"), ("Словниковий запас", 2, "B1"), ("Граматика", 1.2, "A2+"), ("Плавність", 1.3, "A2+"), ("Аудіювання (носії)", 1.2, "A2+")]),
+        "speed": {"wpm": 66, "fillers": "багато", "fillgoal": 8, "real": 66, "share": 20, "note": "", "tip": ""}}
+})
+
+# ---------- 28.12.2026 · Outcomes 9.1 Under the weather: listening (track 53), reactions, advice
+FOCUS_28 = [
+ ("1. he / she → -s", "<i>She <b>has</b> it every winter. She <b>takes</b> pills. She <b>tells</b> them.</i> Not <i>she have / she take / she say</i>."),
+ ("2. a / the", "First time → <b>a</b>: <i>a woman and a man</i>. We know who → <b>the</b>: <i>the man is sick</i>. <i>That's not <b>a</b> bad idea.</i>"),
+ ("3. Reactions and advice", "<i>You poor thing! · That sounds horrible.</i> → <i>Maybe you <b>should</b>… · Why don't you…? · You <b>ought to</b> try it.</i>")]
+FOCUS_28_UA = [
+ ("1. he / she → -s", "<i>She <b>has</b> it every winter. She <b>takes</b> pills. She <b>tells</b> them.</i> Не <i>she have / she take / she say</i>."),
+ ("2. a / the", "Уперше → <b>a</b>: <i>a woman and a man</i>. Ми знаємо, про кого → <b>the</b>: <i>the man is sick</i>. <i>That's not <b>a</b> bad idea.</i>"),
+ ("3. Реакції й поради", "<i>You poor thing! · That sounds horrible.</i> → <i>Maybe you <b>should</b>… · Why don't you…? · You <b>ought to</b> try it.</i>")]
+_ERR28 = [
+ ("1. he / she + -s", "She have every winter. · She take it pills. · She say them that…", "She <b>has</b> it every winter. · She <b>takes</b> pills. · She <b>tells</b> them that…",
+  "with he / she / it the verb gets <b>-s</b>: <i>has, takes</i>; <i>say</i> → <i>tell someone</i>.", "з he / she / it дієслово отримує <b>-s</b>: <i>has, takes</i>; «сказати комусь» — <i>tell someone</i>."),
+ ("2. a / the, one or many", "Women and men work together, and men is sick. · That is not bad idea.", "<b>A</b> woman and <b>a</b> man work together, and <b>the</b> man is sick. · That's not <b>a</b> bad idea.",
+  "two people → <i>a woman and a man</i>; then we know him → <i>the man</i>; <i>idea</i> is countable → <i>a bad idea</i>.", "двоє людей → <i>a woman and a man</i>; далі ми вже знаємо, про кого → <i>the man</i>; <i>idea</i> злічуване → <i>a bad idea</i>."),
+ ("3. Present perfect for a result", "My children read all books.", "My children <b>have read</b> all <b>the</b> books.",
+  "the result is important now (they know the books) → <i>have read</i>; all the books of the series → <i>the</i>.", "важливий результат зараз (вони знають книжки) → <i>have read</i>; усі книжки серії → <i>the</i>."),
+ ("4. After a modal / about the future", "he can works · She helps him. <small>(a promise)</small>", "He <b>can't work</b>. · She'<b>ll help</b> him.",
+  "after <i>can / can't</i> → verb without -s; a promise or a decision now → <i>will</i>.", "після <i>can / can't</i> → дієслово без -s; обіцянка чи рішення зараз → <i>will</i>."),
+ ("5. Word order and set phrases", "two my daughter · go to home · a lot of years ago · we have ending of year", "<b>my two daughters</b> · <b>go home</b> · <b>many years ago</b> · <b>it's the end of the year</b>",
+  "<i>my</i> comes first: <i>my two daughters</i>; <i>home</i> needs no <i>to</i>; with <i>years</i> → <i>many</i>.", "спершу <i>my</i>: <i>my two daughters</i>; перед <i>home</i> без <i>to</i>; з <i>years</i> → <i>many</i>.")]
+def _err28(lang):
+    tr = {"he / she + -s": "he / she + -s", "a / the, one or many": "a / the, одне чи багато", "Present perfect for a result": "Present perfect для результату",
+          "After a modal / about the future": "Після модального / про майбутнє", "Word order and set phrases": "Порядок слів і сталі фрази"}
+    out = []
+    for a, b, c, en, ua in _ERR28:
+        if lang == "ua":
+            for x, y in tr.items(): a = a.replace(x, y)
+            b = b.replace("(a promise)", "(обіцянка)")
+        out.append((a, b, c, en if lang == "en" else ua))
+    return out
+_RULES28 = {
+ "en": [
+  ("1. Reacting when someone complains", "<ul><li><i>Oh no! <b>You poor thing!</b></i> (no verb — it's a short reaction)</li><li><i><b>That sounds horrible / awful / terrible.</b></i></li><li><i>Are you taking anything for it? · Have you been to the doctor's?</i></li><li>At the end: <i><b>Take it easy</b> and <b>get well soon</b>!</i></li></ul>"),
+  ("2. Giving advice: should, ought to, why don't you", "<ul><li><i>Maybe you <b>should</b> go home and get some rest.</i></li><li><i>Maybe you <b>ought to</b> try it.</i> (= should, a bit more serious)</li><li><i><b>Why don't you</b> get some sunglasses?</i> (a friendly idea)</li><li>Answering: <i>Yes, maybe you're right. · That's not a bad idea, actually.</i> · <i>It might <b>work for</b> you.</i> = it may help you.</li></ul>"),
+  ("3. I've had it for a few days now", "<ul><li><b>Present perfect + for</b> — it started in the past and is still true now: <i>I've had it (the flu) for a few days now.</i></li><li>Not <i>I have it for a few days</i>.</li></ul>"),
+  ("4. Words from the listening", "<ul><li><b>weak</b> (w-e-a-k) — слабкий ≠ <b>week</b> — тиждень · <b>tired</b> · <i>my muscles <b>ache</b></i></li><li><b>a cold</b> — застуда ≠ <b>the flu</b> — грип · <b>spread</b> it — рознести, заразити інших</li><li><b>sneeze</b>, <b>sore</b> eyes, <b>rub</b> them, it makes them <b>worse</b> · <b>the chemist's</b> = a pharmacy · <b>sunglasses</b></li><li><i>I always <b>get like this</b> at this time of year.</i> · <i>the fifth time in as many minutes</i> = 5 times in 5 minutes</li></ul>")],
+ "ua": [
+  ("1. Як реагувати, коли людина скаржиться", "<ul><li><i>Oh no! <b>You poor thing!</b></i> — бідолашка! (без дієслова, це коротка реакція)</li><li><i><b>That sounds horrible / awful / terrible.</b></i> — звучить жахливо</li><li><i>Are you taking anything for it? · Have you been to the doctor's?</i></li><li>Наприкінці: <i><b>Take it easy</b></i> — бережи себе, не напружуйся · <i><b>Get well soon!</b></i> — одужуй!</li></ul>"),
+  ("2. Поради: should, ought to, why don't you", "<ul><li><i>Maybe you <b>should</b> go home and get some rest.</i> — тобі варто…</li><li><i>Maybe you <b>ought to</b> try it.</i> (= should, трохи серйозніше)</li><li><i><b>Why don't you</b> get some sunglasses?</i> — чому б тобі не…? (дружня ідея)</li><li>Відповідь: <i>Yes, maybe you're right. · That's not a bad idea, actually.</i> · <i>It might <b>work for</b> you.</i> — тобі це може підійти, допомогти.</li></ul>"),
+  ("3. I've had it for a few days now", "<ul><li><b>Present perfect + for</b> — почалося в минулому й триває досі: <i>I've had it (the flu) for a few days now.</i> — уже кілька днів.</li><li>Не <i>I have it for a few days</i>.</li></ul>"),
+  ("4. Слова з аудіо", "<ul><li><b>weak</b> (w-e-a-k) — слабкий ≠ <b>week</b> — тиждень · <b>tired</b> · <i>my muscles <b>ache</b></i> — болять м'язи</li><li><b>a cold</b> — застуда ≠ <b>the flu</b> — грип · <b>spread</b> it — рознести, заразити інших</li><li><b>sneeze</b> — чхати, <b>sore</b> eyes — запалені очі, <b>rub</b> them — терти, it makes them <b>worse</b> — гірше · <b>the chemist's</b> = аптека · <b>sunglasses</b> — сонячні окуляри</li><li><i>I always <b>get like this</b> at this time of year.</i> — я завжди така в цю пору року · <i>the fifth time in as many minutes</i> — п'ятий раз за п'ять хвилин</li></ul>")]}
+_L91 = "../lessons/outcomes-9-1/all/lesson.html"
+_LV28 = {"overall": 1.4, "label": "A2+",
+   "skills": [("Speaking with people", 1.4, "A2+"), ("Vocabulary", 2, "B1"), ("Grammar accuracy", 1.2, "A2+"), ("Fluency", 1.3, "A2+"), ("Listening (native speed)", 1.2, "A2+")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Today was a listening lesson, so the level stays the same. You understood the main idea after the first listening, and almost everything with the script."}
+LESSONS.append({
+ "date": "2026-12-28", "datehuman": "28 December 2026",
+ "title": "Listening 9.1: the flu and hay fever · reactions and advice",
+ "points": ["Two conversations: the flu and hay fever", "You poor thing! · That sounds horrible", "should, ought to, why don't you", "I've had it for a few days now", "weak, ache, sneeze, rub, worse, the chemist's"],
+ "lead": "A listening lesson. You listened to two conversations about health problems, first for the main idea, then for details, and then we read the script together and translated it. You understood the main idea yourself: <i>I understood that the woman is ill, she has a problem with her eyes and nose.</i> We started with your weekend in Sintra and Harry Potter.",
+ "focus": FOCUS_28, "level": _LV28,
+ "speed": {"wpm": 62, "fillers": "many", "fillgoal": 8, "real": 62, "share": 15,
+   "note": "Approximate. Today was mostly listening and translating the script, so there was little free English speaking. Measured on your story about Sintra and your retelling of the conversations.",
+   "tip": "<b>Retell in English first, even with mistakes.</b> You did it well after the first listening: <i>Women and men work together, and the man is sick.</i> Next step: say two or three sentences about what you heard without switching to Ukrainian."},
+ "better": [
+   "<b>A long correct sentence:</b> <i>Sintra is a small historical town near the place where I live now.</i>",
+   "<b>Past simple in your story:</b> <i>My husband, my two daughters and I <b>went</b> to Sintra and <b>visited</b> a Christmas fair.</i>",
+   "<b>A correct question inside a sentence:</b> <i>I don't understand <b>which advice the man gave</b> this woman.</i> — the word order is right!",
+   "<b>You corrected yourself:</b> <i>I can understand… understood</i> · <i>can't work</i> after a modal.",
+   "<b>New words straight away:</b> <i>I don't have energy for doing it.</i> · <i>the chemist's = a pharmacy</i> · <i>sunglasses</i>."],
+ "well": [
+   "<b>You don't give up in listening:</b> after the third time you found the advice yourself: <i>why don't you get some sunglasses</i>.",
+   "<b>You think about grammar:</b> you asked where the verb is in <i>You poor thing!</i>, and you explained why it's <i>I've had it</i>: <i>because there is «for a few days now»</i>.",
+   "<b>You remembered from our last lessons:</b> <i>ought to</i> from the modal verbs, and <i>a cold</i> ≠ <i>the flu</i>.",
+   "<b>A good strategy:</b> you suggested doing exercise 7 again next time to remember the phrases — exactly how phrases become active.",
+   "<b>You tell stories in English:</b> Sintra, the Christmas fair, your children's summer school in Oxford and the Harry Potter books."],
+ "did": [
+   "<b>Warm-up:</b> work at the end of the year (reports for <i>ministries</i>), your weekend in Sintra, a Christmas fair, Harry Potter and <i>The Witcher</i>.",
+   "<b>Listening 9.1 (track 53), conversation 1:</b> a gist listening, then details: the flu, <i>for a few days</i>, <i>weak and tired</i>, <i>my muscles ache</i>, <i>go home and get some rest</i>.",
+   "<b>Conversation 2:</b> hay fever: <i>sneezing</i>, <i>sore eyes</i>, <i>rub them</i>, <i>worse</i>, <i>the chemist's</i>, four pills a day, <i>why don't you get some sunglasses?</i>",
+   "<b>Script reading and translation:</b> <i>You poor thing, it's not just a cold, I suppose, it doesn't feel like it, I've had it for a few days now, spread it, take it easy, get well soon, you never know, it might work for you</i>.",
+   "<b>Exercise 7:</b> three-word gaps from memory — <i>you poor thing, weak and tired, stay and spread, get well soon, at this time of year, makes them worse, not a bad idea, work for you</i>."],
+ "errors": _err28("en"),
+ "checktip": "When you talk about another person, check the verb: <b>he / she → -s</b> (<i>she has, she takes</i>). And before a noun, ask: <b>first time → a</b>, <b>we know who → the</b>.",
+ "rules": _RULES28["en"],
+ "extra": [("Today's lesson", "<ul><li>📘 <a href='" + _L91 + "'>Lesson 9.1 Under the weather</a> — the audio and the script are under exercises 6 and 7</li></ul>")],
+ "next": "<b>By Wednesday:</b><ol><li>Open <a href='" + _L91 + "'>lesson 9.1</a> and listen to both conversations once more. Then read the script under exercise 6.</li><li>Do exercise 7 again from memory: three words in each gap.</li><li>Write 3 reactions you liked: <i>You poor thing! · That sounds horrible. · Take it easy!</i></li></ol><b>Next lesson:</b> Wednesday, 30 December, at 18:00. We'll start with exercise 7 and the reactions again, and then practise giving advice: <i>should, ought to, why don't you</i>."
+ , "ua": {
+ "datehuman": "28 грудня 2026",
+ "title": "Listening 9.1: грип і алергія · реакції й поради",
+ "lead": "Урок аудіювання. Ви слухали дві розмови про проблеми зі здоров'ям: спершу загальний зміст, потім деталі, а тоді ми разом прочитали й переклали скрипт. Головну ідею ви зрозуміли самі: <i>I understood that the woman is ill, she has a problem with her eyes and nose.</i> Почали з ваших вихідних у Сінтрі та Гаррі Поттера.",
+ "focus": FOCUS_28_UA,
+ "level": dict(_LV28, skills=[("Розмова з людьми", 1.4, "A2+"), ("Словниковий запас", 2, "B1"), ("Граматика", 1.2, "A2+"), ("Плавність", 1.3, "A2+"), ("Аудіювання (носії)", 1.2, "A2+")],
+               note="Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителем. Сьогодні був урок аудіювання, тому рівень той самий. Головну ідею ви зрозуміли з першого прослуховування, а зі скриптом — майже все."),
+ "speed": {"wpm": 62, "fillers": "багато", "fillgoal": 8, "real": 62, "share": 15,
+   "note": "Приблизно. Сьогодні ми переважно слухали й перекладали скрипт, тож вільної англійської було мало. Виміряно на розповіді про Сінтру та переказі розмов.",
+   "tip": "<b>Переказуйте спершу англійською, навіть з помилками.</b> Після першого прослуховування у вас вийшло: <i>Women and men work together, and the man is sick.</i> Наступний крок: два-три речення про почуте без переходу на українську."},
+ "better": [
+   "<b>Довге правильне речення:</b> <i>Sintra is a small historical town near the place where I live now.</i>",
+   "<b>Past simple в історії:</b> <i>My husband, my two daughters and I <b>went</b> to Sintra and <b>visited</b> a Christmas fair.</i>",
+   "<b>Правильне питання всередині речення:</b> <i>I don't understand <b>which advice the man gave</b> this woman.</i> — порядок слів правильний!",
+   "<b>Ви виправили себе:</b> <i>I can understand… understood</i> · <i>can't work</i> після модального.",
+   "<b>Нові слова одразу в мову:</b> <i>I don't have energy for doing it.</i> · <i>the chemist's = аптека</i> · <i>sunglasses</i>."],
+ "well": [
+   "<b>Ви не здаєтеся в аудіюванні:</b> з третього разу самі знайшли пораду: <i>why don't you get some sunglasses</i>.",
+   "<b>Ви думаєте про граматику:</b> спитали, де дієслово в <i>You poor thing!</i>, і пояснили, чому <i>I've had it</i>: <i>бо там «for a few days now»</i>.",
+   "<b>Ви згадали з минулих уроків:</b> <i>ought to</i> з модальних дієслів і <i>a cold</i> ≠ <i>the flu</i>.",
+   "<b>Хороша стратегія:</b> ви запропонували наступного разу ще раз зробити вправу 7, щоб запам'ятати фрази, — саме так фрази стають активними.",
+   "<b>Ви розповідаєте англійською:</b> Сінтра, різдвяний ярмарок, літня школа ваших дітей в Оксфорді та книжки про Гаррі Поттера."],
+ "did": [
+   "<b>Розминка:</b> робота наприкінці року (звіти для <i>ministries</i>), ваші вихідні в Сінтрі, різдвяний ярмарок, Гаррі Поттер і «Відьмак».",
+   "<b>Listening 9.1 (track 53), розмова 1:</b> спершу загальний зміст, потім деталі: грип, <i>for a few days</i>, <i>weak and tired</i>, <i>my muscles ache</i>, <i>go home and get some rest</i>.",
+   "<b>Розмова 2:</b> сезонна алергія: <i>sneezing</i>, <i>sore eyes</i>, <i>rub them</i>, <i>worse</i>, <i>the chemist's</i>, чотири пігулки на день, <i>why don't you get some sunglasses?</i>",
+   "<b>Читання й переклад скрипту:</b> <i>You poor thing, it's not just a cold, I suppose, it doesn't feel like it, I've had it for a few days now, spread it, take it easy, get well soon, you never know, it might work for you</i>.",
+   "<b>Вправа 7:</b> пропуски по три слова з пам'яті — <i>you poor thing, weak and tired, stay and spread, get well soon, at this time of year, makes them worse, not a bad idea, work for you</i>."],
+ "errors": _err28("ua"),
+ "checktip": "Коли говорите про іншу людину, перевірте дієслово: <b>he / she → -s</b> (<i>she has, she takes</i>). А перед іменником спитайте себе: <b>уперше → a</b>, <b>знаємо, про кого → the</b>.",
+ "rules": _RULES28["ua"],
+ "extra": [("Сьогоднішній урок", "<ul><li>📘 <a href='" + _L91 + "'>Урок 9.1 Under the weather</a> — аудіо й скрипт під вправами 6 і 7</li></ul>")],
+ "next": "<b>До середи:</b><ol><li>Відкрийте <a href='" + _L91 + "'>урок 9.1</a> і ще раз прослухайте обидві розмови. Потім прочитайте скрипт під вправою 6.</li><li>Зробіть ще раз вправу 7 з пам'яті: по три слова в кожен пропуск.</li><li>Запишіть 3 реакції, які сподобалися: <i>You poor thing! · That sounds horrible. · Take it easy!</i></li></ol><b>Наступний урок:</b> середа, 30 грудня, о 18:00. Почнемо з вправи 7 і реакцій, а далі потренуємося давати поради: <i>should, ought to, why don't you</i>."
+ }
+})
