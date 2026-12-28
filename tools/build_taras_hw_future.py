@@ -18,7 +18,7 @@ ROUTE = ('<div class="route"><b>How to do this homework</b> (about 60 minutes; t
          '<li><b>Think:</b> which predictions do you believe? (Part 4).</li>'
          '<li><b>Future forms</b>, one topic at a time, then all together (Part 5).</li>'
          '<li><b>Your mistakes</b> from Monday (Part 6).</li>'
-         '<li><b>Your turn:</b> a Slack post and a 1-minute voice message (Part 7).</li></ol>'
+         '<li><b>Your turn:</b> a Slack post and a 1-minute voice message (Part 7).</li><li><b>From Monday’s lesson:</b> say the hard words aloud, economic sectors, the past, and English for next week (Part 8).</li></ol>'
          'Press <b>Check</b>: a red field gives you a hint, not the answer. Due: <b>Thursday 31.12</b>.</div>')
 
 # ---------- Part 1 · before you listen ----------
@@ -188,6 +188,40 @@ def mist_block():
             + ins("6", "You said these sentences on Monday. Write the correct version. If you’re not sure, open <b>Why?</b>")
             + r + ctl("mk"))
 
+# ---------- Part 8 · from Monday's lesson (what Vale set in class on 28.12) ----------
+PRON = [("manufacturing", "ˌmæn.jʊˈfæk.tʃər.ɪŋ", "ma-nu-<b>FAC</b>-tu-ring"), ("industry", "ˈɪn.də.stri", "<b>IN</b>-dus-try (not in-DUS-try)"),
+        ("automotive", "ˌɔː.təˈməʊ.tɪv", "au-to-<b>MO</b>-tive (auto-, not ‘automative’)"), ("transportation", "ˌtræn.spɔːˈteɪ.ʃən", "trans-por-<b>TA</b>-tion"),
+        ("retail", "ˈriː.teɪl", "<b>RE</b>-tail"), ("tertiary", "ˈtɜː.ʃər.i", "<b>TER</b>-sha-ry"), ("extraction", "ɪkˈstræk.ʃən", "ex-<b>TRAC</b>-tion"), ("reliable", "rɪˈlaɪ.ə.bəl", "re-<b>LI</b>-a-ble")]
+prow = "".join('<div class="row"><span class="w">%d</span><b>%s</b> <span class="hint">/%s/</span> · %s</div>' % (i, w, ipa, st) for i, (w, ipa, st) in enumerate(PRON, 1))
+SEC = [("Mining, oil and gas, farming and fishing work with raw materials. This is the", ["primary"], "sector.", "Extraction of raw materials → the first sector."),
+       ("Car factories and drone plants turn materials into products. This is the", ["secondary"], "sector.", "Manufacturing and construction."),
+       ("IT, banks, retail and tourism sell services. This is the", ["tertiary", "service"], "sector, also called the service sector.", "Services → the third sector."),
+       ("Taking coal, gas or lithium out of the ground is called", ["extraction"], ".", "ex-TRAC-tion: from ‘extract’."),
+       ("Wheat, iron ore and timber are", ["raw materials"], "– the basic materials for industry.", "Two words: сировина."),
+       ("You can always rely on this supplier: it’s very", ["reliable"], ".", "rely on → …able.")]
+srow = ""
+for i, (a, ans, b, y) in enumerate(SEC, 1):
+    K.add("sc_%d" % i, ans, y); srow += '<div class="row"><span class="w">%d</span>%s %s %s%s</div>' % (i, a, inp("sc_%d" % i, 150), b, fb("sc_%d" % i))
+K.SK["sc"] = "vocabulary"
+PS = topic(K, "ps", "Past Simple · finished things", "At the weekend, at Christmas, a long time ago, in 2022 → the <b>second form</b>: <i>went, bought, planned, started</i>. Negative and questions: <i>didn’t + verb, Did you + verb?</i>",
+           "At Christmas we <b>cooked</b> (cook) Italian food.",
+           [("Last weekend my wife and I", "go", "to the market.", ["went"], "go → went."),
+            ("We", "buy", "new clothes for our son.", ["bought"], "buy → bought."),
+            ("I", "read", "all the Harry Potter books when I was young.", ["read"], "read → read /red/: same spelling, different sound."),
+            ("Ukraine", "start", "exporting defence products in 2026.", ["started"], "A year in the past → -ed."),
+            ("Sorry, I", "not / understand", "your question.", ["didn't understand", "did not understand"], "Past negative: didn’t + verb."),
+            ("", "you / watch", "the new series at the weekend?", ["did you watch"], "Past question: Did you + verb?")])
+HP = ('<div class="card" style="background:#f4fbf6;border:1px solid #cfe8d6;border-radius:12px;padding:12px 16px">📺 <b>Next week (no lessons): English on your own.</b> '
+      'Watch one or two episodes of the new Harry Potter series in English, with English subtitles (or Ukrainian, if it’s too fast). '
+      'Write down <b>five expressions</b> you like, look them up, and send me a 1-minute voice message: what happened in the episode (Past Simple!) and which expression you will use at work.</div>')
+h8 = (bsec("Part 8 · From Monday’s lesson", "what we agreed in class on 28.12")
+      + ins("8", "<b>Say the words aloud.</b> These words are not easy to pronounce. Look at the strong part in bold. Say each word three times, then use it in a sentence about Ukraine’s economy.", "A")
+      + prow
+      + ins("8", "<b>Economic sectors.</b> Complete the sentences.", "B") + srow + ctl("sc")
+      + ins("8", "<b>Past Simple.</b> When we talk about finished things, use the past every time.", "C") + PS
+      + ins("8", "If you didn’t finish the <a href=\"hw-miltech.html\">MilTech homework</a>, do exercises 6–8 there too (sectors and industries).", "D")
+      + HP)
+
 # ---------- Part 7 · your turn ----------
 BOX = " · ".join(["in the midst of", "come up with", "stick to", "reach out to", "touch base", "get back to", "I expect … to", "is likely to", "might", "we’re going to", "I’m sure … will", "scale up", "demand (for)", "investors", "a joint venture", "export", "disrupt", "a global player", "reliable", "the main risk is"])
 h7 = (bsec("Part 7 · Your turn", "write and speak")
@@ -209,6 +243,7 @@ secs = [("1 Predict", h1), ("2 Listen", h2), ("3 Details", h3), ("4 Think", h4),
 mb = mist_block()
 if mb: secs.append(("6 Mistakes", mb))
 secs.append(("7 Write & speak", h7))
+secs.append(("8 From Monday", h8))
 build(O + "/hw-future.html", "2.1", "Homework · What will happen next year?", "HOMEWORK · after 28.12 · due Thu 31.12",
       "After this homework you can make predictions and talk about plans for your industry and your team.",
       "BP B1 2.1 · Homework · The future", C, secs, K, VOC)
