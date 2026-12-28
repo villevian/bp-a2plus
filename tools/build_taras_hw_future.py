@@ -36,7 +36,7 @@ h1 = (ROUTE + bsec("Part 1 · Before you listen", "your predictions")
 # ---------- Part 2 · listen for the main idea ----------
 NOA = '<div class="noa" style="display:none;color:#a24c17;margin-top:6px">⏳ The recording will be here soon.</div>'
 AUD = ('<div class="am"><b>🔊 Podcast · “Next Year in Tech”</b> <span class="hint">about 3 minutes · Jessica Moore talks to Brian Walker, a tech analyst</span>'
-       '<audio controls preload="none" src="audio/hw-future.mp3"></audio>' + NOA + '</div>')
+       '<audio controls preload="none" src="audio/hw-future.mp3?v=2"></audio>' + NOA + '</div>')
 Q2 = [("What is the podcast mainly about?",
        ["How Ukrainian tech and defence tech may change next year", "How to start a drone company", "Why investors left Ukraine this year", "How AI agents work"], 0,
        "Listen to Jessica’s first sentences: ‘today we’re looking ahead to …’"),
