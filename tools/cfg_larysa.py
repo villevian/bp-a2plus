@@ -13,3 +13,6 @@ EXTRA_LINKS = [("feedback/2026-12-28.html", "🆕", "Feedback · 28 Dec"), ("les
 NOW = {"t": "Lesson 9.1 · Under the weather", "d": "Health problems and symptoms · Reactions: You poor thing! · Advice: should, ought to, why don't you",
        "next": {"title": "Homework 28 Dec: listen, react, advise", "due": "2026-12-30", "url": "lessons/outcomes-9-1/all/hw-28.html"},
        "btns": [["lessons/outcomes-9-1/all/lesson.html", "Lesson 9.1"], ["feedback/2026-12-28.html", "Feedback 28 Dec"]]}
+
+# Assignments Vale marked as done (28.12): ids from student_assignments
+DONE = ["o91-hw", "o91-hw2"]

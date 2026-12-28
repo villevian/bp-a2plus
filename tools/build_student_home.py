@@ -67,7 +67,7 @@ if DEMO:  # sample data for design previews only: fictional student, nothing is 
                        {"id": "s4", "date": "2026-11-26", "lesson": "1.1", "wpm": 134, "fluency": 3, "accuracy": 3, "range": 4, "pron": 4,
                         "comment": "Your pace is right where it should be. Next step: fewer “emm” — pause silently instead."}],
             "auto": [], "vocab": {"known": 168, "learning": 74, "total": 310, "at": "2026-11-26"}}}
-DATA = {"units": units, "student": {"name": ST["name"], "code": ST.get("code", "")}, "links": LINKS, "now": getattr(CFG, "NOW", None), "plan": getattr(CFG, "PLAN", None),
+DATA = {"units": units, "student": {"name": ST["name"], "code": ST.get("code", "")}, "links": LINKS, "done": getattr(CFG, "DONE", []), "now": getattr(CFG, "NOW", None), "plan": getattr(CFG, "PLAN", None),
         # optional, for courses other than Business Partner (e.g. Outcomes): DIRS = {lesson number: folder} when the folder is not
         # the number with "." -> "-"; KEYRE = JS regex for saved lesson keys, group 1 = folder, group 2 = page; PAGE_NAMES = extra page labels
         "dirs": getattr(CFG, "DIRS", {}), "keyre": getattr(CFG, "KEYRE", None), "nm": getattr(CFG, "PAGE_NAMES", {}),
@@ -364,7 +364,7 @@ function assignList(){ const lk=n=>String(n).toUpperCase();
  let rows=(ASG||[]).map(a=>({id:a.id,title:a.title,lesson:lk(a.lesson),page:a.page,due:a.due,assigned:a.assigned,url:a.url||path(a.lesson,trOf(lk(a.lesson)),a.page)}));
  if(!rows.length&&CAB.homework){ const m=String(CAB.homework_url||"").match(/lessons\/([^/]+)\/[^/]+\/([a-z]+)\.html/i);
   rows=[{title:CAB.homework,lesson:m?lk(m[1].replace(/-/g,".")):"",page:m?m[2]:"",due:CAB.homework_due,url:CAB.homework_url||"#"}]; }
- return rows.map(a=>Object.assign(a,{sent:!!SENT[a.lesson+"/"+a.page]})); }
+ return rows.map(a=>Object.assign(a,{sent:!!SENT[a.lesson+"/"+a.page]||(D.done||[]).includes(a.id)})); }
 // teacher: give / remove homework (admin_set_assignment / admin_remove_assignment)
 function asgForm(){ if(!teacher)return ""; const NMx=typeof NM!=="undefined"?NM:{};
  const opts=OPEN.slice().reverse().flatMap(l=>(l.pages||[]).map(p=>`<option value="${l.n}|${p}">${esc(l.n)} · ${esc(NMx[p]||p)} · ${esc(l.t||"")}</option>`)).join("");
@@ -469,7 +469,7 @@ function render(){
  $("msg").innerHTML=CAB.note?`<div class="msg">💬 <b>From your teacher:</b> ${esc(CAB.note)}</div>`:"";
 
  { const row=a=>{ const od=!a.sent&&a.due&&daysAgo(a.due)>0;
-   return `<a class="hwr${a.sent?" dn":""}" href="${esc(a.url)}"><span class="hwt"><b>${esc(a.title)}</b><small>${a.sent?"✓ Sent · review":a.due?(od?'<b style="color:var(--bad)">Was due ':'Due ')+fdate(a.due,{weekday:"short",day:"numeric",month:"short"})+(od?"</b>":""):a.assigned?"Given "+fdate(a.assigned):"from your teacher"}</small></span><span class="go">${a.sent?"↗":"Open →"}</span></a>${teacher&&a.id?`<button class="hwx" title="Remove" onclick="asgDel('${esc(a.id)}')">✕ remove</button>`:""}`; };
+   return `<a class="hwr${a.sent?" dn":""}" href="${esc(a.url)}"><span class="hwt"><b>${esc(a.title)}</b><small>${a.sent?((D.done||[]).includes(a.id)?"✓ Done":"✓ Sent · review"):a.due?(od?'<b style="color:var(--bad)">Was due ':'Due ')+fdate(a.due,{weekday:"short",day:"numeric",month:"short"})+(od?"</b>":""):a.assigned?"Given "+fdate(a.assigned):"from your teacher"}</small></span><span class="go">${a.sent?"↗":"Open →"}</span></a>${teacher&&a.id?`<button class="hwx" title="Remove" onclick="asgDel('${esc(a.id)}')">✕ remove</button>`:""}`; };
   const todo=AL.filter(a=>!a.sent), done=AL.filter(a=>a.sent);
   $("hwn").innerHTML=AL.length?`<span class="pill ${todo.length?"p-wa":"p-ok"}">${todo.length?todo.length+" to do":"all done ✓"}</span>`:"";
   $("hwl").innerHTML=(todo.length?todo.map(row).join(""):`<p class="empty">${AL.length?"Nothing to do now. Great job!":"No assignments yet. Your teacher adds them after the lesson."}</p>`)
