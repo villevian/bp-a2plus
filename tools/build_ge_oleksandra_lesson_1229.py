@@ -183,7 +183,8 @@ html = tagged({"r2": "vocabulary", "y4": "reading", "f4": "vocabulary", "x3": "g
     "I can introduce myself at work, keep a conversation going and use project management phrases in real decisions.",
     "GE Oleksandra 1.1 Introducing yourself · 29 Dec", CODE,
     [("1 Small talk", s1), ("2 Project rescue", s2), ("3 Fix the teacher", s3), ("4 Kick-off call", s4), ("5 Keep it going", s5), ("6 Role-play", s6)], K, VOC, extra_js=XJS,
-    footer="Lesson on 29 December. The people in the stories are invented. Valentyna Hordiienko · Middle Learning Architect")
+    footer="Lesson on 29 December. The people in the stories are invented. ")
 html = re.sub(r' · [^"·]*[а-яіїєґ]{3,}[^"]*"', '"', html)
+html = html.replace('href="../../../index.html"', 'href="../index.html"')  # pages live in lessons/, not lessons/X/all/
 open(os.path.join(OUTDIR, "lesson-2026-12-29.html"), "w").write(html)
 print("ok", len(K), "keys")

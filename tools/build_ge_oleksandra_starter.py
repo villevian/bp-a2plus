@@ -296,9 +296,10 @@ html = tagged({"m1": "vocabulary", "n1": "vocabulary", "g1": "vocabulary", "t2":
     "After our first lesson: learn project management phrases with their partner words, practise listening to a real-life project meeting, fix your mistakes from Tuesday, prepare your “Tell me about yourself” and learn how to make new words stay.",
     "GE Oleksandra 22 Dec: starter pack", CODE,
     [("1 PM phrases", s1), ("2 Listening", s2), ("3 Mistakes", s3), ("4 About yourself", s4), ("5 How to learn words", s5)], K, VOC, extra_js=XJS,
-    footer="Starter pack after our first lesson on 22 December. Audio: dialogue voiced with Google AI Studio; the people are invented. Valentyna Hordiienko · Middle Learning Architect")
+    footer="Starter pack after our first lesson on 22 December. Audio: dialogue voiced with Google AI Studio; the people are invented. ")
 # B1+: everything in English – drop the Ukrainian halves of the shared hint messages
 html = re.sub(r' · [^"·]*[а-яіїєґ]{3,}[^"]*"', '"', html)
+html = html.replace('href="../../../index.html"', 'href="../index.html"')  # pages live in lessons/, not lessons/X/all/
 open(os.path.join(OUTDIR, "starter-2026-12-22.html"), "w").write(html)
 
 # AI Studio script for Vale
