@@ -1,42 +1,38 @@
-"""Tiny markdown -> HTML for Vale's vocabulary files (## items become collapsible <details>)."""
-import re, html
-def inline(s):
-    s = html.escape(s, quote=False)
-    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
-    s = re.sub(r"~~(.+?)~~", r"<s>\1</s>", s)
-    s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)\*(?!\w)", r"<i>\1</i>", s)
-    return s
-def convert(md, open_first=False):
-    out, cur, para, lst, tbl = [], None, [], [], []
-    def flush():
-        nonlocal para, lst, tbl
-        if para: cur.append("<p>" + "<br>".join(inline(x) for x in para) + "</p>"); para = []
-        if lst: cur.append("<ul>" + "".join("<li>%s</li>" % inline(x) for x in lst) + "</ul>"); lst = []
-        if tbl:
-            rows = [r for r in tbl if not re.match(r"^\|[\s:|-]+\|$", r)]
-            cells = [[c.strip() for c in r.strip("|").split("|")] for r in rows]
-            h = "<table class='vt'><tr>" + "".join("<th>%s</th>" % inline(c) for c in cells[0]) + "</tr>"
-            h += "".join("<tr>" + "".join("<td>%s</td>" % inline(c) for c in r) + "</tr>" for r in cells[1:]) + "</table>"
-            cur.append(h); tbl = []
-    items = []
-    for line in md.splitlines():
-        t = line.rstrip()
-        if t.startswith("# ") : continue
-        if t.startswith("## "):
-            if cur is not None: flush(); items.append((title, cur))
-            title, cur = t[3:], []; continue
-        if cur is None: continue
-        if t.startswith("### "): flush(); cur.append("<h4>%s</h4>" % inline(t[4:])); continue
-        if t.startswith("|"): 
-            if para or lst: flush()
-            tbl.append(t); continue
-        if t.startswith("- "):
-            if para or tbl: flush()
-            lst.append(t[2:]); continue
-        if not t.strip(): flush(); continue
-        if lst or tbl: flush()
-        para.append(t.strip())
-    if cur is not None: flush(); items.append((title, cur))
-    css = ("<style>.vt{border-collapse:collapse;width:100%;margin:8px 0;font-size:15px}.vt th,.vt td{border:1px solid #e6e9f1;padding:6px 10px;text-align:left;vertical-align:top}"
-           ".vt th{background:#f4f7fd}.vw h4{margin:14px 0 6px;color:#4a78e0;font-size:15px}.vw p,.vw ul{margin:6px 0}</style>")
-    return css + "".join("<details class='vw'%s><summary>%s</summary>%s</details>" % (" open" if open_first and i == 0 else "", inline(t), "".join(c)) for i, (t, c) in enumerate(items))
+"""Tiny Markdown → HTML for teacher vocabulary sheets (## word sections as <details>, ### subheads, tables, lists, **bold**)."""
+import re, html as H
+def inline(t):
+    t = H.escape(t, quote=False)
+    return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+def render(md, open_first=True):
+    out, sec, i = [], [], 0
+    lines = md.splitlines()
+    def flush_table(rows):
+        hd = [c.strip() for c in rows[0].strip("|").split("|")]
+        body = [[c.strip() for c in r.strip("|").split("|")] for r in rows[2:]]
+        return ('<div class="vt"><table><thead><tr>' + "".join("<th>%s</th>" % inline(c) for c in hd) + "</tr></thead><tbody>" +
+                "".join("<tr>" + "".join("<td>%s</td>" % inline(c) for c in r) + "</tr>" for r in body) + "</tbody></table></div>")
+    cur, n = None, 0
+    while i < len(lines):
+        l = lines[i]
+        if l.startswith("# "): i += 1; continue
+        if l.startswith("## "):
+            if cur is not None: out.append("</div></details>")
+            n += 1
+            out.append('<details class="vw"%s><summary>%s</summary><div class="vb">' % (" open" if (open_first and n == 1) else "", inline(l[3:])))
+            cur = l; i += 1; continue
+        if l.startswith("### "): out.append("<h4>%s</h4>" % inline(l[4:])); i += 1; continue
+        if l.startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].startswith("|"): rows.append(lines[i]); i += 1
+            out.append(flush_table(rows)); continue
+        if re.match(r"^(- |\d+\. )", l):
+            tag = "ol" if l[0].isdigit() else "ul"; items = []
+            while i < len(lines) and re.match(r"^(- |\d+\. )", lines[i]): items.append(re.sub(r"^(- |\d+\. )", "", lines[i])); i += 1
+            out.append("<%s>%s</%s>" % (tag, "".join("<li>%s</li>" % inline(x) for x in items), tag)); continue
+        if l.strip(): out.append("<p>%s</p>" % inline(l))
+        i += 1
+    if cur is not None: out.append("</div></details>")
+    css = ('<style>details.vw{border:1px solid #e3e8f4;border-radius:14px;margin:10px 0;background:#fbfcff}details.vw>summary{cursor:pointer;padding:10px 14px;font-weight:700;color:#2a5fb0;font-size:16px}'
+           'details.vw .vb{padding:0 14px 12px}details.vw h4{margin:14px 0 6px;font-size:14px;color:#4a5570;text-transform:uppercase;letter-spacing:.04em}'
+           '.vt{overflow-x:auto}.vt table{margin:4px 0 8px}.vt th{background:#eef3fc;text-align:left}.vt td,.vt th{padding:6px 10px;border-bottom:1px solid #eef1f7;vertical-align:top}</style>')
+    return css + "".join(out)

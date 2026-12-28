@@ -704,7 +704,7 @@ _RULES28 = {
   ("4. Слова з аудіо", "<ul><li><b>weak</b> (w-e-a-k) — слабкий ≠ <b>week</b> — тиждень · <b>tired</b> · <i>my muscles <b>ache</b></i> — болять м'язи</li><li><b>a cold</b> — застуда ≠ <b>the flu</b> — грип · <b>spread</b> it — рознести, заразити інших</li><li><b>sneeze</b> — чхати, <b>sore</b> eyes — запалені очі, <b>rub</b> them — терти, it makes them <b>worse</b> — гірше · <b>the chemist's</b> = аптека · <b>sunglasses</b> — сонячні окуляри</li><li><i>I always <b>get like this</b> at this time of year.</i> — я завжди така в цю пору року · <i>the fifth time in as many minutes</i> — п'ятий раз за п'ять хвилин</li></ul>")]}
 _L91 = "../lessons/outcomes-9-1/all/lesson.html"
 _HW28 = "../lessons/outcomes-9-1/all/hw-28.html"
-import os as _os, md_vocab as _mdv
+import os as _os, md_vocab_lar as _mdv
 _VOC28 = _mdv.convert(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "larysa_vocab_28.md"), encoding="utf-8").read())
 _VOC28_NOTE_EN = "<p>English–Ukrainian, British IPA, collocations, examples and nuances. Open a word to see it. They are also in <a href='../vocab.html'>My vocabulary</a>.</p>"
 _VOC28_NOTE_UA = "<p>Англійська–українська, британська транскрипція, колокації, приклади й нюанси. Відкрийте слово, щоб побачити все. Вони також є в <a href='../vocab.html'>My vocabulary</a>.</p>"

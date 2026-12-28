@@ -523,3 +523,9 @@ LESSONS.append({
  "next": "<b>Середа, 30 грудня, 10:00.</b> До уроку: <a href='../lessons/2-3/all/hw-28.html'><b>домашка після 28.12</b></a> і <a href='../lessons/2-3/all/hw.html'><b>Homework 2.3</b></a>, і надішли мені <b>голосове</b> в Telegram з <i>there is / there are</i>."
  }
 })
+
+# 28.12 — Vale's own vocabulary sheet from the lesson (words she looked up for Maryna during the class), added as a section.
+import os as _os, md_vocab as _mdv
+_VS = _mdv.render(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "data", "maryna_vocab_28-12.md"), encoding="utf-8").read())
+LESSONS[-1]["extra"] = [("📒 Words from our lesson — from your teacher", "<p class='muted'>Your teacher found these words and phrases for you during the lesson: fit, suit, FYI, enquiry, attached, response, Please find attached. Open each one. They are also in <a href='../vocab.html'>My vocabulary</a> (2.3 · From our lesson 28.12).</p>" + _VS)] + LESSONS[-1]["extra"]
+LESSONS[-1]["ua"]["extra"] = [("📒 Слова з уроку — від вчительки", "<p class='muted'>Ці слова й фрази я знайшла для тебе під час уроку: fit, suit, FYI, enquiry, attached, response, Please find attached. Відкривай кожне. Вони також є в <a href='../vocab.html'>Моїх словах</a> (2.3 · From our lesson 28.12).</p>" + _VS)] + LESSONS[-1]["ua"]["extra"]
