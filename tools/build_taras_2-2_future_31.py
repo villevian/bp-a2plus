@@ -24,7 +24,7 @@ s1 = (TODAY + bsec("Warm-up", "your homework")
 # ---------- 2 listen ----------
 NOA = '<div class="noa" style="display:none;color:#a24c17;margin-top:6px">⏳ The recording will be here soon.</div>'
 AUD = ('<div class="am"><b>🔊 Podcast · “Next Year in Tech”</b> <span class="hint">about 3 minutes · Jessica Moore and Brian Walker · the same recording as in your homework</span>'
-       '<audio controls preload="none" src="../../2-1/all/audio/hw-future.mp3"></audio>' + NOA + '</div>')
+       '<audio controls preload="none" src="../../2-1/all/audio/hw-future.mp3?v=2"></audio>' + NOA + '</div>')
 T2 = [("Brian thinks defence tech will stop growing next year.", ["True", "False"], 1, "He says ‘I think it will, yes’: it will keep growing."),
       ("Two new joint ventures are opening in the spring.", ["True", "False"], 0, "‘two new joint ventures are opening in Poland and Denmark in the spring’."),
       ("Brian expects billions of dollars of private money.", ["True", "False"], 1, "‘Not billions, but much more than this year.’"),
