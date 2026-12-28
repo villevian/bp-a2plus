@@ -1,0 +1,179 @@
+# -*- coding: utf-8 -*-
+"""Taras · homework after 28.12 (lesson 2.1 MilTech), due Thu 31.12: the future of Ukrainian tech.
+New podcast listening (AI Studio audio audio/hw-future.mp3, script in /mnt/project-files/taras/taras-hw-future-ai-studio-script.txt),
+future forms for predictions and plans, 2.1 growth words, his mistakes from 28.12, Slack post, 1-minute voice message.
+Usage: python3 build_taras_hw_future.py OUT_DIR STUDENT_CODE"""
+import sys, os
+from u2_kit import *
+from bp_page import sel
+O = sys.argv[1]; C = sys.argv[2] if len(sys.argv) > 2 else ""; os.makedirs(O, exist_ok=True)
+K = Kit()
+
+def rule(html_):
+    return ('<details class="rule"><summary>📘 Відкрий, подивись правило</summary><div class="rb">%s</div></details>' % html_)
+
+ROUTE = ('<div class="route"><b>How to do this homework</b> (about 60 minutes; two parts are fine)<ol>'
+         '<li><b>Before you listen:</b> your own predictions (Part 1).</li>'
+         '<li><b>Listen</b> to a podcast about next year: main idea, then details (Parts 2–3).</li>'
+         '<li><b>Think:</b> which predictions do you believe? (Part 4).</li>'
+         '<li><b>Future forms</b>, one topic at a time, then all together (Part 5).</li>'
+         '<li><b>Your mistakes</b> from Monday (Part 6).</li>'
+         '<li><b>Your turn:</b> a Slack post and a 1-minute voice message (Part 7).</li></ol>'
+         'Press <b>Check</b>: a red field gives you a hint, not the answer. Due: <b>Thursday 31.12</b>.</div>')
+
+# ---------- Part 1 · before you listen ----------
+P1 = [("Ukraine’s defence tech will keep growing next year.", "p1_1"),
+      ("More foreign investors will put money into Ukrainian tech.", "p1_2"),
+      ("Salaries for software engineers are going to rise.", "p1_3"),
+      ("Outsourcing companies will become bigger.", "p1_4")]
+rows = "".join('<div class="row"><span class="w">%d</span>%s %s</div>' % (i, t, sel(k, ["I agree", "I’m not sure", "I disagree"], 150)) for i, (t, k) in enumerate(P1, 1))
+h1 = (ROUTE + bsec("Part 1 · Before you listen", "your predictions")
+      + ins("1", "On Monday we talked about where Ukraine’s economy is <b>now</b>. Now look ahead: what do <b>you</b> expect for next year? Choose your answer. There are no wrong answers here.")
+      + rows
+      + ins("1", "Choose <b>one</b> sentence and write why you think so (2–3 sentences). Start with <i>I think … because …</i> or <i>I don’t think … because …</i>", "B")
+      + ta("p1b", "I think … because …", 70))
+
+# ---------- Part 2 · listen for the main idea ----------
+NOA = '<div class="noa" style="display:none;color:#a24c17;margin-top:6px">⏳ The recording will be here soon.</div>'
+AUD = ('<div class="am"><b>🔊 Podcast · “Next Year in Tech”</b> <span class="hint">about 2½ minutes · Jessica Moore talks to Brian Walker, a tech analyst</span>'
+       '<audio controls preload="none" src="audio/hw-future.mp3"></audio>' + NOA + '</div>')
+Q2 = [("What is the podcast mainly about?",
+       ["How Ukrainian tech and defence tech may change next year", "How to start a drone company", "Why investors left Ukraine this year", "How AI agents work"], 0,
+       "Listen to Jessica’s first sentences: ‘today we’re looking ahead to …’"),
+      ("What is Brian’s general mood?",
+       ["Mostly optimistic, but he sees one big risk", "Very negative", "He doesn’t give an opinion", "He thinks nothing will change"], 0,
+       "He says ‘I think it will’, ‘definitely’ … and then ‘that’s the main risk’.")]
+h2 = (bsec("Part 2 · Listen for the main idea", "first listening") + LISTEN + AUD
+      + ins("2", "Listen once, without stopping. Choose the best answer.") + mcq(K, "l2", Q2, "listening")
+      + ins("2", "Were any of your predictions from Part 1 in the podcast? Which ones?", "B") + ta("l2b", "Yes: … / No: …", 50))
+K.SK["l2"] = "listening"
+
+# ---------- Part 3 · details: gap fill from what you hear ----------
+GT = ('<p><b>Brian:</b> The demand is still huge, and now the companies can export. So next year I expect them to {1} production and sell more {2}, mostly to Europe.</p>'
+      '<p><b>Brian:</b> Several European companies are already talking to Ukrainian start-ups. In fact, two new joint {3} are opening in Poland and Denmark in the spring.</p>'
+      '<p><b>Brian:</b> That’s {4} change, I’m sure. … I think more private money {5} come in next year.</p>'
+      '<p><b>Brian:</b> If companies can’t hire developers, they won’t grow. So I think salaries for engineers are going to {6}. And many IT companies {7} move part of their teams into defence projects.</p>'
+      '<p><b>Brian:</b> Outsourcing won’t disappear, but it’s {8} to get smaller. … Ukrainian tech is going to become a global {9}, not just a supplier.</p>')
+GA = [(["scale up"], "Two words: to grow production fast. From lesson 2.1."),
+      (["abroad"], "Not in Ukraine, in other countries. One word."),
+      (["ventures"], "joint …: two companies from two countries work together. Plural."),
+      (["going to"], "Two words. A prediction based on what he sees now: the numbers."),
+      (["will"], "One word. ‘I think’ + ?"),
+      (["rise", "go up", "grow"], "The opposite of ‘fall’. One word."),
+      (["might", "may"], "One word: perhaps, he isn’t sure."),
+      (["likely"], "‘it’s … to’ = it will probably."),
+      (["player"], "a global …: a big company that works all over the world. From 2.1.")]
+h3 = (bsec("Part 3 · Listen for details", "no word box")
+      + ins("3", "Listen again. Stop the recording when you need to. Write <b>exactly</b> what you hear: one or two words in each gap.")
+      + gaps(K, "l3", GT, GA, "listening", 120)
+      + ins("3", "Listen one more time. Who says it: <b>Jessica</b> or <b>Brian</b>?", "B")
+      + mcq(K, "l3b", [("“This year investors were very careful.”", ["Jessica", "Brian"], 0, "She asks about money."),
+                       ("“Investors don’t ignore that for long.”", ["Jessica", "Brian"], 1, "He explains why money will come."),
+                       ("“Everybody says there aren’t enough software engineers.”", ["Jessica", "Brian"], 0, "It’s her question about people."),
+                       ("“The real value is the software.”", ["Jessica", "Brian"], 1, "He answers the question about AI.")], "listening")
+      + '<details class="rule"><summary>📄 Script (open after Part 3)</summary><div class="rb" id="scr"></div></details>')
+
+# ---------- Part 4 · think: evaluate the predictions ----------
+h4 = (bsec("Part 4 · Think", "do you believe him?")
+      + open_("<b>Which</b> of Brian’s predictions is the <b>most likely</b>, and which is the <b>least likely</b>? Why? Give a reason and an example from your work or from the news (4–5 sentences).",
+              "p4a", "<i>Model:</i> I think the most likely prediction is that salaries for engineers are going to rise, because companies already can’t find enough developers. In my company we have had two open positions for months. The least likely one, for me, is that outsourcing will get smaller next year. Clients still need big teams, and AI agents aren’t ready to replace them yet.", 90, "A")
+      + open_("Brian says: <i>“Ukrainian tech is going to become a global player, not just a supplier.”</i> What does Ukraine need for this? Name <b>three</b> things and put them in order: the most important first.",
+              "p4b", "<i>Model:</i> 1) Peace and security, because investors won’t come without them. 2) Its own products, not only outsourcing. 3) People: Ukraine needs to keep its engineers and train new ones.", 80, "B")
+      + open_("Now <b>your</b> field. Write one prediction that Brian didn’t make: what will change for teams like yours next year?",
+              "p4c", "<i>Model:</i> I think AI agents will write most of the simple code, so team leads are going to spend more time on reviews and architecture.", 60, "C"))
+
+# ---------- Part 5 · future forms ----------
+RW = rule('<p><b>will</b> + verb: a prediction or opinion, often with <i>I think, I’m sure, probably</i>. <i>I think more money <b>will come</b> in.</i><br>'
+          '🇺🇦 <b>will</b> — коли ти так <b>думаєш</b> чи прогнозуєш (I think, I’m sure, probably). Немає <i>will to</i>, немає <i>will comes</i>.</p>'
+          '<p>Position of <b>probably</b>: <i>It <b>will probably</b> grow.</i> · <i>It <b>probably won’t</b> grow.</i></p>')
+RG = rule('<p><b>be going to</b> + verb: (1) a prediction because you <b>see something now</b> (numbers, facts); (2) a plan you have <b>already decided</b>. <i>Look at the numbers: that’s <b>going to</b> change.</i> · <i>We’re <b>going to hire</b> two developers.</i><br>'
+          '🇺🇦 <b>going to</b> — є <b>докази зараз</b> або ти <b>вже вирішив</b>. Не забудь <b>am / is / are</b>: <i>We <b>are</b> going to…</i>, не <i>We going to…</i></p>')
+RP = rule('<p><b>Present Continuous</b> (am / is / are + -ing) for an <b>arrangement</b>: the date, the place, the people are fixed. <i>Two joint ventures <b>are opening</b> in the spring.</i> · <i>I’m <b>meeting</b> the client on Monday.</i><br>'
+          '🇺🇦 Теперішній тривалий час для <b>домовленостей</b> на майбутнє: вже є дата, місце, люди (як у календарі).</p>')
+RM = rule('<p><b>might / may</b> + verb: perhaps, you aren’t sure. <b>be likely to</b> + verb: it will probably happen. <i>IT companies <b>might move</b> teams.</i> · <i>Outsourcing <b>is likely to get</b> smaller.</i><br>'
+          '🇺🇦 <b>might / may</b> — можливо, ти не впевнений. <b>is likely to</b> — найімовірніше. Після might — дієслово без to і без -s: <i>it might grow</i>, не <i>it might grows</i>.</p>')
+G1 = topic(K, "gw", "will · predictions", "Opinion or prediction → <b>will</b> + verb. Negative: <b>won’t</b>.",
+           "I think AI <b>will change</b> (change) every product.",
+           [("I’m sure the market", "grow", "next year.", ["will grow"], "I’m sure + will + verb (no -s)."),
+            ("I don’t think investors", "wait", "for long.", ["will wait"], "I don’t think + will (not ‘won’t’ here)."),
+            ("Without engineers, the companies", "not / grow", ".", ["won't grow", "will not grow"], "Negative: won’t + verb."),
+            ("The price of drones", "probably / fall", "a little.", ["will probably fall"], "will + probably + verb.")])
+G2 = topic(K, "gg", "going to · evidence & plans", "You see it now, or you have decided → <b>am / is / are going to</b> + verb.",
+           "Look at those orders. We <b>are going to need</b> (need) more people.",
+           [("Our team has decided: we", "hire", "two more developers in January.", ["are going to hire", "'re going to hire"], "A decided plan. Don’t forget ‘are’."),
+            ("The sky is black. It", "rain", ".", ["is going to rain", "'s going to rain"], "You see the evidence now."),
+            ("I", "not / work", "on the 1st of January. I’m taking a day off.", ["am not going to work", "'m not going to work"], "Negative: am not going to."),
+            ("", "you / take", "a holiday next week?", ["are you going to take"], "Question: Are you going to …?")])
+G3 = topic(K, "gp", "Present Continuous · arrangements", "Date and people are fixed, it’s in your calendar → <b>am / is / are + -ing</b>.",
+           "I <b>am meeting</b> (meet) the investors on Monday at ten.",
+           [("Our CTO", "fly", "to Berlin on the 5th of January.", ["is flying", "'s flying"], "It’s in the calendar: is + -ing."),
+            ("We", "have", "a planning session on Tuesday at 11.", ["are having", "'re having"], "A meeting with a date: are + -ing."),
+            ("Two new start-ups", "open", "offices in Lviv in March.", ["are opening"], "Like Brian: ‘are opening in the spring’."),
+            ("What", "you / do", "on New Year’s Eve?", ["are you doing"], "A question about plans: What are you doing …?")])
+G4 = topic(K, "gm", "might · likely to", "Not sure → <b>might / may</b> + verb. Probably → <b>is likely to</b> + verb.",
+           "The deal <b>might fail</b> (fail) – nobody knows.",
+           [("Some IT companies", "might / move", "their teams to defence projects.", ["might move"], "might + verb, no ‘to’."),
+            ("Outsourcing", "is likely / get", "smaller.", ["is likely to get"], "is likely + TO + verb."),
+            ("We", "may / not / finish", "the release before the holidays.", ["may not finish"], "Negative: may not + verb."),
+            ("The demand", "might / grow", "even faster.", ["might grow"], "might + verb without -s.")])
+MIX = ('<div class="txt"><p><b>#team-leads · Taras</b></p><p>Hi all! A quick look at next year. I {1} (think) it {2} (be) a busy year for us. '
+       'The client has already decided: they {3} (scale up) the project in February, so we {4} (need) two more developers. '
+       'I {5} (meet) the recruiter on Monday at 10. Salaries {6} (likely / rise), so hiring {7} (might / take) longer than usual. '
+       'I’m not sure about the budget yet. I {8} (get back) to you after the meeting.</p></div>')
+MA = [(["think"], "A habit/opinion now: Present Simple, no ‘am’."),
+      (["will be", "'ll be"], "I think + will."),
+      (["are going to scale up", "'re going to scale up"], "‘has already decided’: a plan → going to."),
+      (["are going to need", "will need", "'re going to need", "'ll need"], "The result of their plan."),
+      (["am meeting", "'m meeting"], "Monday at 10 – it’s in the calendar."),
+      (["are likely to rise"], "are likely TO + verb."),
+      (["might take"], "might + verb."),
+      (["will get back", "'ll get back"], "A promise you make now: will.")]
+h5 = (bsec("Part 5 · Future forms", "one topic at a time")
+      + '<p>Write the right form of the verb in brackets. Open the rule first if you need it.</p>'
+      + RW + G1 + RG + G2 + RP + G3 + RM + G4
+      + bsec("All together", "a Slack post") + ins("5", "Complete Taras’s post in <i>#team-leads</i>. Use the verbs in brackets.", "B")
+      + gaps(K, "gx", MIX, MA, "grammar:Future forms", 170))
+
+# ---------- Part 6 · your mistakes from Monday ----------
+MIST = []   # filled from the 28.12 recording: (what you said, correct version, why EN, why UA)
+def mist_block():
+    if not MIST:
+        return ""
+    r = ""
+    for i, (wrong, right, en, ua) in enumerate(MIST, 1):
+        k = "mk_%d" % i; K.add(k, right if isinstance(right, list) else [right], en)
+        r += ('<div class="mk"><div class="mw"><span class="w">%d</span>✗ <s>%s</s></div><div>✓ %s%s</div>'
+              '<details class="why"><summary>Why? · Чому?</summary><div>🇬🇧 %s<br>🇺🇦 %s</div></details></div>') % (i, wrong, inp(k, 380, "write the correct sentence"), fb(k), en, ua)
+    K.SK["mk"] = "grammar:Your mistakes"
+    return (bsec("Part 6 · Your mistakes", "from our lesson on 28.12")
+            + ins("6", "You said these sentences on Monday. Write the correct version. If you’re not sure, open <b>Why?</b>")
+            + r + ctl("mk"))
+
+# ---------- Part 7 · your turn ----------
+BOX = " · ".join(["I expect … to", "is likely to", "might", "we’re going to", "I’m sure … will", "scale up", "demand (for)", "investors", "a joint venture", "export", "disrupt", "a global player", "reliable", "the main risk is"])
+h7 = (bsec("Part 7 · Your turn", "write and speak")
+      + ins("7", "<b>Write a Slack post</b> in <i>#team-leads</i> (80–100 words): <i>“Next year: what I expect for our team and our industry.”</i> Give at least <b>three</b> predictions, <b>one</b> decided plan and <b>one</b> risk. Use at least <b>six</b> words or phrases from the box.", "A")
+      + '<div class="card" style="background:#f4f6ff;border:1px solid #d9dbf3;border-radius:12px;padding:10px 14px;font-weight:500">' + BOX + '</div>'
+      + ta("p7a", "Hi team! A quick look at next year …", 140)
+      + '<button class="btn l" onclick="model(\'m_p7a\')" style="margin-top:6px">Show a model</button><div class="model" id="m_p7a"><i>Model:</i> Hi team! A quick look at next year. I expect the demand for our product to grow, because two new clients have already asked for demos. We’re going to scale up the team in February: I’m meeting a recruiter on Monday. I’m sure AI will disrupt the way we test, so we’re likely to need fewer manual tests. Some clients might move to cheaper suppliers, and that’s the main risk. But if we keep the quality reliable, I think we’ll become a real global player. Happy New Year!</div>'
+      + ins("7", "<b>Voice message · 1 minute.</b> Imagine Jessica asks you on her podcast: <i>“One prediction for your field next year – and why?”</i> Answer in 1 minute: one prediction, two reasons, one risk. Don’t read – look at your key words and speak. Record it in Telegram and send it to me.", "B")
+      + ta("p7b", "Key words only: prediction … / reason 1 … / reason 2 … / risk …", 60)
+      + '<p class="hint">💡 Before you record, say it aloud twice. Check: <b>will / going to / might</b> + verb without <b>to</b> and without <b>-s</b>.</p>')
+
+SCRIPT = open(os.path.join(os.path.dirname(__file__), "taras_hw_future_script.html"), encoding="utf-8").read() if os.path.exists(os.path.join(os.path.dirname(__file__), "taras_hw_future_script.html")) else ""
+VOC = [("Future forms", ["I expect (sth) to …", "will / won’t", "will probably", "be going to", "be likely to", "might / may", "I’m meeting … on Monday"]),
+       ("From 2.1", ["demand (for)", "to scale up", "to export", "abroad", "a joint venture", "an investor", "to disrupt", "a global player", "a supplier", "reliable"]),
+       ("From the podcast", ["to look ahead", "to keep growing", "to come in (money)", "salaries rise", "outsourcing", "the main risk", "in real conditions"])]
+CSS2 = ('<style>.rule{border:1.5px solid #f0d692;background:#fff9e8;border-radius:10px;padding:6px 14px;margin:12px 0}.rule summary{cursor:pointer;font-weight:600;color:#8a5a00}.rb{padding:6px 0}'
+        '.mk{border-bottom:1px solid #f0f0f2;padding:8px 0}.mw s{color:#b3261e}.why summary{cursor:pointer;color:#2b5fb0;font-size:15px}.why div{background:#f4f8ff;border-radius:8px;padding:6px 10px;margin-top:4px;font-size:15px}</style>')
+secs = [("1 Predict", h1), ("2 Listen", h2), ("3 Details", h3), ("4 Think", h4), ("5 Grammar", h5)]
+mb = mist_block()
+if mb: secs.append(("6 Mistakes", mb))
+secs.append(("7 Write & speak", h7))
+build(O + "/hw-future.html", "2.1", "Homework · What will happen next year?", "HOMEWORK · after 28.12 · due Thu 31.12",
+      "After this homework you can make predictions and talk about plans for your industry and your team.",
+      "BP B1 2.1 · Homework · The future", C, secs, K, VOC)
+p = O + "/hw-future.html"; h = open(p, encoding="utf-8").read()
+h = h.replace("</head>", CSS2 + "</head>", 1)
+if SCRIPT: h = h.replace('<div class="rb" id="scr"></div>', '<div class="rb" id="scr">' + SCRIPT + '</div>', 1)
+open(p, "w", encoding="utf-8").write(h)
