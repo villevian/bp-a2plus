@@ -34,8 +34,9 @@ WHY1 = {"a": "an inhaler helps you breathe → asthma", "b": "cats often cause a
 grid = ""
 for l, name in PICS:
     k = "v1_" + l; K[k] = ANS1[l]; HINT[k] = "З чим пов'язаний цей предмет? Що лікує або що викликає?"; WHY[k] = WHY1[l]
-    grid += '<div class="pic"><img src="%spic_%s.jpg" alt="%s">%s%s</div>' % (IMG, l, e(name), sel(k, BOX, 170), fb(k))
-S.append(("1", '<img class="hero" src="%shero.jpg" alt="Under the weather">' % IMG +
+    EMO = {"a": "🫁", "b": "🐈", "c": "🌸", "d": "🌡️", "e": "💊", "f": "🍯🍋", "g": "🦪", "h": "🛏️", "i": "🤧"}
+    grid += '<div class="pic"><div style="font-size:44px;line-height:1.2">%s</div><div style="font-weight:600;margin-bottom:4px">%s) %s</div>%s%s</div>' % (EMO[l], l, e(name), sel(k, BOX, 170), fb(k))
+S.append(("1", 
  '<div class="bsec">Vocabulary · Illnesses and health problems</div>'
  '<p class="ins"><b class="x">1</b>Match the health problems in the box to the pictures (a–i) they relate to.</p>'
  '<div class="box">' + " · ".join(BOX) + '</div><div class="pics">' + grid + '</div>' + ctl("v1")))
@@ -143,7 +144,7 @@ KEYS = {"1","4","6","7","8","9","10","11-12"}
 BK = {"1": "1", "2": "2-3", "3": "2-3", "4": "4", "5": "5", "6": "6", "7": "7", "8": "8", "9": "9", "10": "10", "11": "11-12", "13": "13-14"}
 S2 = []
 for key, body in S:
-    if key in BK:
+    if False and key in BK:  # 28.12 Vale: no coursebook screenshots, everything typed out
         i = body.index('<div class="bsec">'); j = body.index('</div>', i) + 6
         body = body[:j] + '<div class="bkw"><img class="bk" src="%sex_%s.jpg" alt="Outcomes p.80-81, exercise %s"></div>' % (IMG, BK[key], key) + (('<details class="key"><summary>✅ Answers</summary><img class="bk" src="%skey_ex_%s.jpg" alt="answers"></details>' % (IMG, BK[key])) if BK[key] in KEYS else '') + '<p class="ans">✏️ Your answers ↓</p>' + body[j:]
     S2.append((key, body))
