@@ -38,13 +38,13 @@ for l, name in PICS:
     grid += '<div class="pic"><div style="font-size:44px;line-height:1.2">%s</div><div style="font-weight:600;margin-bottom:4px">%s) %s</div>%s%s</div>' % (EMO[l], l, e(name), sel(k, BOX, 170), fb(k))
 S.append(("1", 
  '<div class="bsec">Vocabulary · Illnesses and health problems</div>'
- '<p class="ins"><b class="x">1</b>Match the health problems in the box to the pictures (a–i) they relate to.</p>'
+ '<p class="ins"><b class="x">1</b>Match the health problems in the box to the things (a–i) they relate to. <span class="ua">До кожної речі (a–i) виберіть проблему зі здоров\'я, з якою вона пов\'язана.</span></p>'
  '<div class="box">' + " · ".join(BOX) + '</div><div class="pics">' + grid + '</div>' + ctl("v1")))
 S.append(("2", '<div class="bsec">Explain your choices</div>'
  '<p class="ins"><b class="x">2</b>Work in pairs. Compare your answers and explain your choices. <span class="ua">Поясніть свій вибір учительці.</span></p>'
  '<div class="card">💬 <i>The inhaler <b>has to do with</b> asthma, because… · Flowers <b>relate to</b> hay fever, because…</i></div>' + ta("x2", "a — asthma, because…", 60)))
 S.append(("3", '<div class="bsec">Discuss</div>'
- '<p class="ins"><b class="x">3</b>Work in groups. Discuss the questions.</p>'
+ '<p class="ins"><b class="x">3</b>Discuss the questions with your teacher. <span class="ua">Обговоріть питання з учителькою.</span></p>'
  '<p class="ins">• Which of the health problems in Exercise 1 do you think is the most / least serious? Why?</p>' + ta("x3a", "", 44) +
  '<p class="ins">• Do you know anyone who suffers from hay fever, asthma or an allergy? How does it affect them?</p>' + ta("x3b", "", 44) +
  '<p class="ins">• Can you remember the last time you had any of the other health problems in the box?</p>' + ta("x3c", "", 44)))
@@ -62,9 +62,9 @@ for n, (t, a) in enumerate(SYM, 1):
     k = "v4_%d" % n; K[k] = [a]; HINT[k] = "Знайдіть ключові слова, виділені жирним."; WHY[k] = a
     rows += '<div class="row">%d %s<br>%s%s</div>' % (n, t, sel(k, BOX, 190), fb(k))
 S.append(("4", '<div class="bsec">Symptoms</div>'
- '<p class="ins"><b class="x">4</b>Check you understand the words and phrases in bold. Then match the symptoms to a health problem in Exercise 1.</p>' + rows + ctl("v4")))
+ '<p class="ins"><b class="x">4</b>Check you understand the words and phrases in bold. Then match the symptoms to a health problem in Exercise 1. <span class="ua">Перевірте, чи розумієте слова, виділені жирним. Потім виберіть, до якої проблеми з вправи 1 належать симптоми.</span></p>' + rows + ctl("v4")))
 S.append(("5", '<div class="bsec">Explain, act or draw</div>'
- '<p class="ins"><b class="x">5</b>Work in pairs. <b>Student A:</b> close your book. <b>Student B:</b> explain, act or draw five of the words / phrases in bold from Exercise 4. <b>Student A:</b> guess the word or phrase. Then change roles.</p>'
+ '<p class="ins"><b class="x">5</b>Your teacher explains, acts or draws five words / phrases in bold from Exercise 4. Close Exercise 4 and guess. Then change roles: you explain, your teacher guesses. <span class="ua">Учителька пояснює, показує або малює п\'ять виразів з вправи 4, а ви вгадуєте (вправу 4 не підглядайте). Потім навпаки.</span></p>'
  '<div class="card">B: <i>This means you don\'t want to eat, you don\'t feel hungry.</i><br>A: <i>I\'ve lost my appetite.</i><br>B: <i>Right.</i></div>'))
 # Ex 6
 qs = ["What problems do they have?", "What extra information do you hear about the problems?", "What advice are they given?", "Do they take the advice?"]
@@ -92,7 +92,7 @@ S.append(("7", '<div class="bsec">Listen again</div>'
 S.append(("8", '<div class="bsec">Grammar · Giving advice</div>'
  '<div class="card"><b>Giving advice</b><br>We use three main structures to give advice — to say what we think is the best thing to do. They all mean basically the same thing.<br><br>'
  '🔹 <b>You should</b> + verb · 🔹 <b>You ought to</b> + verb · 🔹 <b>Why don\'t you</b> + verb?<br><span class="ua">should — без to · ought — з to · Maybe… робить пораду м\'якшою</span></div>'
- '<p class="ins"><b class="x">8</b>Complete the sentences from the conversations with one word in each space. The first letters are given.</p>'
+ '<p class="ins"><b class="x">8</b>Complete the sentences from the conversations with one word in each space. The first letters are given. <span class="ua">Допишіть по одному слову. Перші літери вже є.</span></p>'
  + gaps("g8", [("1 Maybe you s___ go home and get some rest.", ["should", "hould"], "Пізніше в боксі: you s… + verb.", "should + verb, без to."),
                ("2 W___ get some sunglasses to protect your eyes a bit?", ["why don't you", "hy don't you", "why do not you"], "Три слова: W… d… y…?", "Why don't you…? — м'яка порада."),
                ("3 Maybe you o___ try it.", ["ought to", "ught to"], "Два слова: o… t…", "ought to + verb.")], 170) + ctl("g8")))
@@ -130,7 +130,7 @@ S.append(("11", '<div class="bsec">Developing conversations · Common questions 
  '<div class="card">When someone isn\'t very well, we often ask them common fixed questions. Usually the answers people give are also quite fixed.</div>'
  '<p class="ins"><b class="x">11</b>Match each question (1–3) with two possible answers (a–f). <span class="ua">До кожного питання — дві відповіді.</span></p>'
  + rows + ctl("m11") +
- '<p class="ins"><b class="x">12</b>Work in pairs. Think of two more possible answers to each question. — Think of one more possible answer to each question. <span class="ua">Придумайте ще одну відповідь до кожного питання — про себе.</span></p>'
+ '<p class="ins"><b class="x">12</b>Think of one more possible answer to each question. <span class="ua">Придумайте ще одну відповідь до кожного питання — про себе.</span></p>'
  + "".join('<p class="ins">%s</p>%s' % (e(q), ta("b12_%d" % i, "", 40)) for i, q in enumerate(Q11, 1))))
 # Ex 13–14
 S.append(("13", '<div class="bsec">Conversation practice</div>'

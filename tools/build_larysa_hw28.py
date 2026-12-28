@@ -18,11 +18,11 @@ SCR = ('<details class="txt" style="margin:8px 0"><summary style="cursor:pointer
 
 # 1 listen again
 G1 = [("Conversation 1: what's the problem?", ["the flu (maybe a cold)", "a toothache", "hay fever"], "the flu (maybe a cold)"),
-      ("Conversation 1: how long has he had it?", ["for a few days", "since yesterday", "for a month"], "for a few days"),
-      ("Conversation 1: what advice does he get?", ["go home and get some rest", "take four pills a day", "get some sunglasses"], "go home and get some rest"),
-      ("Conversation 2: what happens when the sun comes out?", ["she can't stop sneezing", "she feels better", "she gets a headache"], "she can't stop sneezing"),
-      ("Conversation 2: what advice does she get?", ["get some sunglasses", "go to the doctor's", "stay in bed"], "get some sunglasses"),
-      ("Conversation 2: does she take the advice?", ["maybe, if things get really bad", "yes, today", "no, never"], "maybe, if things get really bad")]
+      ("Conversation 1: how long has B had it?", ["for a few days", "since yesterday", "for a month"], "for a few days"),
+      ("Conversation 1: what advice does B get?", ["go home and get some rest", "take four pills a day", "get some sunglasses"], "go home and get some rest"),
+      ("Conversation 2: what happens to D when the sun comes out?", ["D can't stop sneezing", "D feels better", "D gets a headache"], "D can't stop sneezing"),
+      ("Conversation 2: what advice does D get?", ["get some sunglasses", "go to the doctor's", "stay in bed"], "get some sunglasses"),
+      ("Conversation 2: does D take the advice?", ["maybe, if things get really bad", "yes, today", "no, never"], "maybe, if things get really bad")]
 rows = ""
 for i, (q, o, a) in enumerate(G1, 1):
     k = "g1_%d" % i; K[k] = [a]; HINT[k] = "Listen to that conversation again."; WHY[k] = ""
