@@ -84,7 +84,7 @@ footer{text-align:center;color:#6a7590;font-size:13px;margin-top:30px}
 </style></head><body><div class="wrap">
 <nav class="top"><a href="../index.html">🏠 My dashboard</a><a href="https://villevian.github.io/bp-a2plus/grammar/gerund-infinitive.html">📖 to do or doing?</a></nav>
 <header><div class="kick">Homework · after our lesson on 29 December</div><h1>to do or doing? + Your transferable skills</h1>
-<p style="margin:0;color:#344055">Next lesson: <b>Tuesday, 12 January</b> (no lesson next week). Four steps. You don’t need to do everything in one day: a little every day is better.</p></header>
+<p style="margin:0;color:#344055">Next lesson: <b>Tuesday, 12 January, at 11:00</b> (no lesson next week). Four steps. You don’t need to do everything in one day: a little every day is better.</p></header>
 <div id="tcom"><b>💬 Teacher’s comment:</b> <span id="tcomt"></span></div>
 
 <div class="card"><h2><span class="no">1</span>Reddit drama · part 1</h2>

@@ -184,5 +184,5 @@ LESSONS = [{
    ("Word card prompt for ChatGPT",
     '<p style="margin:0">For a new word, ask ChatGPT for a full word card. Copy the prompt and replace <b>[WORD]</b>. For verbs, ask it to show the pattern: <i>to do</i> or <i>doing</i>.</p>'
     '<pre class="pr">' + WORD_PROMPT.replace("&", "&amp;").replace("<", "&lt;") + '</pre><button class="cp" onclick="cpy(this)">Copy prompt</button>')],
- "next": "<b>Next lesson:</b> Tuesday, 12 January (no lesson next week). <b>Homework:</b> <a href=\"../lessons/hw-2026-12-29.html\">Homework after 29 December</a>: Reddit drama part 1, the article “The skills that survive AI” and a short text about your skills. Keep listening to English every day."
+ "next": "<b>Next lesson:</b> Tuesday, 12 January, at 11:00 (no lesson next week). <b>Homework:</b> <a href=\"../lessons/hw-2026-12-29.html\">Homework after 29 December</a>: Reddit drama part 1, the article “The skills that survive AI” and a short text about your skills. Keep listening to English every day."
 }]
