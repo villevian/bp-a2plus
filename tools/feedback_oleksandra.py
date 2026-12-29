@@ -103,4 +103,86 @@ LESSONS = [{
     '<pre class="pr">' + WORD_PROMPT.replace("&", "&amp;").replace("<", "&lt;") + '</pre><button class="cp" onclick="cpy(this)">Copy prompt</button><a href="word-card-prompt.md" download>Download .md</a>'
     '<p class="muted" style="margin-top:10px">How to learn the words, step by step, and your first materials: <a href="../lessons/starter-2026-12-22.html">Your starter pack</a>.</p>')],
  "next": "<b>Next lesson:</b> once a week, we’ll agree the day and time. <b>Before it:</b> your starter pack: project management phrases, a listening about a project meeting, your mistakes from today and a 1-minute “Tell me about yourself” for a project management interview. About 30 minutes a day: choose what you feel like doing today."
+}, {
+ "date": "2026-12-29", "datehuman": "29 December 2026",
+ "title": "to do or doing? Gerund and infinitive, and Reddit stories",
+ "points": ["Gerund or infinitive", "Colour groups: to do / doing", "After prepositions: -ing", "stop doing / stop to do", "Reddit drama", "Transferable skills: next topic"],
+ "focus": [
+   ("1. to do or doing?", "Learn verbs together with their pattern: <i>refuse to do, enjoy doing, let someone do</i>. When you write a verb in your vocabulary, write the pattern too: <i>intend to do something, avoid doing something</i>."),
+   ("2. get used to / be used to + -ing", "Here <i>to</i> is a preposition, so the next verb takes <b>-ing</b>: <i>I’m getting used to listening to English.</i>"),
+   ("3. A ready phrase instead of “How to say?”", "Keep using <i>What’s the word… · How can I put it… · Let me say it another way.</i> It keeps you speaking English.")],
+ "lead": "Today was a big grammar lesson, so I talked more than usual. You followed the whole explanation of gerund and infinitive, and then used it straight away in the Reddit drama posts: <i>I refused to sit, I can’t stand losing arguments, he seems to believe, he managed to find</i>. You corrected yourself several times, and every time you chose the right form. At the start you also spoke freely and in long sentences, without stopping.",
+ "better_title": "Strong moments today",
+ "level": {"overall": 2.7, "label": "Strong B1",
+   "skills": [("Speaking · fluency", 3, "B1+"), ("Speaking · accuracy", 2.4, "B1"), ("Listening", 3, "B1+"), ("Vocabulary", 2.6, "B1"), ("Grammar", 2.6, "B1"), ("Pronunciation", 3, "B1+")],
+   "note": "AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Today was mostly a grammar explanation, so there was less free speaking than usual. Grammar goes up a little: you used verb patterns correctly in the Reddit stories."},
+ "speed": {"wpm": 126, "fillers": "4.5", "fillgoal": 8, "real": 120, "share": 24,
+   "note": "Measured on your longer answers at the start of the lesson, when you spoke freely.",
+   "tip": "<b>About 120 words a minute is B2 speed.</b> Your pace is fine. Today I explained a lot of grammar, so you spoke about a quarter of the time. From the next lesson, you talk more: we start speaking about your skills."},
+ "better": [
+   "<i>Everyone has the right to choose when to celebrate.</i> A clear opinion in a natural phrase: <b>have the right to do</b> + a question word with <b>to</b>.",
+   "<i>I cannot judge them.</i> Short and exactly right.",
+   "<i>I refused to sit here for three hours.</i> You stopped, thought, and chose <b>refuse to do</b>.",
+   "<i>I can’t stand losing arguments. I just can’t help laughing.</i> Two <b>-ing</b> patterns in a row, both correct.",
+   "<i>He seems to believe that the fridge has a secret back wall.</i> You changed <i>seems believing</i> to <b>seems to believe</b> by yourself.",
+   "<i>He denies asking for help. I don’t mind helping him. I expect a 40-year-old man to manage a fridge.</i> Three different patterns, all correct.",
+   "<i>Last week he managed to find the butter on his own.</i> You corrected <i>managed finding</i> to <b>managed to find</b>: that’s how a strong learner works.",
+   "<i>I consider him to be reliable.</i> A B2 pattern, used naturally."],
+ "well": [
+   "<b>Fluency:</b> at the start you spoke in long, connected sentences and explained your opinion with reasons.",
+   "<b>Listening:</b> you followed a long grammar explanation and the examples without problems.",
+   "<b>Self-correction:</b> <i>to sit, seems to believe, denies asking, managed to find</i>: you noticed and fixed the form yourself.",
+   "<b>Questions:</b> you asked exactly what you needed: <i>Stop doing or stop to do?</i> and <i>What is AITA?</i>",
+   "<b>Learning habit:</b> you listen to English and try to catch every word. That is the best way to get used to listening to native speakers."],
+ "did": [
+   "<b>Gerund or infinitive:</b> after some verbs we use <i>to do</i>, after others <i>doing</i>, after <i>make / let / help + someone</i> just <i>do</i>.",
+   "<b>Colour groups:</b> the blue verbs take <i>to</i> (<i>afford, arrange, choose, hope, manage, offer, plan, refuse</i>), the pink verbs take <i>-ing</i>.",
+   "<b>Pink verbs:</b> feelings and attitude (<i>like, love, enjoy, can’t stand, feel like, prefer, hate, fancy</i>) and start / continue / finish (<i>go on, continue, finish, give up</i>), plus <i>admit, appreciate, avoid, consider, delay</i>.",
+   "<b>would like / would love / would prefer + to do</b>, but <b>like / love / prefer + doing</b>.",
+   "<b>After a preposition → -ing:</b> <i>be used to doing, get used to listening, look forward to seeing</i>. Here <i>to</i> means direction, it isn’t part of the verb.",
+   "<b>Phrasal verbs + -ing:</b> <i>I gave up smoking. I put off washing the dishes.</i>",
+   "<b>-ing as the subject:</b> <i>Walking is healthy. Smoking is dangerous. Implementing new technology involves training people.</i>",
+   "<b>to do = in order to:</b> <i>I went to the meetup to meet people.</i>",
+   "<b>stop doing / stop to do:</b> <i>I stopped smoking</i> (I quit) · <i>I stopped to buy coffee</i> (I stopped in order to buy).",
+   "<b>Reddit drama, part 1:</b> real-life stories with gaps, read aloud and filled in together.",
+   "<b>Your new tools:</b> the Grammar section, your vocabulary and the glossary on your page.",
+   "<b>Next topic:</b> transferable skills, the skills you take from one job to another: communication, flexibility, integrity."],
+ "errors": [
+   ("1. get used to + -ing", "to get used to listen · to adjust to her speaking", "to get used to listening · to get used to her voice",
+    "After <b>get used to / be used to</b> the verb takes <b>-ing</b>, because <i>to</i> is a preposition. <i>adjust</i> is more about changing settings or conditions: <i>adjust the volume</i>. <span class=\"ua\">Після get used to дієслово з -ing, бо to тут прийменник. adjust частіше про налаштування: adjust the volume.</span>"),
+   ("2. Schools", "junior school · I visited middle school", "primary school / elementary school · I attended middle school",
+    "We say <b>primary</b> (UK) or <b>elementary</b> (US) school, then middle school and high school. We <b>attend</b> or <b>go to</b> school, we don’t <i>visit</i> it. <span class=\"ua\">Кажемо primary або elementary school. Школу attend або go to, не visit.</span>"),
+   ("3. say + to someone", "if someone says me Merry Christmas", "if someone says Merry Christmas to me · if someone wishes me a Merry Christmas",
+    "<b>say something to someone</b>, or <b>tell someone</b>. Without <i>to</i>, <i>say me</i> is wrong. <span class=\"ua\">say something to someone або tell someone. say me без to — помилка.</span>"),
+   ("4. let someone do", "Let him mistake", "Let him make a mistake",
+    "After <b>let + someone</b> comes a verb without <i>to</i>. <i>mistake</i> here is a noun, so we need a verb: <b>make a mistake</b>. <span class=\"ua\">Після let + хтось — дієслово без to. mistake тут іменник, тому make a mistake.</span>"),
+   ("5. Pink verbs: consider, practise", "I consider to do something · I practice to do", "I’m considering doing something · I practise doing it",
+    "<b>consider</b> and <b>practise</b> take <b>-ing</b>. With a person, <i>consider him to be reliable</i> is also correct. <span class=\"ua\">consider і practise — з -ing. Про людину: consider him to be reliable — теж правильно.</span>"),
+   ("6. Right now → present continuous", "What do you do? (about this moment)", "What are you doing?",
+    "For something happening right now we use present continuous. <i>What do you do?</i> means “What is your job?” <span class=\"ua\">Про те, що відбувається зараз, — present continuous. What do you do? = «Ким ви працюєте?»</span>")],
+ "h_ua": {"th4": "Why · Чому"},
+ "checktip": "Most of these come from translating word for word. A quick check: after a preposition or <i>get used to</i>, always <b>-ing</b>.",
+ "rules": [
+   ("1. to do or doing", "<ul><li><b>to do</b>: <i>afford, agree, arrange, choose, decide, expect, hope, learn, manage, offer, plan, promise, refuse, seem, want, would like / love / prefer</i>.</li><li><b>doing</b>: feelings (<i>like, love, enjoy, can’t stand, prefer, hate, fancy, feel like</i>), start / continue / finish (<i>go on, continue, finish, give up</i>) and <i>admit, appreciate, avoid, consider, delay, deny, imagine, mind, practise, suggest</i>.</li><li><b>do</b> (no to): <i>make / let / help + someone</i>: <i>I will make you cry. Let him make a mistake.</i></li></ul>"),
+   ("2. Always -ing", "<ul><li>After a preposition: <i>be good at doing, be afraid of doing, look forward to doing, be used to doing, get used to doing</i>.</li><li>After phrasal verbs: <i>give up smoking, put off washing the dishes</i>.</li><li>At the start of a sentence, as the subject: <i>Walking is healthy.</i></li></ul>"),
+   ("3. to do = in order to", "<ul><li>To say why: <i>I went to the meetup to meet people. I stopped to buy coffee.</i></li><li>Compare: <i>I stopped smoking</i> = I quit.</li></ul>"),
+   ("4. Write the pattern in your vocabulary", "<ul><li>Not just <i>intend</i>, but <b>intend to do something</b>.</li><li>Not just <i>avoid</i>, but <b>avoid doing something</b>.</li><li>Then you learn the word and the grammar at the same time.</li></ul>")],
+ "extra": [
+   ("Words and phrases from today",
+    '<p class="muted">Learn the whole phrase, not only the word.</p><div class="tbl"><table><tr><th>Phrase</th><th>Meaning</th><th>Example</th></tr>'
+    '<tr><td class="p">get used to + -ing</td><td>become comfortable with something new <span class="ua">звикати до</span></td><td><i>I’m getting used to listening to native speakers.</i></td></tr>'
+    '<tr><td class="p">adjust (the volume)</td><td>change a setting a little <span class="ua">налаштувати, відрегулювати</span></td><td><i>Can you adjust the volume, please?</i></td></tr>'
+    '<tr><td class="p">attend school / a meeting</td><td>go to and be there <span class="ua">відвідувати</span></td><td><i>My son attends primary school.</i></td></tr>'
+    '<tr><td class="p">primary / elementary school</td><td>school for young children <span class="ua">початкова школа</span></td><td><i>English starts in primary school.</i></td></tr>'
+    '<tr><td class="p">judge someone</td><td>decide that someone is good or bad <span class="ua">засуджувати</span></td><td><i>I cannot judge them.</i></td></tr>'
+    '<tr><td class="p">have the right to do</td><td>be allowed to choose <span class="ua">мати право</span></td><td><i>Everyone has the right to choose.</i></td></tr>'
+    '<tr><td class="p">integrity</td><td>being honest and doing the right thing <span class="ua">чесність, порядність</span></td><td><i>You find a wallet and look for the owner: that’s integrity.</i></td></tr>'
+    '<tr><td class="p">flexibility</td><td>being ready to change your plans or way of working <span class="ua">гнучкість</span></td><td><i>Flexibility matters when the project plan changes.</i></td></tr>'
+    '<tr><td class="p">give up / put off + -ing</td><td>stop doing / do it later <span class="ua">кинути / відкласти</span></td><td><i>I put off washing the dishes.</i></td></tr>'
+    '<tr><td class="p">AITA</td><td>Reddit: “Am I the a**hole?”, people ask if they were wrong <span class="ua">«Я неправа?»</span></td><td><i>AITA for refusing to watch the match again?</i></td></tr>'
+    '</table></div>'),
+   ("Word card prompt for ChatGPT",
+    '<p style="margin:0">For a new word, ask ChatGPT for a full word card. Copy the prompt and replace <b>[WORD]</b>. For verbs, ask it to show the pattern: <i>to do</i> or <i>doing</i>.</p>'
+    '<pre class="pr">' + WORD_PROMPT.replace("&", "&amp;").replace("<", "&lt;") + '</pre><button class="cp" onclick="cpy(this)">Copy prompt</button>')],
+ "next": "<b>Next lesson:</b> Tuesday, 12 January (no lesson next week). <b>Homework:</b> <a href=\"../lessons/hw-2026-12-29.html\">Homework after 29 December</a>: Reddit drama part 1, the article “The skills that survive AI” and a short text about your skills. Keep listening to English every day."
 }]

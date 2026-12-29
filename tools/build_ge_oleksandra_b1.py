@@ -46,7 +46,7 @@ mine = {"u": "0", "t": "Our first lessons", "ls": [
     {"n": "0.1", "t": "First meeting · 22 December", "d": "Tell me about yourself · Your English story and goals · feel like · Project management phrases · How to learn words",
      "open": True, "tr": "all", "pages": ["starter-2026-12-22", "feedback-22"], "classic": False},
     {"n": "0.2", "t": "Introducing yourself at work · 29 December", "d": "Small talk before a meeting · Project rescue with PM phrases · Fix the teacher · Kick-off call · Keep the conversation going · Role-play",
-     "open": True, "tr": "all", "pages": ["lesson-2026-12-29"], "classic": False},
+     "open": True, "tr": "all", "pages": ["lesson-2026-12-29", "hw-2026-12-29", "feedback-29"], "classic": False},
     {"n": "0.3", "t": "Reddit stories: to do or doing?", "d": "Reddit drama posts · Quick sort · Spot the mistake in comments · Group chat · 60-second speaking cards · Homework: how project managers find jobs",
      "open": True, "tr": "all", "pages": ["reddit-drama", "reddit-drama-2", "reddit-homework-pm"], "classic": False}]}
 units = [mine]
@@ -60,7 +60,8 @@ for u, title, ls in cfg_b1.U:
 D["units"] = units
 D["ext"] = {}
 D["extmap"].update({"reddit-drama": "lessons/reddit-drama.html", "reddit-drama-2": "lessons/reddit-drama-2.html", "reddit-homework-pm": "lessons/reddit-homework-pm.html"})
-D["nm"].update({"reddit-drama": "Part 1 · Reddit drama", "reddit-drama-2": "Part 2 · Group chat & talk", "reddit-homework-pm": "Homework · PM job stories"})
+D["extmap"].update({"hw-2026-12-29": "lessons/hw-2026-12-29.html", "feedback-29": "feedback/2026-12-29.html"})
+D["nm"].update({"hw-2026-12-29": "Homework after 29.12", "feedback-29": "Feedback 29.12", "reddit-drama": "Part 1 · Reddit drama", "reddit-drama-2": "Part 2 · Group chat & talk", "reddit-homework-pm": "Homework · PM job stories"})
 links = [l for l in D["links"] if l[0] not in ("glossary.html", "vocab.html")]
 links = [["vocab.html", "📚", "My vocabulary"], ["glossary.html", "📖", "Glossary"]] + links
 G = "https://villevian.github.io/bp-a2plus/grammar/"   # shared grammar hub, the same link Taras has
