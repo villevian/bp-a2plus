@@ -57,9 +57,10 @@ for u, title, ls in cfg_b1.U:
     units.append({"u": u, "t": title, "ls": rows})
 D["units"] = units
 D["ext"] = {}
-links = [l for l in D["links"] if l[0] != "glossary.html"]
-links.insert(0, ["glossary.html", "📖", "Glossary"])
-if not any(l[0] == "vocab.html" for l in links): links.insert(0, ["vocab.html", "📚", "My vocabulary"])
+links = [l for l in D["links"] if l[0] not in ("glossary.html", "vocab.html")]
+links = [["vocab.html", "📚", "My vocabulary"], ["glossary.html", "📖", "Glossary"]] + links
+G = "https://villevian.github.io/bp-a2plus/grammar/"   # shared grammar hub, the same link Taras has
+links = [l for l in links if l[0] != G] + [[G, "📐", "Grammar"]]
 D["links"] = links
 D["plan"]["level"] = "B1 · Business Partner"
 D["done"] = ["0.1"]
