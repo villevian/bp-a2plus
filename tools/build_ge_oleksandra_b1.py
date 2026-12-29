@@ -13,7 +13,8 @@ import cfg_b1
 
 TARAS, OUT = sys.argv[1], sys.argv[2]
 T_CODE, O_CODE = "700fd454c53e57244dd017cc008b8654", "3e061dfcc13d446e1a520aea337670be"
-OPEN = {"1.1": ["flip", "lesson", "speak", "hw", "words", "extra"], "1.2": ["lesson"], "1.3": ["lesson"]}
+COPY = {"1.1": ["flip", "lesson", "speak", "hw", "words", "extra"], "1.2": ["lesson"], "1.3": ["lesson"]}   # pages copied to her site
+OPEN = {"1.1": COPY["1.1"]}   # 29.12 dashboard check: only the next topic is open; 1.2 and 1.3 open when Vale teaches them
 HIDE_TTS = '<style>button[onclick^="readArt"]{display:none!important}</style>'
 
 def fix(t):
@@ -25,7 +26,7 @@ def fix(t):
         t = t.replace("</head>", HIDE_TTS + "</head>", 1)
     return t
 
-for n, pages in OPEN.items():
+for n, pages in COPY.items():
     d = n.replace(".", "-")
     src, dst = os.path.join(TARAS, "lessons", d, "all"), os.path.join(OUT, "lessons", d, "all")
     os.makedirs(dst, exist_ok=True)
@@ -45,10 +46,10 @@ D = json.loads(m.group(1))
 mine = {"u": "0", "t": "Our first lessons", "ls": [
     {"n": "0.1", "t": "First meeting · 22 December", "d": "Tell me about yourself · Your English story and goals · feel like · Project management phrases · How to learn words",
      "open": True, "tr": "all", "pages": ["starter-2026-12-22", "feedback-22"], "classic": False},
-    {"n": "0.2", "t": "Introducing yourself at work · 29 December", "d": "Small talk before a meeting · Project rescue with PM phrases · Fix the teacher · Kick-off call · Keep the conversation going · Role-play",
-     "open": True, "tr": "all", "pages": ["lesson-2026-12-29", "hw-2026-12-29", "feedback-29"], "classic": False},
-    {"n": "0.3", "t": "Reddit stories: to do or doing?", "d": "Reddit drama posts · Quick sort · Spot the mistake in comments · Group chat · 60-second speaking cards · Homework: how project managers find jobs",
-     "open": True, "tr": "all", "pages": ["reddit-drama", "reddit-drama-2", "reddit-homework-pm"], "classic": False}]}
+    {"n": "0.2", "t": "to do or doing? · 29 December", "d": "Gerund and infinitive · Reddit drama · Your homework for 12 January",
+     "open": True, "tr": "all", "pages": ["hw-2026-12-29", "reddit-drama", "feedback-29", "lesson-2026-12-29"], "classic": False},
+    {"n": "0.3", "t": "Reddit stories · part 2", "d": "Verbs that change their meaning · Group chat · Speaking cards · Homework: how project managers find jobs",
+     "open": False, "tr": None, "pages": [], "classic": False}]}
 units = [mine]
 for u, title, ls in cfg_b1.U:
     rows = []
@@ -61,13 +62,15 @@ D["units"] = units
 D["ext"] = {}
 D["extmap"].update({"reddit-drama": "lessons/reddit-drama.html", "reddit-drama-2": "lessons/reddit-drama-2.html", "reddit-homework-pm": "lessons/reddit-homework-pm.html"})
 D["extmap"].update({"hw-2026-12-29": "lessons/hw-2026-12-29.html", "feedback-29": "feedback/2026-12-29.html"})
-D["nm"].update({"hw-2026-12-29": "Homework after 29.12", "feedback-29": "Feedback 29.12", "reddit-drama": "Part 1 · Reddit drama", "reddit-drama-2": "Part 2 · Group chat & talk", "reddit-homework-pm": "Homework · PM job stories"})
+D["nm"].update({"hw-2026-12-29": "Homework for 12 January", "lesson-2026-12-29": "Extra: introducing yourself at work", "hw": "Homework 1.1", "feedback-29": "Feedback 29.12", "reddit-drama": "Reddit drama · part 1", "reddit-drama-2": "Part 2 · Group chat & talk", "reddit-homework-pm": "Homework · PM job stories"})
 links = [l for l in D["links"] if l[0] not in ("glossary.html", "vocab.html")]
 links = [["vocab.html", "📚", "My vocabulary"], ["glossary.html", "📖", "Glossary"]] + links
 G = "https://villevian.github.io/bp-a2plus/grammar/"   # shared grammar hub, the same link Taras has
-links = [l for l in links if l[0] != G] + [[G, "📐", "Grammar"]]
+links = [l for l in links if l[0] != G and l[0] != "lessons/starter-2026-12-22.html" and l[0] != "lessons/hw-2026-12-29.html"]
+links = [["lessons/hw-2026-12-29.html", "✏️", "Homework for 12 Jan"]] + links + [[G, "📐", "Grammar"]]
 D["links"] = links
-D["plan"]["level"] = "B1 · Business Partner"
+D["plan"].update({"level": "B1 · Business Partner", "days": [2], "time": "11:00", "rhythm": "Tuesdays, 11:00"})
+t = t.replace('href="#course">All pages</a>', 'href="#materials">All pages</a>')   # #course is hidden in this template
 D["done"] = ["0.1"]
 import time; D["build"] = time.strftime("%Y%m%d%H%M")
 t = t[:m.start()] + "const D=" + json.dumps(D, ensure_ascii=False) + ";\n" + t[m.end():]
