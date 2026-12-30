@@ -1,0 +1,217 @@
+@fill r1_1 | In Portugal we pay for healthcare through tax, but many people also have private health insurance. In Ukraine it is mostly through tax, but people often pay the doctor extra.
+@fill r1_2 | Yes, it is a problem, because you wait a long time for a doctor, and private clinics are expensive.
+@fill r1_3 | Because people live longer, and new drugs and machines are very expensive.
+@fill r1_4 | If you think positively, you feel less stress and you get better faster.
+@fill r1_5 | Meditation: you sit quietly and relax your mind. A placebo is a pill that is not real medicine. Hypnotherapy: a doctor puts you in a kind of sleep. Nocebo: I don't know.
+@fill r2_1 | They can learn to react less emotionally to pain, so it isn't so bad.
+@fill r2_2 | If you don't stop doing sport, your body can work well into old age.
+@fill r2_3 | You may not need drugs in an operation, and you recover more quickly. It can also help you stop smoking.
+@fill r2_4 | Monks can control their body, e.g. increase their body temperature to 40°C.
+@fill r2_5 | You get side effects because you believe you will, even from a sugar pill.
+@fill r2_6 | People feel better (and blood pressure may fall) because they believe the "medicine" will help.
+@fill d5_1 | My friend gets very nervous at the dentist's. Now she imagines it before and breathes slowly, and it's not so bad.
+@fill d5_2 | Placebos are cheap. Meditation and exercise mean fewer drugs and fewer visits to the doctor. Hypnotherapy means fewer drugs and a faster recovery, so less time in hospital.
+@fill p7 | 1 MIND, MATTER · 2 MATTER · 3 MIND · 4 MATTER · 5 NEVER MIND · 6 MATTERS, WORSE · 7 MIND · 8 LOT, MIND · 9 MATTER, OPINION
+@fill s9 | A: You look tired. What's the matter?\nB: Oh, I've got a lot on my mind at the moment. Work, and my daughter is ill.\nA: Oh no! Would you like me to help?\nB: You don't mind?\nA: No, of course not.
+
+@open | ⏱ Plan · 60 min · lesson 9.2 The power of the mind
+Note: Next lesson on the calendar: Friday 1 January, 18:00. Larysa finished lesson 9.1 on 30.12 (health problems, symptoms, giving advice with should / ought to / why don't you).
+Note: Homework 28.12 (listen, react, advise) is still open on her dashboard and she had not done it on 30.12. So there is no homework check in this script. If she says herself that she has done it, say "Great, thank you! I'll check it after the lesson" and go on.
+0–3 min: Opening
+3–8 min: Warm-up from memory: Wednesday's advice (no book, no homework)
+8–14 min: Section 1 · introduction + discussion
+14–24 min: Section 2 · read the article
+24–29 min: Section 3 · is it the writer's argument?
+29–34 min: Section 4 · word forms
+34–39 min: Section 5 · discuss
+39–45 min: Section 6 · phrases with mind and matter
+45–49 min: Section 7 · pronunciation, track 54
+49–53 min: Section 8 · short dialogues
+53–58 min: Section 9 · speaking role-play (never cut)
+58–60 min: Wrap-up and goodbye (block at the end)
+Note: If time is short, cut section 5 to one question and do section 7 only once. Never cut section 9.
+
+@open | Opening · 0–3 min
+You: Hello, Larysa! Nice to see you. How are you today?
+Larysa: (answers, e.g. "I'm fine, thanks. And you?")
+You: I'm fine, thank you.
+Note: If today is 1 January, say the next line. On another day, skip it.
+You: Happy New Year! How did you celebrate? Did you stay up until midnight?
+Larysa: (answers: family, her daughter, food, fireworks)
+You: That sounds lovely. And is everybody at home well? Nobody is ill?
+Larysa: (answers. If someone is ill: "Oh no, poor thing! I hope she gets well soon.")
+Note: Listen for her usual mistakes: "she have" → she has; "That is not bad idea" → That's not a bad idea; "he can works" → he can work. Correct only one, at the end of her answer.
+You: Today we start lesson 9.2. It's still about health, but today it's about the mind: our thoughts. Can our thoughts help our body? We'll read an article, learn some new words, and then learn very useful phrases with "mind" and "matter", like "Never mind" and "It doesn't matter". At the end you will use them in a role-play with me. OK?
+Larysa: (OK.)
+
+@open | Warm-up from memory: advice · 3–8 min
+Note: No book, no homework. Recycle Wednesday's advice (should / ought to / why don't you) and reactions. She answers from memory.
+You: First, a quick warm-up. On Wednesday you learnt to give advice. I have a problem, you give me advice. Ready? I've got a terrible headache.
+Larysa: (Oh no! You should take a painkiller. / Why don't you lie down?)
+You: I can't sleep at night.
+Larysa: (You shouldn't drink coffee in the evening. / Why don't you read a book before bed?)
+You: I'm very stressed at work.
+Larysa: (You ought to take a break. / Why don't you go for a walk?)
+You: I'm afraid of the dentist.
+Larysa: (You should tell the dentist. / Why don't you listen to music?)
+Answers: should + verb · ought to + verb · Why don't you + verb? · shouldn't + verb
+Note: If she says "You should to take" → "should, no 'to'. Only ought TO." She repeats the sentence.
+You: Very good! And now a question: when you are stressed or afraid, does it make the pain worse?
+Larysa: (Yes, I think so, because…)
+You: Interesting. That's exactly what today's article is about. Open section 1.
+
+@after s1 | Section 1 · Introduction and discussion · 8–14 min
+Link: s1 | Section 1
+You: Let's read the introduction together. I read, you follow.
+Note: Read the introduction aloud slowly. Then ask the questions one by one. Don't let her write first: she speaks, then writes a few words in the boxes if she wants.
+You: So, what is the article about?
+Larysa: (About how the mind can help health. Six ways.)
+You: Exactly: six ways the mind can help our health. First question. You live in Portugal. Is healthcare paid through tax, or do people have private health insurance?
+Larysa: (We pay through tax, and some people have private insurance.)
+Note: Pronunciation: insurance /ɪnˈʃʊərəns/, stress on SUR. If she reads it letter by letter, say it once, she repeats twice.
+You: And in Ukraine?
+Larysa: (Mostly tax, but people often pay extra.)
+You: Is the cost of healthcare a problem? Why? Or why not?
+Larysa: (Yes, because private clinics are expensive and you wait a long time.)
+You: Why do you think the cost of healthcare is increasing in some countries? Think: people live longer, new drugs, new machines…
+Larysa: (Because people live longer and new drugs are expensive.)
+You: Great. How can the power of the mind help good health?
+Larysa: (If you think positively, you feel less stress.)
+You: Last question. Hypnotherapy, meditation, nocebos, placebos. What do you know about them?
+Larysa: (Meditation: you sit and relax. A placebo is a pill, but it isn't real medicine.)
+Note: Model the stress, she repeats each word twice: placebo /pləˈsiːbəʊ/ pla-SEE-bo · nocebo /nəʊˈsiːbəʊ/ no-SEE-bo · hypnotherapy /ˌhɪpnəʊˈθerəpi/ hyp-no-THE-ra-py · meditation /ˌmedɪˈteɪʃn/ me-di-TA-tion.
+You: And "nocebo"? We'll find out in the article. Let's go to section 2.
+
+@after s2 | Section 2 · Read the article · 14–24 min
+Link: s2 | Section 2
+You: Look at the six words in the box: emotional reactions, exercise in old age, hypnotherapy, meditation, nocebos, placebos. First, read only the six headings of the article.
+Larysa: (reads the headings)
+You: Now read the whole article quickly, in four minutes. Don't stop for new words. Then I'll ask you which part was the most surprising.
+Note: She reads silently. Don't interrupt. If she asks about a word, say: "Good question, wait one minute, we'll check it after."
+You: Finished? Which part was the most surprising for you?
+Larysa: (The monk: forty degrees! / The man who ran a marathon at 89.)
+You: Me too! Now let's check the box. Placebos: how can they affect health?
+Larysa: (People feel better because they think the medicine will help.)
+You: Yes, and sometimes their blood pressure falls. Nocebos?
+Larysa: (People get side effects because they believe they will. Even from a sugar pill.)
+You: Exactly. Side effects, like a headache or a rash. A rash is red spots on your skin. Meditation?
+Larysa: (The monk increased his body temperature to forty degrees.)
+You: Emotional reactions?
+Larysa: (People imagine the pain before, and then they think "I notice a pain", not "Help me!")
+You: Perfect. Hypnotherapy?
+Larysa: (The singer had an operation without drugs, and she recovered more quickly.)
+You: Exercise in old age?
+Larysa: (If you don't stop, your body works well. Fauja Singh ran a marathon at 89.)
+Answers: placebos: you feel better because you believe · nocebos: side effects because you believe · meditation: control body temperature · emotional reactions: pain is not so bad · hypnotherapy: no drugs, faster recovery · exercise in old age: the body works well if you don't stop
+Note: Now answer the words she asked about while reading. Likely: sufferers (people who have an illness), a sheet (простирадло), beforehand (before), hypnotised, give up smoking (stop smoking).
+You: Do you have any questions about words?
+Larysa: (asks)
+
+@after a3 | Section 3 · Is it the writer's argument? · 24–29 min
+Link: s3 | Section 3
+You: Now we read carefully. Number 1: "Asthma sufferers don't need drugs." Does the writer say this?
+Larysa: (No. A placebo can help, but it doesn't say they don't need drugs.)
+You: Right. Now do numbers 2 to 8 on your page. Then tell me "yes" or "no" and where you found it in the article.
+Note: Give her 3 minutes. Then she clicks Check and you go through them. For each answer, ask "Where is it in the article?"
+You: Number 2?
+Larysa: (Yes, blood pressure may fall.)
+You: Number 5: "How well you deal with pain depends completely on your character."
+Larysa: (No, because people can learn it with training.)
+Note: Traps: number 5 "completely": the article says people can learn. Number 8 is not in the article at all, so "No". Number 3 "All side effects": the article says "a percentage of people".
+Answers: 1 No · 2 Yes · 3 No · 4 Yes · 5 No · 6 Yes · 7 Yes · 8 No
+You: Number 7: "You are as old as you feel." Do you agree with this?
+Larysa: (Yes, I agree, because…)
+
+@after w4 | Section 4 · Word forms · 29–34 min
+Link: s4 | Section 4
+You: Look at section 4. On the left there is a word in bold. On the right we need another form of this word: a noun, a verb or an adjective. Number 1: "several different solutions". "See a big…" What do we need?
+Larysa: (difference)
+You: Good, a noun: different, difference. All the words are in the article. Do 2 to 8, then click Check.
+Note: 3 minutes. If she is stuck, give the part of speech: "treatment → we need a verb", "emotions → an adjective".
+Answers: 1 difference · 2 treat · 3 scientist · 4 experience · 5 emotional · 6 operation · 7 recover · 8 injury
+Note: Stress, she repeats each one twice: DIF-fe-rence · SCI-en-tist /ˈsaɪəntɪst/ · e-MO-tion-al · o-pe-RA-tion · re-CO-ver /rɪˈkʌvə/ · IN-ju-ry /ˈɪndʒəri/. Ukrainian helps: операція → operation, емоційний → emotional.
+You: Now make one sentence about you or your family with one of these words.
+Larysa: (e.g. I recovered from the flu last month. / My daughter had a knee injury.)
+You: Great sentence!
+
+@after s5 | Section 5 · Discuss · 34–39 min
+Link: s5 | Section 5
+You: Have you ever felt better just because you believed something would help? Or worse because you were worried?
+Larysa: (free answer, e.g. "Yes, when I was at the dentist I was very nervous and it hurt more.")
+Note: Let her speak for 1–2 minutes. Collect 2–3 mistakes quietly and correct them after she finishes. Typical: "she need" → she needs; "a operation" → an operation; past forms "I feel better" → I felt better.
+You: Do you know any other stories like this? From friends, or from the news?
+Larysa: (answers)
+You: Now think like a minister of health. How could meditation or placebos make healthcare cheaper?
+Larysa: (People need fewer drugs and they don't go to the doctor so often.)
+You: Exactly. That's the writer's idea too. And hypnotherapy?
+Larysa: (No drugs in the operation, and people recover quickly, so they spend less time in hospital.)
+Note: If time is short, ask only the first question here.
+
+@after m6 | Section 6 · Phrases with mind and matter · 39–45 min
+Link: s6 | Section 6
+You: Read the box at the top of section 6. The quote: "Age is a question of mind over matter. If you don't mind, it doesn't matter!" Why is it funny?
+Larysa: (Because it uses "mind" and "matter" two times.)
+You: Yes, it's a play on words. It means: if you don't worry about your age, your age is not important. So: "mind" is about thinking, or "I'm not against it". "Matter" is "a problem", or "important". Now read the explanation after each phrase and write "mind" or "matter". Then click Check.
+Note: 4 minutes. Then check one by one. After each one she says the whole phrase aloud.
+Answers: 1 matter · 2 matter · 3 mind · 4 matter · 5 mind · 6 matter(s) · 7 mind / mind · 8 mind · 9 matter
+You: Let's practise. When do you say "What's the matter?"
+Larysa: (When someone looks ill or worried.)
+You: Tea or coffee?
+Larysa: (I don't mind.)
+You: Oh, sorry, I forgot your name!
+Larysa: (It doesn't matter. / Never mind.)
+Note: Ukrainian helps: "Я не проти" = I don't mind. "Нічого страшного / Не зважай" = Never mind / It doesn't matter. "Що сталося?" = What's the matter? "Це питання смаку / Як на чий погляд" = That's a matter of opinion.
+
+@after s7 | Section 7 · Pronunciation · track 54 · 45–49 min
+Link: s7 | Section 7
+You: Now let's listen to the nine phrases. Just listen first. Which words are strong?
+Note: Play track 54 once without stopping. The audio script is under the player; keep it closed the first time.
+Larysa: (mind… matter…)
+You: Yes, "mind" and "matter" are stressed. Now again. I pause, you repeat each phrase two times.
+Note: Pause after each phrase. Focus: matter /ˈmætə/, short "æ", no "r" at the end. Mind /maɪnd/, "aɪ" like "my", not "i". "Don't mind": the "t" almost disappears: /dəʊn(t) maɪnd/. "What's the matter?": voice goes down at the end.
+Note: If she reads "mind" as /mind/, stop. She listens once more and says it before she looks at the word.
+You: Great. Say number 6 again, like a story: "To make matters worse…"
+Larysa: (To make matters worse…)
+
+@after d8 | Section 8 · Short dialogues · 49–53 min
+Link: s8 | Section 8
+You: Complete the dialogues with phrases from section 6. Number 1 together: "I was already late and then …, the bus broke down."
+Larysa: (to make matters worse)
+You: And B says: "Well, … At least you're here now."
+Larysa: (never mind)
+You: Good. Do 2 to 5 and click Check.
+Note: 2 minutes. Then read them aloud: you are A, she is B. Then change roles. Push for natural tune, like in track 54.
+Answers: 1 to make matters worse / never mind · 2 I've got a lot on my mind · 3 I don't mind · 4 that's a matter of opinion · 5 What's the matter? / You don't mind? or Would you mind?
+You: Now I'm A, you're B. Let's read.
+Larysa: (reads B)
+You: Now change. You're A.
+Larysa: (reads A)
+
+@after s9 | Section 9 · Speaking role-play · 53–58 min · never cut
+Link: s9 | Section 9
+Note: What we practise: the mind and matter phrases in real conversation, without reading. Why: these phrases are in almost every everyday conversation, and she will hear them all the time. Outcome: she reacts with the right phrase quickly and keeps a short conversation going for 4–6 lines.
+You: Now a role-play without reading. Look at the cards in section 9. Choose one card. I start, you answer with a phrase with "mind" or "matter", and we continue the conversation. Which card?
+Larysa: (chooses, e.g. "A worried friend")
+Note: Model for "A worried friend": you play the worried friend first, so she asks.
+You: (sighs) Hi…
+Larysa: (Hi! You look worried. What's the matter?)
+You: Oh, I've got a lot on my mind. I've got an exam next week and my boss wants a report.
+Larysa: (Oh no! You poor thing. Maybe you should make a plan. / Why don't you ask your boss for more time?)
+You: That's not a bad idea. Would you mind helping me with the plan?
+Larysa: (No, of course not. / I don't mind.)
+You: Thank you so much!
+Note: Do 2 cards. Then change roles: she starts, you answer. Good pairs for card 3 "A terrible morning": she tells, you react "Never mind / To make matters worse…?" For card 4 "Healthcare": she disagrees with "That's a matter of opinion."
+You: Let's do one more card. This time you start.
+Larysa: (starts, e.g. "So this morning I missed the bus, and to make matters worse, it started to rain!")
+You: Oh no! Never mind, at least you're here now.
+Note: Correct only after the role-play: one or two mistakes, she says the sentence again correctly.
+
+@end | Wrap-up and goodbye · 58–60 min
+You: Well done, Larysa! What did we do today?
+Larysa: (We read about the power of the mind and learnt phrases with mind and matter.)
+You: Which phrase do you like most?
+Larysa: (e.g. "Never mind." / "I've got a lot on my mind.")
+You: Great. Click the self-assessment at the bottom of section 9: from 0 to 5, how sure are you? Then click "Send to my teacher".
+Larysa: (clicks)
+You: Thank you! I'll send you the homework after the lesson. Have a lovely evening. Bye!
+Larysa: (Bye! See you!)
