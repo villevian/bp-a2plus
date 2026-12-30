@@ -708,5 +708,6 @@ h = HTML
 if THEME == "glass":
     import home_glass; h = home_glass.apply(h)   # design template only
 for k, v in COLORS.items(): h = h.replace(k, v)
+import fb_kit; h = fb_kit.apply(h)   # feedback: card in the hero frame + list in My progress (reads feedback/index.html)
 open(OUT, "w").write(h.replace("__DATA__", json.dumps(DATA, ensure_ascii=False)).replace("__NAME__", ST["name"]))
 print("ok", OUT)
