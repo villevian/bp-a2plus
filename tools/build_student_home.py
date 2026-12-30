@@ -23,13 +23,27 @@ for u, title, ls in CFG.U:
         if a and tr not in getattr(CFG, "VARIANTS", {}).get(n, ["all"]): tr = "all"
         rows.append({"n": n, "t": t.replace("Business workshop: ", "Workshop: "), "d": d, "open": bool(a and status == "ready"), "tr": tr, "pages": pages if a else [], "classic": bool(cl)})
     units.append({"u": u, "t": title, "ls": rows})
+# Lessons outside the coursebook units (Outcomes lessons in a BP cabinet, holiday lessons, grammar lessons...) go into the
+# course as their own units, never into the side menu. cfg EXTRA_UNITS = [{"u": "9", "t": "Health · Outcomes",
+#   "ls": [{"n": "9.1", "t": "...", "d": "...", "pages": ["lesson", "hw"], "links": {"fb-28": "feedback/2026-12-28.html"}}]}]
+# pages without a "links" entry use the usual folder (DIRS / lesson number); "links" maps a page key to any file in the repo.
+EXTMAP = {}
+for xu in getattr(CFG, "EXTRA_UNITS", []) or []:
+    rows = []
+    for l in xu["ls"]:
+        rows.append({"n": l["n"], "t": l["t"], "d": l.get("d", ""), "open": True, "tr": l.get("tr", "all"), "pages": list(l["pages"]), "classic": False})
+        for k, v in (l.get("links") or {}).items(): EXTMAP[l["n"] + "/" + k] = v
+    units.append({"u": xu["u"], "t": xu["t"], "ls": rows})
 _d = os.path.dirname(os.path.abspath(OUT))
 LINKS = []
 if getattr(CFG, "VOCAB", False) or os.path.exists(os.path.join(_d, "vocab.html")): LINKS.append(("vocab.html", "📚", "My vocabulary"))
 if getattr(CFG, "TRAINER", None): LINKS.append(("trainer.html", "🧠", "Word trainer"))
 if getattr(CFG, "GLOSSARY", False) or os.path.exists(os.path.join(_d, "glossary.html")): LINKS.append(("glossary.html", "📖", "Glossary"))
 LINKS.append(("feedback/index.html", "📝", "Lesson feedback"))
-LINKS.extend(getattr(CFG, "EXTRA_LINKS", []))  # cfg: [(url, icon, label)] e.g. the latest feedback, a PDF, current homework
+# Side menu = tools only (Vale, 30.12.2026): single lessons, homework, PDFs and feedback pages go into the course (EXTRA_UNITS).
+import side_menu
+_skip = [l for l in getattr(CFG, "EXTRA_LINKS", []) if not side_menu.is_tool(l[0])]
+if _skip: print("note: EXTRA_LINKS are not shown in the side menu any more; put these into EXTRA_UNITS:", [l[0] for l in _skip])
 LINKS.append(("https://villevian.github.io/bp-a2plus/grammar/", "📐", "Grammar"))  # shared grammar hub: the same for every student
 
 # ---- My progress: what is shown and how speaking is assessed (grades themselves come from Supabase) ----
@@ -71,7 +85,7 @@ DATA = {"units": units, "student": {"name": ST["name"], "code": ST.get("code", "
         # optional, for courses other than Business Partner (e.g. Outcomes): DIRS = {lesson number: folder} when the folder is not
         # the number with "." -> "-"; KEYRE = JS regex for saved lesson keys, group 1 = folder, group 2 = page; PAGE_NAMES = extra page labels
         "dirs": getattr(CFG, "DIRS", {}), "keyre": getattr(CFG, "KEYRE", None), "nm": getattr(CFG, "PAGE_NAMES", {}),
-        "progress": PROGRESS, "build": time.strftime("%Y%m%d%H%M"), "demo": DEMO_DATA}
+        "extmap": EXTMAP, "progress": PROGRESS, "build": time.strftime("%Y%m%d%H%M"), "demo": DEMO_DATA}
 
 # ---- colours: one accent per level (cfg HOME_ACC, else ACC); light tints and a darker shade for text are derived ----
 def _mix(h, w, t):  # mix colour h with w ("#fff"/"#000") by t (0..1)
@@ -300,7 +314,7 @@ const rpc=(f,b)=>fetch(SB+"/rest/v1/rpc/"+f,{method:"POST",headers:{apikey:SK,"C
  .then(async r=>{const t=await r.text();if(!r.ok){let m=t;try{m=JSON.parse(t).message||t}catch(e){}throw new Error(m||("HTTP "+r.status))}return t?JSON.parse(t):null});
 const NM={grammar:"Grammar reference",pron:"Pronunciation bank",book:"Lesson · book (Updated)","book-classic":"Lesson · book (Classic)",flip:"Before class","hw-17":"Homework after 17.12",miltech:"Lesson A · MilTech","hw-miltech":"Homework · MilTech (after 24.12)","hw-future":"Homework · Next year (after 28.12, due 31.12)","lesson-31":"Lesson · 31.12 · The future",saas:"Lesson B · SaaS",lesson:"Lesson",hw:"Homework",words:"Video words",clean:"Clean your English",extra:"Extra practice",games:"Speaking & games",present:"Presentation kit",speak:"Speaking practice",drill:"Vocabulary drill",review:"Grammar review",urev:"Unit review",fclass:"In class (flipped)",test:"Unit test",finish:"Finish at home"};
 Object.assign(NM,D.nm||{});
-const path=(n,tr,p)=>`lessons/${(D.dirs||{})[n]||n.replace(".","-").toLowerCase()}/${tr}/${p}.html?v=${D.build}`;
+const path=(n,tr,p)=>(D.extmap&&D.extmap[n+"/"+p])?D.extmap[n+"/"+p]:`lessons/${(D.dirs||{})[n]||n.replace(".","-").toLowerCase()}/${tr}/${p}.html?v=${D.build}`;
 const DIRN={}; Object.keys(D.dirs||{}).forEach(n=>DIRN[D.dirs[n]]=n);
 // saved lesson key -> [lesson number, page]: Business Partner keys by default, KEYRE (cfg) for other courses
 const keyOf=k=>{ if(D.keyre){ const m=new RegExp(D.keyre).exec(String(k)); return m?[DIRN[m[1]]||m[1].replace("-",".").toUpperCase(),m[2]]:null; }
@@ -434,7 +448,7 @@ function skillState(k){
 
 // all open materials: one row per lesson, one chip per page, status from SENT + assignments
 function renderMat(){ const AL=assignList(); const ORDER=["flip","lesson","hw","extra","speak","words","clean","games","present","drill","review","test"];
- const rows=OPEN.slice().reverse().map(l=>{ const pages=(l.pages||[]).slice().sort((a,b)=>ORDER.indexOf(a)-ORDER.indexOf(b));
+ const rows=OPEN.slice().reverse().map(l=>{ const pages=(l.pages||[]).some(p=>D.extmap&&D.extmap[l.n+"/"+p])?(l.pages||[]).slice():(l.pages||[]).slice().sort((a,b)=>ORDER.indexOf(a)-ORDER.indexOf(b));   // EXTRA_UNITS lessons keep the cfg order
   const chips=pages.map(pg=>{ const sent=!!SENT[l.n+"/"+pg], a=AL.find(x=>x.lesson===l.n&&x.page===pg);
    let cls="",st=""; if(sent){cls="ok";st="✓ sent";} else if(a){ const late=a.due&&daysAgo(a.due)>0; cls=late?"late":"todo"; st=a.due?(late?"was due ":"due ")+fdate(a.due,{day:"numeric",month:"short"}):"to do"; }
    return `<a class="${cls}" href="${esc(path(l.n,l.tr||"all",pg))}">${esc(NM[pg]||pg)}${st?` <i>${st}</i>`:""}</a>`; }).join("");

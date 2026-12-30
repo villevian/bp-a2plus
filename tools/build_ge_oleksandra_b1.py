@@ -67,7 +67,8 @@ links = [l for l in D["links"] if l[0] not in ("glossary.html", "vocab.html")]
 links = [["vocab.html", "📚", "My vocabulary"], ["glossary.html", "📖", "Glossary"]] + links
 G = "https://villevian.github.io/bp-a2plus/grammar/"   # shared grammar hub, the same link Taras has
 links = [l for l in links if l[0] != G and l[0] != "lessons/starter-2026-12-22.html" and l[0] != "lessons/hw-2026-12-29.html"]
-links = [["lessons/hw-2026-12-29.html", "✏️", "Homework for 12 Jan"]] + links + [[G, "📐", "Grammar"]]
+links = links + [[G, "📐", "Grammar"]]
+import side_menu; links = side_menu.clean(links)   # side menu = tools only; homework sits in its lesson (0.2) on the course page (Vale, 30.12)
 D["links"] = links
 D["plan"].update({"level": "B1 · Business Partner", "days": [2], "time": "11:00", "rhythm": "Tuesdays, 11:00"})
 t = t.replace('href="#course">All pages</a>', 'href="#materials">All pages</a>')   # #course is hidden in this template
