@@ -450,7 +450,7 @@ function skillState(k){
 function renderMat(){ const AL=assignList(); const ORDER=["flip","lesson","hw","extra","speak","words","clean","games","present","drill","review","test"];
  const rows=OPEN.slice().reverse().map(l=>{ const pages=(l.pages||[]).some(p=>D.extmap&&D.extmap[l.n+"/"+p])?(l.pages||[]).slice():(l.pages||[]).slice().sort((a,b)=>ORDER.indexOf(a)-ORDER.indexOf(b));   // EXTRA_UNITS lessons keep the cfg order
   const chips=pages.map(pg=>{ const sent=!!SENT[l.n+"/"+pg], a=AL.find(x=>x.lesson===l.n&&x.page===pg);
-   let cls="",st=""; if(sent){cls="ok";st="✓ sent";} else if(a){ const late=a.due&&daysAgo(a.due)>0; cls=late?"late":"todo"; st=a.due?(late?"was due ":"due ")+fdate(a.due,{day:"numeric",month:"short"}):"to do"; }
+   let cls="",st=""; if(sent||(a&&a.sent)){cls="ok";st="✓ sent";} else if(a){ const late=a.due&&daysAgo(a.due)>0; cls=late?"late":"todo"; st=a.due?(late?"was due ":"due ")+fdate(a.due,{day:"numeric",month:"short"}):"to do"; }
    return `<a class="${cls}" href="${esc(path(l.n,l.tr||"all",pg))}">${esc(NM[pg]||pg)}${st?` <i>${st}</i>`:""}</a>`; }).join("");
   return `<div class="matr"><div class="matl"><b>${esc(l.n)} ${esc(l.t||"")}</b><small>${esc(l.d||"")}</small></div><div class="matc">${chips}</div></div>`; }).join("");
  $("mat").innerHTML=rows?`<div class="mt">${rows}</div>`:'<p class="empty">No materials yet.</p>'; }
