@@ -1,8 +1,8 @@
 @open | Before you start · plan for 60 minutes
-Note: Time plan: Hello + homework 5 min · 1 Finish the phrase 4 · 2 Spot the red flag 7 · 3 STAR method 6 · 4 Pavlo's STAR story 7 · 5 Interview chaos 6 · 6 The offer 6 · 7 Final mock interview 15 · Goodbye 3.
+Note: Time plan: Hello + homework 5 min · 1 Finish the phrase about you 5 · 2 Spot the red flag 7 · 3 STAR method 6 · 4 Pavlo's STAR story 7 · 5 Interview chaos 6 · 6 The offer 6 · 7 Final mock interview 15 · Goodbye 2.
 Note: Homework check (his answers on the platform, sent 30.12): Exercise 1 done 6/6, and he wrote his own reasons in Ukrainian (e.g. "the second sentence uses Present Continuous – a preference right now, not in general"). Exercise 2B done (some gaps needed a hint: rephrase, head, keen, answer). Exercise 2C, Exercise 3 (tricky questions) and the voice message are EMPTY. So: praise Exercise 1, don't check the tricky questions as homework – today we do them orally, in a new way.
-Note: Today is NOT the same as the homework: new tasks (red flags, STAR stories, quick reactions, the offer) and a full mock interview. No audio in this lesson.
-Note: You read the blue boxes word for word. Pavlo's expected answers are in brackets. Green = correct answers. Each step header has a link to the same exercise on his lesson page.
+Note: Today is NOT the same as the homework: new tasks (red flags, STAR stories, quick reactions, the offer) and a full mock interview. No audio in this lesson. His page has no answers and no hints – only this book has them. He produces every answer himself.
+Note: You read the blue boxes word for word. Pavlo's expected answers are in brackets. Green = model answers (his will be different – accept any good answer about himself). Each step header has a link to the same exercise on his lesson page.
 Note: Pavlo is on "ви" in Ukrainian. If you switch to Ukrainian, use "ви".
 Note: If time is short, do Step 5 with three cards only and Step 6 quickly, but always do Step 4 and Step 7.
 You: Hello Pavlo! How are you today? Happy New Year's Eve!
@@ -15,9 +15,11 @@ You: Great – "picked up", the phrase from Monday. Now, your homework. I saw it
 Pavlo: (Thank you.)
 You: The tricky questions part was empty – that's OK. Today we'll do the tricky questions together, but in a different way: red flags, stories and a real mock interview. Let's open "Job interview 2".
 
-@after s1 | Step 1 · Finish the phrase (4 min)
-You: Let's warm up. I say the start, you finish it aloud with your own words. Fast – no writing. Number 1: "I'm passionate about…"
+@after s1 | Step 1 · Finish the phrase about YOU (5 min)
+You: Let's warm up. I say the start, you finish it aloud with something true about you – your work, your projects, your plans. Fast. Number 1: "I'm passionate about…"
 Pavlo: (I'm passionate about building products that people actually use.)
+You: Good. Why? Give me one example.
+Pavlo: (For example, my stock management system – I built it for a real small shop.)
 You: Number 2: "What I bring to the table is…"
 Pavlo: (What I bring to the table is a mix of support and coding experience.)
 You: Number 3: "I thrive in…"
@@ -32,25 +34,38 @@ You: Number 7: "That's a great question. Let me…"
 Pavlo: (… think about that for a second.)
 You: And number 8: "I haven't worked with that yet, but…"
 Pavlo: (… I'm keen to learn it.)
-Note: If he stops, give the first word only ("about… b…"). Watch "about building", "open to discussing" – the -ing rule from Monday.
+Note: If he stops, give the first word only ("about… b…"). Watch "about building", "open to discussing" – the -ing rule from Monday. After each one, if the ending is general ("good products"), ask "What exactly? Give me one example." He writes 2–3 key words only for the endings he wants to keep.
+You: Write two or three key words next to the endings you liked – you'll use them in the mock interview today.
+@fill f1_1 | building products people actually use – stock system
+@fill f1_2 | support + coding experience
+@fill f1_3 | teams that share ideas
+@fill f1_4 | grow as a full-stack developer
+@fill f1_5 | my tasks from start to finish
+@fill f1_6 | … but I'm open to discussing it
+@fill f1_7 | think about that for a second
+@fill f1_8 | I'm keen to learn it
 You: Excellent – all the phrases are there. Now let's see what NOT to say.
 
-@after r2 | Step 2A · Spot the red flag (5 min)
-You: Josh had an interview yesterday and he didn't get the job. Read his answers. What's the red flag in each one? Choose from the list.
-Note: Give him 2 minutes, then check together with the Check button.
+@after #a2 | Step 2A · Spot the red flag (5 min)
+You: Josh had an interview yesterday and he didn't get the job. Read his answers. Now you are the interviewer. What do you think about Josh after each answer – and why? Say it, then write a few words.
+Note: There are no options on his page – he has to name the problem himself. Give him 2 minutes. If he's stuck, ask: "Would YOU hire him after this answer? Why not?"
 You: Number 1 – "I'm a perfectionist. I work too hard."
-Pavlo: (A fake weakness.)
-You: Why is it a red flag?
-Pavlo: (Because everyone says it and it's not honest.)
+Pavlo: (It's a fake weakness. Everyone says it, it's not honest.)
 You: Number 2 – "My manager was terrible."
-Pavlo: (He criticises the old company.)
+Pavlo: (He criticises his old company. Maybe he'll say the same about us.)
 You: Number 3 – "I want 2,000 dollars. Not less."
-Pavlo: (One number, no flexibility.)
+Pavlo: (Only one number, no flexibility – it sounds rude.)
 You: Number 4 – "I had many challenges. I always solve them."
-Pavlo: (No real example.)
+Pavlo: (No real example. We don't believe him.)
 You: Numbers 5 and 6?
-Pavlo: (He sounds desperate and has no interest in the company. And he has no questions at the end.)
-Answers: 1 a fake weakness · 2 criticises the old company · 3 one number, no flexibility · 4 no real example · 5 sounds desperate, no interest in the company · 6 no questions, no interest
+Pavlo: (He sounds desperate, he isn't interested in the company. And he has no questions at the end, so no interest.)
+Answers: 1 a fake weakness, not honest · 2 criticises the old company · 3 one number, no flexibility · 4 no real example, no story · 5 sounds desperate, no interest in the company · 6 no questions = no interest
+@fill f2_1 | a fake weakness – everyone says it, not honest
+@fill f2_2 | criticises his old company – he'll say the same about us
+@fill f2_3 | one number, no flexibility – sounds rude
+@fill f2_4 | no real example – I don't believe him
+@fill f2_5 | sounds desperate, no interest in our company
+@fill f2_6 | no questions – no interest in the job
 
 @after s2 | Step 2B · Be Josh's coach (2 min)
 You: Now you're Josh's coach. Choose two answers and say them better, aloud. Use the phrases from Exercise 1.
@@ -58,27 +73,24 @@ Pavlo: (Number 2: I wanted to move into development, so I took a course and buil
 You: Very good – positive, a range, and open to discussing. That's how Josh gets the job.
 @fill w2 | Number 2: I wanted to grow, so I took a course and built my own projects. Number 3: My salary expectations are in the range of 1,800 to 2,200 dollars, but I'm open to discussing it.
 
-@after o3 | Step 3A · The STAR method (4 min)
-You: Many interview questions start with "Tell me about a time when…". For those, interviewers love the STAR method. Look at the box: S – Situation, T – Task, A – Action, R – Result. Olivia answered "Tell me about a time you solved a difficult problem", but her story is mixed. Label each part.
-Note: Give him 2 minutes. Check with the Check button.
-You: First part: "My job was to find the cause quickly and tell the developers what to fix." Which letter?
-Pavlo: (T – Task.)
-You: Second: "We had a release in two days, and a customer reported wrong totals."
-Pavlo: (S – Situation.)
-You: Third: "They fixed it in one day, we released on time… Since then I always test exports."
-Pavlo: (R – Result.)
-You: And the long one: "I reproduced the problem, checked the SQL query, found a rounding error…"
-Pavlo: (A – Action.)
-Answers: Task · Situation · Result · Action (story order: S → T → A → R)
-You: Which part is the longest?
-Pavlo: (The Action.)
-You: Right – that's the part they really want to hear. And look: she says "I reproduced", "I sent" – "I", not "we". Open the rule if you want to read it again.
+@after #a3 | Step 3A · The STAR method (4 min)
+You: Many interview questions start with "Tell me about a time when…". For those, interviewers like the STAR structure. Look at the box: S – Situation, T – Task, A – Action, R – Result. Olivia answered "Tell me about a time you solved a difficult problem", and the interviewer wasn't impressed. Read her answer. Which parts are there? What's missing or weak?
+Note: Don't give the answer. Let him find: (1) no Result and nothing learned, (2) "we" everywhere – we don't know what SHE did, (3) the Action is vague ("checked some things"), (4) she ends with a feeling ("stressful"), not a result. If he finds only one, ask: "Who did the work – Olivia or 'we'?" / "How did the story end?"
+You: So, which parts does she have?
+Pavlo: (She has the Situation and the Task. The Action is there, but it's weak.)
+You: Why is the Action weak?
+Pavlo: (She says "we", not "I", so we don't know what she did. And "we checked some things" – there are no real steps.)
+You: And what's missing?
+Pavlo: (The Result. We don't know how it ended, and what she learned. She finishes with "it was stressful".)
+You: Exactly. The Action is the part they really want to hear – with "I" and real steps – and the Result shows you finish things.
+@fill w3a | She has S and T. The Action is weak: "we", not "I", and no real steps ("checked some things"). No Result and nothing learned – she ends with "it was stressful".
 
-@after s3 | Step 3B · Find it in the story (2 min)
-You: Find two verbs in the Past Simple and the phrase that shows she learned something.
-Pavlo: (reproduced, sent – and "Since then I always test exports with real data".)
-You: Exactly. "Since then I always…" – a perfect last sentence for any STAR story.
-@fill w3 | Past Simple: reproduced, sent · learned: Since then I always test exports with real data.
+@after s3 | Step 3B · Make Olivia's answer strong (2 min)
+You: Now make Olivia's answer strong. Say the Action again with "I" and clear steps, and add a Result and what she learned. Invent the details – she's a QA engineer.
+Pavlo: (I reproduced the problem on a test database, checked the SQL query and found a rounding error. I sent the developers the query, the steps and a screenshot. They fixed it in one day, we released on time, and the customer was happy. Since then I always test exports with real data.)
+You: That's a STAR story an interviewer remembers. "Since then I always…" – a perfect last sentence for any STAR story.
+Note: Check that he uses the Past Simple (reproduced, checked, found, sent). One correction only.
+@fill w3 | Action: I reproduced the problem on a test database, checked the SQL query and found a rounding error. I sent the developers the query, the steps and a screenshot. Result: they fixed it in one day, we released on time. Since then I always test exports with real data.
 
 @after s4 | Step 4 · Your STAR story (7 min)
 You: Now your story. Choose one of the three questions. Write key words for S, T, A and R – not full sentences. You have three minutes.
@@ -112,9 +124,10 @@ You: And card 6 – (break your voice up) "Can… you… tell… me… about…"
 Pavlo: (Sorry, you're breaking up. Could you say that again?)
 You: Brilliant – no silence, no "uh". That's exactly what we want.
 
-@after f6 | Step 6 · The offer (6 min)
-You: The interview went well, and now you're talking about the offer. Choose the professional phrase for each situation.
-You: Let's check. Number 1 – you want a bit more money.
+@after #a6 | Step 6A · The offer (3 min)
+You: The interview went well, and now you're talking about the offer. What do you say in each situation? Polite and professional. The words in "The offer" box at the top can help.
+Note: No options on his page – he says it himself. Accept any polite version; push him from "Give me more money" to a question ("Is there any flexibility…?").
+You: Number 1 – you want a bit more money.
 Pavlo: (Is there any flexibility on the salary?)
 You: Number 2 – insurance, holidays, courses.
 Pavlo: (Could you tell me more about the benefits package?)
@@ -123,13 +136,32 @@ Pavlo: (When can I expect to hear back from you?)
 You: Number 4 – you need two days.
 Pavlo: (I'd appreciate a couple of days to think it over.)
 You: Number 5 – when can you start?
-Pavlo: (I can start on Monday, or in two weeks if you need the handover time.)
+Pavlo: (I can start in two weeks – I need some time for the handover.)
 You: And number 6 – you accept.
 Pavlo: (Thank you, I'm happy to accept the offer. I'm really looking forward to joining the team.)
-Answers: 1 Is there any flexibility on the salary? · 2 Could you tell me more about the benefits package? · 3 When can I expect to hear back from you? · 4 I'd appreciate a couple of days to think it over. · 5 I can start on Monday, or in two weeks if you need the handover time. · 6 Thank you, I'm happy to accept the offer. I'm really looking forward to joining the team.
+Answers: 1 Is there any flexibility on the salary? · 2 Could you tell me more about the benefits package? · 3 When can I expect to hear back from you? · 4 I'd appreciate a couple of days to think it over. · 5 I can start on Monday / in two weeks – I need time for the handover. · 6 Thank you, I'm happy to accept the offer. I'm really looking forward to joining the team.
 You: "Looking forward to joining" – why "joining" with -ing?
 Pavlo: (Because "to" here is a preposition, like "open to discussing".)
 You: Perfect – the same rule as on Monday.
+@fill f6_1 | Is there any flexibility on the salary?
+@fill f6_2 | Could you tell me more about the benefits package?
+@fill f6_3 | When can I expect to hear back from you?
+@fill f6_4 | I'd appreciate a couple of days to think it over.
+@fill f6_5 | I can start in two weeks – I need some time for the handover.
+@fill f6_6 | Thank you, I'm happy to accept the offer. I'm really looking forward to joining the team.
+
+@after s6 | Step 6B · Role-play: the offer call (3 min)
+You: Now a role-play. I'm Megan from HR. Read your role card: I offer 1,800 a month and a start next Monday. You'd like 2,000 and two weeks. Ask about the benefits, ask for time to think, and agree when you'll answer. Ready? … Hi Pavlo, it's Megan from HR. I have good news – we'd like to offer you the position. The salary is 1,800 dollars a month, and we'd like you to start next Monday.
+Pavlo: (Thank you, that's great news! Is there any flexibility on the salary? Based on my research, I was hoping for around 2,000.)
+You: We could go up to 1,900, and there's a performance review after six months.
+Pavlo: (That sounds fair. Could you tell me more about the benefits package?)
+You: Health insurance, 20 days of paid holiday and a budget for courses.
+Pavlo: (Great. About the start date – could I start in two weeks? I need some time for the handover.)
+You: Two weeks is fine.
+Pavlo: (Thank you. I'd appreciate a couple of days to think it over. Can I give you my answer on Friday?)
+You: Of course. Talk soon!
+Pavlo: (Thank you, Megan. I'm looking forward to hearing from you. Bye!)
+Note: If he simply says "OK" to 1,800, stop and ask: "Is that what you wanted? Try again." Praise: asking a question instead of demanding.
 
 @after s7 | Step 7 · Final speaking: the mock interview (15 min)
 You: Now the final mock interview – about twelve minutes. I'm the hiring manager at a product company. Use your phrases, your STAR story and at least one clarifying phrase. At the end, ask about the next steps. Ready?
