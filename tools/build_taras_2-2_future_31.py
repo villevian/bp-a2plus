@@ -9,9 +9,8 @@ O = sys.argv[1]; C = sys.argv[2] if len(sys.argv) > 2 else ""; os.makedirs(O, ex
 K = Kit()
 def rule(h): return '<details class="rule"><summary>📘 Відкрий, подивись правило</summary><div class="rb">%s</div></details>' % h
 
-TODAY = ('<div class="route">🎯 <b>Today:</b> you talk about the future like a team lead: what you <b>think</b> will happen, what you <b>see coming</b>, '
-         'what you have <b>decided</b>, what is <b>in your calendar</b>, and what <b>might</b> happen. <b>Why:</b> plans for January, predictions for the industry, '
-         'risks in a project: every planning meeting needs these forms. We start from the podcast in your homework.</div>')
+TODAY = ('<div class="route">🎯 <b>Today:</b> you talk about the future like a team lead. English has no future form of the verb, so we split the future into <b>♥ predictions</b> (what you think will happen) and <b>● plans</b> (what you decide), and choose the form for each. '
+         '<b>Why:</b> plans for January, predictions for the industry, risks in a project: every planning meeting needs this. We start from the podcast in your homework.</div>')
 
 # ---------- 1 warm-up ----------
 s1 = (TODAY + bsec("Warm-up", "your homework")
@@ -48,42 +47,48 @@ s2 = (bsec("Listen", "the podcast again") + AUD
 
 # ---------- 3 notice the forms ----------
 FORMS = ["will", "won’t", "going to", "Present Continuous", "might", "likely to"]
-USES = ["opinion / prediction", "prediction from evidence now", "decided plan", "arrangement (date, place)", "not sure (perhaps)", "probably"]
-N = [("Will it keep growing? — I think it <b>will</b>, yes. (= it will keep growing)", "will", "opinion / prediction"),
-     ("Two new joint ventures <b>are opening</b> in Poland and Denmark in the spring.", "Present Continuous", "arrangement (date, place)"),
-     ("Look at the numbers: that’s <b>going to</b> change.", "going to", "prediction from evidence now"),
-     ("I think more private money <b>will come in</b> next year.", "will", "opinion / prediction"),
-     ("If companies can’t hire developers, they <b>won’t grow</b>.", "won’t", "opinion / prediction"),
-     ("Many IT companies <b>might move</b> part of their teams into defence projects.", "might", "not sure (perhaps)"),
-     ("Outsourcing <b>is likely to get</b> smaller.", "likely to", "probably"),
-     ("Ukrainian tech <b>is going to become</b> a global player.", "going to", "prediction from evidence now")]
+USES = ["♥ prediction: my opinion", "♥ prediction: evidence now", "● plan: decided before", "● plan: arrangement (date, people)", "♥ prediction: not sure", "♥ prediction: probably"]
+N = [("Will it keep growing? — I think it <b>will</b>, yes. (= it will keep growing)", "will", "♥ prediction: my opinion"),
+     ("Two new joint ventures <b>are opening</b> in Poland and Denmark in the spring.", "Present Continuous", "● plan: arrangement (date, people)"),
+     ("Look at the numbers: that’s <b>going to</b> change.", "going to", "♥ prediction: evidence now"),
+     ("I think more private money <b>will come in</b> next year.", "will", "♥ prediction: my opinion"),
+     ("If companies can’t hire developers, they <b>won’t grow</b>.", "won’t", "♥ prediction: my opinion"),
+     ("Many IT companies <b>might move</b> part of their teams into defence projects.", "might", "♥ prediction: not sure"),
+     ("Outsourcing <b>is likely to get</b> smaller.", "likely to", "♥ prediction: probably"),
+     ("Ukrainian tech <b>is going to become</b> a global player.", "going to", "♥ prediction: evidence now")]
 r = ""
 for i, (t, f, u) in enumerate(N, 1):
-    K.add("nf_%d" % i, f, "Look at the verb in bold."); K.add("nu_%d" % i, u, "Why does Brian choose this form? Is it a fact in a calendar, evidence, or just his opinion?")
+    K.add("nf_%d" % i, f, "Look at the verb in bold."); K.add("nu_%d" % i, u, "Why does Brian choose this form? First: is it a ♥ prediction or a ● plan? Then: opinion, evidence, not sure, decided before or in the calendar?")
     r += '<div class="row"><span class="w">%d</span>%s<br>%s %s%s%s</div>' % (i, t, sel("nf_%d" % i, FORMS, 170), sel("nu_%d" % i, USES, 230), fb("nf_%d" % i), fb("nu_%d" % i))
 K.SK["nf"] = "grammar:Future forms"; K.SK["nu"] = "grammar:Future forms"
 s3 = (bsec("Notice", "the future in the podcast")
-      + ins("3", "These sentences are from the podcast. For each one, choose the <b>form</b> and <b>why</b> Brian uses it.")
+      + ins("3", "These sentences are from the podcast. For each one, choose the <b>form</b> and <b>why</b>: is it a <b>♥ prediction</b> or a <b>● plan</b>?")
       + r + ctl("nf", extra='<button class="btn l" onclick="chkSet(\'nu\')">Check “why”</button>'))
 
 # ---------- 4 rules ----------
-RULES = ('<div class="rules">'
-         '<div class="ry"><b>will / won’t</b> + verb<ul><li>your opinion or prediction: <i>I think it will grow.</i></li><li>a decision now, a promise: <i>I’ll get back to you.</i></li><li>with <i>I think, I’m sure, probably</i></li></ul></div>'
-         '<div class="rh"><b>am / is / are going to</b> + verb<ul><li>a plan you <b>have already decided</b>: <i>We’re going to hire two developers.</i></li><li>a prediction from <b>evidence now</b>: <i>Look at the numbers: that’s going to change.</i></li></ul></div>'
-         '<div class="ry"><b>am / is / are + -ing</b><ul><li>an <b>arrangement</b>: it’s in the calendar, with a date or people: <i>I’m meeting the client on Monday.</i></li></ul></div>'
-         '<div class="rn"><b>might / may</b> + verb<ul><li>perhaps, you aren’t sure: <i>It might rain.</i></li><li>no <i>to</i>, no <i>-s</i>: <i>it might grow</i></li></ul></div>'
-         '<div class="rh"><b>be likely to</b> + verb<ul><li>it will probably happen: <i>Outsourcing is likely to get smaller.</i></li><li>negative: <i>is unlikely to</i></li></ul></div>'
-         '<div class="ry"><b>probably</b><ul><li><i>It <b>will probably</b> grow.</i></li><li><i>It <b>probably won’t</b> grow.</i></li></ul></div></div>')
-RUA = rule('<p>🇺🇦 <b>will</b> — твоя думка чи прогноз (I think, I’m sure, probably) або рішення прямо зараз. <b>going to</b> — план, який ти вже вирішив, або прогноз, бо бачиш докази зараз. '
-           '<b>Present Continuous</b> — домовленість, яка вже є в календарі (дата, люди). <b>might / may</b> — можливо, не впевнений. <b>is likely to</b> — найімовірніше.</p>'
-           '<p>🇬🇧 Don’t say <i>will to</i>, <i>might grows</i> or <i>We going to</i> — you need <b>am / is / are</b> with going to.</p>')
-P4 = [("It’s 6 p.m. on New Year’s Eve. — “What … tonight?”", ["are you doing", "will you do"], 0, "A plan for tonight that is already arranged → Present Continuous."),
-      ("The phone is ringing. — “OK, I … it!”", ["’ll answer", "’m going to answer"], 0, "A decision at the moment of speaking → will."),
-      ("We decided last week: we … a new tester in January.", ["will hire", "are going to hire"], 1, "Decided before now → going to."),
-      ("I’m not sure. The release … slip to February.", ["might", "is going to"], 0, "Not sure → might."),
-      ("The client signed the contract, so the team … grow.", ["is likely to", "might not"], 0, "There is a reason (the contract) → probably."),
-      ("I … the CTO at 10 tomorrow. It’s in my calendar.", ["’m meeting", "might meet"], 0, "A fixed arrangement → Present Continuous.")]
-s4 = (bsec("Rules", "five ways to talk about the future") + RULES + RUA
+RULES = ('<div class="ry" style="margin-bottom:10px">🔑 English has <b>no future form of the verb</b> (no “future tense” ending, like in Ukrainian). We split the future into two groups: <b>♥ Predictions</b> – what we think will happen, and <b>● Plans</b> – what we decide. First choose the group, then the form.</div>'
+         '<div class="rules">'
+         '<div class="rh"><b>♥ PREDICTIONS</b> – what will happen<ul>'
+         '<li><b>will / won’t</b> + verb: my opinion, no evidence (I think, I’m sure, probably): <i>I think more private money will come in.</i></li>'
+         '<li><b>am / is / are going to</b> + verb: I see evidence now: <i>Look at the numbers: that’s going to change.</i></li>'
+         '<li><b>might</b> + verb: perhaps, I’m not sure: <i>Many IT companies might move part of their teams.</i> (no <i>to</i>, no <i>-s</i>)</li>'
+         '<li>From the podcast: <i>Outsourcing <b>is likely to</b> get smaller</i> = it will probably get smaller.</li></ul></div>'
+         '<div class="ry"><b>● PLANS</b> – what we decide<ul>'
+         '<li><b>will</b> + verb: a decision now, an offer, a promise: <i>I’ll get back to you.</i></li>'
+         '<li><b>am / is / are going to</b> + verb: decided before: <i>We’re going to hire two developers.</i></li>'
+         '<li><b>Present Continuous</b>: an arrangement – time, place, other people, in the calendar: <i>Two joint ventures are opening in the spring.</i></li>'
+         '<li><b>Present Simple</b>: a timetable (<i>The train leaves at 6.</i>) and after <i>when, as soon as, until, if</i>: <i>I’ll call you when I arrive.</i></li></ul></div></div>')
+RUA = rule('<p>🇺🇦 В англійській немає окремої форми майбутнього часу. Спочатку питаємо себе: це <b>♥ прогноз</b> (що станеться) чи <b>● план</b> (що ми вирішили)?</p>'
+           '<p>♥ <b>Прогноз:</b> <b>will</b> — моя думка, доказів немає (I think…); <b>going to</b> — бачу ознаки прямо зараз; <b>might</b> — можливо, не впевнений.</p>'
+           '<p>● <b>План:</b> <b>will</b> — вирішую зараз (пропозиція, обіцянка); <b>going to</b> — вирішив раніше; <b>Present Continuous</b> — домовленість з часом і людьми; <b>Present Simple</b> — розклад і після when / until / as soon as / if.</p>'
+           '<p>🇬🇧 Don’t say <i>will to</i>, <i>might grows</i> or <i>We going to</i> — you need <b>am / is / are</b> with going to. Don’t say <i>when I will arrive</i> — say <i>when I arrive</i>.</p>')
+P4 = [("It’s 6 p.m. on New Year’s Eve. — “What … tonight?”", ["are you doing", "will you do"], 0, "● Plan, already arranged for tonight → Present Continuous."),
+      ("The phone is ringing. — “OK, I … it!”", ["’ll answer", "’m going to answer"], 0, "● Plan: a decision at the moment of speaking → will."),
+      ("We decided last week: we … a new tester in January.", ["will hire", "are going to hire"], 1, "● Plan decided before → going to."),
+      ("I’m not sure. The release … slip to February.", ["might", "is going to"], 0, "♥ Prediction, not sure → might."),
+      ("The client signed the contract, so the team … grow.", ["is likely to", "might not"], 0, "♥ Prediction with evidence now (the contract) → is likely to = probably."),
+      ("I … the CTO at 10 tomorrow. It’s in my calendar.", ["’m meeting", "might meet"], 0, "● Plan: an arrangement in the calendar → Present Continuous.")]
+s4 = (bsec("Rules", "predictions and plans") + RULES + RUA
       + ins("4", "Choose the better option. Say <b>why</b> aloud.") + mcq(K, "p4", P4, "grammar:Future forms"))
 
 # ---------- 5 practice: energy & AI ----------
