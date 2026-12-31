@@ -1,0 +1,186 @@
+@fill __tickall | all
+@fill c2 | I used: Hi Ms Liang (greeting), Quick confirmation of your order (opening), As agreed at our meeting last week (details), Payment terms: 30 days after the invoice date, Our T&Cs are attached, Thanks for your business, Best regards. My partner used "We look forward to supplying you again" and I didn't.
+@fill u4c | Mei's two mistakes: 150 seats (correct: 120 now, Warsaw 30 in March, separate quote) and 15% (correct: 10%). Training moved to 13 and 14 January. I used: Is now a good time? · Let me read that back to you. · …, is that right? · Just to double-check · Sorry, I think there may be a small mistake. · In my notes it says 120. · Let me check and come back to you. · So, to sum up.
+@fill u4d | Hi Mei 👋\nQuick confirmation of your order #CL-2412, as agreed on our call today:\n• Clearline Pro, annual plan, 120 seats at €18/seat/month\n• 10% discount for annual payment → €23,328/year\n• start date: 12 January\n• 2 live onboarding sessions for your team leads: 13 and 14 January\nPayment terms: invoice on 5 January, 30 days. Our T&Cs and the DPA are attached 📎 I’ll send a separate quote for the 30 Warsaw seats in the thread.\nThanks for your business! Don’t hesitate to message me here.\nBest regards,\nKate
+@open | ⏱ Timing plan · 60 min
+Note: 0–10 Warm-up: New Year's Eve and her Romania trip (5 min) + her sentences from Tuesday, A or B (5 min)
+Note: 10–16 Recap of the Slack confirmation from 15 December (2A + 2B)
+Note: 16–24 Task 3C: correct the partner's message (7 sentences) + compare
+Note: 24–27 4A Prepare the call (CRM record) · 27–33 4B read-back dialogue · 33–45 4C the call (you are Mei)
+Note: 45–52 4D Slack confirmation · 52–57 4E 45-second update (you are Oleh) · 57–60 wrap-up and goodbye
+Note: If you are short of time: cut 2B and the "compare" question in 3C. Never cut 4C and 4E: the lesson must end with speaking.
+Note: Where we are: 15 December stopped before part 4. 17 December and 29 December were free conversations. On Tuesday you told Kate: "On Thursday we continue the topic and go over what we missed." So today is 4.5 part 2. After today: break until 12 January.
+Note: Homework: Kate has not done the 4.5 homework or the homework after 17 December (nothing saved on her pages). Don't ask "Let's look at your homework". If she mentions it herself, say: "No problem, you can do it during the break."
+Note: Each blue box has a link "↗ open on Kate's page": it opens the same step on her lesson page, so you can share your screen or ask her to open it.
+@open | Opening · 0–5 min
+You: Hello, Kate! How are you?
+Kate: (I'm fine, thanks. And you?)
+You: I'm great, thank you. It's the last day of the year! Thank you for coming today.
+Kate: (answers)
+You: Please open the lesson page. It's on your course page, Unit 4, lesson 4.5: "Lesson · 31 Dec".
+Kate: (Yes, I see it.)
+You: On Tuesday we had a really nice chat about Romania and Harry Potter. Today, as I promised, we continue our topic and go over what we missed: the order confirmation and the call with our client Mei. At the end you give a short update to your boss.
+You: Let's start with section 1, question A. It's the last day of 2026! What are your plans for tonight?
+Kate: (answers, e.g. We're going to have dinner with my family / stay at home and watch a film.)
+You: Sounds lovely. On Tuesday you told me about your trip to Romania. Tell me again in one minute: where did you go, how long did you stay, and what was the best part?
+Kate: (e.g. We went to Craiova, Bucharest and Ruse. We stayed one night in each city. The best part was the Christmas market in Craiova. Santa Claus flew over the market twice a day.)
+Note: Listen for "flew" (not "flied") and "is" in "Romania is more beautiful". Don't stop her; you'll see these sentences in 1B in a minute.
+You: Why do you think Romania is better for tourists than Varna? Give me two reasons.
+Kate: (Romania is more beautiful and cheaper, and the local food is tasty.)
+You: Great. And the last question: what is the first thing you need to do at work in January?
+Kate: (answers)
+You: Thank you!
+@after a1 | 1B · Her sentences from Tuesday: A or B · 5–10 min
+You: Now look at B. These are your sentences from Tuesday, when you told me about Romania and Harry Potter. Each time, one version is correct. Choose A or B, then click Check.
+Kate: (chooses B every time)
+Answers: 1B: all B · 1 Romania is more beautiful and cheaper. · 2 You should check how much it costs. · 3 They started using the euro. · 4 I told you it's the most beautiful market. · 5 Santa Claus flew twice a day. · 6 The Dursleys aren't the worst people. · 7 She is a person who is jealous of her sister. · 8 Bulgarian local food isn't tasty.
+You: Let's read the correct sentences aloud. Number 1?
+Kate: (Romania is more beautiful and cheaper.)
+You: Yes. What's the difference between A and B?
+Kate: (B has "is".)
+You: Exactly. Look at numbers 1, 6, 7 and 8. What is missing in all the A sentences?
+Kate: (is / are, the verb "be")
+You: Right. In Ukrainian we can say "Румунія красивіша" with no verb, but in English we always need "is" or "are". This is your main focus today. You'll see it again in section 3.
+You: Number 4. "I said you" or "I told you"?
+Kate: (I told you.)
+You: Yes. We tell someone, but we say something. And number 5?
+Kate: (Santa Claus flew twice a day.)
+You: Perfect. Fly, flew, flown. Open the rule box under the exercise if you want to see it all together.
+@after b1 | 2A · Recap: the Slack confirmation · 10–13 min
+You: Section 2. On 15 December you wrote an order confirmation to Ms Liang in Slack. Let's see what you remember. Match the beginnings and the endings. Then click Check.
+Kate: (matches the halves)
+Answers: 2A: Quick confirmation → of your order #WT3488 · As agreed → at our meeting last week: · Payment terms: → 30 days after the invoice date. · Our T&Cs → are attached 📎 · Thanks → for your business! · If anything is unclear, → don't hesitate to message me here. · We look forward → to supplying you again. · Best → regards,
+You: Great. Now read the whole message aloud, from "Quick confirmation" to "Best regards".
+Kate: (reads the eight lines)
+You: Which line is the opening? And which line is the ending?
+Kate: (Opening: Quick confirmation of your order. Ending: Thanks for your business / If anything is unclear...)
+You: Perfect.
+@after b2 | 2B · Verbs + prepositions · 13–16 min · ✂ cut if short
+You: B. One word in each gap. These are the verbs with prepositions from the lesson.
+Kate: (writes: to, for, for, to, to, on)
+Answers: 2B: 1 to (look forward to working) · 2 for (thank you for) · 3 for (pay for) · 4 to (deliver to) · 5 to (write to) · 6 on (agree on)
+You: Number 1 is tricky. "We look forward to working with you." After "look forward to", what form of the verb?
+Kate: (-ing)
+You: Yes, working, supplying, hearing. Good.
+@after c1 | 3C · Correct the partner's message · 16–22 min
+You: Section 3. On 15 December we didn't have time for C: "Exchange messages with your partner". So today I'm your partner. I also wrote a message to Ms Liang, but I made seven mistakes. Your job: write each sentence correctly. The small note under each line tells you why it's wrong.
+Kate: (writes the seven sentences)
+Answers: 3C: 1 Thank you for your order, we received it in the morning / this morning. · 2 Delivery on 5 May to your (the) warehouse in Felton Business Park. · 3 Ms Liang needs the invoice by Friday. · 4 The printers are coming on 5 May. · 5 We can offer an 8% discount for orders over 80 units. · 6 We look forward to supplying you again. · 7 If anything is unclear, don't hesitate to message me here.
+You: Let's check together. Number 1. What's wrong with "at the morning"?
+Kate: (We say in the morning. Or this morning.)
+You: Right. Number 2?
+Kate: (to your warehouse / to the warehouse)
+You: Yes. A singular noun needs "a", "the" or "your". This is one of your focus points. Number 3?
+Kate: (Ms Liang needs the invoice by Friday.)
+You: Good: she needs, with -s. That's your second focus point. Number 4?
+Kate: (The printers are coming on 5 May.)
+You: Perfect. Number 5?
+Kate: (We can offer an 8% discount.)
+You: Yes, no "to" after "can". Number 6?
+Kate: (We look forward to supplying you again.)
+You: And number 7?
+Kate: (If anything is unclear, don't hesitate to message me here.)
+You: Exactly. "Ping me lol" is OK with a friend, but not with a client.
+Note: Mistakes 2, 3, 4 and 5 are Kate's own patterns from 15 December (no article, no -s, no "are", "can to"). If she gets them right, praise her: "This was your mistake two weeks ago, and now you see it at once."
+@after c2 | 3C · Compare · 22–24 min · ✂ cut if short
+You: Now the last question of the task. Think about your message from 15 December. Which phrases from Exercise 2 did you use: greeting, opening, details, payment terms, enclosures, ending, closing? Did your partner use different language?
+Kate: (I used Hi Ms Liang, Quick confirmation of your order, As agreed... My partner used "We look forward to supplying you again".)
+You: Very good. So your message had all the parts. Great.
+@after ~number_of_seats | 4A · The course case + prepare the call · 24–27 min
+You: Now the main part, section 4. This is our course case. You are Kate, Team Lead, Quality and Delivery, at Clearline, a SaaS company in Kyiv. Your client is Lynx Logistics in Gdańsk, and your contact is Mei Liang, Head of Operations. In Unit 4, Lynx is going global with Clearline, and today they confirm their order.
+You: Look at the box "This speaking task". Today we practise confirming an order live on a call: reading back the details and politely correcting a mistake. Why? Because numbers often get mixed up between the call and the invoice. A three-minute call saves you from a wrong invoice. You take away a read-back script you can use with any client.
+You: Step A. Before the call, you check the order in your CRM. Read the record and tick the details you must confirm with Mei.
+Kate: (reads and ticks seven details)
+Answers: 4A: tick all 7: number of seats (120) · price per seat (€18) · discount (10%) · start date (12 January) · onboarding dates (13 and 15 January) · payment terms (invoice 5 January, 30 days) · documents (T&Cs, DPA)
+You: Good. How many seats?
+Kate: (120)
+You: What's the discount, and when did you agree on it?
+Kate: (10% for annual payment. We agreed on it on the demo call on 9 December.)
+You: And what does the handwritten note say?
+Kate: (Mei asked about adding the Warsaw team later, 30 people.)
+You: Exactly. Keep that in mind. What could go wrong between the call and the invoice?
+Kate: (the wrong number of seats, the wrong discount, the wrong date)
+@after u4b | 4B · The read-back dialogue · 27–33 min
+You: Step B. Read how a read-back call starts. Complete it with the phrases in the box, each phrase once. Then click Check.
+Kate: (chooses the phrases)
+Answers: 4B: 1 confirm · 2 let me read that back to you · 3 is that right? · 4 Sorry, I think there may be a small mistake. · 5 Just to double-check · 6 So, to sum up
+You: Let's read it aloud. I'm Mei, you're Kate. You start.
+Kate: (Hi Mei, thanks for taking the time. Is now a good time?)
+You (as Mei): Sure, go ahead.
+Kate: (reads the rest of Kate's lines; you read Mei's lines)
+You: Good. Now cover the text and start the call yourself, just the first three lines.
+Kate: (Hi Mei, thanks for taking the time. Is now a good time? I'd just like to confirm the details of your order before I send the confirmation.)
+You: Perfect. Two quick questions. Mei says a number that is not in your notes. What do you say?
+Kate: (Sorry, I think there may be a small mistake. In my notes it says...)
+You: And is "You are wrong" OK?
+Kate: (No, it's too direct.)
+You: Right. And if she asks something and you don't know the answer?
+Kate: (Let me check and come back to you.)
+You: Great. Look at the phrase bank under the dialogue: open, read back and check, correct politely, and close. You'll need all four groups in the call.
+@after u4c | 4C · The call with Mei (you are Mei) · 33–45 min
+You: Step C, the real call. I'm Mei. You call me on Google Meet. Your goals: confirm all seven details, notice when I get something wrong and correct me politely, answer my extra question, and close the call. Tick the phrases you use. Ready? Call me.
+You (as Mei): Hi Kate! Yes, I have about ten minutes, I've got another meeting after this. Go ahead.
+Kate: (Thanks for taking the time. I'd just like to confirm the details of your order. Let me read that back to you: Clearline Pro, the annual plan for 120 seats...)
+You (as Mei): Hmm, 150, right? We're adding the Warsaw team.
+Kate: (Sorry, I think there may be a small mistake. In my notes it says 120.)
+You (as Mei): Oh. How much more would Warsaw be?
+Kate: (Let me check and come back to you. / We can add 30 seats later.)
+You (as Mei): OK, let's keep 120 now and add the 30 Warsaw seats in March. Can you send me a separate quote for that?
+Kate: (Of course, I'll send you a separate quote.)
+You (as Mei): Great. And the discount was 15%, I think?
+Kate: (Actually, we agreed on 10% on our call on 9 December.)
+You (as Mei): Ah yes, you're right. 10% for annual payment.
+Kate: (Just to double-check, the price is 18 euros per seat per month, is that right?)
+You (as Mei): Correct.
+Kate: (And we start on 12 January, with onboarding for your team leads on 13 and 15 January.)
+You (as Mei): The training on the 15th is difficult for us. Can we do the 13th and 14th?
+Kate: (Let me check and come back to you.)
+You (as Mei): Sure. (If she skips something: "And what about the invoice and the documents?")
+Kate: (The invoice goes out on 5 January, payment is 30 days after the invoice, and I'll send you our T&Cs and the DPA.)
+You (as Mei): Great, thanks Kate. Send me everything in Slack, please.
+Kate: (So, to sum up: 120 seats now, 30 more for Warsaw in March, 10% discount, start on 12 January. I'll send you a quick confirmation in our Slack channel today.)
+You (as Mei): Perfect. Thanks, Kate. Bye!
+You: OK, let's stop there. That was really good. How did it feel?
+Kate: (answers)
+You: Did you notice my two mistakes?
+Kate: (Yes: 150 seats instead of 120, and 15% instead of 10%.)
+Answers: 4C correct figures: 120 seats now (not 150), Warsaw 30 seats in March with a separate quote · discount 10% (not 15%) · €18 per seat per month · start 12 January · training moved to 13 and 14 January · invoice 5 January, 30 days · T&Cs + DPA
+You: Exactly, and you corrected me very politely. How many phrases did you tick?
+Kate: (answers)
+Note: Give one or two corrections from your notes, e.g. a missing "the" or "-s". Then, if there is time, do the call again for two minutes: this time Mei says the start date is 5 January (correct: 12 January, the invoice goes out on 5 January).
+@after #m4d | 4D · Slack confirmation to Mei · 45–52 min · ✂ cut if short → homework
+You: Step D. Read the note under D. It says what happened after the call: your trainer Iryna can do 13 and 14 January. Now write the confirmation to Mei in your Slack channel, 60 to 100 words. Use what you agreed on the call, not what's in the CRM. So, how many seats?
+Kate: (120 now)
+You: What about Warsaw?
+Kate: (30 seats in March, a separate quote)
+You: Training dates?
+Kate: (13 and 14 January)
+You: Great. Off you go. The counter under the box shows which parts of the message are still missing.
+Kate: (writes, then clicks "Show model answer" and compares)
+Answers: 4D model: Hi Mei 👋 Quick confirmation of your order #CL-2412, as agreed on our call today: • Clearline Pro, annual plan, 120 seats at €18/seat/month • 10% discount for annual payment → €23,328/year • start date: 12 January • 2 live onboarding sessions for your team leads: 13 and 14 January. Payment terms: invoice on 5 January, 30 days. Our T&Cs and the DPA are attached 📎 I’ll send a separate quote for the 30 Warsaw seats in the thread. Thanks for your business! Don’t hesitate to message me here. Best regards, Kate
+You: Very nice. What is one thing the model has and your message doesn't?
+Kate: (answers)
+Note: Check three things in her message: "the / your" before singular nouns, "-s" after Mei (Mei needs), and "look forward to + -ing" if she uses it.
+@after #m4e | 4E · 45-second update to Oleh (you are Oleh) · 52–57 min
+You: Step E, the last one. I'm Oleh, your Head of Sales. We have a quick Slack huddle. Give me a 45-second update: what the client ordered, what changed on the call, and the next steps. Use the three-part box. Press the timer when you start.
+You (as Oleh): Hi Kate, quick update on Lynx? I've got a minute.
+Kate: (Quick update on Lynx Logistics. Mei has confirmed the order: Clearline Pro, 120 seats, 18 euros a seat with a 10% discount, so about 23,000 euros a year. There was a mix-up about the number of seats and the discount, but we sorted it out. The Warsaw team, 30 more seats, will join in March. We start on 12 January, and onboarding is on 13 and 14 January. Next steps: I've sent the confirmation in Slack, and I'll send the quote for Warsaw by Friday.)
+You (as Oleh): Great. So when will Warsaw join?
+Kate: (In March.)
+You (as Oleh): And when will I see the quote?
+Kate: (By Friday.)
+You (as Oleh): Perfect, thanks Kate. (If she goes over 45 seconds: "Sorry, Kate, in one sentence: what's the next step?")
+@end | Wrap-up, Happy New Year and goodbye · 57–60 min
+You: Great work today, Kate. Let's look back at our goal. Can you now confirm order details on a call and in Slack?
+Kate: (Yes.)
+You: Which three phrases will you use at work in January?
+Kate: (e.g. Let me read that back to you. Just to double-check... In my notes it says...)
+You: Perfect. Please scroll to the bottom of the page and rate yourself from 0 to 5: how well can you confirm an order on a call and in Slack?
+Kate: (rates herself)
+You: One thing you did really well today was ... . One thing to work on is ... .
+Note: Say one real thing from the lesson, e.g. "You corrected Mei very politely on the call" and "Remember: Romania is beautiful, the food is tasty. Never forget is."
+You: We have a break now until 12 January. If you have time during the break, the homework pages are on your course page, in lesson 4.5. You can also finish the Slack message from step D. No pressure, it's the holidays.
+You: Next time, on 12 January, we start Unit 5: Clearline has a new AI feature for Lynx.
+You: Any questions?
+Kate: (answers)
+You: Thank you so much for this year, Kate. It was a pleasure. Happy New Year! Have a wonderful evening, and see you on 12 January. Bye!
