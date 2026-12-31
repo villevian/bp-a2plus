@@ -1,3 +1,15 @@
+@fill rp1n | Mix-up: Ryan said go-live on 1 February; in my notes it's 15 February. Extra question: a blog page — it's a change request, I'll check the time and cost and come back to him.
+@fill rp1s | Hi Ryan 👋 Quick confirmation, as agreed on our call today:\n• scope: 5 pages + mobile version\n• milestone 1: design sign-off on 18 January\n• go-live: 15 February\n• budget: $24,000, fixed price\n• status call every Monday at 10:00\nThe blog page is a change request: I'll send you the time and cost by Friday. Don't hesitate to message me here.\nBest regards,\nKate
+@fill rp2n | Mix-up: Megan said delivery on 27 January; in my notes it's 20 January (the team starts on 22 January). Extra question: who signs for the delivery — our office manager, I'll send the name.
+@fill rp2s | Hi Megan 👋 Quick confirmation of our order, as agreed on our call today:\n• 12 laptops for the new QA team, €920 each, setup included\n• delivery on 20 January to our Kyiv office (the team starts on 22 January)\n• invoice on delivery, payment in 30 days\nI'll send you the name of the person who signs for the delivery today. Thanks for your help!\nBest regards,\nKate
+@fill rp3n | Mix-up: Tyler said one tester; in my notes it's two testers for the whole sprint. Extra question: start testing a week later — I'll check with the team and come back to him.
+@fill rp3s | Hi Tyler 👋 Quick confirmation for sprint 4, as agreed on our call today:\n• sprint 4: 25 January – 5 February\n• GreenLeaf provides 2 testers for the whole sprint\n• demo: 5 February at 16:00\n• UAT: 6 February\nAbout starting testing a week later: I'll check with the team and come back to you by Monday. Don't hesitate to message me here.\nBest regards,\nKate
+@fill rp4n | Mix-up: Jessica said 100 hours and $5,500; the estimate is 120 hours, $6,600, plus 10% contingency. Extra question: pay half now, half later — yes, that's already our payment plan.
+@fill rp4s | Hi Jessica 👋 Quick confirmation of the phase 2 estimate, as agreed on our call today:\n• booking module + reports\n• 120 hours × $55 = $6,600\n• contingency: 10% (up to $660)\n• start: 8 February\n• payment: 50% at the start, 50% after delivery\nNext step: please approve the estimate here in Slack. Thanks!\nBest regards,\nKate
+@fill rp5n | Mix-up: Brandon thought the new report was free; it's +$1,200 and +3 working days (new deadline 14 February). Extra question: ready by 10 February — let me check with the team.
+@fill rp5s | Hi Brandon 👋 Quick confirmation of change request CR-07, as agreed on our call today:\n• new delivery report added to the scope\n• +3 working days: the new deadline is 14 February\n• extra cost: $1,200\nI'll check with the team if 10 February is possible and come back to you tomorrow. Next step: please approve CR-07 here in Slack.\nBest regards,\nKate
+@fill rp6n | Mix-up: Lauren said payment in 60 days; in my notes it's 30 days after sign-off. Extra question: PO number on the invoice — yes, please send it.
+@fill rp6s | Hi Lauren 👋 Quick confirmation, as agreed on our call today:\n• delivered on 29 December: user guide + training video\n• sign-off needed by 8 January\n• payment milestone 3: $4,000, 30 days after sign-off\n• we'll put your PO number on the invoice: please send it here\nThanks, and don't hesitate to message me here.\nBest regards,\nKate
 @fill __tickall | all
 @fill c2 | I used: Hi Ms Liang (greeting), Quick confirmation of your order (opening), As agreed at our meeting last week (details), Payment terms: 30 days after the invoice date, Our T&Cs are attached, Thanks for your business, Best regards. My partner used "We look forward to supplying you again" and I didn't.
 @fill u4c | Mei's two mistakes: 150 seats (correct: 120 now, Warsaw 30 in March, separate quote) and 15% (correct: 10%). Training moved to 13 and 14 January. I used: Is now a good time? · Let me read that back to you. · …, is that right? · Just to double-check · Sorry, I think there may be a small mistake. · In my notes it says 120. · Let me check and come back to you. · So, to sum up.
@@ -6,9 +18,10 @@
 Note: 0–10 Warm-up: New Year's Eve and her Romania trip (5 min) + her sentences from Tuesday, A or B (5 min)
 Note: 10–16 Recap of the Slack confirmation from 15 December (2A + 2B)
 Note: 16–24 Task 3C: correct the partner's message (7 sentences) + compare
-Note: 24–27 4A Prepare the call (CRM record) · 27–33 4B read-back dialogue · 33–45 4C the call (you are Mei)
-Note: 45–52 4D Slack confirmation · 52–57 4E 45-second update (you are Oleh) · 57–60 wrap-up and goodbye
-Note: If you are short of time: cut 2B and the "compare" question in 3C. Never cut 4C and 4E: the lesson must end with speaking.
+Note: 22–25 4A Prepare the call (CRM record) · 25–29 4B read-back dialogue · 29–35 4C the call with Mei (you are Mei)
+Note: Skip 4D and 4E. 35–56 Section 5: six project situation cards (call + Slack), help fades: cards 1–2 with help, 3–4 key words, 5–6 on her own
+Note: 56–58 final speaking: 45-second update to Oleh about all the projects · 58–60 wrap-up and goodbye
+Note: If you are short of time: cut 2B, the "compare" question in 3C and step 4B, and do fewer Slack messages in section 5. Never cut the cards and the final speaking: the lesson must end with speaking.
 Note: Where we are: 15 December stopped before part 4. 17 December and 29 December were free conversations. On Tuesday you told Kate: "On Thursday we continue the topic and go over what we missed." So today is 4.5 part 2. After today: break until 12 January.
 Note: Homework: Kate has not done the 4.5 homework or the homework after 17 December (nothing saved on her pages). Don't ask "Let's look at your homework". If she mentions it herself, say: "No problem, you can do it during the break."
 Note: Each blue box has a link "↗ open on Kate's page": it opens the same step on her lesson page, so you can share your screen or ask her to open it.
@@ -62,7 +75,7 @@ Answers: 2B: 1 to (look forward to working) · 2 for (thank you for) · 3 for (p
 You: Number 1 is tricky. "We look forward to working with you." After "look forward to", what form of the verb?
 Kate: (-ing)
 You: Yes, working, supplying, hearing. Good.
-@after c1 | 3C · Correct the partner's message · 16–22 min
+@after c1 | 3C · Correct the partner's message · 16–21 min
 You: Section 3. On 15 December we didn't have time for C: "Exchange messages with your partner". So today I'm your partner. I also wrote a message to Ms Liang, but I made seven mistakes. Your job: write each sentence correctly. The small note under each line tells you why it's wrong.
 Kate: (writes the seven sentences)
 Answers: 3C: 1 Thank you for your order, we received it in the morning / this morning. · 2 Delivery on 5 May to your (the) warehouse in Felton Business Park. · 3 Ms Liang needs the invoice by Friday. · 4 The printers are coming on 5 May. · 5 We can offer an 8% discount for orders over 80 units. · 6 We look forward to supplying you again. · 7 If anything is unclear, don't hesitate to message me here.
@@ -82,11 +95,11 @@ You: And number 7?
 Kate: (If anything is unclear, don't hesitate to message me here.)
 You: Exactly. "Ping me lol" is OK with a friend, but not with a client.
 Note: Mistakes 2, 3, 4 and 5 are Kate's own patterns from 15 December (no article, no -s, no "are", "can to"). If she gets them right, praise her: "This was your mistake two weeks ago, and now you see it at once."
-@after c2 | 3C · Compare · 22–24 min · ✂ cut if short
+@after c2 | 3C · Compare · 21–22 min · ✂ cut if short
 You: Now the last question of the task. Think about your message from 15 December. Which phrases from Exercise 2 did you use: greeting, opening, details, payment terms, enclosures, ending, closing? Did your partner use different language?
 Kate: (I used Hi Ms Liang, Quick confirmation of your order, As agreed... My partner used "We look forward to supplying you again".)
 You: Very good. So your message had all the parts. Great.
-@after ~number_of_seats | 4A · The course case + prepare the call · 24–27 min
+@after ~number_of_seats | 4A · The course case + prepare the call · 22–25 min
 You: Now the main part, section 4. This is our course case. You are Kate, Team Lead, Quality and Delivery, at Clearline, a SaaS company in Kyiv. Your client is Lynx Logistics in Gdańsk, and your contact is Mei Liang, Head of Operations. In Unit 4, Lynx is going global with Clearline, and today they confirm their order.
 You: Look at the box "This speaking task". Today we practise confirming an order live on a call: reading back the details and politely correcting a mistake. Why? Because numbers often get mixed up between the call and the invoice. A three-minute call saves you from a wrong invoice. You take away a read-back script you can use with any client.
 You: Step A. Before the call, you check the order in your CRM. Read the record and tick the details you must confirm with Mei.
@@ -100,7 +113,7 @@ You: And what does the handwritten note say?
 Kate: (Mei asked about adding the Warsaw team later, 30 people.)
 You: Exactly. Keep that in mind. What could go wrong between the call and the invoice?
 Kate: (the wrong number of seats, the wrong discount, the wrong date)
-@after u4b | 4B · The read-back dialogue · 27–33 min
+@after u4b | 4B · The read-back dialogue · 25–29 min · ✂ cut if short
 You: Step B. Read how a read-back call starts. Complete it with the phrases in the box, each phrase once. Then click Check.
 Kate: (chooses the phrases)
 Answers: 4B: 1 confirm · 2 let me read that back to you · 3 is that right? · 4 Sorry, I think there may be a small mistake. · 5 Just to double-check · 6 So, to sum up
@@ -117,7 +130,7 @@ Kate: (No, it's too direct.)
 You: Right. And if she asks something and you don't know the answer?
 Kate: (Let me check and come back to you.)
 You: Great. Look at the phrase bank under the dialogue: open, read back and check, correct politely, and close. You'll need all four groups in the call.
-@after u4c | 4C · The call with Mei (you are Mei) · 33–45 min
+@after u4c | 4C · The call with Mei (you are Mei) · 29–35 min
 You: Step C, the real call. I'm Mei. You call me on Google Meet. Your goals: confirm all seven details, notice when I get something wrong and correct me politely, answer my extra question, and close the call. Tick the phrases you use. Ready? Call me.
 You (as Mei): Hi Kate! Yes, I have about ten minutes, I've got another meeting after this. Go ahead.
 Kate: (Thanks for taking the time. I'd just like to confirm the details of your order. Let me read that back to you: Clearline Pro, the annual plan for 120 seats...)
@@ -148,7 +161,7 @@ Answers: 4C correct figures: 120 seats now (not 150), Warsaw 30 seats in March w
 You: Exactly, and you corrected me very politely. How many phrases did you tick?
 Kate: (answers)
 Note: Give one or two corrections from your notes, e.g. a missing "the" or "-s". Then, if there is time, do the call again for two minutes: this time Mei says the start date is 5 January (correct: 12 January, the invoice goes out on 5 January).
-@after #m4d | 4D · Slack confirmation to Mei · 45–52 min · ✂ cut if short → homework
+@after #m4d | 4D · Slack confirmation to Mei · ✂ SKIP today (Slack is in every card in section 5)
 You: Step D. Read the note under D. It says what happened after the call: your trainer Iryna can do 13 and 14 January. Now write the confirmation to Mei in your Slack channel, 60 to 100 words. Use what you agreed on the call, not what's in the CRM. So, how many seats?
 Kate: (120 now)
 You: What about Warsaw?
@@ -161,7 +174,7 @@ Answers: 4D model: Hi Mei 👋 Quick confirmation of your order #CL-2412, as agr
 You: Very nice. What is one thing the model has and your message doesn't?
 Kate: (answers)
 Note: Check three things in her message: "the / your" before singular nouns, "-s" after Mei (Mei needs), and "look forward to + -ing" if she uses it.
-@after #m4e | 4E · 45-second update to Oleh (you are Oleh) · 52–57 min
+@after #m4e | 4E · ✂ SKIP today: the final update to Oleh is at the end of section 5
 You: Step E, the last one. I'm Oleh, your Head of Sales. We have a quick Slack huddle. Give me a 45-second update: what the client ordered, what changed on the call, and the next steps. Use the three-part box. Press the timer when you start.
 You (as Oleh): Hi Kate, quick update on Lynx? I've got a minute.
 Kate: (Quick update on Lynx Logistics. Mei has confirmed the order: Clearline Pro, 120 seats, 18 euros a seat with a 10% discount, so about 23,000 euros a year. There was a mix-up about the number of seats and the discount, but we sorted it out. The Warsaw team, 30 more seats, will join in March. We start on 12 January, and onboarding is on 13 and 14 January. Next steps: I've sent the confirmation in Slack, and I'll send the quote for Warsaw by Friday.)
@@ -170,8 +183,126 @@ Kate: (In March.)
 You (as Oleh): And when will I see the quote?
 Kate: (By Friday.)
 You (as Oleh): Perfect, thanks Kate. (If she goes over 45 seconds: "Sorry, Kate, in one sentence: what's the next step?")
-@end | Wrap-up, Happy New Year and goodbye · 57–60 min
-You: Great work today, Kate. Let's look back at our goal. Can you now confirm order details on a call and in Slack?
+@before s5 | 5 · Six project situations: how to run it · 33–56 min
+Note: Kate is a project manager, so every card is a project situation: scope and go-live, a vendor order for a new team, sprint resources, an estimate, a change request, a sign-off. Same cycle each time: open → read back → notice the mistake → correct politely → sum up → Slack.
+Note: You play every client. Each client says ONE detail wrong and asks ONE extra question. Your lines are below each card, word for word.
+Note: Timing: about 4 minutes per card (2 min call + 2 min Slack). If time is short, Kate writes Slack only for cards 1, 3 and 5 and just says the Slack message aloud for the others.
+Note: Support fades: cards 1–2 with the full help box (you can point at it), cards 3–4 only key words (don't read phrases for her), cards 5–6 nothing (if she's stuck, ask "What do you say when the client is wrong?" and wait).
+Note: Before section 5, skip 4D and 4E: the cards include the Slack part, and the final speaking (update to Oleh) is at the end of section 5.
+You: Now section 5, the main practice. You are a project manager, so here are six real project situations. In each one I'm the client or the vendor. Every time I get one detail wrong and ask you one extra question. You call me, read back the details, correct me politely, sum up, and then write a short Slack confirmation.
+You: For the first two cards you have a help box with all the phrases. Then the help gets smaller. For the last two cards you're on your own. Ready?
+Kate: (Yes, ready.)
+@after #card1 | Card 1 · Ryan Cooper · scope and go-live · 🟢 with help
+You: Card 1. Ryan Cooper, BrightPath Retail. Website redesign. Read the record for a moment. What's the go-live date?
+Kate: (15 February.)
+You: Good. Use the help box if you need it. Call me.
+You (as Ryan): Hi Kate! Yes, I have a few minutes. Go ahead.
+Kate: (Hi Ryan, thanks for taking the time. Is now a good time? I'd just like to confirm what we agreed before I send it in Slack. Let me read that back to you: five pages and a mobile version, is that right?)
+You (as Ryan): Yes, that's right.
+Kate: (And the design sign-off is on 18 January.)
+You (as Ryan): Correct. And we go live on 1 February, right?
+Kate: (Sorry, I think there may be a small mistake. In my notes it says 15 February.)
+You (as Ryan): Oh, you're right, 15 February. One more thing: could we add a blog page?
+Kate: (That's a change request. Let me check the time and the cost and come back to you.)
+You (as Ryan): Sure. And the budget is still 24,000 dollars?
+Kate: (Yes, the budget is 24,000 dollars, fixed price. And our status call is every Monday at 10.)
+Kate: (So, to sum up: five pages plus mobile, sign-off on 18 January, go-live on 15 February. I'll send you a quick confirmation in our Slack channel today.)
+You (as Ryan): Perfect, thanks Kate!
+You: Great call. Now the Slack message, two minutes. Use the template in the help box.
+Kate: (writes the Slack message)
+Answers: Card 1: the mistake = go-live 1 February (correct: 15 February) · extra question = blog page → change request, "Let me check and come back to you" · Slack model is in the box above
+Note: Check one thing in her Slack: "the go-live is", "the budget is" (is is never missing).
+@after #card2 | Card 2 · Megan Hayes · vendor order for the new team · 🟢 with help
+You: Card 2. This time I'm Megan, a vendor. You're ordering 12 laptops for your new QA team. Why is the delivery date important?
+Kate: (Because the new team starts on 22 January.)
+You: Exactly. Call me.
+You (as Megan): Hi Kate, Megan from Northstar. How can I help?
+Kate: (Hi Megan, thanks for taking the time. I'd just like to confirm our order. Let me read that back to you: 12 laptops for the new QA team, 920 euros each, setup included, is that right?)
+You (as Megan): Yes, 12 laptops, setup included. And delivery is on 27 January.
+Kate: (Sorry, I think there may be a small mistake. In my notes it says 20 January. Our team starts on 22 January, so we need them before that.)
+You (as Megan): Ah, I see. OK, 20 January, no problem. And who will sign for the delivery?
+Kate: (Let me check and come back to you. I'll send you the name today.)
+You (as Megan): Great. Payment is 30 days after the invoice, as usual.
+Kate: (Yes, invoice on delivery, payment in 30 days. So, to sum up: 12 laptops, delivery on 20 January to our Kyiv office. I'll send you a confirmation in Slack today.)
+You (as Megan): Thanks, Kate. Bye!
+You: Very good. Slack message, please.
+Kate: (writes the Slack message)
+Answers: Card 2: the mistake = delivery 27 January (correct: 20 January, the team starts on 22 January) · extra question = who signs → "Let me check and come back to you"
+You: Now I take away the big help box. From card 3 you only have key words.
+@after #card3 | Card 3 · Tyler Brooks · resources for sprint 4 · 🟡 key words
+You: Card 3. Tyler from GreenLeaf. This is about people for your sprint. Only key words now. Call me.
+You (as Tyler): Hi Kate! Is this about sprint 4?
+Kate: (Yes. Thanks for taking the time. I'd like to confirm sprint 4: from 25 January to 5 February, is that right?)
+You (as Tyler): Right. And we give you one tester for the sprint.
+Kate: (Sorry, I think there may be a small mistake. In my notes it says two testers for the whole sprint.)
+You (as Tyler): Hmm, yes, we agreed on two. OK. Could testing start a week later?
+Kate: (Let me check with the team and come back to you.)
+You (as Tyler): Fine. When's the demo?
+Kate: (The demo is on 5 February at 4 p.m., and user testing is on 6 February. So, to sum up: two testers, demo on the 5th, UAT on the 6th. I'll send you a confirmation in Slack today.)
+You (as Tyler): Sounds good. Thanks!
+Note: If she stops after "Sorry…", help with one word only: "In my notes…?" Don't give the whole phrase.
+You: Slack message, please. Only key words in the box now.
+Kate: (writes the Slack message)
+Answers: Card 3: the mistake = 1 tester (correct: 2 testers for the whole sprint) · extra question = start testing a week later → "Let me check with the team and come back to you"
+@after #card4 | Card 4 · Jessica Moore · phase 2 estimate · 🟡 key words
+You: Card 4. Jessica, the COO of Summit Fitness. It's about money: the estimate for phase 2. What's the total?
+Kate: (120 hours, 6,600 dollars, plus 10% contingency.)
+You: Good. Call me.
+You (as Jessica): Hi Kate. I've got your estimate. 100 hours, 5,500 dollars, right?
+Kate: (Sorry, I think there may be a small mistake. In my notes it says 120 hours, so 6,600 dollars. There's also a 10% contingency.)
+You (as Jessica): Oh, 120. OK. What's the contingency for?
+Kate: (It's for risks, if something takes longer. Up to 660 dollars.)
+You (as Jessica): Fine. Can we pay half now and half later?
+Kate: (Yes, that's our plan: 50% at the start and 50% after delivery.)
+You (as Jessica): Great. When do you start?
+Kate: (On 8 February. So, to sum up: 120 hours, 6,600 dollars, 10% contingency, start on 8 February. I'll send it in Slack today, and please approve it there.)
+You (as Jessica): Will do. Thanks!
+You: Very nice. Slack, please.
+Kate: (writes the Slack message)
+Answers: Card 4: the mistake = 100 hours / $5,500 (correct: 120 hours / $6,600 + 10% contingency) · extra question = half now, half later → yes, that's the plan
+You: Last two cards. No help at all now. You know the cycle.
+@after #card5 | Card 5 · Brandon Lee · change request CR-07 · 🔴 on your own
+You: Card 5. Brandon, the sponsor at Atlas Logistics. A change request. Call me when you're ready.
+You (as Brandon): Hi Kate. About the new report: that's included, right? No extra cost?
+Kate: (Sorry, I think there may be a small mistake. The new report is a change request. It adds three working days and costs 1,200 dollars.)
+You (as Brandon): Hmm. So what's the new deadline?
+Kate: (The new deadline is 14 February.)
+You (as Brandon): Could you make it by 10 February?
+Kate: (Let me check with the team and come back to you.)
+You (as Brandon): OK. What do you need from me?
+Kate: (I need your approval in Slack. So, to sum up: the new report, plus three days, deadline 14 February, 1,200 dollars. I'll send it in Slack today.)
+You (as Brandon): Fine, send it.
+Note: If she's stuck, ask only: "What do you say when the client is wrong?" and wait.
+You: Slack, please. Don't forget the next step.
+Kate: (writes the Slack message)
+Answers: Card 5: the mistake = "no extra cost" (correct: +$1,200 and +3 working days, deadline 14 February) · extra question = by 10 February → "Let me check with the team and come back to you"
+@after #card6 | Card 6 · Lauren Price · sign-off and payment · 🔴 on your own
+You: Card 6, the last one. Lauren from Harbor Hotels, finance. It's about the sign-off. Call me.
+You (as Lauren): Hi Kate. We got the user guide and the video. Thanks! The payment is 60 days after sign-off, right?
+Kate: (Sorry, I think there may be a small mistake. In my notes it says 30 days after sign-off.)
+You (as Lauren): Oh, OK, 30 days. When do you need the sign-off?
+Kate: (By 8 January.)
+You (as Lauren): Fine. Can you put our PO number on the invoice?
+Kate: (Yes, of course. Could you send it to me in Slack?)
+You (as Lauren): Sure.
+Kate: (So, to sum up: sign-off by 8 January, 4,000 dollars, 30 days after sign-off, with your PO number on the invoice. I'll send you a confirmation in Slack today.)
+You (as Lauren): Perfect. Happy New Year, Kate!
+Kate: (Happy New Year!)
+You: Excellent. Slack message, please.
+Kate: (writes the Slack message)
+Answers: Card 6: the mistake = 60 days (correct: 30 days after sign-off) · extra question = PO number → yes, please send it
+You: Six situations! How did it feel without the help box?
+Kate: (answers)
+You: Which phrase did you use the most?
+Kate: (e.g. Sorry, I think there may be a small mistake. In my notes it says…)
+@after ~Final_speaking | Final speaking · 45-second update to Oleh · 56–58 min
+You: The final speaking. I'm Oleh. Give me a 45-second update on today's projects: what is confirmed, what the mix-ups were, and what you still need to check. Press the timer.
+You (as Oleh): Hi Kate, quick update?
+Kate: (Quick update on today. Everything is confirmed with BrightPath, Northstar, GreenLeaf, Summit, Atlas and Harbor. There were some mix-ups: the go-live date, the delivery date, the number of testers, the estimate, the cost of the change request and the payment terms, but we sorted them out. I still need to check the blog page for BrightPath, testing a week later for GreenLeaf and the 10 February deadline for Atlas. I'll come back to them by Friday.)
+You (as Oleh): Great job. Thanks, Kate!
+Note: If she goes over 45 seconds: "In one sentence, Kate: what do you still need to check?"
+@end | Wrap-up, Happy New Year and goodbye · 58–60 min
+You: Great work today, Kate. Let's look back at our goal. Can you now confirm details with a client on a call and in Slack, and correct a mistake politely?
 Kate: (Yes.)
 You: Which three phrases will you use at work in January?
 Kate: (e.g. Let me read that back to you. Just to double-check... In my notes it says...)
@@ -179,7 +310,7 @@ You: Perfect. Please scroll to the bottom of the page and rate yourself from 0 t
 Kate: (rates herself)
 You: One thing you did really well today was ... . One thing to work on is ... .
 Note: Say one real thing from the lesson, e.g. "You corrected Mei very politely on the call" and "Remember: Romania is beautiful, the food is tasty. Never forget is."
-You: We have a break now until 12 January. If you have time during the break, the homework pages are on your course page, in lesson 4.5. You can also finish the Slack message from step D. No pressure, it's the holidays.
+You: We have a break now until 12 January. If you have time during the break, the homework pages are on your course page, in lesson 4.5. You can also finish the Slack messages from the cards you didn't write today. No pressure, it's the holidays.
 You: Next time, on 12 January, we start Unit 5: Clearline has a new AI feature for Lynx.
 You: Any questions?
 Kate: (answers)
