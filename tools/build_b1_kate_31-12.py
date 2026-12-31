@@ -88,8 +88,10 @@ CSS = ('const st=document.createElement("style");st.textContent="details.rule{ma
        '.chat{border:1px solid #ddd;border-radius:8px;padding:12px 16px;max-width:760px;background:#fff;line-height:1.6}.chat .ch{color:#8a8b8d;font-size:13px;margin-bottom:6px}.chk2 span{display:inline-block;background:#f3f4f5;border-radius:14px;padding:3px 10px;margin:3px;font-size:14.5px}.chk2 span.on{background:#d9f2e2;color:#1e6b3d}";document.head.appendChild(st);'
        'window.WHY=%s;(function(){function go(){const h=(location.hash||"").slice(1);const b=h&&document.querySelector(\'nav button[data-s="\'+h+\'"]\');if(b)b.click()}addEventListener("hashchange",go);setTimeout(go,50)})();') % __import__("json").dumps(WHY, ensure_ascii=False)
 from build_b1_4_5_counter import counter_js
+from kate_cards_31 import section as _cards
+s5 = _cards()
 html = page("4.5", "Confirming an order · part 2", "LESSON · 31 DEC", "Learners can confirm order details with a client on a call, correct a wrong detail politely and write a Slack confirmation.",
-            "BP B1 4.5 Confirming an order · Part 2 (31 Dec)", CODE, [("1", s1), ("2", s2), ("3", s3), ("4", u4)], K, VOC,
+            "BP B1 4.5 Confirming an order · Part 2 (31 Dec)", CODE, [("1", s1), ("2", s2), ("3", s3), ("4", u4), ("5", s5)], K, VOC,
             extra_js=CSS + counter_js("u4d", 60, 100, CASES["kate"]["pats"]) + JS4)
 open(OUT, "w").write(html)
 print("ok", len(K), "keys")
