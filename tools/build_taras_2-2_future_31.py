@@ -72,14 +72,14 @@ RULES = ('<div class="ry" style="margin-bottom:10px">🔑 English has <b>no futu
          '<li><b>will / won’t</b> + verb: my opinion, no evidence (I think, I’m sure, probably): <i>I think more private money will come in.</i></li>'
          '<li><b>am / is / are going to</b> + verb: I see evidence now: <i>Look at the numbers: that’s going to change.</i></li>'
          '<li><b>might</b> + verb: perhaps, I’m not sure: <i>Many IT companies might move part of their teams.</i> (no <i>to</i>, no <i>-s</i>)</li>'
-         '<li>From the podcast: <i>Outsourcing <b>is likely to</b> get smaller</i> = it will probably get smaller.</li></ul></div>'
+         '<li><b>am / is / are likely to</b> + verb: it will probably happen: <i>Outsourcing is likely to get smaller.</i> Negative: <i>is unlikely to</i>.</li></ul></div>'
          '<div class="ry"><b>● PLANS</b> – what we decide<ul>'
          '<li><b>will</b> + verb: a decision now, an offer, a promise: <i>I’ll get back to you.</i></li>'
          '<li><b>am / is / are going to</b> + verb: decided before: <i>We’re going to hire two developers.</i></li>'
          '<li><b>Present Continuous</b>: an arrangement – time, place, other people, in the calendar: <i>Two joint ventures are opening in the spring.</i></li>'
          '<li><b>Present Simple</b>: a timetable (<i>The train leaves at 6.</i>) and after <i>when, as soon as, until, if</i>: <i>I’ll call you when I arrive.</i></li></ul></div></div>')
 RUA = rule('<p>🇺🇦 В англійській немає окремої форми майбутнього часу. Спочатку питаємо себе: це <b>♥ прогноз</b> (що станеться) чи <b>● план</b> (що ми вирішили)?</p>'
-           '<p>♥ <b>Прогноз:</b> <b>will</b> — моя думка, доказів немає (I think…); <b>going to</b> — бачу ознаки прямо зараз; <b>might</b> — можливо, не впевнений.</p>'
+           '<p>♥ <b>Прогноз:</b> <b>will</b> — моя думка, доказів немає (I think…); <b>going to</b> — бачу ознаки прямо зараз; <b>might</b> — можливо, не впевнений; <b>is likely to</b> — найімовірніше станеться.</p>'
            '<p>● <b>План:</b> <b>will</b> — вирішую зараз (пропозиція, обіцянка); <b>going to</b> — вирішив раніше; <b>Present Continuous</b> — домовленість з часом і людьми; <b>Present Simple</b> — розклад і після when / until / as soon as / if.</p>'
            '<p>🇬🇧 Don’t say <i>will to</i>, <i>might grows</i> or <i>We going to</i> — you need <b>am / is / are</b> with going to. Don’t say <i>when I will arrive</i> — say <i>when I arrive</i>.</p>')
 P4 = [("It’s 6 p.m. on New Year’s Eve. — “What … tonight?”", ["are you doing", "will you do"], 0, "● Plan, already arranged for tonight → Present Continuous."),
