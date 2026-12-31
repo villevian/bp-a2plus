@@ -50,6 +50,19 @@ def sel(k, opts, ans, w=200, why=None):
 def check(p): return '<div class="ctl"><button class="btn" onclick="chkSet(\'%s\')">Check</button><span class="res" id="r_%s"></span></div>' % (p, p)
 
 S = []
+# 0 QUESTION RUN (focus 31.12)
+QR = [("Tell me about yourself.", "who you are now → most recent experience → what you’re doing now → why this job. 60–90 seconds, no life story."),
+      ("What’s your biggest weakness?", "a real weakness (not “perfectionist”) → what you do about it → how it’s getting better."),
+      ("Why did you leave your last job?", "positive only: what you wanted to move <b>towards</b>, not away from. No criticism."),
+      ("I see a gap in your CV. What did you do during that time?", "short and calm: what you did (course, projects, upskilling) → what you can do now because of it."),
+      ("Tell me about a mistake you made at work.", "a short story: situation → what <b>I</b> did → result → what I learned (“Since then I always…”)."),
+      ("Why should we hire you?", "2–3 strengths that match this job + one fact or example for each."),
+      ("Where do you see yourself in five years?", "growth inside this company and this role, realistic, linked to the job."),
+      ("What are your salary expectations?", "a range, not one number + you are open to discussing it."),
+      ("Do you have any questions for us?", "always yes: two questions about the role, the team or the next steps.")]
+rows = "".join('<div class="card" style="max-width:820px;margin:10px 0"><b>Q%d “%s”</b><br><span style="color:#555">A strong answer: %s</span><br><input class="g" data-k="q0_%d" style="width:100%%;margin-top:6px" placeholder="my key words"></div>' % (i + 1, q, a, i + 1) for i, (q, a) in enumerate(QR))
+S.append(('Q', '<div class="bsec">Today’s focus · The interview questions</div><p class="ins"><b class="x">Q</b>These are the questions you will hear in almost every interview. Your teacher asks them one by one. You answer <b>aloud</b>, about <b>you</b>. After each answer, write 2–3 key words you want to keep. Then we make the answer stronger together.</p>' + rows +
+ '<p class="hint">🇺🇦 Слабкість, причина звільнення і пауза в CV – це ті питання, про які ми домовились на минулому уроці.</p>'))
 # 1 warm-up recall: finish the phrase (spoken)
 F = [("I’m passionate about …", "building products people actually use"), ("What I bring to the table is …", "a mix of support and coding experience"),
      ("I thrive in …", "teams where people share ideas"), ("I’m keen to …", "grow as a full-stack developer"),
