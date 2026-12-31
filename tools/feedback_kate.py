@@ -116,4 +116,50 @@ LESSONS = [{
    ("5. I wish", "<ul><li><b>I wish I went there.</b> = Шкода, що я туди не їду / як би я хотіла туди поїхати.</li><li><i>I wish I had more time. I wish I lived near the sea.</i></li><li>After <b>I wish</b>, the verb goes one step back: <i>go → went, have → had</i>.</li></ul>")],
  "extra": [],
  "next": "<b>Next lesson.</b> We go back to 4.5: Task 3C (your message for Ms Liang next to the model), then part 4: the CRM record, the read-back, a call with Mei (I play her), the Slack confirmation and a 45-second update for your manager."},
+{
+ "date": "2026-12-29", "datehuman": "29 December 2026",
+ "title": "Free talk: Romania vs Varna, a Christmas market and Harry Potter",
+ "points": ["Free conversation, no textbook today", "Your trip: Craiova, Bucharest, Ruse", "Why Romania is better for tourists than Varna", "The new Harry Potter TV show: the Dursleys, Snape, Bellatrix", "Main focus: never miss is / are", "Speaking speed: about 80 words/min"],
+ "lead": "A conversation lesson before the holidays. You compared Varna and Romania for tourists, told me about your family trip to Craiova, Bucharest and Ruse (one night in each city, and you were the driver), described the Christmas market in Craiova with Santa Claus flying over it, and we talked about the new Harry Potter TV show. You gave reasons and examples, and you were easy to follow. One thing came up again and again: the verb <i>is / are</i> was missing (<i>Romania more beautiful</i>, <i>local food not tasty</i>). That is your main focus now.",
+ "level": {"overall": 2.0, "label": "B1",
+   "skills": [("Speaking · accuracy", 1.8, "B1−"), ("Speaking · fluency", 2.2, "B1"), ("Listening", 2.5, "B1"), ("Vocabulary", 2.2, "B1"), ("Grammar", 1.8, "B1−"), ("Pronunciation", 2.0, "B1")],
+   "note": "AI estimate from the English part of the lesson (about 30 minutes; the rest was in Russian), checked by your teacher. Free talk shows your real speaking, and it is a steady B1."},
+ "speed": {"wpm": 80, "fillers": 14, "fillgoal": 8, "real": 68, "share": 40, "kind": "free talk",
+   "note": "About the same as on 17 December. Part of the lesson was in Russian, so the numbers are approximate.",
+   "tip": "<b>You keep talking even when you look for a word</b>, and that is good. The <i>uh</i> often comes before an adjective: <i>Romania, uh, more beautiful</i>. Put <b>is</b> there instead: <i>Romania <b>is</b> more beautiful</i>. It gives you a second to think and makes the sentence correct."},
+ "better": [
+   "You corrected yourself after a hint: <i>who flied</i> → <i>who flew twice a day in the evening</i>.",
+   "You took the phrase at once: <i>He did a lot of strange things.</i>",
+   "You took <i>very cramped</i> and used it straight away.",
+   "You told the whole trip in English, city by city, with the days and the nights."],
+ "well": [
+   "<b>A clear comparison:</b> <i>It’s a beautiful country with beautiful nature, but Varna is a very dirty city.</i>",
+   "<b>A recommendation with could:</b> <i>I could recommend Romania for tourism in general.</i>",
+   "<b>A real if-sentence:</b> <i>If you visit Romania, you will be happier than if you visit Bulgaria.</i>",
+   "<b>Past Simple, correct and clear:</b> <i>They visited Craiova and stayed there for one night. They visited Bucharest and stayed there for one night.</i>",
+   "<b>Description:</b> <i>It was really amazing. There was a lot of space.</i>",
+   "<b>Reasons with because:</b> <i>You understand the Dursleys because they work, work, work, and Harry does something again.</i>",
+   "<b>Advice:</b> <i>You should check how much it costs.</i> (after the correction)"],
+ "did": [
+   "<b>Varna or Romania?</b> Why Romania is more beautiful, cheaper and the food is tastier; Bulgaria and the euro. New: <i>get more expensive</i>, <i>a Soviet-style city</i>.",
+   "<b>Your trip:</b> Craiova, Bucharest, Ruse, one night in each city; the Christmas market in Craiova with the arches and Santa Claus on a sled in the sky. New: <i>cramped</i>, <i>fly → flew</i>.",
+   "<b>Harry Potter:</b> the new TV show, the illustrated books, the Dursleys (why they are so mean to Harry), Snape, Helena Bonham Carter as Bellatrix. New: <i>mean to sb</i>, <i>jealous of</i>, <i>did strange things</i>.",
+   "<b>Plans:</b> Thursday 31 December we continue 4.5, then a break until 12 January."],
+ "errors": [
+   ("1. is / are is missing " + U("найважливіше"), "Romania more beautiful, cheaper · Bulgarian local food not tasty · Dursley not worst people · people who scary · a person who jealous her sister", "Romania <b>is</b> more beautiful and cheaper. · Bulgarian local food <b>isn’t</b> tasty. · The Dursleys <b>aren’t</b> the worst people. · people who <b>are</b> scared · a person who <b>is</b> jealous <b>of</b> her sister " + U("в англійській дієслово is / are не пропускається")),
+   ("2. How much", "check how it costs · how it much", "check <b>how much</b> it costs " + U("ціна = how much")),
+   ("3. Past forms", "Santa Claus who flied · Harry Potter make a lot of strange things · they returning to Varna", "Santa Claus <b>flew</b> · Harry <b>did</b> a lot of strange things · they <b>returned</b> / <b>were driving back</b> to Varna"),
+   ("4. tell or say", "I said you it’s the most beautiful market", "I <b>told</b> you it’s the most beautiful market " + U("tell + кому: told you; say + що: said that")),
+   ("5. start + -ing", "they started use euro", "they started <b>using</b> the euro"),
+   ("6. Comparatives", "more happy · more easy · most of beautiful · the second most of biggest city", "<b>happier</b> · <b>easier</b> · <b>the most beautiful</b> · <b>the second biggest</b> city " + U("коротке прикметник + -er / the -est"))],
+ "checktip": "Before you finish a sentence about a place or a person, check: is there <b>is</b> or <b>are</b>? <i>Romania <b>is</b> beautiful. The Dursleys <b>are</b> mean.</i>",
+ "rules": [
+   ("1. Never miss is / are", "<ul><li><i>Romania <b>is</b> more beautiful.</i> <i>The food <b>isn’t</b> tasty.</i> <i>They <b>aren’t</b> the worst people.</i></li><li>After <b>who</b>: <i>a person who <b>is</b> jealous <b>of</b> her sister</i>, <i>people who <b>are</b> scared</i>.</li><li>🇺🇦 «Румунія красивіша» — без дієслова, але англійською завжди <b>is</b>.</li></ul>"),
+   ("2. Comparatives", "<div class='tbl'><table><tr><th>Word</th><th>More</th><th>The most</th></tr>"
+      + "".join("<tr><td>%s</td><td><b>%s</b></td><td><b>%s</b></td></tr>" % r for r in [("happy", "happier", "the happiest"), ("easy", "easier", "the easiest"), ("big", "bigger", "the biggest"), ("cheap", "cheaper", "the cheapest"), ("beautiful", "more beautiful", "the most beautiful"), ("expensive", "more expensive", "the most expensive")])
+      + "</table></div><p>Second / third + the -est: <i>the second biggest city</i>.</p>"),
+   ("3. tell or say", "<ul><li><b>tell</b> + person: <i>I <b>told</b> you about the market.</i></li><li><b>say</b> + words: <i>I <b>said</b> that it was beautiful.</i></li></ul>"),
+   ("4. Words from today", "<ul><li><b>cramped</b> = тісно, мало місця</li><li><b>get more expensive</b> = дорожчати</li><li><b>be mean to sb</b> = погано ставитися до когось</li><li><b>be jealous of sb</b> = заздрити комусь</li><li><b>fly → flew → flown</b></li></ul>")],
+ "extra": [],
+ "next": "<b>Thursday, 31 December.</b> As we agreed, we go over what we missed: 4.5 part 2. Your sentences from today, Task 3C, then a call with our client Mei (I play her), a Slack confirmation and a 45-second update for your manager. After that, a break until 12 January."},
 ]
