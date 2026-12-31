@@ -1,0 +1,166 @@
+@open | Before you start · plan for 60 minutes
+Note: Time plan: Hello + homework 5 min · 1 Finish the phrase 4 · 2 Spot the red flag 7 · 3 STAR method 6 · 4 Pavlo's STAR story 7 · 5 Interview chaos 6 · 6 The offer 6 · 7 Final mock interview 15 · Goodbye 3.
+Note: Homework check (his answers on the platform, sent 30.12): Exercise 1 done 6/6, and he wrote his own reasons in Ukrainian (e.g. "the second sentence uses Present Continuous – a preference right now, not in general"). Exercise 2B done (some gaps needed a hint: rephrase, head, keen, answer). Exercise 2C, Exercise 3 (tricky questions) and the voice message are EMPTY. So: praise Exercise 1, don't check the tricky questions as homework – today we do them orally, in a new way.
+Note: Today is NOT the same as the homework: new tasks (red flags, STAR stories, quick reactions, the offer) and a full mock interview. No audio in this lesson.
+Note: You read the blue boxes word for word. Pavlo's expected answers are in brackets. Green = correct answers. Each step header has a link to the same exercise on his lesson page.
+Note: Pavlo is on "ви" in Ukrainian. If you switch to Ukrainian, use "ви".
+Note: If time is short, do Step 5 with three cards only and Step 6 quickly, but always do Step 4 and Step 7.
+You: Hello Pavlo! How are you today? Happy New Year's Eve!
+Pavlo: (Hello! I'm fine, thanks. Happy New Year's Eve to you too!)
+You: Thank you! Are you ready for tonight? What are your plans?
+Pavlo: (I'm going to celebrate at home with my family.)
+You: Lovely. Quick question before we start: what's one thing you've picked up this year? A skill, a language, a habit?
+Pavlo: (I've picked up React and TypeScript. / I've picked up some new English phrases.)
+You: Great – "picked up", the phrase from Monday. Now, your homework. I saw it on the platform. Exercise 1 was perfect – six out of six, and you explained every answer yourself. I liked this one: "The second sentence uses Present Continuous – it's a preference right now, not in general." That's exactly the rule. Well done!
+Pavlo: (Thank you.)
+You: The tricky questions part was empty – that's OK. Today we'll do the tricky questions together, but in a different way: red flags, stories and a real mock interview. Let's open "Job interview 2".
+
+@after s1 | Step 1 · Finish the phrase (4 min)
+You: Let's warm up. I say the start, you finish it aloud with your own words. Fast – no writing. Number 1: "I'm passionate about…"
+Pavlo: (I'm passionate about building products that people actually use.)
+You: Number 2: "What I bring to the table is…"
+Pavlo: (What I bring to the table is a mix of support and coding experience.)
+You: Number 3: "I thrive in…"
+Pavlo: (I thrive in teams where people share ideas.)
+You: Number 4: "I'm keen to…"
+Pavlo: (I'm keen to grow as a full-stack developer.)
+You: Number 5: "I take ownership of…"
+Pavlo: (I take ownership of my tasks from start to finish.)
+You: Number 6: "My salary expectations are in the range of… to…, but…"
+Pavlo: (… but I'm open to discussing it.)
+You: Number 7: "That's a great question. Let me…"
+Pavlo: (… think about that for a second.)
+You: And number 8: "I haven't worked with that yet, but…"
+Pavlo: (… I'm keen to learn it.)
+Note: If he stops, give the first word only ("about… b…"). Watch "about building", "open to discussing" – the -ing rule from Monday.
+You: Excellent – all the phrases are there. Now let's see what NOT to say.
+
+@after r2 | Step 2A · Spot the red flag (5 min)
+You: Josh had an interview yesterday and he didn't get the job. Read his answers. What's the red flag in each one? Choose from the list.
+Note: Give him 2 minutes, then check together with the Check button.
+You: Number 1 – "I'm a perfectionist. I work too hard."
+Pavlo: (A fake weakness.)
+You: Why is it a red flag?
+Pavlo: (Because everyone says it and it's not honest.)
+You: Number 2 – "My manager was terrible."
+Pavlo: (He criticises the old company.)
+You: Number 3 – "I want 2,000 dollars. Not less."
+Pavlo: (One number, no flexibility.)
+You: Number 4 – "I had many challenges. I always solve them."
+Pavlo: (No real example.)
+You: Numbers 5 and 6?
+Pavlo: (He sounds desperate and has no interest in the company. And he has no questions at the end.)
+Answers: 1 a fake weakness · 2 criticises the old company · 3 one number, no flexibility · 4 no real example · 5 sounds desperate, no interest in the company · 6 no questions, no interest
+
+@after s2 | Step 2B · Be Josh's coach (2 min)
+You: Now you're Josh's coach. Choose two answers and say them better, aloud. Use the phrases from Exercise 1.
+Pavlo: (Number 2: I wanted to move into development, so I took a course and built my own projects. Number 3: My salary expectations are in the range of 1,800 to 2,200 dollars, but I'm open to discussing it.)
+You: Very good – positive, a range, and open to discussing. That's how Josh gets the job.
+@fill w2 | Number 2: I wanted to grow, so I took a course and built my own projects. Number 3: My salary expectations are in the range of 1,800 to 2,200 dollars, but I'm open to discussing it.
+
+@after o3 | Step 3A · The STAR method (4 min)
+You: Many interview questions start with "Tell me about a time when…". For those, interviewers love the STAR method. Look at the box: S – Situation, T – Task, A – Action, R – Result. Olivia answered "Tell me about a time you solved a difficult problem", but her story is mixed. Label each part.
+Note: Give him 2 minutes. Check with the Check button.
+You: First part: "My job was to find the cause quickly and tell the developers what to fix." Which letter?
+Pavlo: (T – Task.)
+You: Second: "We had a release in two days, and a customer reported wrong totals."
+Pavlo: (S – Situation.)
+You: Third: "They fixed it in one day, we released on time… Since then I always test exports."
+Pavlo: (R – Result.)
+You: And the long one: "I reproduced the problem, checked the SQL query, found a rounding error…"
+Pavlo: (A – Action.)
+Answers: Task · Situation · Result · Action (story order: S → T → A → R)
+You: Which part is the longest?
+Pavlo: (The Action.)
+You: Right – that's the part they really want to hear. And look: she says "I reproduced", "I sent" – "I", not "we". Open the rule if you want to read it again.
+
+@after s3 | Step 3B · Find it in the story (2 min)
+You: Find two verbs in the Past Simple and the phrase that shows she learned something.
+Pavlo: (reproduced, sent – and "Since then I always test exports with real data".)
+You: Exactly. "Since then I always…" – a perfect last sentence for any STAR story.
+@fill w3 | Past Simple: reproduced, sent · learned: Since then I always test exports with real data.
+
+@after s4 | Step 4 · Your STAR story (7 min)
+You: Now your story. Choose one of the three questions. Write key words for S, T, A and R – not full sentences. You have three minutes.
+Note: While he writes, don't help. If he chooses question 1 (a mistake), it's the best for interviews. Possible story from his Devart job: he closed a ticket too early / sent a solution without testing it.
+You: Which question did you choose?
+Pavlo: (Number 1 – a mistake I made at work.)
+You: Great. Tell me the story – about one minute. Start with the Situation.
+Pavlo: (At Devart, a customer had a problem with a database connection. My task was to send a solution quickly. I sent a solution, but I didn't test it on the customer's version, and it didn't work. I owned the mistake, apologised, reproduced the problem on the right version and sent a working solution the same day. Since then I always test on the customer's version first.)
+You: That's a really good STAR story. I heard "I owned the mistake" and "Since then I always…" – both very strong. One thing to make better: …
+Note: Give ONE correction only (e.g. a Past Simple slip: "I send" → "I sent"; or "we" → "I" in the Action). Ask him to say the Result sentence once more.
+@fill p4s | Devart, a customer's database connection error, urgent
+@fill p4t | send a working solution quickly
+@fill p4a | I sent a fix without testing on their version → didn't work → I owned the mistake, reproduced it on the right version, sent a new fix
+@fill p4r | fixed the same day · since then I always test on the customer's version first
+
+@after s5 | Step 5 · Interview chaos (6 min)
+You: Now I'm a difficult interviewer. I'll do the situation on each card. You react in three seconds with a phrase that saves you – then answer the question. Ready?
+You: (speak very fast) "So-tell-me-how-you'd-prioritise-tickets-when-two-customers-have-urgent-issues-at-the-same-time-and-your-team-lead-is-on-holiday?"
+Pavlo: (Sorry, could you repeat the last part, please?)
+You: Sure – what would you do if your team lead is on holiday?
+Pavlo: (I'd look at which issue affects more users, start with it, and keep both customers updated.)
+You: Card 2. "How would you approach observability in a distributed system?"
+Pavlo: (Just to make sure I understand – do you mean logging and monitoring?)
+You: Yes, exactly. … Card 3. "Have you used Kubernetes in production?"
+Pavlo: (I haven't used it in production yet, but I've read about it and I'm keen to learn it.)
+You: Card 4. "What's the most important quality of a good developer?"
+Pavlo: (That's a great question. Let me think about that for a second. I'd say curiosity – you always need to learn.)
+You: Card 5. You gave a long answer. What do you say at the end?
+Pavlo: (Does that answer your question?)
+You: And card 6 – (break your voice up) "Can… you… tell… me… about…"
+Pavlo: (Sorry, you're breaking up. Could you say that again?)
+You: Brilliant – no silence, no "uh". That's exactly what we want.
+
+@after f6 | Step 6 · The offer (6 min)
+You: The interview went well, and now you're talking about the offer. Choose the professional phrase for each situation.
+You: Let's check. Number 1 – you want a bit more money.
+Pavlo: (Is there any flexibility on the salary?)
+You: Number 2 – insurance, holidays, courses.
+Pavlo: (Could you tell me more about the benefits package?)
+You: Number 3 – when will they decide?
+Pavlo: (When can I expect to hear back from you?)
+You: Number 4 – you need two days.
+Pavlo: (I'd appreciate a couple of days to think it over.)
+You: Number 5 – when can you start?
+Pavlo: (I can start on Monday, or in two weeks if you need the handover time.)
+You: And number 6 – you accept.
+Pavlo: (Thank you, I'm happy to accept the offer. I'm really looking forward to joining the team.)
+Answers: 1 Is there any flexibility on the salary? · 2 Could you tell me more about the benefits package? · 3 When can I expect to hear back from you? · 4 I'd appreciate a couple of days to think it over. · 5 I can start on Monday, or in two weeks if you need the handover time. · 6 Thank you, I'm happy to accept the offer. I'm really looking forward to joining the team.
+You: "Looking forward to joining" – why "joining" with -ing?
+Pavlo: (Because "to" here is a preposition, like "open to discussing".)
+You: Perfect – the same rule as on Monday.
+
+@after s7 | Step 7 · Final speaking: the mock interview (15 min)
+You: Now the final mock interview – about twelve minutes. I'm the hiring manager at a product company. Use your phrases, your STAR story and at least one clarifying phrase. At the end, ask about the next steps. Ready?
+Pavlo: (Yes, I'm ready.)
+You: Hi Pavlo, thanks for joining the call. Can you hear me well?
+Pavlo: (Hi! Yes, I can hear you well. Thank you for inviting me.)
+You: Let's start. Tell me about yourself.
+Pavlo: (I'm a C# and .NET developer, and I'm passionate about building products people actually use. Most recently I worked at Devart in technical support. Since then I've completed a C# course, and now I'm building a full-stack project with .NET and React.)
+You: Describe yourself in three words.
+Pavlo: (Reliable, proactive and adaptable.)
+You: Why should we hire you?
+Pavlo: (What I bring to the table is a mix of support and coding experience. I understand users' problems and I can fix them in code. I'm a quick learner, and I take ownership of my tasks.)
+You: Tell me about a mistake you made and what you learned.
+Pavlo: (his STAR story from Step 4)
+You: What's your biggest weakness?
+Pavlo: (Sometimes I speak slowly in English, so now I practise every week and prepare key phrases.)
+You: Why did you leave your last job?
+Pavlo: (I wanted to move from support into development, so I took a course and started building my own projects.)
+You: I see a gap in your CV. What did you do?
+Pavlo: (During that time I focused on upskilling: I completed a C# course and built a full-stack project.)
+You: What are your salary expectations?
+Pavlo: (Based on my research, I'm looking for something in the range of … to …, but I'm open to discussing it.)
+You: Do you have any questions for us?
+Pavlo: (Yes. What does a typical day look like for this role? And when can I expect to hear back from you?)
+You: You'd work with C#, .NET and React, with a short stand-up every morning. We'll get back to you by Friday.
+Pavlo: (Thank you for your time. I'm looking forward to hearing from you. Have a nice day!)
+You: OK, we're out of the role-play. That was a strong interview. Look at the self-check list – tick what you did.
+Pavlo: (I didn't criticise my old company. I gave a STAR story. I gave a salary range. I asked two questions.)
+Note: Feedback: quote TWO of his best sentences (with a new phrase or a STAR part) and ONE thing to practise. Don't mark down for small grammar slips.
+You: Look at the "Why we do this" box. Today you practised the tricky questions with the STAR method, red flags, quick reactions when you don't understand, and the language of a job offer. You take away your own STAR story, six phrases for difficult moments, the offer phrases and a full mock interview you can repeat with ChatGPT.
+You: Please give yourself a score from 0 to 5 for today. … Thank you.
+You: That's our last lesson of the year. Thank you, Pavlo – you've worked really hard, and your interview English is much stronger now. Happy New Year to you and your family! See you next year!
+Pavlo: (Thank you! Happy New Year! See you next year. Bye!)
+@fill f7 | My best answer today was the STAR story about my mistake. Next time I want to use a clarifying phrase faster.
