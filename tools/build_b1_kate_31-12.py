@@ -70,9 +70,9 @@ C1 = [("Thank you for your order, we received it at the morning.", ["Thank you f
 rows5 = []
 for i, (bad, good, why) in enumerate(C1):
     k = "c1_%d" % (i + 1); K[k] = good
-    rows5.append('<div class="row"><span class="w">%d</span><s style="color:#b03a2e">%s</s><br><span class="hint">❓ %s</span><br>%s%s</div>' % (i + 1, bad, why, inp(k, 620, "Write the correct sentence"), fb(k)))
+    rows5.append('<div class="row"><span class="w">%d</span><s style="color:#b03a2e">%s</s>%s<br>%s%s</div>' % (i + 1, bad, ('<br><span class="hint">❓ %s</span>' % why) if __import__("os").environ.get("TB_HINTS") == "1" else "", inp(k, 620, "Write the correct sentence"), fb(k)))
 s3 = ('<div class="bsec wr">TASK</div>'
-      '<p class="ins"><b class="x">3</b><b>C</b> Exchange messages with your partner. Your partner wrote this message to Ms Liang too, but there are seven mistakes. Write each sentence correctly. The note under each line shows why it is wrong.</p>' +
+      '<p class="ins"><b class="x">3</b><b>C</b> Exchange messages with your partner. Your partner wrote this message to Ms Liang too, but there are seven mistakes. Find the mistake in each sentence and write it correctly.</p>' +
       "".join(rows5) + ctl("c1") +
       '<p class="ins">Now compare. Which phrases from Exercise 2 (Greeting, Opening, Details, Payment terms, Enclosures, Ending, Closing) did you use in your message on 15 December? Did your partner use different language?</p>' +
       ta("c2", "I used … My partner used … Different language: …", 70))
