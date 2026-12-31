@@ -3,7 +3,7 @@
 5–12 min: 2A Listen to the podcast again + true or false
 12–16 min: 2B Phrases from 17.12 in the podcast – match + say the sentence
 16–24 min: 3 Notice – the future forms in the podcast: form + why
-24–32 min: 4 Rules – five ways to talk about the future + choose the better option
+24–32 min: 4 Rules – no future form of the verb: ♥ predictions vs ● plans + choose the better option
 32–39 min: 5 Practice – energy and AI (words from 2.2)
 39–47 min: 6A Predict – cards, one minute each
 47–56 min: 6B Final speaking – January planning call (you are his manager)
@@ -74,7 +74,7 @@ You: Why? Is it his opinion?
 Taras: (No, it's arranged – there are dates, places.)
 You: Yes – it's an arrangement, like in a calendar. The companies have already agreed. Now try 3 to 8 on your own. Two minutes. Then we check.
 Taras: (3 going to – evidence; 4 will – opinion; 5 won't – opinion; 6 might – not sure; 7 likely to – probably; 8 going to – evidence…)
-Answers: 1 will – opinion / prediction · 2 Present Continuous – arrangement (date, place) · 3 going to – prediction from evidence now · 4 will – opinion / prediction · 5 won't – opinion / prediction · 6 might – not sure (perhaps) · 7 likely to – probably · 8 going to – prediction from evidence now
+Answers: 1 will – ♥ prediction: my opinion · 2 Present Continuous – ● plan: arrangement (date, people) · 3 going to – ♥ prediction: evidence now · 4 will – ♥ prediction: my opinion · 5 won't – ♥ prediction: my opinion · 6 might – ♥ prediction: not sure · 7 likely to – ♥ prediction: probably · 8 going to – ♥ prediction: evidence now
 You: Click Check, and Check "why". Look at number 3. "Look at the numbers: that's going to change." Why going to and not will?
 Taras: (Because he sees the numbers – evidence now.)
 You: Exactly. When you can point at something – "look at…" – it's going to. And number 6: "Many IT companies might move part of their teams…" How sure is he?
@@ -85,16 +85,30 @@ You: Perfect. So we have a scale: will – very sure; is likely to – probably;
 Note: Draw the scale in the air or in the chat: won't (0%) – might (≈50%) – is likely to (≈70–80%) – will (≈90–100%).
 
 @after p4 | 4 · Rules + choose the better option · 24–32 min
-You: Now open the rules box. Read it to yourself for one minute. Then tell me in your own words: when do we use going to?
-Taras: (For a plan we decided before, and when we see evidence now.)
-You: Excellent. And Present Continuous for the future?
-Taras: (When it's in the calendar – an arrangement with a date or people.)
-You: Exactly. What's the difference between "I'm going to meet the client" and "I'm meeting the client on Monday at ten"?
-Taras: (The first is my plan; the second is arranged – the client knows, there's a time.)
-You: Perfect. And one trap: with going to, you always need am, is or are. Not "we going to", but…
+You: Now, an important thing. In Ukrainian the verb has a future form – "буду робити", "зроблю". In English there is no future form of the verb. There is no special ending for the future. So how do we talk about the future?
+Taras: (With will? With going to?)
+You: Yes, with different forms. And to choose the form, we first split the future into two groups. Look at the rules box. Red heart: predictions – what we think will happen. Blue dot: plans – what we decide. First the group, then the form.
+You: Predictions. If it's just my opinion, no evidence – "I think", "I'm sure" – we use…
+Taras: (Will. I think more private money will come in.)
+You: Yes. If I see evidence right now – "Look at the numbers" – we use…
+Taras: (Going to. That's going to change.)
+You: Exactly. And if I'm not sure – perhaps?
+Taras: (Might. Many IT companies might move…)
+You: Good. And if it will probably happen? Brian said it about outsourcing.
+Taras: (Is likely to. Outsourcing is likely to get smaller.)
+You: Yes – be likely to plus the verb: it will probably happen. The negative is "is unlikely to".
+You: Now plans. A decision right now, an offer, a promise: "I'll get back to you." Which form?
+Taras: (Will.)
+You: A plan I decided before?
+Taras: (Going to. We're going to hire two developers.)
+You: And an arrangement – there's a time, a place, other people, it's in the calendar?
+Taras: (Present Continuous. Two joint ventures are opening in the spring.)
+You: Perfect. And Present Simple for a timetable, and after "when", "until", "as soon as": "I'll call you when I arrive" – not "when I will arrive". So: will and going to are in both groups – for a prediction and for a plan. That's why we ask first: is it a prediction or a plan?
+Note: Vale's framing: there is no future form of the verb in English; split the future into predictions and plans, then explain which forms go where and why. Don't present it as a list of forms. "Be likely to" is in the podcast, so it is taught as a prediction form like the others.
+You: One trap: with going to, you always need am, is or are. Not "we going to", but…
 Taras: (We're going to.)
 You: Yes! Now exercise 4. Choose the better option and tell me why. Number 1: It's six p.m. on New Year's Eve. What… tonight?
-Taras: (Are you doing – it's already arranged.)
+Taras: (Are you doing – a plan, already arranged.)
 You: Number 2: The phone is ringing. "OK, I… it!"
 Taras: (I'll answer – a decision now.)
 You: Good – will for a decision at the moment of speaking. Number 3?
